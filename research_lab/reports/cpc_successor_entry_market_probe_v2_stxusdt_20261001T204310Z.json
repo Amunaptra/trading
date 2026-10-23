@@ -1,0 +1,26 @@
+{
+  "bootstrap_receipt_count": 20,
+  "cohort": "MANUAL_SOURCE_PROOF_NOT_V1_FORWARD_COHORT",
+  "completed_at_ms": 1790887742032,
+  "context_clock": "ACTUAL_READ_VISIBILITY_NOT_HISTORICAL_RECEIPT_REPLAY",
+  "context_receipt_cutoff_ms": 1790887399123,
+  "decision_time": 1790884799999,
+  "economic_validation": false,
+  "eligible_for_execution": false,
+  "error_type": "TimeoutError",
+  "exchange_writes": 0,
+  "execution_authority": "NONE",
+  "max_close_delay_ms": 15000,
+  "request_counts": {
+    "demo_commission_read_calls": 0,
+    "public_depth_get_attempts": 0,
+    "public_klines_get_attempts": 1,
+    "public_ws_connections": 1
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "CPCSuccessorEntryMarketLiveProbeV2",
+  "started_at_ms": 1790887399123,
+  "status": "UNAVAILABLE",
+  "symbol": "STXUSDT",
+  "ws_frames_received": 0
+}

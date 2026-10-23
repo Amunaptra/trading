@@ -1,0 +1,18 @@
+{
+  "schema_version": "CPCSuccessorEntryWindowPolicyV2",
+  "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+  "mode": "BOUNDED_PATTERN_REPLAY_ONLY",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false,
+  "base_bars": 12,
+  "max_post_decision_bars": 12,
+  "stop_structure_bars": 3,
+  "max_entry_extension_r": 1.0,
+  "min_remaining_target_space_r": 2.25,
+  "gross_target_r": 2.0,
+  "max_cost_r": 0.25,
+  "min_net_target_r": 1.5,
+  "min_quote_volume_24h": 10000000.0,
+  "threshold_status": "UNVALIDATED_EXPLICIT_PROTOTYPE_NOT_PROMOTED"
+}

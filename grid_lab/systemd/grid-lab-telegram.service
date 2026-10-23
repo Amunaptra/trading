@@ -1,0 +1,6 @@
+[Unit]
+Description=Grid Lab Telegram top-5 notifier (daily + change updates)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/scripts/send_grid_telegram_once.py

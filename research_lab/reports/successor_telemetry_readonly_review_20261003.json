@@ -1,0 +1,904 @@
+{
+  "verified_at_utc": "2026-10-03T17:59:41.609000+00:00",
+  "v2": {
+    "entry_v2_pilot": {
+      "hash_verified_rows": 6236,
+      "captured_sources": [
+        {
+          "path": "data_lake/cpc_successor/entry_v2_pilot/date=2026-10-01/events.jsonl",
+          "captured_bytes": 2357480,
+          "sha256": "ef63ccadcee54430d03914ae7df56d00ab0db8a59530451b79e2936bc23c4fde"
+        },
+        {
+          "path": "data_lake/cpc_successor/entry_v2_pilot/date=2026-10-02/events.jsonl",
+          "captured_bytes": 17873161,
+          "sha256": "f9da82a0c345fda41050f16ab56eb96c5f2cf3f4a344c60a136f4fc81efc0e9a"
+        }
+      ],
+      "generations": [
+        {
+          "started_at_utc": "2026-10-01T22:37:20.241000+00:00",
+          "membership": null,
+          "kinds": {
+            "PILOT_STARTED": 1,
+            "REST_HISTORY_OBSERVATION": 12,
+            "CONTEXT_FROZEN": 12,
+            "CONNECTION_LOST": 1,
+            "CONNECTION_OPENED": 1,
+            "SUBSCRIPTION_ACK": 1,
+            "LIVE_CLOSED_RECEIPT": 12,
+            "PATTERN_EVALUATION": 12
+          },
+          "funnel": {
+            "long:WAIT_BREAKOUT": 3,
+            "short:WAIT_BREAKOUT": 5,
+            "long:INVALIDATED": 3,
+            "short:WAIT_RETEST": 1,
+            "long:UNAVAILABLE": 6,
+            "short:UNAVAILABLE": 6
+          },
+          "reasons": {
+            "long:no_closed_5m_breakout": 3,
+            "short:no_closed_5m_breakout": 5,
+            "long:closed_back_inside_frozen_base": 3,
+            "short:old_breakout_not_a_current_entry": 1,
+            "long:quote_volume_below_floor": 6,
+            "short:quote_volume_below_floor": 6
+          },
+          "market": {},
+          "passes": [],
+          "evals": 12,
+          "symbols": [
+            "0GUSDT",
+            "ARPAUSDT",
+            "BRUSDT",
+            "BTCUSDT",
+            "DOODUSDT",
+            "ETHUSDT",
+            "GRIFFAINUSDT",
+            "KMNOUSDT",
+            "NEARUSDT",
+            "PYTHUSDT",
+            "SPORTFUNUSDT",
+            "USTCUSDT"
+          ],
+          "last_at_utc": "2026-10-01T22:40:03.247000+00:00"
+        },
+        {
+          "started_at_utc": "2026-10-01T22:45:00.279000+00:00",
+          "membership": null,
+          "kinds": {
+            "PILOT_STARTED": 1,
+            "REST_HISTORY_OBSERVATION": 12,
+            "CONTEXT_FROZEN": 24,
+            "CONNECTION_OPENED": 1,
+            "SUBSCRIPTION_ACK": 1,
+            "LIVE_CLOSED_RECEIPT": 60,
+            "PATTERN_EVALUATION": 60
+          },
+          "funnel": {
+            "long:INVALIDATED": 9,
+            "short:WAIT_BREAKOUT": 24,
+            "long:WAIT_BREAKOUT": 21,
+            "short:WAIT_GEOMETRY": 1,
+            "long:UNAVAILABLE": 30,
+            "short:UNAVAILABLE": 30,
+            "short:WAIT_RETEST": 3,
+            "short:INVALIDATED": 2
+          },
+          "reasons": {
+            "long:closed_back_inside_frozen_base": 9,
+            "short:no_closed_5m_breakout": 24,
+            "long:no_closed_5m_breakout": 21,
+            "short:insufficient_remaining_target_space": 1,
+            "long:quote_volume_below_floor": 30,
+            "short:quote_volume_below_floor": 30,
+            "short:old_breakout_not_a_current_entry": 3,
+            "short:closed_back_inside_frozen_base": 2
+          },
+          "market": {},
+          "passes": [],
+          "evals": 60,
+          "symbols": [
+            "0GUSDT",
+            "ARPAUSDT",
+            "BRUSDT",
+            "BTCUSDT",
+            "DOODUSDT",
+            "ETHUSDT",
+            "GRIFFAINUSDT",
+            "KMNOUSDT",
+            "NEARUSDT",
+            "PYTHUSDT",
+            "SPORTFUNUSDT",
+            "USTCUSDT"
+          ],
+          "last_at_utc": "2026-10-01T23:10:03.291000+00:00"
+        },
+        {
+          "started_at_utc": "2026-10-01T23:14:39.655000+00:00",
+          "membership": null,
+          "kinds": {
+            "PILOT_STARTED": 1,
+            "CONTEXT_FROZEN": 168,
+            "REST_HISTORY_OBSERVATION": 24,
+            "CONNECTION_OPENED": 3,
+            "SUBSCRIPTION_ACK": 3,
+            "LIVE_CLOSED_RECEIPT": 1896,
+            "PATTERN_EVALUATION": 1896,
+            "HISTORY_UNAVAILABLE": 2,
+            "MARKET_JOB_QUEUED": 10,
+            "MARKET_JOB_RESULT": 10,
+            "CONNECTION_LOST": 2
+          },
+          "funnel": {
+            "long:UNAVAILABLE": 957,
+            "short:UNAVAILABLE": 957,
+            "long:WAIT_BREAKOUT": 660,
+            "short:WAIT_GEOMETRY": 25,
+            "short:WAIT_BREAKOUT": 733,
+            "short:INVALIDATED": 89,
+            "long:WAIT_GEOMETRY": 38,
+            "long:WAIT_RETEST": 97,
+            "long:ENTRY_WINDOW_OBSERVED": 6,
+            "long:INVALIDATED": 124,
+            "short:ENTRY_WINDOW_OBSERVED": 4,
+            "short:WAIT_RETEST": 74,
+            "long:WAIT_CONTEXT": 2,
+            "short:WAIT_CONTEXT": 2,
+            "long:MISSING": 12,
+            "short:MISSING": 12
+          },
+          "reasons": {
+            "long:base_history_missing": 4,
+            "short:base_history_missing": 4,
+            "long:no_closed_5m_breakout": 660,
+            "short:insufficient_remaining_target_space": 25,
+            "long:quote_volume_below_floor": 953,
+            "short:quote_volume_below_floor": 953,
+            "short:no_closed_5m_breakout": 733,
+            "short:closed_back_inside_frozen_base": 89,
+            "long:insufficient_remaining_target_space": 38,
+            "long:old_breakout_not_a_current_entry": 97,
+            "long:closed_5m_structure_window": 6,
+            "long:closed_back_inside_frozen_base": 124,
+            "short:closed_5m_structure_window": 4,
+            "short:old_breakout_not_a_current_entry": 74,
+            "long:closed_1h_context_not_ready": 2,
+            "short:closed_1h_context_not_ready": 2
+          },
+          "market": {
+            "CURRENT_MARKET_EVALUATED": 7,
+            "long:ENTRY_MARKET_WINDOW_OBSERVED": 3,
+            "short:ENTRY_MARKET_WINDOW_OBSERVED": 3,
+            "UNAVAILABLE": 3,
+            "long:WAIT_MARKET_GEOMETRY": 1
+          },
+          "passes": [
+            {
+              "symbol": "0GUSDT",
+              "side": "long",
+              "close": "2026-10-02T00:04:59.999000+00:00",
+              "close_to_join_ms": 5288,
+              "geometry": {
+                "close_to_join_ms": 5288,
+                "entry_extension_r": 0.12499999999998698,
+                "entry_vwap": 0.2969,
+                "gross_target_r": 1.8125000000000195,
+                "remaining_target_space_r": 5.000000000000035,
+                "risk_distance": 0.0015999999999999903,
+                "stop_price": 0.2953,
+                "target_price": 0.2998
+              },
+              "estimated_cost_r": 0.24806249999999463
+            },
+            {
+              "symbol": "0GUSDT",
+              "side": "long",
+              "close": "2026-10-02T00:09:59.999000+00:00",
+              "close_to_join_ms": 7138,
+              "geometry": {
+                "close_to_join_ms": 7138,
+                "entry_extension_r": 0.43999999999999556,
+                "entry_vwap": 0.2978,
+                "gross_target_r": 2.2399999999999736,
+                "remaining_target_space_r": 2.8399999999999954,
+                "risk_distance": 0.0025000000000000022,
+                "stop_price": 0.2953,
+                "target_price": 0.30339999999999995
+              },
+              "estimated_cost_r": 0.19912000000001323
+            },
+            {
+              "symbol": "BRUSDT",
+              "side": "short",
+              "close": "2026-10-02T01:14:59.999000+00:00",
+              "close_to_join_ms": 5324,
+              "geometry": {
+                "close_to_join_ms": 5324,
+                "entry_extension_r": 0.234375000000028,
+                "entry_vwap": 0.7121599999999999,
+                "gross_target_r": 1.945312499999903,
+                "remaining_target_space_r": 4.317708333333241,
+                "risk_distance": 0.0038400000000000656,
+                "stop_price": 0.716,
+                "target_price": 0.7046900000000001
+              },
+              "estimated_cost_r": 0.2167083333333609
+            },
+            {
+              "symbol": "BRUSDT",
+              "side": "short",
+              "close": "2026-10-02T01:24:59.999000+00:00",
+              "close_to_join_ms": 6240,
+              "geometry": {
+                "close_to_join_ms": 6240,
+                "entry_extension_r": 0.36830357142857717,
+                "entry_vwap": 0.71141,
+                "gross_target_r": 2.033482142857139,
+                "remaining_target_space_r": 3.533482142857114,
+                "risk_distance": 0.0044800000000000395,
+                "stop_price": 0.71589,
+                "target_price": 0.7022999999999999
+              },
+              "estimated_cost_r": 0.17445991495533916
+            },
+            {
+              "symbol": "PYTHUSDT",
+              "side": "long",
+              "close": "2026-10-02T07:54:59.999000+00:00",
+              "close_to_join_ms": 5335,
+              "geometry": {
+                "close_to_join_ms": 5335,
+                "entry_extension_r": 0.1554808421509383,
+                "entry_vwap": 0.07686468865001428,
+                "gross_target_r": 1.9741761645988496,
+                "remaining_target_space_r": 3.1308002286095262,
+                "risk_distance": 0.00054468865001428,
+                "stop_price": 0.07632,
+                "target_price": 0.07794
+              },
+              "estimated_cost_r": 0.1680838010152981
+            },
+            {
+              "symbol": "BRUSDT",
+              "side": "short",
+              "close": "2026-10-02T08:29:59.999000+00:00",
+              "close_to_join_ms": 5451,
+              "geometry": {
+                "close_to_join_ms": 5451,
+                "entry_extension_r": 0.19354838709678573,
+                "entry_vwap": 0.6807,
+                "gross_target_r": 1.8185483870967298,
+                "remaining_target_space_r": 5.387096774193459,
+                "risk_distance": 0.0049600000000000755,
+                "stop_price": 0.68566,
+                "target_price": 0.67168
+              },
+              "estimated_cost_r": 0.17313127822583313
+            }
+          ],
+          "evals": 1896,
+          "symbols": [
+            "0GUSDT",
+            "ARPAUSDT",
+            "BRUSDT",
+            "BTCUSDT",
+            "DOODUSDT",
+            "ETHUSDT",
+            "GRIFFAINUSDT",
+            "KMNOUSDT",
+            "NEARUSDT",
+            "PYTHUSDT",
+            "SPORTFUNUSDT",
+            "USTCUSDT"
+          ],
+          "last_at_utc": "2026-10-02T12:25:03.163000+00:00"
+        },
+        {
+          "started_at_utc": "2026-10-02T12:28:31.766000+00:00",
+          "membership": null,
+          "kinds": {
+            "PILOT_STARTED": 1,
+            "CONTEXT_FROZEN": 96,
+            "REST_HISTORY_OBSERVATION": 12,
+            "CONNECTION_OPENED": 1,
+            "SUBSCRIPTION_ACK": 1,
+            "HISTORY_UNAVAILABLE": 1,
+            "LIVE_CLOSED_RECEIPT": 948,
+            "PATTERN_EVALUATION": 948,
+            "MARKET_JOB_QUEUED": 1,
+            "MARKET_JOB_RESULT": 1
+          },
+          "funnel": {
+            "long:WAIT_GEOMETRY": 14,
+            "short:WAIT_BREAKOUT": 269,
+            "long:WAIT_BREAKOUT": 381,
+            "long:UNAVAILABLE": 475,
+            "short:UNAVAILABLE": 475,
+            "short:INVALIDATED": 109,
+            "long:WAIT_RETEST": 39,
+            "long:INVALIDATED": 38,
+            "short:WAIT_GEOMETRY": 25,
+            "short:WAIT_RETEST": 68,
+            "short:ENTRY_WINDOW_OBSERVED": 1,
+            "long:WAIT_CONTEXT": 1,
+            "short:WAIT_CONTEXT": 1
+          },
+          "reasons": {
+            "long:insufficient_remaining_target_space": 14,
+            "short:no_closed_5m_breakout": 269,
+            "long:no_closed_5m_breakout": 381,
+            "long:base_history_missing": 2,
+            "short:base_history_missing": 2,
+            "long:quote_volume_below_floor": 473,
+            "short:quote_volume_below_floor": 473,
+            "short:closed_back_inside_frozen_base": 109,
+            "long:old_breakout_not_a_current_entry": 39,
+            "long:closed_back_inside_frozen_base": 38,
+            "short:insufficient_remaining_target_space": 25,
+            "short:old_breakout_not_a_current_entry": 68,
+            "short:closed_5m_structure_window": 1,
+            "long:closed_1h_context_not_ready": 1,
+            "short:closed_1h_context_not_ready": 1
+          },
+          "market": {
+            "CURRENT_MARKET_EVALUATED": 1,
+            "short:WAIT_MARKET_GEOMETRY": 1
+          },
+          "passes": [],
+          "evals": 948,
+          "symbols": [
+            "0GUSDT",
+            "ARPAUSDT",
+            "BRUSDT",
+            "BTCUSDT",
+            "DOODUSDT",
+            "ETHUSDT",
+            "GRIFFAINUSDT",
+            "KMNOUSDT",
+            "NEARUSDT",
+            "PYTHUSDT",
+            "SPORTFUNUSDT",
+            "USTCUSDT"
+          ],
+          "last_at_utc": "2026-10-02T19:01:29.209000+00:00"
+        }
+      ]
+    },
+    "entry_v2_coverage": {
+      "hash_verified_rows": 18540,
+      "captured_sources": [
+        {
+          "path": "data_lake/cpc_successor/entry_v2_coverage/date=2026-10-02/segment=000001.jsonl",
+          "captured_bytes": 13379886,
+          "sha256": "58229f0f2d4eea0dc4b9836be116330399fea2bf9cc090a2ef3c3bd6041ba16f"
+        },
+        {
+          "path": "data_lake/cpc_successor/entry_v2_coverage/date=2026-10-03/segment=000001.jsonl",
+          "captured_bytes": 42865958,
+          "sha256": "d6d7e3f23e8a7e7acc44c41c089d876e9633ba7c89a0d61e95f93202e3151c7b"
+        }
+      ],
+      "generations": [
+        {
+          "started_at_utc": "2026-10-02T19:01:32.984000+00:00",
+          "membership": "32d7a9d6e63aa715da53ba2ba36d2d65ffa86882d04f1151b08654ddffbc385a",
+          "kinds": {
+            "COVERAGE_STARTED": 1,
+            "CONTEXT_FROZEN": 91,
+            "REST_HISTORY_OBSERVATION": 32,
+            "CONNECTION_OPENED": 1,
+            "SUBSCRIPTION_ACK": 1,
+            "HISTORY_UNAVAILABLE": 4,
+            "LIVE_CLOSED_RECEIPT": 800,
+            "PATTERN_EVALUATION": 800,
+            "MARKET_JOB_QUEUED": 3,
+            "MARKET_JOB_RESULT": 3
+          },
+          "funnel": {
+            "long:UNAVAILABLE": 471,
+            "short:UNAVAILABLE": 471,
+            "long:WAIT_CONTEXT": 27,
+            "short:WAIT_CONTEXT": 27,
+            "long:WAIT_BREAKOUT": 241,
+            "short:WAIT_BREAKOUT": 253,
+            "short:WAIT_GEOMETRY": 6,
+            "short:WAIT_RETEST": 12,
+            "long:WAIT_GEOMETRY": 4,
+            "long:INVALIDATED": 45,
+            "short:INVALIDATED": 31,
+            "long:WAIT_RETEST": 9,
+            "long:ENTRY_WINDOW_OBSERVED": 3
+          },
+          "reasons": {
+            "long:quote_volume_below_floor": 460,
+            "short:quote_volume_below_floor": 460,
+            "long:base_history_missing": 11,
+            "short:base_history_missing": 11,
+            "long:closed_1h_context_not_ready": 27,
+            "short:closed_1h_context_not_ready": 27,
+            "long:no_closed_5m_breakout": 241,
+            "short:no_closed_5m_breakout": 253,
+            "short:insufficient_remaining_target_space": 6,
+            "short:old_breakout_not_a_current_entry": 12,
+            "long:insufficient_remaining_target_space": 4,
+            "long:closed_back_inside_frozen_base": 45,
+            "short:closed_back_inside_frozen_base": 31,
+            "long:old_breakout_not_a_current_entry": 9,
+            "long:closed_5m_structure_window": 3
+          },
+          "market": {
+            "CURRENT_MARKET_EVALUATED": 3,
+            "long:ENTRY_MARKET_WINDOW_OBSERVED": 2,
+            "long:WAIT_MARKET_GEOMETRY": 1
+          },
+          "passes": [
+            {
+              "symbol": "PYTHUSDT",
+              "side": "long",
+              "close": "2026-10-02T20:14:59.999000+00:00",
+              "close_to_join_ms": 5505,
+              "geometry": {
+                "close_to_join_ms": 5505,
+                "entry_extension_r": 0.28000000000000225,
+                "entry_vwap": 0.07618,
+                "gross_target_r": 1.9400000000000233,
+                "remaining_target_space_r": 2.540000000000012,
+                "risk_distance": 0.0005000000000000004,
+                "stop_price": 0.07568,
+                "target_price": 0.07715000000000001
+              },
+              "estimated_cost_r": 0.1723599999999921
+            },
+            {
+              "symbol": "0GUSDT",
+              "side": "long",
+              "close": "2026-10-02T20:29:59.999000+00:00",
+              "close_to_join_ms": 7392,
+              "geometry": {
+                "close_to_join_ms": 7392,
+                "entry_extension_r": 0.20689655172413332,
+                "entry_vwap": 0.2948,
+                "gross_target_r": 1.8965517241379428,
+                "remaining_target_space_r": 2.758620689655162,
+                "risk_distance": 0.0029000000000000137,
+                "stop_price": 0.2919,
+                "target_price": 0.30030000000000007
+              },
+              "estimated_cost_r": 0.1361379310344783
+            }
+          ],
+          "evals": 800,
+          "symbols": null,
+          "last_at_utc": "2026-10-02T21:05:03.436000+00:00"
+        },
+        {
+          "started_at_utc": "2026-10-02T21:07:04.321000+00:00",
+          "membership": "3fcdc0299c2202f7fa97485dc6301af00553ce63f18d9dae7f9e871379813de4",
+          "kinds": {
+            "COVERAGE_STARTED": 1,
+            "CONTEXT_FROZEN": 672,
+            "REST_HISTORY_OBSERVATION": 32,
+            "CONNECTION_OPENED": 1,
+            "SUBSCRIPTION_ACK": 1,
+            "HISTORY_UNAVAILABLE": 4,
+            "LIVE_CLOSED_RECEIPT": 8000,
+            "PATTERN_EVALUATION": 8000,
+            "MARKET_JOB_QUEUED": 42,
+            "MARKET_RESOURCE_DEFERRED": 9,
+            "MARKET_JOB_RESULT": 42
+          },
+          "funnel": {
+            "long:WAIT_BREAKOUT": 2636,
+            "short:WAIT_BREAKOUT": 2734,
+            "long:UNAVAILABLE": 4455,
+            "short:UNAVAILABLE": 4455,
+            "long:WAIT_CONTEXT": 20,
+            "short:WAIT_CONTEXT": 20,
+            "long:INVALIDATED": 381,
+            "long:WAIT_GEOMETRY": 117,
+            "short:WAIT_GEOMETRY": 106,
+            "short:INVALIDATED": 405,
+            "short:WAIT_RETEST": 262,
+            "long:ENTRY_WINDOW_OBSERVED": 24,
+            "long:WAIT_RETEST": 367,
+            "short:ENTRY_WINDOW_OBSERVED": 18
+          },
+          "reasons": {
+            "long:no_closed_5m_breakout": 2636,
+            "short:no_closed_5m_breakout": 2734,
+            "long:base_history_missing": 8,
+            "short:base_history_missing": 8,
+            "long:quote_volume_below_floor": 4447,
+            "short:quote_volume_below_floor": 4447,
+            "long:closed_1h_context_not_ready": 20,
+            "short:closed_1h_context_not_ready": 20,
+            "long:closed_back_inside_frozen_base": 381,
+            "long:insufficient_remaining_target_space": 115,
+            "short:insufficient_remaining_target_space": 106,
+            "short:closed_back_inside_frozen_base": 405,
+            "short:old_breakout_not_a_current_entry": 262,
+            "long:closed_5m_structure_window": 24,
+            "long:old_breakout_not_a_current_entry": 367,
+            "long:remaining_target_space_unavailable": 2,
+            "short:closed_5m_structure_window": 18
+          },
+          "market": {
+            "EXPIRED": 9,
+            "CURRENT_MARKET_EVALUATED": 27,
+            "long:WAIT_MARKET_GEOMETRY": 5,
+            "long:ENTRY_MARKET_WINDOW_OBSERVED": 12,
+            "short:WAIT_MARKET_GEOMETRY": 4,
+            "short:ENTRY_MARKET_WINDOW_OBSERVED": 6,
+            "UNAVAILABLE": 6
+          },
+          "passes": [
+            {
+              "symbol": "QNTUSDT",
+              "side": "long",
+              "close": "2026-10-02T22:34:59.999000+00:00",
+              "close_to_join_ms": 7232,
+              "geometry": {
+                "close_to_join_ms": 7232,
+                "entry_extension_r": 0.13167938931297643,
+                "entry_vwap": 233.62,
+                "gross_target_r": 1.937022900763351,
+                "remaining_target_space_r": 3.507633587786253,
+                "risk_distance": 5.240000000000009,
+                "stop_price": 228.38,
+                "target_price": 243.76999999999998
+              },
+              "estimated_cost_r": 0.03757557251907675
+            },
+            {
+              "symbol": "QNTUSDT",
+              "side": "long",
+              "close": "2026-10-02T22:39:59.999000+00:00",
+              "close_to_join_ms": 5190,
+              "geometry": {
+                "close_to_join_ms": 5190,
+                "entry_extension_r": 0.2288135593220327,
+                "entry_vwap": 234.28,
+                "gross_target_r": 2.1881355932203412,
+                "remaining_target_space_r": 3.0033898305084716,
+                "risk_distance": 5.900000000000006,
+                "stop_price": 228.38,
+                "target_price": 247.19000000000003
+              },
+              "estimated_cost_r": 0.03346169491524785
+            },
+            {
+              "symbol": "QNTUSDT",
+              "side": "long",
+              "close": "2026-10-02T23:19:59.999000+00:00",
+              "close_to_join_ms": 5736,
+              "geometry": {
+                "close_to_join_ms": 5736,
+                "entry_extension_r": 0.24175824175824734,
+                "entry_vwap": 236.83,
+                "gross_target_r": 2.1236263736263545,
+                "remaining_target_space_r": 4.1675824175823974,
+                "risk_distance": 3.640000000000015,
+                "stop_price": 233.19,
+                "target_price": 244.55999999999997
+              },
+              "estimated_cost_r": 0.05479780219780729
+            },
+            {
+              "symbol": "QNTUSDT",
+              "side": "long",
+              "close": "2026-10-02T23:29:59.999000+00:00",
+              "close_to_join_ms": 5535,
+              "geometry": {
+                "close_to_join_ms": 5535,
+                "entry_extension_r": 0.598066131387472,
+                "entry_vwap": 237.1552568948621,
+                "gross_target_r": 2.423881102995616,
+                "remaining_target_space_r": 7.366179042971862,
+                "risk_distance": 2.0152568948621195,
+                "stop_price": 235.14,
+                "target_price": 242.04000000000002
+              },
+              "estimated_cost_r": 0.11163891856744337
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "long",
+              "close": "2026-10-02T23:29:59.999000+00:00",
+              "close_to_join_ms": 5773,
+              "geometry": {
+                "close_to_join_ms": 5773,
+                "entry_extension_r": 0.0454545454545488,
+                "entry_vwap": 0.06553,
+                "gross_target_r": 2.477272727272731,
+                "remaining_target_space_r": 4.742424242424238,
+                "risk_distance": 0.0013200000000000017,
+                "stop_price": 0.06421,
+                "target_price": 0.06880000000000001
+              },
+              "estimated_cost_r": 0.0472909090909166
+            },
+            {
+              "symbol": "FETUSDT",
+              "side": "long",
+              "close": "2026-10-02T23:54:59.999000+00:00",
+              "close_to_join_ms": 6111,
+              "geometry": {
+                "close_to_join_ms": 6111,
+                "entry_extension_r": 0.36363636363636476,
+                "entry_vwap": 0.2191,
+                "gross_target_r": 2.272727272727283,
+                "remaining_target_space_r": 3.136363636363673,
+                "risk_distance": 0.0021999999999999797,
+                "stop_price": 0.2169,
+                "target_price": 0.22409999999999997
+              },
+              "estimated_cost_r": 0.12512727272726887
+            },
+            {
+              "symbol": "FETUSDT",
+              "side": "long",
+              "close": "2026-10-03T01:14:59.999000+00:00",
+              "close_to_join_ms": 5577,
+              "geometry": {
+                "close_to_join_ms": 5577,
+                "entry_extension_r": 0.26666666666665556,
+                "entry_vwap": 0.2213,
+                "gross_target_r": 1.8000000000000222,
+                "remaining_target_space_r": 3.133333333333337,
+                "risk_distance": 0.0015000000000000013,
+                "stop_price": 0.2198,
+                "target_price": 0.22400000000000003
+              },
+              "estimated_cost_r": 0.18469333333332583
+            },
+            {
+              "symbol": "BRUSDT",
+              "side": "short",
+              "close": "2026-10-03T07:29:59.999000+00:00",
+              "close_to_join_ms": 5657,
+              "geometry": {
+                "close_to_join_ms": 5657,
+                "entry_extension_r": 0.3738320858633976,
+                "entry_vwap": 0.6132089528507116,
+                "gross_target_r": 1.8177556136146762,
+                "remaining_target_space_r": 7.785135835336516,
+                "risk_distance": 0.004791047149288352,
+                "stop_price": 0.618,
+                "target_price": 0.6045000000000001
+              },
+              "estimated_cost_r": 0.15325587063950646
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "short",
+              "close": "2026-10-03T07:34:59.999000+00:00",
+              "close_to_join_ms": 5230,
+              "geometry": {
+                "close_to_join_ms": 5230,
+                "entry_extension_r": 0.24999999999999817,
+                "entry_vwap": 0.07586,
+                "gross_target_r": 2.22340425531915,
+                "remaining_target_space_r": 7.9840425531914585,
+                "risk_distance": 0.0018800000000000067,
+                "stop_price": 0.07774,
+                "target_price": 0.07167999999999998
+              },
+              "estimated_cost_r": 0.037600000000005185
+            },
+            {
+              "symbol": "BRUSDT",
+              "side": "short",
+              "close": "2026-10-03T09:54:59.999000+00:00",
+              "close_to_join_ms": 7923,
+              "geometry": {
+                "close_to_join_ms": 7923,
+                "entry_extension_r": 0.327702702702697,
+                "entry_vwap": 0.60367,
+                "gross_target_r": 1.923986486486494,
+                "remaining_target_space_r": 4.68918918918925,
+                "risk_distance": 0.005919999999999925,
+                "stop_price": 0.60959,
+                "target_price": 0.5922800000000001
+              },
+              "estimated_cost_r": 0.10366047297296659
+            },
+            {
+              "symbol": "BRUSDT",
+              "side": "short",
+              "close": "2026-10-03T10:49:59.999000+00:00",
+              "close_to_join_ms": 5926,
+              "geometry": {
+                "close_to_join_ms": 5926,
+                "entry_extension_r": 0.25981416272609065,
+                "entry_vwap": 0.6019399922038706,
+                "gross_target_r": 2.0392479075944023,
+                "remaining_target_space_r": 4.865412013549359,
+                "risk_distance": 0.005350007796129375,
+                "stop_price": 0.60729,
+                "target_price": 0.59103
+              },
+              "estimated_cost_r": 0.13432449928318607
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "long",
+              "close": "2026-10-03T12:59:59.999000+00:00",
+              "close_to_join_ms": 5402,
+              "geometry": {
+                "close_to_join_ms": 5402,
+                "entry_extension_r": 0.075376884422109,
+                "entry_vwap": 0.07395,
+                "gross_target_r": 1.8040201005025054,
+                "remaining_target_space_r": 5.005025125628125,
+                "risk_distance": 0.0019900000000000057,
+                "stop_price": 0.07196,
+                "target_price": 0.07754
+              },
+              "estimated_cost_r": 0.03475376884421905
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "long",
+              "close": "2026-10-03T13:09:59.999000+00:00",
+              "close_to_join_ms": 5135,
+              "geometry": {
+                "close_to_join_ms": 5135,
+                "entry_extension_r": 0.058558558558554616,
+                "entry_vwap": 0.0744,
+                "gross_target_r": 1.9594594594594752,
+                "remaining_target_space_r": 4.283783783783786,
+                "risk_distance": 0.0022199999999999998,
+                "stop_price": 0.07218,
+                "target_price": 0.07875000000000003
+              },
+              "estimated_cost_r": 0.03131531531531357
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "long",
+              "close": "2026-10-03T13:14:59.999000+00:00",
+              "close_to_join_ms": 5164,
+              "geometry": {
+                "close_to_join_ms": 5164,
+                "entry_extension_r": 0.453987730061346,
+                "entry_vwap": 0.07501,
+                "gross_target_r": 2.31288343558283,
+                "remaining_target_space_r": 5.460122699386531,
+                "risk_distance": 0.0016299999999999926,
+                "stop_price": 0.07338,
+                "target_price": 0.07877999999999999
+              },
+              "estimated_cost_r": 0.04294969325153156
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "long",
+              "close": "2026-10-03T13:29:59.999000+00:00",
+              "close_to_join_ms": 5437,
+              "geometry": {
+                "close_to_join_ms": 5437,
+                "entry_extension_r": 0.9318181818181761,
+                "entry_vwap": 0.07468,
+                "gross_target_r": 2.1363636363636793,
+                "remaining_target_space_r": 20.977272727272926,
+                "risk_distance": 0.00043999999999999595,
+                "stop_price": 0.07424,
+                "target_price": 0.07562
+              },
+              "estimated_cost_r": 0.16086909090908408
+            },
+            {
+              "symbol": "QNTUSDT",
+              "side": "short",
+              "close": "2026-10-03T13:39:59.999000+00:00",
+              "close_to_join_ms": 5860,
+              "geometry": {
+                "close_to_join_ms": 5860,
+                "entry_extension_r": 0.5399999999999789,
+                "entry_vwap": 252.53000000000003,
+                "gross_target_r": 2.720000000000133,
+                "remaining_target_space_r": 6.170000000000191,
+                "risk_distance": 0.9999999999999716,
+                "stop_price": 253.53,
+                "target_price": 249.80999999999997
+              },
+              "estimated_cost_r": 0.21202399999996854
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "short",
+              "close": "2026-10-03T14:19:59.999000+00:00",
+              "close_to_join_ms": 5204,
+              "geometry": {
+                "close_to_join_ms": 5204,
+                "entry_extension_r": 0.0769230769230781,
+                "entry_vwap": 0.07331,
+                "gross_target_r": 2.164835164835148,
+                "remaining_target_space_r": 3.285714285714314,
+                "risk_distance": 0.0009099999999999941,
+                "stop_price": 0.07422,
+                "target_price": 0.07134000000000003
+              },
+              "estimated_cost_r": 0.07675912087911986
+            },
+            {
+              "symbol": "SANDUSDT",
+              "side": "long",
+              "close": "2026-10-03T15:04:59.999000+00:00",
+              "close_to_join_ms": 5462,
+              "geometry": {
+                "close_to_join_ms": 5462,
+                "entry_extension_r": 0.12962962962963107,
+                "entry_vwap": 0.07515,
+                "gross_target_r": 2.3055555555555536,
+                "remaining_target_space_r": 8.111111111111132,
+                "risk_distance": 0.0010799999999999976,
+                "stop_price": 0.07407,
+                "target_price": 0.07763999999999999
+              },
+              "estimated_cost_r": 0.0707686435185084
+            }
+          ],
+          "evals": 8000,
+          "symbols": null,
+          "last_at_utc": "2026-10-03T17:55:03.217000+00:00"
+        }
+      ]
+    }
+  },
+  "v1": {
+    "first_snapshot_utc": "2026-10-01T17:10:25.806000+00:00",
+    "last_snapshot_utc": "2026-10-03T17:17:29.163000+00:00",
+    "cohorts": {
+      "REJECTED_CONTROL": {
+        "snapshots": 457,
+        "statuses": {
+          "UNAVAILABLE": 443,
+          "CLOSED": 14
+        },
+        "outcomes": {
+          "STOP": 11,
+          "TARGET": 3
+        },
+        "unavailable_reasons": {
+          "inter_event_gap": 443
+        },
+        "by_side": {
+          "long": {
+            "outcomes": {
+              "STOP": 8,
+              "TARGET": 3
+            },
+            "net_r_sum": -2.586272639659554,
+            "net_r_mean": -0.2351156945145049
+          },
+          "short": {
+            "outcomes": {
+              "STOP": 3
+            },
+            "net_r_sum": -3.1915888610498118,
+            "net_r_mean": -1.0638629536832707
+          }
+        },
+        "net_r_sum": -5.777861500709366,
+        "net_r_mean": -0.41270439290781186
+      },
+      "STRICT_ELIGIBLE": {
+        "snapshots": 8,
+        "statuses": {
+          "UNAVAILABLE": 8
+        },
+        "outcomes": {},
+        "unavailable_reasons": {
+          "inter_event_gap": 8
+        },
+        "by_side": {},
+        "net_r_sum": 0,
+        "net_r_mean": null
+      }
+    },
+    "warning": "Public hypothetical labels, NOT V2 or fills; unavailable excluded, funding excluded"
+  }
+}

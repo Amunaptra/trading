@@ -1,0 +1,569 @@
+# Current trading project handoff
+
+Updated: 2026-09-15. This is the current entry point, not a health guarantee.
+Historical changelog entries describe their own dates; do not redeploy their
+old services or treat their old host paths as current instructions.
+
+## 2026-09-15 — CPC Demo stale-candidate execution blocker corrected
+
+The lack of orders was not strategy silence. A bounded live `.197` audit found
+five distinct eligible candidates in 10 hours, all rejected by the execution
+boundary because the first runtime observation arrived 90.114-170.849 seconds
+after the closed decision bar while the approved Demo TTL was 90 seconds. The
+old assumption that the complete capture/snapshot/manager path would fit inside
+90 seconds was false in production; GMXUSDT missed by only 114 ms.
+
+Under the operator's delegated Demo-test authority, only
+`research_lab/config/cpc_demo_test_policy.json:intent_ttl_seconds` changed from
+90 to 240. The deadline remains fixed at closed-bar time +240 seconds; snapshot
+refresh never renews it. No strategy, indicator or regime threshold changed.
+Quote <=2s, final guard <=5s, 3bp adverse band, basis/cost checks, IOC-only
+entry, no MARKET fallback, one-position capacity and all protection controls
+remain mandatory. A regression test proves that the measured 170-second delay
+can complete entry plus exact stop/full 2R target, while the exact 240-second
+boundary still fails closed with zero submit calls. Targeted suite: 20/20 PASS.
+
+The manager consumes this policy from the shared project mount and read the
+deployed value as 240 without restart. Pre-deploy Demo exchange truth was flat:
+zero positions, standard orders and algo orders. The current closed-bar
+snapshot had no eligible candidate, so no old/synthetic live order was forced.
+Next proof remains a fresh natural candidate -> IOC outcome -> exchange-confirmed
+position -> stop/full 2R target, followed by close/reconciliation evidence.
+
+## 2026-09-15 — CPC motor is observable in V4 UI
+
+The existing V4 UI at `http://192.168.100.197:8094/` now includes a read-only
+`CPC Motor Izleme` panel. Its bounded API is `/api/cpc/overview`. The panel
+shows snapshot-service health, decision/runtime state, 513-symbol feature
+coverage, aggregate rejection reasons, up to 12 least-blocked diagnostics and
+the latest 40 execution-journal events. `En Az Engel Alanlar` is diagnostic
+telemetry, not an alternate candidate list and not execution authority.
+
+The browser never reads `cpc_feature_snapshot.json`, full decision diagnostics
+or complete JSONL history. `cpc_snapshot_service` publishes the small
+`cpc_monitoring_snapshot.json` last, after its authoritative derived feature
+and decision artifacts. The UI projection and API are `read_only`,
+`research_only`, `runtime_authority=NONE`, and contain no order/action control.
+
+Live post-deploy state: snapshot service `HEALTHY`; decision
+`UNAVAILABLE/no_eligible_symbol`; runtime `WAIT`; universe/diagnostics 513;
+all nine feature counts 513; execution journal empty. The panel makes this
+state visible but does not change the strategy or prove natural E2E. The next
+operational proof remains fresh natural candidate -> IOC fill -> actual-fill
+stop and full-quantity 2R target, verified from journal plus Demo exchange.
+
+## 2026-09-15 — CPC Binance closed-kline settlement blocker removed
+
+The persistent `rank_capacity_insufficient_or_inconsistent` result was a data
+resolution defect, not evidence that the strategy found no opportunity.
+Binance public REST legitimately revised the close and cumulative fields of
+some already closed BTC hourly candles. The resolver accepted cumulative
+settlement only when all OHLC values were identical, so 11 BTC events were
+poisoned even though the cache contained a continuous 2160-hour grid. This
+reduced validated membership below 2160 and forced `relative_btc_12=0` for the
+entire cross-section.
+
+The live resolver now accepts only strictly time-ordered official settlement
+progression: open must remain identical, high/low may only expand, cumulative
+volume/quote-volume/trade-count/taker-buy-quote may not regress, and receipt
+times must be unique. Ambiguous, regressive, range-contracting or open-changing
+records still fail closed. A read-only replay of the deployed module over the
+live BTC cache resolved 2160/2160 events with zero remaining conflict and
+rejected a synthetic open mutation.
+
+Only `ix-trading-cpc-snapshot-1` was restarted. Its fresh cold snapshot is
+HEALTHY and produced 513/513 defined values for all nine feature families,
+including `relative_btc_12=513`. The V4 manager consumed the new snapshot and
+now reports `WAIT/no_eligible_symbol`, which is a strategy outcome rather than
+a rank-capacity infrastructure failure. Fresh Demo exchange reads remained
+HTTP 200 with zero positions, standard orders and algo orders. No execution
+journal exists because no candidate has reached the execution boundary.
+
+Natural candidate -> IOC fill -> actual-fill protection remains unproven and
+is still the next operational proof. Do not describe this data fix as natural
+E2E or profitability evidence. Live rollback:
+`/var/tmp/cpc_feature_snapshot.before-price-settlement-20260914_144338.py`.
+
+## 2026-09-14 — Natural CPC Demo runtime ACTIVE, awaiting a fresh candidate
+
+Latest correction: the earlier `rank_capacity` result was caused by a
+one-worker, one-request/second REST close-repair queue, not by the frozen
+strategy thresholds. Public capture now keeps REST canonical but uses eight
+bounded priority workers at a separate 0.1s start cadence; BTC is repaired
+first. A read-only live probe completed 60/60 bars in 12.034s. Snapshot ticks
+are aligned to hour close +15s, then take about 5.9s warm. Live post-fix output
+had 423 complete feature rows and selected XPLUSDT for the already expired
+hour; runtime correctly returned `STALE_CANDIDATE` and made no exchange write.
+
+CPC is invoked before the slower legacy lifecycle under the same global writer
+lock. If the immutable snapshot hash changes during lifecycle, it is consumed
+once afterward. Its watchdog is 80s, still below the 90s intent TTL. Next proof
+required: a fresh hour-close candidate must traverse journal, IOC fill and
+actual-fill stop/2R protection on Binance Demo. Do not call natural E2E passed
+before journal plus fresh exchange reads prove that chain.
+
+First fresh close after the throughput deployment produced 63 complete
+cross-sectional rows at +15s, but `relative_btc_12=0`; Binance's BTC WebSocket
+close had not arrived, so both decision and runtime failed closed with
+`rank_capacity_insufficient_or_inconsistent`/WAIT and no order. Capture now
+has an independent bounded BTC REST close monitor in addition to BTC queue
+priority. Also, coordinator re-reads time after symbol settings immediately
+before submit; an intent expiring during settings is journalled EXPIRED and is
+never submitted. The next hour close is the next valid natural E2E attempt.
+
+The new natural route is enabled on `.197` under the existing V4 manager's
+global write lock. It consumes the bounded CPC feature snapshot and follows:
+decision -> measured Demo evidence -> cost/capacity acceptance -> immutable
+`CPCTradeIntentV1` -> execution-owned plan/final guard -> fsync journal -> exact
+lookup -> at-most-one IOC submit -> actual-fill stop + one full 2R target.
+Protection failure invokes only a deterministic, reduce-only owned emergency
+close. Legacy `submit_entry_once.build_intent()` is not on this route.
+
+Current verified state at activation: Demo account flat, no open standard/algo
+orders, ONE_WAY, multi-assets disabled; runtime status WAIT because the current
+snapshot had no eligible symbol. The earlier natural AVAAIUSDT candidate proved
+decision production but was already outside the 90s TTL and was not submitted.
+No natural order has yet completed the chain; do not claim natural E2E PASS
+until journal plus fresh exchange reads prove it.
+
+Live latency after corrections: warm snapshot 5.654s (cold 34.296s), final
+guard 9.687s, BTC evidence capture 22.212s. Runtime-image targeted suite:
+118 PASS, network disabled. Collector/V4 UI remain healthy and no unrelated
+NAS app was changed. Full evidence and rollback paths are in
+`docs/ops/CPC_NATURAL_RUNTIME_ACTIVATION_20260914.md` and the canonical
+changelog. Next operational goal: observe the first fresh natural candidate,
+then prove entry/fill/protection/close from the CPC journal and exchange truth.
+
+## 2026-09-13 — CPC runtime-image staging checkpoint
+
+### 2026-09-14 result and architecture correction
+
+Synthetic engineering run `cpcprobe_bf601522b54ff8d7` succeeded on Binance
+Futures DEMO: ETHUSDT long LIMIT IOC filled 0.077; exchange accepted full-
+quantity reduce-only STOP_MARKET 2494.02 and one TAKE_PROFIT_MARKET 2551.98;
+V4 lifecycle classified PROTECTED_OPEN. The probe then sent an owned reduce-
+only market close (FILLED) and cancelled only its two protection IDs. Final
+fresh reads: positions=[], open orders=[], open algo orders=[], all HTTP 200.
+Four temporarily paused Trading writer containers were restored running and
+unpaused; Collector and other NAS apps were untouched. Full evidence:
+`docs/ops/CPC_DEMO_CHAIN_PROOF_20260914.md`.
+
+The live exchange-info cache path was missing. Actual DEMO exchangeInfo was
+captured to `execution_layer_v4/runtime/exchange_info.json`; SHA256
+`0cb09ee7a11f26fde80d7ca2d95ae6b2bf88a0723125c2dc428d5aafadf1b940`.
+The current V4 loader reads ETH tick=.01 and limit quantity step/min=.001.
+
+Do NOT promote the experimental CPC `build_cpc_intent()` route as the final
+natural integration. `ARCHITECTURE_FREEZE_V1.md` explicitly forbids alpha from
+calling legacy `submit_entry_once.build_intent()`. The successful probe proves
+reusable V4 transport/IOC/protection/lifecycle primitives only. Continue with
+a separate CPC runtime adapter: immutable TradeIntent, fsync write-ahead,
+single writer, deterministic lookup/reconcile, then primitive-level V4 calls.
+The retired `pilot_runtime_v0` must not be restored wholesale; it was removed
+by operator decision on 2026-08-16. Its archived safety implementation may be
+used read-only as reference for a new CPC-owned adapter.
+
+Supersedes earlier EMPTY entry-model allowlist / unanswered approval notes.
+Operator has delegated demo test settings. Local CPC bounded IOC entry,
+cost acceptance, SQLite reservation and pure queue producer now exist;
+automatic_execution_enabled remains false. No CPC live-file deployment or
+exchange entry has occurred. Natural queue orchestration is not finished.
+
+Runtime-image tests on .197: 135 V4 CPC tests plus 23 probe/cost/queue tests
+PASS, zero skips. Image trading-runtime:20260902, network none, 256MiB/1CPU,
+staged source /var/tmp/cpc-stage-20260913. This is not exchange E2E proof.
+Live baseline backup: /var/tmp/cpc-v4-baseline-20260913.tgz, also downloaded
+under local tmp/cpc-live-baseline-20260913. Live files remain unchanged.
+
+Supervisor corrected probe stop from 1 ATR to frozen 1.25 ATR and exact 2R,
+inward IOC tick rounding, original source-plan immutability on partial fill,
+exchange book event timestamp freshness, and explicit PROTECTED_OPEN check.
+Submit outcome classification now recognizes CPC IOC without enabling the
+legacy two-target repricing policy. Cost rejection precedes margin/leverage
+writes. Fresh private reads earlier this session: demo flat, no orders/algos.
+
+Open: natural queue writer, durable
+pre-submit state and reconciliation/cooldown integration. Initial readonly
+public ATR plus actual demo taker fee 0.0004 indicates the selected 15bp-each-
+way cost envelope exceeds 0.25R for BTC/ETH/SOL; this is an engineering policy
+result, not strategy profitability evidence. No fabricated cost acceptance.
+The 3bp engineering probe passed cost at 0.1789R; this is neither realized cost
+nor strategy expectancy. Automatic CPC execution remains false. Publication
+and Nomic indexing are the immediate operational follow-up.
+
+## 2026-09-13 — Operator delegates demo test settings
+
+Operator explicitly answered that Codex may test as needed on the demo account.
+This resolves the prior numeric-demo-test question; no mainnet authority.
+Initial settings recorded in research_lab/config/cpc_demo_test_policy.json:
+1.5 USDT stop risk/total reserved stop risk, one slot, max500 USDT,10x ISOLATED.
+Supervisor-selected engineering controls: 90s TTL, quote age2s, basis <=50bp
+and <=0.25R, estimated cost <=0.25R, bounded IOC adverse band15bp. These are
+not research-fitted parameters and the frozen strategy is unchanged.
+Automatic execution remains false until cost/reservation/queue/protection
+implementation is verified. No fallback MARKET entry; protective/emergency
+reduce-only market exits are distinct from opening a position.
+
+## 2026-09-13 — CPC consumer review in progress (LOCAL ONLY)
+
+Completion of this local review round: Claude returned approved leverage/
+ISOLATED propagation and a separate CPC build_intent branch. Supervisor fixed
+integer truncation/Infinity exceptions and corrected three test expectations.
+Final combined run: 128 PASS, zero skips, with verified runtime dependency
+copies on PYTHONPATH. These are LOCAL tests, not runtime-image or exchange E2E.
+CPC_SUPPORTED_ENTRY_EXECUTION_MODELS remains EMPTY. The new branch intentionally
+rejects every CPC entry and does NOT construct orders.entry. Never describe
+this as an operational order adapter or enable it by just populating the set.
+Risk/entry policy, actual cost/reservation, queue producer and E2E still missing.
+Async operator question asks whether first demo uses 1.5 USDT stop risk,
+10x ISOLATED, 500 USDT notional cap, one concurrent position; no answer yet.
+No approval card created. TTL/basis/cost limits also remain unresolved.
+Fresh OI: 525 symbols, stale0, max age420768ms, last sweep185979ms;
+128709 requests and6 cumulative errors (not zero-error history).
+
+Claude delivered separate CPC registration, decision sanitizer and submit TTL
+checks. Supervisor found malformed CPC could bypass the submit check because
+recognition itself required validity; fixed with independent origin detection.
+Nonfinite values now reject. Removed invented quality_score=100: registration
+is not measured strategy quality or verification of reservation evidence.
+Submit tests originally skipped due three missing local runtime modules. Read-only
+copies from .197 are in tmp/cpc-runtime-deps-20260913 with matching SHA256;
+using that directory on PYTHONPATH runs the 11 submit checks without skips.
+Latest combined intermediate run: 106 tests PASS, no skips. Claude is still
+working on approved-sizing propagation; rerun after its final write.
+No CPC/V4 deployment, restart or exchange order. Fresh .197 check: all 14
+Trading containers running; configured healthchecks healthy. Risk card, real
+cost/reservation producer, queue writer, entry policy and demo E2E remain open.
+Current Claude task/session: 088fd132-f8b3-45e2-a174-0272204ea1d6.
+
+## 2026-09-13 — Local CPC V4 adapter milestone
+
+cpc_v4_adapter.py and single-target protection changes are LOCAL ONLY.
+50 local tests pass across adapter/protection/geometry/contract/read-safety.
+Supervisor fixed three permissive adapter checks (TTL, oversized quantity,
+pre-snapshot evidence). No orders sent or V4 deployment performed. Adapter
+returns executable=false; it is NOT an operational queue binding. Real
+cost/reservation, source registry/submit integration and demo E2E remain.
+
+## 2026-09-13 — OI pacing deployed
+
+Supersedes local-only pacing status below. Module deployed with backup at
+/var/tmp/oi-pace-20260913/backup; new SHA256 ac2c368900d60324897886628f95c8eb6ef7a0fbb49eb2fe2eb52ee1dda743b3.
+13 tests passed in runtime image. Only OI container restarted. First completed
+sweep: 191665ms (prior ~540s), 525 requests, zero errors, zero stale symbols,
+maximum event age556556ms, Docker healthy. This is one full-cycle observation,
+not a continuous-health guarantee. CPC/V4 binding remains unfinished.
+
+## 2026-09-13 — OI scheduling patch ready for deployment review
+
+Claude proposal applied locally: OI pace is 300/900 seconds, not 1 second.
+13 scheduling/scope tests pass. No live change yet; .197 still requires current
+hash/config check, backup, runtime-image tests and scoped rollout. No IP-wide
+rate-limit guarantee; audit other OI consumers before increasing request pace.
+Freshness threshold remains 660s. V4 single-target integration still pending.
+
+## 2026-09-12 — Local continuation checkpoint (not deployed)
+
+CPC demo geometry component and full-content draft hash now pass 14 local
+regression tests (8 geometry + 6 execution contract). Non-mapping draft crash
+fixed. Single target/full quantity retained. No executable intent is emitted.
+Do not treat fixture risk values as approval or deploy these drafts as a
+complete adapter. Cost/reservation/protection binding still pending.
+Fresh OI check: 525 symbols, 13 beyond 660s event freshness, sweep 540508ms.
+Scheduling remains unresolved; no stale threshold relaxed. These local
+checkpoint changes are not yet on .197 or indexed on .61.
+
+## 2026-09-11 — CPC public data and OI deployed
+
+Trading remains `.197:/mnt/SlotEng/Project/trading`. TrueNAS App has 14
+services, including shared-public-capture and cpc-snapshot. App update job
+4884 SUCCESS; the original 12 services recovered healthy/running after the
+earlier full-app recreations. Public capture uses host networking, 1 REST
+request/second pacing, 768MiB memory and 1 CPU limit. Snapshot is diagnostic:
+execution_authority=NONE, no CPC intent/order binding. Frozen CPC unchanged.
+
+OI expansion is active through `research_lab/config/shared_oi_capture.json`.
+Existing liquidation-collector is still the sole OI writer; 525 public OI
+symbols, liquidation scope still BTCUSDT/ETHUSDT. Only that container was
+restarted for this change; config is read on restart, not hot-reloaded.
+Explicit --oi-symbols-file takes precedence; absent/disabled config retains
+BTC/ETH. Bad enabled config fails rather than silently reverting scope.
+
+Public WebSocket originally sent 525 streams in one SUBSCRIBE frame; live
+probe proved close 1008 Payload too long. Now split into groups of 100,
+0.5 seconds apart. Public capture alone restarted for the correction.
+Read `CPC_DATA_ROLLOUT_20260911.md` for evidence, rollback and remaining work.
+
+IMPORTANT: TrueNAS app.update recreates the entire Trading App, even when
+only one service differs. Do not use it for routine single-module changes.
+Use reviewed host code/config plus a scoped container restart. The old
+cpc_data_rollout helper now prepares config only and refuses app.update.
+
+Next: verify ongoing source freshness/rank coverage, complete the CPC risk,
+TTL/public-demo rebase contract and V4 adapter. Generic V4 submit=true does
+not mean CPC can submit. Public data capture is not profitability evidence.
+
+## 2026-09-10 — Active Trading ownership transferred
+
+`TRADING_PRODUCTION_AUTHORITY=192.168.100.197`. Operator authorized cutover.
+Host root `/mnt/SlotEng/Project/trading`, SSH `Selcuk` with sudo, TrueNAS
+Custom App `trading`, 12 services. Container root remains `/srv/ai-server/trading`.
+Collector `http://192.168.100.197:8000/dashboard`, V4 `http://192.168.100.197:8094/`.
+Old `.142` Trading containers are stopped with restart disabled; retain files
+for rollback. AI/Nomic remains `.61`. Other projects have NOT changed authority.
+
+Frozen final delta exited 0; settings, positions and source Compose hashes
+matched. Target snapshot `SlotEng/Project/trading@pre-cutover-20260910`.
+TrueNAS create job 3186 succeeded. All 12 target containers run; all four
+configured healthchecks are healthy. Collector connected=true, 111 symbols,
+444 streams, message age 1.549 seconds. V4 ok=true in Binance demo mode;
+positions/protection/lifecycle refreshed after startup. Full evidence is in
+`TRADING_CUTOVER_20260910.md`.
+Active config is managed by TrueNAS Apps; the original `deploy/truenas/compose.yaml`
+retains old host mount as a reference and MUST NOT be started directly.
+Historical `.142` authority statements below apply only to their dates and
+to Stream Hub/Machine Track until their own cutovers.
+
+## 2026-09-10 — Merit migration staging
+
+Superseded: Merit main and access apps are now RUNNING on `.197`, old apps
+stopped. LAN `http://192.168.100.197:3000/`; existing Tailscale identity
+`100.73.42.87` moved only after stopping old access. See
+`MERIT_MIGRATION_STATUS_20260910.md`. Project ACL repair completed: NFSv4,
+SMB FULL only Selcuk/Sinan, service UIDs retained; details and rollback in
+`PROJECT_ACL_REPAIR_20260910.md`. Other two project staging ownership remains
+as previously recorded; do not assume their cutover from their RUNNING state.
+
+The remaining old NAS scope has two separate apps: `merit-slot-tech` is the
+main application and `merit-slot-tech-access` is Caddy plus Tailscale access.
+Main data and image are staged on `.197` under
+`/mnt/SlotEng/Project/merit-slot-tech`; no target Merit app has been started.
+The old Tailscale state is not cloned. See `MERIT_MIGRATION_STATUS_20260910.md`
+for the access-layer cutover sequence.
+
+## 2026-09-09 staging result — Stream Hub and Machine Track Pro on new NAS
+
+The first two projects are now running as TrueNAS Custom Apps on
+`192.168.100.197` (SlotEng), while their `.142` source services remain
+RUNNING and authoritative.  No cutover or old-service shutdown has occurred.
+
+`PRODUCTION_AUTHORITY=192.168.100.142` (old NAS).  `192.168.100.197` is
+`STAGING_ONLY` until a separately approved cutover; it is not production
+authority.
+
+| Project | New NAS endpoint | App | Verified state | Staging safety |
+|---|---|---|---|---|
+| Stream Hub | `http://192.168.100.197:8788` | `stream-hub-staging` | RUNNING; health/UI; SQLite integrity; 13 devices; backup worker | mDNS omitted; Hub is internal; proxy blocks device heartbeat and admin mutations (403) |
+| Machine Track Pro | `http://192.168.100.197:8001` (API `:8004`) | `machine-track-pro` | RUNNING; API/UI health; static/runtime verifier 19/19 | `BOT_AUTOSTART=0`; no second polling/notification worker; API is staging and remains mutable |
+
+Stream Hub was imported from an online SQLite backup with 13 devices,
+13 desired configs, 13 reported configs, 109 commands and 43 health rows.
+Machine Track's source online backup passed 6/6 creation checks; the target
+comparison passed all logical data checks (schema, table counts, row digests,
+integrity and journal mode).  Its one failed check was whole-file SQLite SHA
+parity, explained by storage/layout metadata; it is not a row-data mismatch.
+The old `.142` services were independently checked after deployment and
+remain healthy (HTTP 200).  Do not switch clients, devices, Telegram ownership,
+or stop `.142` until an operator acceptance pass is completed.
+
+## 2026-09-09 — Trading migration started (data-only staging)
+
+2026-09-10 update: initial full copy and follow-up delta both exited 0.
+Target disk usage is 132G, including data_lake 125G and ws_collector 6.7G.
+Docker image transferred with identical content ID on both hosts. All 12
+resolved service configurations passed network-disabled, read-only mount
+checks; three critical source files have matching SHA-256. These checks do
+not prove live application behavior or complete historical checksum parity.
+No persistent target trading service started; old `.142` still owns all 12
+running services. See TRADING_NAS_MIGRATION_STATUS_20260909.md for evidence.
+The following paragraph records the historical start, not current copy status.
+
+Trading remains production-authoritative on `.142`
+(`PRODUCTION_AUTHORITY=192.168.100.142`).  The source root is approximately
+129G (`data_lake` 122G and `ws_collector` 6.1G) and has 12 running Compose
+services using the single `/mnt/SENG/trading` bind.  A new
+`SlotEng/Project/trading` ZFS child was created on `.197` with `acltype=posix`,
+`compression=lz4`, and `atime=off`.  A root-to-root, host-key-verified,
+resumable rsync is currently copying the source into that dataset.  Source
+services remain running; no target trading container, image, collector, V4
+manager, execute writer, or Telegram worker has been started.  The target
+remains `STAGING_ONLY` until complete parity and a separate non-duplicate
+cutover plan are approved.
+
+## 2026-09-09 migration checkpoint — Stream Hub first (historical)
+
+Operator approved project-by-project migration, starting with Stream Hub.
+Read `STREAM_HUB_MIGRATION_STATUS_20260909.md`. New NAS Apps pool is now
+configured on SlotEng and the stream-hub target dataset/image are prepared.
+The earlier loopback-only smoke test passed health/UI/SQLite integrity (13 devices).
+The current target staging app is now verified above; no production
+cutover: old Hub remains active, 13/13 devices playing. Cold image copy completed via rsync (`to-chk=0/44`; approximately 25 GiB
+at source and target). A separate cryptographic parity scan is pending because
+the source NAS sudo credential was not accepted in a later read-only check.
+Operator is also
+transferring data into the new NAS Data share. The cold copy does not touch Data
+or its permissions. Old services remain running.
+Trading continues producing features but its Docker health probe exceeds 8s;
+this is not claimed fixed. No other project code/config/restart was changed.
+Later follow-up returned Docker health to HEALTHY without intervention after
+the copy stopped. This does not prove a permanent health-probe fix.
+Trading still belongs to .142; AI/Nomic remains .61. Pending CPC work below
+remains LOCAL and must not be deployed with migration.
+
+## 2026-09-09 migration checkpoint — Machine Track Pro staged (historical)
+
+Read `MACHINE_TRACK_PRO_MIGRATION_STATUS_20260909.md` before changing this
+service. Machine Track Pro source containers on `.142` were healthy and left
+running. Their project files, SQLite data, uploads/logs, recovery snapshot, and
+API image were copied to `.197:/mnt/SlotEng/Project/machine-track-pro`; the UI
+was rebuilt only on `.197` so its API base points to `.197:8004`. New API/UI are
+healthy. The target API is not read-only; the new target bot is explicitly disabled
+(`BOT_AUTOSTART=0`) to prevent duplicate polling/notifications. No cutover has
+occurred; the old pair remains authoritative. The new child is scoped below
+`Project` and does not touch the Data share or the other project children.
+
+## Earlier 2026-09-09 inspection checkpoint (superseded for migration status)
+
+Operator redirected work to inspect new TrueNAS `192.168.100.197` and plan
+migration. Read `TRUENAS_197_AUDIT_AND_MIGRATION_PLAN_20260909.md` beside this
+file. New host is NOT deployment authority yet; no NAS configuration, migration,
+restart or code deployment was performed. TrueNAS `.142` / `100.125.248.73`
+remains the active trading owner, with all four projects retained in scope.
+This checkpoint and new audit are LOCAL ONLY, not yet Nomic/canonical publication.
+Operator confirmed all persistent data of the four `.142` projects will live
+under `.197:/mnt/SlotEng/Project`, in separate project child datasets. This is
+the future active data location, not merely a backup; cutover is not started.
+TrueNAS-managed ix-apps metadata/images remain distinct from host-path app data.
+AI/Nomic stays on `.61`. See the migration plan for exact proposed child paths.
+
+Pending CPC engineering remains local: public capture, readonly store/feature
+materializer and unapproved execution-contract preparation were added by agents.
+Do NOT deploy them without review. Capture review found request pacing/global
+rate-limit, receipt-after-body, bootstrap/live-close cursor interaction and
+failure-fairness defects; agent completion/test claims do not close these findings.
+The agent turns ended at usage limits after the operator switched tasks.
+Main OI extension tests: 20 PASS; main feature snapshot tests: 6 PASS after
+one-symbol-at-a-time memory reduction. The expanded combined suite was not
+rerun after all agent writes. No current CPC service/order binding exists.
+
+## 2026-09-08 update — CPC demo engineering
+
+Operator approved CPC-only demo engineering exception (ADR-CPC-DEMO-001);
+original FALSIFIED_VALIDATION remains unchanged. Read
+docs/ops/CPC_IMPLEMENTATION_STATUS_20260908.md and
+docs/arch/alpha_program_v1/CPCSharedDerivativeCapabilityV1.md first for this work.
+Pure local decision/source/derivative code has 32 passing tests, no live
+strategy service/adapter. Source contract is NOT ready: demo Collector bars
+lack quote/taker/trade-count fields, shared live OI is public BTC/ETH only.
+Public-data + demo-execution APPROVED by operator `evet` on September 8;
+ADR-CPC-DATA-002 records the source decision. Implementation remains separate
+from source approval; risk/TTL/rebasing and CPC order binding are still open.
+
+CPC sealed artifacts recovered/hash-verified on .61, USB read-only mount
+/mnt/trading_transfer_usb/trading_restore_points/20260810T092419Z_project_zero_code_archive/workspace/research_lab/validation_harness/coordinated_participation_continuation_v1/outputs/sealed_validation_v1.
+The 97.7GB migration archive did not need to be scanned or re-extracted.
+Later dated updates supersede historical statements below; do not interpret
+earlier OI indexing-pending text as proof current indexing failed.
+
+## Hosts and ownership
+
+| Role | Location | Meaning |
+|---|---|---|
+| Trading host | TrueNAS, SSH `truenas_admin@100.125.248.73`, LAN `192.168.100.142` | Current runtime owner |
+| Migration staging | TrueNAS, `Selcuk@192.168.100.197` | Stream Hub and Machine Track Pro Custom Apps; not production owner yet |
+| Host project root | `/mnt/SENG/trading` | Durable project and data |
+| Container project root | `/srv/ai-server/trading` | Bind mount of the host root, verified with Docker inspect |
+| Local development | `D:\gravity\trading` | Dirty working tree; preserve existing changes; compare with deployed files |
+| AI/Nomic | `192.168.8.61` | Retained AI/project-memory role; do not start old trading writers |
+
+Deployment definition: `deploy/truenas/compose.yaml`. Read actual container
+mounts and commands before operating. Compose service names and container
+names differ. Never use a host-wide restart for a scoped trading change.
+Secrets belong in existing credential/config storage, not this document.
+
+## Data map
+
+Paths below are relative to the project root on the selected surface.
+
+| Data | Path | Role |
+|---|---|---|
+| Closed candles | `ws_collector/data/klines/<symbol>/<timeframe>.jsonl` | Shared candle input; reader validates continuity/conflicts |
+| Liquidation snapshots | `data_lake/market_events/binance_usdm/force_order/date=YYYY-MM-DD/events.jsonl` | Shared append-only source |
+| Connection coverage | `data_lake/market_events/binance_usdm/force_order_coverage/date=YYYY-MM-DD/coverage.jsonl` | Durable evidence of connected intervals |
+| OI, exact 5m keys | `data_lake/market_state/binance_usdm/open_interest_5m/date=YYYY-MM-DD/observations.jsonl` | Shared append-only source |
+| Shared features | `research_lab/runtime/shared_market_feature_snapshot.json` | Bounded derived snapshot |
+| Capture status | `research_lab/runtime/liquidation_stabilization_forward_status.json` | Freshness and capture telemetry |
+| Snapshot service status | `research_lab/runtime/shared_feature_snapshot_service_status.json` | Last-success and failure telemetry |
+| Research reports | `research_lab/reports/` | Derived measurements; check as-of time |
+| V4 state | `execution_layer_v4/runtime/` | Reconcile with demo exchange; UI is not truth |
+| V4 configuration | `execution_layer_v4/config/settings.json` | Read deployed version before any change |
+
+Use `docs/arch/data/SharedMarketDataCatalogV1.json`,
+`SharedMarketDataOwnershipV1.md`, `SharedFeatureCatalogV1.json` and
+`SharedFeatureAndRegimeLayerV1.md` as contracts. Strategies reference shared
+raw data; they do not keep separate copies. Source environments matter:
+verify deployed Collector transport settings; public force-order/OI evidence
+must not silently be treated as demo exchange data or a complete liquidation tape.
+
+## Architecture and current phase
+
+Read `AGENTS.md`, `OPERATIONS_RULES.md`, all four `system_prompts/` files,
+the latest live `CHANGELOG_AFTER_FULL_BACKUP.md`, then:
+
+- `docs/arch/alpha_program_v1/FeatureEngineContractV1.md`
+- `docs/arch/alpha_program_v1/MarketContextV0Contract.md`
+- `docs/arch/alpha_program_v1/LiquidationStabilizationForwardMeasurementContractV1.md`
+- `docs/arch/alpha_program_v1/DevelopmentReadinessAndMeasurementLayerV1.md`
+- `docs/arch/alpha_program_v1/LiquidationStabilizationForwardCaptureDeploymentV1.md`
+
+Phases 1-6 of the development-readiness/measurement/UI work are deployed.
+They reuse the common indicator and regime engines and have research authority
+only (`runtime_authority=NONE`). They do not generate executable decisions.
+BTC/ETH is the frozen scope of this research contract, not the whole system's
+permanent trading universe. Demo testing is authorized; real-money trading is not.
+Architecture/threshold changes require the operator's approval with reasons.
+
+Latest substantive change (2026-09-05): fixed optional force-order envelope
+fields that had prevented target event persistence; optimized Phase 5 from
+roughly five hours to one minute with equal measurement hashes at fixed time.
+Focused local/remote suites passed 34 tests at that deployment.
+
+The contract's 30-day warmup and coverage requirements remain incomplete.
+Restarts introduce real gaps; missing evidence must not be converted to zero.
+During the 2026-09-07 check the liquidation-bin report still had
+`as_of_ms=1788615900000`; do not present that report as current.
+
+## Verified state and open work
+
+2026-09-07 session checks: TrueNAS 25.10.7; SENG ONLINE with no known ZFS data
+errors; trading containers running; Collector, V4, Stream Hub and Merit HTTP
+health endpoints responded 200; Machine Track UI responded 200. Its separately
+assumed port 8004 API did not respond and was not independently verified.
+
+Infrastructure is NOT fully cleared: boot-pool reports 51 data errors;
+SENG disk sdc has two SMART self-tests with read failure at the same LBA,
+despite overall SMART PASS. The SENG layout lists two top-level devices, not
+a mirror; do not claim disk redundancy. SMB ACL mismatch alerts remain and
+STECH datasets were seen under `/mnt/mnt/SENG/STECH`. Do not clear alerts or
+unmount project datasets as part of routine research work.
+
+Historical September 7 next-work list (CPC next phase is the September 8 update above):
+1. Refresh capture/coverage/OI/feature evidence after recovery and inspect the
+   latest deployed changelog for any intervening changes.
+2. Regenerate bounded measurement reports at an explicit current cutoff using
+   existing scripts; report gaps and warmup truthfully.
+3. Continue only the approved research scope. Do not invent another strategy
+   or relax thresholds simply because warmup is incomplete.
+
+## Access, verification and change recording
+
+- Collector: `http://100.125.248.73:8000/dashboard`, health `/health`.
+- V4: `http://100.125.248.73:8094`, health `/api/health`, research `/api/research/overview`.
+- Before deploy: compare live files, create timestamped backup, stage changes,
+  verify hashes and relevant behavior, then update the canonical changelog.
+- Nomic remains on the AI host. The September 7 OI/handoff sync was verified
+  at 2026-09-07T21:28:35Z. For the later CPC document publication, use the
+  latest canonical changelog entry plus index status/source hash evidence;
+  the AI-host trading copy is a documentation mirror, not runtime authority.
+- Documentation-only updates require no service restart. This handoff must be
+  available in both the development root and the TrueNAS project root.

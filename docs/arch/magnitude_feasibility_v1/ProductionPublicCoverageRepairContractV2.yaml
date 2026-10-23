@@ -1,0 +1,240 @@
+schema_version: ProductionPublicCoverageRepairContractV2
+status: OPERATOR_SEALED_FOR_ONE_OFFLINE_VALIDATION_RUN
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+capital_connection: FORBIDDEN
+
+objective: >-
+  Repair the frozen MagnitudeFeasibilityV1 outcome-path and funding coverage
+  using source-compatible production-public market data without changing the
+  economic hypothesis or live trading stack.
+
+frozen_inputs:
+  run1_attempt_ledger_sha256: 30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f
+  run1_signed_report_sha256: 2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299
+  input_snapshot_manifest_sha256: 956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3
+  attempt_rows: 727201
+  identity_key: [cohort, symbol, decision_time]
+  identity_rule: exact set equality with run1
+  membership_recalculation: FORBIDDEN
+  regime_recalculation: FORBIDDEN
+  economic_rule_changes: FORBIDDEN
+
+window:
+  start_inclusive: "2026-02-11T00:00:00Z"
+  end_exclusive: "2026-07-27T00:00:00Z"
+  closed_observations_only: true
+
+source_authority:
+  authentication: FORBIDDEN
+  account_order_position_endpoints: FORBIDDEN
+  fapi_rest:
+    scheme: https
+    host: fapi.binance.com
+    allowed_paths:
+      - /fapi/v1/klines
+      - /fapi/v1/fundingRate
+    redirects: disabled
+    tls_verification: required
+  binance_vision:
+    scheme: https
+    host: data.binance.vision
+    tier: daily_klines_only
+    archive_url_template: /data/futures/um/daily/klines/{symbol}/{timeframe}/{symbol}-{timeframe}-{YYYY-MM-DD}.zip
+    checksum_url_template: /data/futures/um/daily/klines/{symbol}/{timeframe}/{symbol}-{timeframe}-{YYYY-MM-DD}.zip.CHECKSUM
+    use: closed-period kline archive fallback only
+    redirects: disabled
+    tls_verification: required
+    direct_http_status: 200
+    checksum_rule: published SHA256 must equal downloaded archive SHA256; mismatch is fatal
+    zip_rule: exactly one CSV member; nested paths and extra members are fatal
+    response_outcomes:
+      http_200: checksum, zip, CSV schema and row validation are mandatory
+      http_404_archive_absent: >-
+        Benign path-gap exclusion after either the same UTC-day REST request
+        returned HTTP 200 with zero in-window rows, or REST returned HTTP 400
+        with Binance code -1121 or -1122. The REST eligibility evidence and
+        Vision 404 must both be provenance-logged. HTTP 404 is handled only by
+        this branch and is never other_non_retryable_http.
+      http_5xx_or_timeout: retry under request_policy, then unresolved archive series failure
+      other_non_retryable_http: unresolved archive series failure
+    path_gap_proof: >-
+      REST HTTP 200 empty or REST HTTP 400 code -1121/-1122, plus Vision HTTP
+      404, must be provenance-logged for the same selection unit.
+    csv_columns:
+      - open_time
+      - open
+      - high
+      - low
+      - close
+      - volume
+      - close_time
+      - quote_volume
+      - trade_count
+      - taker_buy_base
+      - taker_buy_quote
+      - ignore
+    header_rule: drop only an exact full-column-name match; any other non-data row is fatal
+    row_validation:
+      - open_time must be inside the requested UTC day
+      - close_time must be below the frozen end_exclusive
+      - open_time must be strictly increasing after exact-key dedupe
+      - OHLC must be positive and finite
+      - high must be at least max(open, close, low)
+      - low must be at most min(open, close, high)
+      - volume fields must be finite and non-negative
+  source_precedence:
+    selection_unit: [symbol, timeframe, UTC_day]
+    rest_request: exact bounded UTC-day request with startTime inclusive, endTime day_end_minus_1, limit 1000
+    vision_eligible_only_if:
+      - REST returns HTTP 200 with zero in-window rows for the selection unit
+      - REST returns HTTP 400 with Binance code -1121 or -1122
+    rest_authority_rule: a REST day with one or more in-window rows is authoritative and Vision is not fetched or merged for that day
+    existing_row_rule: existing frozen rows remain authoritative, but every fetched overlapping key must still be compared
+    overlap_rule: existing-vs-REST, existing-vs-Vision and REST-vs-Vision canonical equality is required; conflict is fatal
+
+rest_kline_day_validation:
+  maximum_rows: 96
+  response_type: JSON array only
+  outside_requested_day: fatal
+  out_of_order: fatal
+  conflicting_duplicate: fatal
+  closed_bar_only: close_time below frozen end_exclusive
+  empty_day: Vision eligibility evidence, not silent completion
+
+rest_funding_pagination:
+  source: fapi public REST only
+  archive_fallback: FORBIDDEN
+  missing_series_result: unresolved series failure
+  limit: 1000
+  page_start: startTime inclusive
+  page_end: endTime=end_exclusive_ms-1 inclusive
+  next_page: last_funding_time + 1 millisecond
+  terminal_condition: empty response or last_funding_time + 1 >= end_exclusive_ms
+  maximum_pages_per_symbol: 4
+  response_type: JSON array only
+  row_order: strictly increasing after exact-key dedupe
+  non_advancing_page: fatal
+  outside_requested_bounds: fatal
+  conflicting_duplicate: fatal
+  full_page_rule: must advance and continue unless end bound reached
+  short_page_rule: may terminate only after a one-row probe at next_page is empty
+  maximum_page_exceeded: fatal
+
+population_and_merge:
+  klines: [15m, 1h]
+  funding: per-symbol event-time rate
+  fill: missing keys only
+  existing_rows: authoritative
+  kline_key: [symbol, timeframe, open_time]
+  funding_key: [symbol, timestamp]
+  canonical_decimal_quantum: "0.000000000001"
+  kline_conflict_columns: [open, high, low, close, close_time]
+  overlap_comparison: >-
+    Canonical equality is evaluated only on kline_conflict_columns. Volume,
+    quote_volume, trade_count, taker_buy_base, taker_buy_quote and ignore are
+    stored when filling a missing key but are not conflict-compared.
+  conflicting_duplicate: fatal
+  run1_overwrite: FORBIDDEN
+
+request_policy:
+  applies_to: [fapi_REST_GET, Binance_Vision_GET]
+  global_max_requests_per_second: 4
+  max_concurrency: 4
+  timeout_seconds: 20
+  max_attempts: 5
+  retry_backoff_seconds: [1, 2, 4, 8, 16]
+  retry_http_status: [418, 429, 500, 502, 503, 504]
+  non_retryable_or_exhausted_result: unresolved series failure
+  user_agent: trading-research-ProductionPublicCoverageRepairV2
+
+provenance:
+  raw_response_storage: immutable gzip or source archive bytes
+  request_ledger: append-only JSONL
+  required:
+    - request_id
+    - source_host
+    - source_path
+    - request_params
+    - final_url_host
+    - fetched_at_utc
+    - attempt
+    - http_status
+    - response_sha256
+    - raw_path
+    - row_count
+  manifest_before_merge: required
+  request_id: sha256 of canonical source host, path and bounded parameters
+  page_commit: raw bytes fsynced and hash-verified before atomic completion marker
+  resume:
+    run_meta_exact_match: required
+    request_identity_exact_match: required
+    raw_exists: required
+    raw_decodes: required
+    response_sha256_matches_marker: required
+    vision_marker_additions: [archive_url, checksum_url, published_checksum]
+    any_mismatch: fatal
+  resume_cross_contract: FORBIDDEN
+
+listing_and_delisting:
+  required_bar_keys: derived only from outcome paths of frozen run1 attempts
+  new_anchor_or_membership_from_repaired_history: FORBIDDEN
+  genuinely_prelisting_or_postdelisting_missing_path: remains a path-gap exclusion
+
+remeasurement:
+  input: merged_snapshot_v2
+  contract: ProductionPublicCoverageRepairContractV2
+  v1_demo_merged_snapshot_read: FORBIDDEN
+  new_run_seal: DataCoverageRun2SealV2
+  run_seal_pins:
+    path_replay_sha256: 94305b454f6c301a47592733452c5088efbc181ecfd0d31dc2d408d2b135984f
+    report_module_sha256: 9ba1f5a80fad2ca47e43fe2203a37db0cc91129eea62a09bfda064e3cd624986
+    required_dynamic_hashes:
+      - merged_snapshot_v2_manifest_sha256
+      - production_public_coverage_repair_contract_v2_sha256
+      - run1_attempt_ledger_sha256
+  pre_run_identity_recheck: exact equality with all 727201 run1 identity keys
+  identity_mismatch: fatal
+
+acceptance:
+  denominators:
+    rule: immutable frozen run1 cohort attempts
+    15m_to_1h: 581762
+    1h_to_4h: 145439
+  path_gap_rate:
+    formula: cohort path_gap_or_invalid exclusions divided by frozen run1 cohort attempts
+    each_cohort: "<0.01"
+  funding_exclusion_rate:
+    formula: cohort funding exclusions divided by the same frozen run1 cohort attempts
+    each_cohort: "<0.10"
+  minimum_symbols_per_anchor: 50
+  minimum_utc_days: 20
+  minimum_regimes: 3
+  unresolved_series_failures: 0
+  conflicts: 0
+  outputs_stamp: NOT_PROMOTION_ELIGIBLE
+
+live_boundaries:
+  unchanged:
+    - crypto-ws-collector
+    - collector dynamic universe
+    - Chronos
+    - Shadow
+    - V4
+    - services and timers
+    - runtime config
+    - exchange account and capital paths
+
+seal:
+  codex_countersign: PASS_PRE_SEAL_ROUND_4
+  claude_countersign: PASS_PRE_SEAL_ROUND_4
+  adversarial_rounds: 4
+  closed_findings: [B1, B2, B3, B4, B5, B6, B6a, B7, B8]
+  operator_seal:
+    status: SEALED
+    received_at: "2026-07-28"
+    authority: VALIDATION_ONLY
+    stamp: NOT_PROMOTION_ELIGIBLE
+    scope: one offline coverage repair and run2
+    instruction: "Offline coverage repair ve run2'ye gecin."
+  implementation_before_seal: FORBIDDEN

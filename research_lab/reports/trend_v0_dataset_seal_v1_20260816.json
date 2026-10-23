@@ -1,0 +1,3664 @@
+{
+  "contracts": {
+    "docs/arch/alpha_program_v1/ADR-057-alpha-program-v1-reset.md": "0a0973a19ee369029500f11a2662c6b15612cbb38fc6289331b0c21508fa2160",
+    "docs/arch/alpha_program_v1/FeatureEngineContractV1.md": "5a84690632bc1dc545b518763c91eb90df1bc38318f2292120064d7e24eba2cc",
+    "docs/arch/alpha_program_v1/ResearchProtocolV1.md": "47a004f0fe94a0e8a66b51be23207e3775b8e66a4f44c40549cb5144dbd9f9d0",
+    "docs/arch/alpha_program_v1/TrendV0ExpertContractV1.md": "c5f69e84b48116cff0f04c8b4b72688d4e0c1afe4b83ee40a8d1f29e0f1e95cd",
+    "docs/arch/contracts/CostModelV1.yaml": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359"
+  },
+  "file_count": 360,
+  "files": [
+    {
+      "bytes": 31549,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "f1ffc7ba1b9f72c5d35e16036c782436b5b53f30966425a35117fd99a248ff04",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-02.zip",
+      "sha256": "f79607b33b72502f72d13676a1d30609bb42ab0ad865a55d725ff87b0efa8f36",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 871,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "675dcd25e885c1fa57c04bdef26807b3977f4c8b37e78368b9d5e4cde5cd17ba",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-02.zip",
+      "sha256": "4bc50dceb5108bef8e51c417b13108595c64460d738080a619b60ce341718ed0",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 35087,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "c2a8d08f6c341dc2fee50a646d8eb9e8c58cd4d425952737530a5c29da775f1c",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-03.zip",
+      "sha256": "6ed5c1f5b931720d693f9ade3de8c03a825a53d97fc1f6d8f0a964b0fe295639",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 924,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "0ed76182d8a0214e2e515f5eee9b55d90e98d33fa2d1a09b45b9202c09de7610",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-03.zip",
+      "sha256": "3d0e98df673dad946ea8a6318d7b3f7189323127362f3aa80734a78d42aa5594",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 33325,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "b73a5df137516a97de41d903a8810325102bd9c6c87acf1a77dcfaee57fbcff2",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-04.zip",
+      "sha256": "e328a24f922020dd2de0481ee828e3ea9e003a6524c5ba381a8ec5b8644bff43",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 896,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "8a860f2a022ddf42469c3e435f88555625476e67a537509e6a940ec9aa9ea259",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-04.zip",
+      "sha256": "0db8f973876decb78f7ef39c4114216c769c92e10ed5bbdae1ca148178b2104d",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 34484,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "1db8232ad5cf92095880483d4e2ec45524d6761fc57a22227b871b442391c016",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-05.zip",
+      "sha256": "fd2dc99c786632bd85279aa1fb8bb7f8c9ef16b17cc1d9b5cde68552ab5abbcf",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 905,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "6124d4b3ea0c582351a9956d3400666e489a2fa2998dc9c2d5d81fc0d08c4db0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-05.zip",
+      "sha256": "2c2596eb60963e0970ccd887e4e7da52d6eed2ea2c33523407803fb7a28ff951",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 32856,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "8f4399f8189ab9c4ea775c87f17f0acc631751557f301ca0a5796bb233cb157f",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-06.zip",
+      "sha256": "6db0555c0976c8795430b788ab0e811714f784bb177dd523750fd9cf053dbb39",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 906,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "d6cbab89f60029d40beaf06e96bd46cc529dbedb4853081f8cee18bd6385b2eb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-06.zip",
+      "sha256": "c5cc8021595af02e572658ebbc6ee76210d0226e0d474bb354106b55b12edea9",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 34843,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "8714ff85c7f424d7f64491b7b25237e0ab293c359fa30761e77bee0b3a379c8d",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-07.zip",
+      "sha256": "66fbcda819d8ac503c4e0a9ce8194b3f089242df17155a4843e958dab33d2a4c",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 784,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "85b8b84d5fc030d5dcaa1b9fd9c867775f05314eb149eeaf14e950ee6534a32c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-07.zip",
+      "sha256": "17222cc957c27ecb23eb4ab528fe954bf8da05256a38ffc9b04d06ffe1f26811",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 34987,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "a5560e1db8a623f6aaa85771f2c466bb1af8ea256c26da468296b940f3c7db70",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-08.zip",
+      "sha256": "f9cbef69305dbd4902bf33a0607f676fb8370688055444d7beb641fa1270a21b",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 858,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "04c17de102773b5fa2bb121f89a75d7ac19bc514a74b27a5df7ca1f1800be88a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-08.zip",
+      "sha256": "f89ac9f7c6feb4a4ce110a7c40571cb1bdf0ac9ff273ee708216a2eb94ce5355",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 33111,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "8d3c9012e0e68035fd50f0ded3b1e1a8e87d4db9f91ac676c558e71759363138",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-09.zip",
+      "sha256": "beae8bca90347d2be4ab0ce2a805b048d1fa9ab62a87d16d61d0fb3f621d0271",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 808,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "d996dfb301e3cf848653b008b7726e48a4a18dd27a508fa7e4cf2259643fafa6",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-09.zip",
+      "sha256": "2ea59a1d407e7c2888128227a070f68d4bd9bf25dc89066b92a217b7fe2eab45",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 34375,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "ff69ff41dcbdd64209f37ec06db3ba526672e5d3faad6931941259447f7b978d",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-10.zip",
+      "sha256": "bff3332ea1dae3c96608d181d2559ade917a5316f5158d3b6a8b74faf1be9dfb",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 913,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "f757483a5258b1af5a425efdf962791a6fbf9111b1fc5908a171440333f8dd48",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-10.zip",
+      "sha256": "5b127fad9e89c53cece939b1ebafa4921f20ba47f10a7069e5eeb19ab2de63fb",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 33023,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "cd9ebb64551db2c9db71f9f23bbbcd7660d97995ce1a47a503478525a08ab85b",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-11.zip",
+      "sha256": "db3a259d5f89d71c936c5241aa76985c88d3cdddca5697ab27c0e02863fe85e9",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 932,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "8220809c7cc5a627ce6d64136a9d92fc9c1bb7b4856813c7671c0af9a93b72a5",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-11.zip",
+      "sha256": "a70b35260554e81dc79aa1ed0448e2cafddbf1952bbac0120251184c09b548fa",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 33518,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "281ad731f5d74006799242aea8e16e9470fe3aa85252a80ca6a031f57a273fb8",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2025-12.zip",
+      "sha256": "1b6199268628f8a656b3591fc87c2997b464aff42ea1d9affcbbf054a1eaba7b",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 954,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "66a28ccff6caa20ea6e90f4665617dbe82781f29c748bbf96ddfa766faeab812",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2025-12.zip",
+      "sha256": "14d01f1b4dba807e178f3e21154c2b70e0d6a7921322dd082da59d7356e63879",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 33515,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "21f1f4b2590fb2b92bbc19b575811368e4b52795486284edcdfdc07d6449cdaf",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-01.zip",
+      "sha256": "0980489110cafbe0340bed14dfe08d6ec6b5afd31ce1123c17b7fd655cc672f0",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 930,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "a2194caad588ba0afca917e4f53719c8eb7c356ba2fe0cd5d4a40005a02c6a13",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-01.zip",
+      "sha256": "261376bf6f7d275b4dce115e8d2802e4a18a05504b8fb6717db4d3834aad7d3e",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 30219,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "7a73f051b62eec71b28ffe084f49e8f20017b06185211a67b183afad85c11ca8",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-02.zip",
+      "sha256": "2cbecbc4e3291b363895e93618cac3d4328f737ee34af2b1dbb446b3447522ce",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 946,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "802400ff97f4f29432b9404bf69f9bcd7e052ec08a804dcc127a078b04a07a91",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-02.zip",
+      "sha256": "b9934577dcac9d5a9d3a63a66261738d7f9c128bd986b4fd90393e15c131e182",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 33068,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "1194818ef6b1aeadb7df803cf041bdf135ad4b805b5c676cf16d2aa75ad220c1",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-03.zip",
+      "sha256": "ff5904ca0403f13d03dd46f2e84992f328f05d1c19b6d35702882981b123fc87",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 974,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "45772852ad1d03dc745e8b4e07c1a6ebadc98618213b4f82089bb3f1505d0bff",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-03.zip",
+      "sha256": "5a9a9b2e3b41521ab2cc28ece3ece06d8611f0f033cabaa1ac1f7e678ce23c0e",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 31637,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "a4f66e20172b686f91bee3538aaa4f672f7d6f46a9697aba57c51da588f87921",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-04.zip",
+      "sha256": "50f5e57f0a20a83bb49e485afd0bb6725a01ad4bd16e179dc9028ad4ea9ff7de",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 896,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "8e9a89da2ea9faca1ffc20ebdba3e234b73e8e29024a16d3a055f406ab57ae2c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-04.zip",
+      "sha256": "b2769eeed3ad6e22d871c995632110cc568c6a40d1d61be7158cad1fc4d60cf8",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 32532,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "03e808ef715da8ac800b4b329c2178d318ac4f23221f94b0ea4431dcf93dc0d6",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-05.zip",
+      "sha256": "946ae68bd3e3e97eaa5a94998b67130aab3bed1c9bcde0444280d6e22c1ad12e",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 941,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "78053fb6c7be3600d0e723bfd589fbe9094fb91d2cf4e8787e833985adcaa53e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-05.zip",
+      "sha256": "6e32d7bbdfaa3a2542fe39f918c1b79fccb01be6ee725775095a93c253778862",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 31999,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "8f6bedbaca161f247d6454656c121953683511ac14b481bb9dc419239b063d14",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-06.zip",
+      "sha256": "d09ab1f1574e388622ac742fae2988e3e0ff7041cf1b1a40835a4e4fa3a76209",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 987,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "1b3cdbc97f140a0bb2178ccc83766647e38253c04d139f69878df05f1ee0197b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-06.zip",
+      "sha256": "e41b9ac1f3d6651ff94562de9b3a0297016c6dc2d2def42f6561d963cfdb0fc1",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 32658,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "43e867320a449fe1c8c48769e5721b2d1f3772fa9e19dd23f1798fc1e5d84bcf",
+      "path": "data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-07.zip",
+      "sha256": "00ed276f06a95b516d80deabf294d9bcb0dc646878454ac70e7840e684b8ffc4",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 897,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "532fd8ea277b5673dd8d9d67144c0da1c9d4fa17634e0bd3c83cee0b654ca50e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ADAUSDT/ADAUSDT-fundingRate-2026-07.zip",
+      "sha256": "b5f0642d725a80e55a4f6588ad2c55529ac22ea21e08022fde0056d39ee7a59c",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bytes": 29450,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "d2b4f3d12d3e2cd27dad6137e91dcdf9480b09ca6387fbca47aebdf35f9f0caf",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-02.zip",
+      "sha256": "04c24f476d0bcdb121daff8dac9ea979d657a2433a5b6c5c315744ca17af670f",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 867,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "a501063426f1b666247ca52a4da843be610f8a6e32bbb57989bf43ff4026e9d6",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-02.zip",
+      "sha256": "86f4c9d7d39f199e55718ac2bbb388401851c989e8dc000450e6586dd245a3f8",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32588,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "41e9248c9db51b754e73a252140b18eaa94847592ae1a6f653174073d201aa61",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-03.zip",
+      "sha256": "23d01b3ff0e243d8daef911dfd392ffb905e221741afd7bb2159ef440e237cc5",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 955,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "8eafe82d25f69b7370624a5bfb8ca4b29378322311f757320a44d37d8674c8d9",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-03.zip",
+      "sha256": "cb0107d6ec4a78fbf5e70501a3089ecfe2fea1eb8284fed7d32d3b4ef8e6a719",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 31192,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "6bb27dc6c0f655642c40caf8a159f18a0c02c5b85af807502de2620aa2f9138e",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-04.zip",
+      "sha256": "058e73f16ca89b66a39c2fea121d228d36414358ffe23636165663c1c2fa4626",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 917,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "32325e97be56d1b6a7116570b0de0af8039aaa7b117acdcc1060233e7d6fec4e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-04.zip",
+      "sha256": "116af3098e0221ae14893cf2ab26a7845aa8e4ceb5e4ba390d169b5e75907928",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32429,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "2348ad44c666df91d2922c549f1a9dfdfcbbe228c4682d362e8b3003941587c9",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-05.zip",
+      "sha256": "5a1cec74bf5966540cb917cba7261e9ee09129b2875c6e89d91cf2fa7a5b4a94",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 929,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "80877837fc1b0313fdd4fd7c83b39b0f329e0678499ef971ec301e03dc5d7dc5",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-05.zip",
+      "sha256": "ca460af4a1a1fb71ccb2a0236f2221be914294f9940113434bdbf3967cf0a454",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 30991,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "0e140bc717cc3d98dd5d5290973b6b478d9faff13974885d4bbc7bf8e5dced2c",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-06.zip",
+      "sha256": "704b2961a9bc86f1e817962ba8cf63f3a6b0a55559595c6b51a020bdedf7771f",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 939,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "a49b486cef9d966ba0cacfe0af3b9e787a1f7d1b253ab3fdea57c4b0cdcbdb13",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-06.zip",
+      "sha256": "dd24aae0ead63e998dcd4d5f2e84431c4792074d87e95d8f7449c4a13af05394",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32555,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "55541d3be2cc90068a35bea7ef97e5809094aa0b6c3a3b90b5b91163b35924b7",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-07.zip",
+      "sha256": "2790f3164f97785530cfb369e540b2efcfc0610f36782a63d0d765614660c0cd",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 834,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "039307fb905a9ea588ce1b5c43f28d69b6b7f51d3825d182190dcec897a89c99",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-07.zip",
+      "sha256": "848d31809445344af44b459d37f1624e34251e2f31a80d1c2b3c43874c4cb65d",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32700,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "9f19c56b6354cab09c45c5e8ff894f9861425103abe5dba26e2f7f7e48ad96d4",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-08.zip",
+      "sha256": "28aca3def5a284c4c3bada1acb9f419c5afbf380f60322957013cb0b7d7eb5b8",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 862,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "ae78aa019f6cf61cd8aa9a04df4626f0938dcf7872fcc7ba09279ba80c68492f",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-08.zip",
+      "sha256": "20e641197556b32c5ac4ec06e7c85880bea387b4eb75efa38778f1baabb32003",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32237,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "8e176c595938088147d9b04c65601daf4c73a618bcef6d69ef02cbe316bf2b84",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-09.zip",
+      "sha256": "78deea929f5962f785cc8ee57863189c4e51625f367eb3b86b9095e569793855",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 829,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "7fc6bc57db46089e41cee13dfd8960082132a0f34fa173a6fecf407252fda828",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-09.zip",
+      "sha256": "f73dd93bbfa3ff9d35c57058e3a52239d370a3605a753dfb9d3a73cffe053834",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32746,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "44231936de94951c2965451a6dbbb52819826e728ddd7f194fd2288d866f39f7",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-10.zip",
+      "sha256": "b8f43124972edb985af2443f69183ca128e75f93233c4eba1aa9f59da9bd848f",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 939,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "81e4fd03b1d28b66d4984d411704c84dc2e7acc6841c64ffeb1cc76ea9ded17d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-10.zip",
+      "sha256": "698b7e7898459b19d18a36d95dc8580d15c9fdfcf6e414fc4f645efd0a55e197",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 31256,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "6e8e4835cef1957d654ebf2ed9043b2e549a48feda7cc7c5d3358b179e89f021",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-11.zip",
+      "sha256": "2615beaf43d4819a15264e6adc4cd6e9019539ab9620cd58b1027ff6e1462dbe",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 980,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "fd08af9430c660601dc052a2bfa6ff8bcaa881a16a8afe43b659fe8ca01d6e23",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-11.zip",
+      "sha256": "10dc01e52485b8ab471ad284a4c26c548c4caf2c1e08881425dad490c7db8bd5",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 31665,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "abebe0ce4aecd128f817265a6731d609e9412d65bfd69b4adfec312fc2ea67b7",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2025-12.zip",
+      "sha256": "b422cc2a0e75d23d6e72e917d8655ebc50a3b7a2102b3592353893bbaa0d044c",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 978,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "a9d0610023d367b0f7314cfaae7b1e7b6acedac773723a83bc62e573ed6bfe98",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2025-12.zip",
+      "sha256": "033b66574531d243a67760a6679de6b181c1b0e7abcd9484f4f6fceab6074845",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 31531,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "3be5c77c406dd9e16c4ec3fb69b6aeb16a6dd21b962dd7ecbb62258fe6062b08",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-01.zip",
+      "sha256": "841ad95dc050bf8235137aa6db14e379eb9a0cd5e904905bbbeb416226ca54bf",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 978,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "0b73e69d06d6f675cf46eed2b1d3b27804f46dd42b2bd85d3f537a99685e5271",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-01.zip",
+      "sha256": "a0873e7123feeef469cabf9e97abe22810fe141092539ee03adec6d8849ec475",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 28443,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "0dfc271ca9178f5a5962ed41bf564033d7315513b04c0aa6b0b120f1d6c94d7d",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-02.zip",
+      "sha256": "52b7c3ae67b9e5faa38d49697b0ab8a3058899dc159f949aa817eb91d0d43d08",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 931,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "8d783955f980671bb3e6324431956346af4bc5c24c46e563fbc375981e32256b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-02.zip",
+      "sha256": "bf30b007a2ace0eab24012522b4f9cc65d34705313609d4fa34b9d6c4abae424",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 31001,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "24f8b024119ee9d4970c9dd7bb1f89e1ac5f3550f52432212fc1813a4d9a183b",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-03.zip",
+      "sha256": "dc9c74c842c8dc9d739f689bc1e6c843cfaa10a6aa9b66f7f14ef322e53f6991",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 958,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "f30d87d9a9d77275aceaea5ed5fc8743eca0588bfcb546b13410048021c2d4e1",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-03.zip",
+      "sha256": "99d797f431a2c838dab0b0cc994f824d5504fdc23a907bdb091bd35bc5f9622e",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 29849,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "3582b7e4d575427a4b89a9414173cedcd87b07b1d30b7101fff2418c1a17b344",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-04.zip",
+      "sha256": "330c5145366e46d3ce11c0554e549e250df703be7570184fefd86a4db4ad8eb7",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 914,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "3dece300c9820233e553abe0d44b293e0e69bda2928e586c65b7d2279f5518e0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-04.zip",
+      "sha256": "65b607cb328fa7fc10ae0989455c5f309fc112eb403e6874b4e005e64af941f0",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 30777,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "715ddde5dafff46c8febb3b1f1bc3e48930e9fa7f71cd32131d41f8e814ca3ba",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-05.zip",
+      "sha256": "eff9574f5906bbf0f026c91961f900c36e5379e5918802960aa6386b7946c141",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 966,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "217952123aeb360248cfb899a284dd9b702ccd22f456731dc0479b81f7bc3300",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-05.zip",
+      "sha256": "13dfb89d73e28b10121be4018fee2f3071bfe3fe8f73faafe813d3684bfb9ccb",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 30021,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "b034322d2f8a9be3a0a541c7f7ff8e2b1af5b5502f796cd16f5bf52873a8ee0b",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-06.zip",
+      "sha256": "d0deb5c979fbc81b7dfdd1b35c0bb5425941b5f7ac270f30baeaa466208e3edc",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 974,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "a0adb82999a9302495be4a9f497730b1072cf61153c6500470e96b92d776e666",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-06.zip",
+      "sha256": "d89f850bc8d231872575402ab9b514ad0f5a3bcffd00510127ecd694b82e5261",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 30168,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "74884cbb241c5a951dbe674070b35bf211beb67a1e429f27da23c926dd30a301",
+      "path": "data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-07.zip",
+      "sha256": "4375f0ac4ae192e863fb4722df9afec601409a3fa48e1f7bdcac0419f4159389",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 941,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "aea375ab5cf7258e932c7d95c4ffa6bc5b3089e1870d63fb0b0f466cd83f7ef7",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/AVAXUSDT/AVAXUSDT-fundingRate-2026-07.zip",
+      "sha256": "5bf8c87477bdefc138b26cc29945f4ec64137b8c58e3e4683407aad367874712",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bytes": 32370,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "391a76c948d05f3efbc0db7789d2f683578171a3fcedd86fac3c2701557ff94d",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-02.zip",
+      "sha256": "3cc05e52175fbee8638a83472b29cae87ed409d3ff95391fe260f94f2a991bf1",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 750,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "829bf19207c33f977eb791e684ca46172fefe8ca8da2f28367a91301cb12cae5",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-02.zip",
+      "sha256": "b5094d4dfe17e0b07b4a4cfeca6baef32a96711b824ea45e1c9bcf80db0d2b06",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 35295,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "2ca218274589a85396d49324cee91bb4083ffa72d99fc5c9d9f263826c424f7b",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-03.zip",
+      "sha256": "eab50e62bc9d8c8c65b9da0e34af0f80bce41624a6b385148a5c1bea05216999",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 843,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "3852c2f019eeb93fca028c3d7c5c58b74374ffcdc8da4e137bd8ca40ca4aaa53",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-03.zip",
+      "sha256": "8bd05f64e15a3f1731d75ad21dea232b6ae9e93cff351a0699a4c1ab0dc0d2ea",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 33656,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "6ec3a09581ebb88fd1363e080827269c6987a88c06f326fa827c55f88eab9d60",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-04.zip",
+      "sha256": "0c2472f4288c96f99b3e0ad4ff705658c7d62b922a52fa1ac9d3abadcc25d9b4",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 751,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "92ee9ccd80630e55967a02dbc0f5a46c7ca4e69be12b0701c487c89ed670b345",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-04.zip",
+      "sha256": "d5b35805679bb3a410fce7ddb370ce4b6f69bc37233e4ffde4eec40f524e3ff2",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34824,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "87923e8503f6ff35d41f3fd1b009859d9f1542cc230a7085a16f98452c0f148e",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-05.zip",
+      "sha256": "e9efa6d5f3980d3c5be1a9b3f45d96a1b6bc116b53149d311e506ae1280ffde8",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 745,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "f8cc14505436b91b2d56c5670ac2647d0f187d6def38ae92ab29d13e0fef43a9",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-05.zip",
+      "sha256": "fc9a418d195865c4a61e0c858c56dfa62dab80c4d5f0df37cd71aed1173fd37b",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 33164,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "9e0b8dd0192d3be87f6f469debfb708c2f5edc4c10ba2b04e7b90c75711a2847",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-06.zip",
+      "sha256": "b828c5ecd697ea470abb5745a41589987198213d08a2c205ffa128258d071f84",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 762,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "e9fc98dd018bde7a72741b81705a149e55bf51d1ac3035d1f2abab0363f66edb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-06.zip",
+      "sha256": "2ea8b6a079ab89270eeeecee1bd47128cbf585ada1bc65a1b657b76061e12c04",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 35005,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "dd5ae0eafdd5ca8690389f02e6f2f54ea9dc9d2410801595c23f8c3b4a93350c",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-07.zip",
+      "sha256": "d88f08146b11fae863886e93981ac9860f59c99924409f759eb3954993bf2e6a",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 808,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "69a9f65f44f8df3c3ce79165f45f5ece82ab1be456de5d82d1eb9132f4234066",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-07.zip",
+      "sha256": "014c717df6ca0fbc5c8850a22741cf07b425af5aeec07de42265f7a70aa9fd39",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 35367,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "904c781ec67744d5776a26b11f26d5fb7c0927021f0bb1319a77ad261d64f0d9",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-08.zip",
+      "sha256": "be006aede18c8a2e77c77a705994f0eccf0b7364850df35d27e4b2c4cc443db9",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 836,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "6cd4e686d528ac7736b668375b4d21d010cafa6f60ce4dbffd3d0284e83b3803",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-08.zip",
+      "sha256": "1ca07a28c070cd092a04c4e002f5d7ae123c45a149f385c3b316ba1b9cd0a7b6",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34546,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "acf7d9b4c9d5e3683f37d471975cf08489e3c8418d2f6d9d2b27a057e825329b",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-09.zip",
+      "sha256": "2d3d4c796ea41015339f0e16142a6da13bc6d1cb5ebcd202a1164ca791cb4350",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 809,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "858289e1244abacbc293c4665eb21b9131659c6c2a4eda8ad8fd6b7356d533da",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-09.zip",
+      "sha256": "e87adf5d21d31f7c49739eb0cffb7347284bdb2d981d4ab8d2cde6cdfe94d4af",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 37097,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "7c925acc30154fd6036aa27836b835a723f47f8c91773fe3d66a9dcc0234c332",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-10.zip",
+      "sha256": "d771a6b2e109daa57db991ca7ea5c723da5f1af25d039d6f316c657a096824de",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 836,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "c5e007cb164fa2a7542c92f91f9133787d79b2c552626e9330ba32f844320706",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-10.zip",
+      "sha256": "6c45db6d53c47e1413c842bffba176aa58d8fe5bef0b1326ce5a4acb5b9abaef",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34682,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "a5864ff893a3adeccf23303a45f49d990f58b650c8d67cf92b9daae4736130d2",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-11.zip",
+      "sha256": "75de6507975d1d2e615a97aa4b9fb1054f89c14922910b822a0e3b1b71718dc7",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 787,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "0cf3a6d4f161ae8f7fcf334d91b30e8bc74be99c42e51964f8779a85da659f8b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-11.zip",
+      "sha256": "e1bb556f0d0b00f4615c41048dc71377b91ea43351100c90a3750efd519d7682",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34999,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "2bd4e373c59dbebe857ee28748655c5957b3b9d5e6f4a447ab9403651974e1e0",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2025-12.zip",
+      "sha256": "a545fd0880bb7fe0a1790897de4e5e2bd25b993832bc2d4c27176b3108832c50",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 791,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "246754a22ff6b8b529011d3bd48845800fa20710a3a2732b010dae046fc4a3c2",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2025-12.zip",
+      "sha256": "18000c78612678f3daf1b493828f2c61f0e680f2a23f6bde34a4624504f228e5",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 35040,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "e8ad9dbe5af614416d08c7504c14d926d7fc18e5753ead0151684a397616341b",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-01.zip",
+      "sha256": "e7e14cf37810e776f93007d3799448855bd078005c98357a6d16584022290e46",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 856,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "4eae1f25e4b05c7f4a933b6fbd3d97467daf5f9a141dd0ae2fde290ef08f545b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-01.zip",
+      "sha256": "b7fc86f2e15ed637796db819d03ec7fba66f2651ad1077cb143e2cd4bafc7e1d",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 32213,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "f2396abffb36721428998408ffd7ca856a57170109a69bf31e39fcb5d9cdb0ad",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-02.zip",
+      "sha256": "9beb008667ca86ea8a1fe9739f8a7e1793c2ec539ba9bde329eba93973d9f177",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 663,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "23e2235f75d8496bb6387be100507a37e22986c4caab5521c04d1ce7021e2dff",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-02.zip",
+      "sha256": "1b474640f9646c08f2dac80db4b4716303972dbf35613f5c7da948e2f858b646",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34847,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "d0bddbc9703f9dae655bf96a2b2d69b20b192d3548e91da32684f7f2ed209208",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-03.zip",
+      "sha256": "1e50c1fb04976debffed8500fc95e8418233a0a020497e813774b700b3bba6aa",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 708,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "c0c508924bab3a1907349407a4e1ec3211e3926151209700273a85cdaff95d9d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-03.zip",
+      "sha256": "19e6e88c1a0c318fee6b8c570ed39fbfd4e3dcbcd917e0738347c3b03fad52c3",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 33390,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "99a278ff0a514e144dce9b275b75819ad3dc305ed2650e61298cdafed31b52f9",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-04.zip",
+      "sha256": "197440860948507349cda7242530861f42c8879e551e2673a7bd144a286b3303",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 818,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "657fc0b203502d81e4c94e6e35a209d4cc9a75c0c4b240318e932345f0f77573",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-04.zip",
+      "sha256": "64ad28743203161c89a5c64582ed14a599a5d47addcffc3f7e2f07063ef9bb2b",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34698,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "4b249e30934d629294877fd20312911c2ebff629fe30852b128127888c33b828",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-05.zip",
+      "sha256": "61c5e4bd190326a5de1dbb69a91716b75212573a282792b260b7cced9a335709",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 908,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "4a727f5ec3395ec0becafee70d346ea7ec10aa28e422888316b1e6aba49adc55",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-05.zip",
+      "sha256": "b62dd555a8c1ecc25644f529e4cd351a835aeabaa70258909d9f1c328f427cd8",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 33955,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "5593ac1f3e25d408ff9d901306c14e64ca76659f77823ce173a403c99e0dee6d",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-06.zip",
+      "sha256": "d3760589416bf315de18bb9557cb9ced5d4f92bc89d1bfcd4dbbe2733ba5d355",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 777,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "edb681b2509c31c2d0c9de62b139586330d2f0e01618058dd6d6ce549863c5c5",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-06.zip",
+      "sha256": "fffa72378e35dd0fc6faf22e8e7b5b22794201124e4727da92d6cb2b591459be",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34025,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "bcf20b1c21152cfdc936f406b748ff5d9c2586b8fa89d2fbd5de14c41afce0cd",
+      "path": "data_lake/raw/binance_um/monthly/klines/BNBUSDT/1h/BNBUSDT-1h-2026-07.zip",
+      "sha256": "1f5f1a843bd6347c9b9ff2afd8f1d90038dfa999ae20840dc14f4561d3d48d50",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 937,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "95f9c306309091f6d580215febf22de37c0df598672325f4c209a8f2cf516213",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BNBUSDT/BNBUSDT-fundingRate-2026-07.zip",
+      "sha256": "0ff2884392a6efe9a33063971dd583090124e916a3c8b59dca6949cb6ed81124",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bytes": 34861,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "be5ddef5e76c43d1c4df24d69f350ef9529339dd09f84f768d1d95a9d2852249",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip",
+      "sha256": "077d761098eb5f2dbde65457833b9edab41ea6475284a77fcce0d4bec1bfb5cf",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 854,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "8af323b7bde072aad4d86580ae367300bae1c1d807ebdec0b0456fa63f0827db",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-02.zip",
+      "sha256": "e918b90fb33df3a3317feea13807a892047f1ec86eeac100bdb7b3dd83285d46",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38723,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "7981959f61108911fb999632053b7c07cb9af16b29373085dbb135d866423f47",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-03.zip",
+      "sha256": "08043384c3336b0fa3eeee06e113a6f1eceb6d3fbe7b2971e9b9fa83625fdfb9",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 938,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "41847ab24fd658564ce33aff184cd6bb800c5ba109085e50fd98db66a57944b0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-03.zip",
+      "sha256": "a3b95cfb315641fbfddc61eb32adf2a2588afb7a3973a61f464aca007ad43e3f",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37389,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "4bb21af23505ecbc038d40c60c0cdd1a0f6de5888998a01c06eda42f890fd9fe",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-04.zip",
+      "sha256": "2adf7c1be412e43b04a128e997f4cb1e5e7f895f55b6e1bf66621807f221f274",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 929,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "a8899c10daafbf395ef3e710ff55831a6a23dfb6ac473541147e4c29cab8395b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-04.zip",
+      "sha256": "01dbb7bd0135f98bd63bdde6b943cde1accc1770cabf92f68a1ec0653ced3888",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38805,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "35366c941391cd5e09f4a59ef10af073ee05ad1d7b0c42c9a9fdc1afe4eede0a",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-05.zip",
+      "sha256": "2e736b9e792d5ae9d4607d7426e4530020762cb898d580b18d3fb0faf9d2ba8e",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 943,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "c36ce8b616f6c6f7dbbb9271ed12b1f59eda3073a849fa988b8cd4fe372cbca3",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-05.zip",
+      "sha256": "e7355e2775b88009c984db1783bb8ed6b5f24ede2b52bb764151b5722d6a5e42",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37374,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "725c0520bb5a7562df1222f26cd39789ed75f2d569fdffddf87f414b5191ad7f",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-06.zip",
+      "sha256": "d1d9d5dbc540c19dd882305937f864f59ffffe3f5449a6b05b3f95efe7ca4fbc",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 946,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "6cfa4ee37e32cfb10abd958808c090c4831ce1485d1733171ac178165960dc47",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-06.zip",
+      "sha256": "a1f4a40953740fa83ee9ad97776ff8325d1958654a67f1325614071a983819d4",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38443,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "27154e1b2ad11a1d63f2776b00d3e05c6d954390eca78580ff965316c72fdc0b",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-07.zip",
+      "sha256": "3f471677b97cd3c5c21e9c1420bd7d58c1fe4041a3d2e195369277298ca01ea2",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 796,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "53c42a2613545a993accd1885c07470b4199b67b81fbe6f6a63a53b994a6914f",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-07.zip",
+      "sha256": "b097dff828f6e43fece23db0d3cb98042a9d7bc19693b8cbfd051d88eb973b7b",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38617,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "51639fd382f8bde432a1c8b1e1e9fc11990c2f546477d7e0737bf834735c60ae",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-08.zip",
+      "sha256": "a240d3f766cd5c3db4e0702cf660ae54e327ec67aba169dda55abc90cae055f2",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 927,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "96adb9840c7dabcd684cc58dac93ec758ff5e36a00264c0afe6cfa47c0cf4b57",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-08.zip",
+      "sha256": "1180129860b6e196e8d70bb9719e81573aa6b4acb423ba5ee7f82f10c836f7ab",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37022,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "b1b8b8be80d4e29cb01e4805ae24440c1c95819682f305805739f65b44704071",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-09.zip",
+      "sha256": "b15817c45e6ca13a907772591664a57e00b711fecbd4285f2a16ced3c7023019",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 941,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "80079d1599e468c1823eaccd769fae0a0edafcae3fef8503f0fb701ac078801d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-09.zip",
+      "sha256": "21dc6570fc6bffad0e7b5f9e99211b82ad07c95ab4f18c3a2daa3b95ec98344c",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38885,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "51dcbd38b89fffee4d5d50a66539930269faa47c6eaf08c7abbf4ea4447055bc",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-10.zip",
+      "sha256": "b173469216acad36058ecfb0a5432471ec58b3c49032246d4d687dd3af8ae34a",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 944,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "c8703360194d1a5241bc383225f602eb17de067fd233165e6b26fb341fa49a41",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-10.zip",
+      "sha256": "9ecdedab6344fc4cdb154763266b8e09627a71c3cc5574cf868158b541c259c2",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37564,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "3de0a88ac688793b6a80b5ca4fc385a052f7d4b3cde91be7d58f391b30f9209f",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-11.zip",
+      "sha256": "75c4069b8ff93aa5e4064e885077426fd60f1cf6239a728b2d4ca543c0210d5a",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 941,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "ea23cefcb9e85234f8d84f856b5c451dd5640288206d0eeed92a65859a22d1d0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-11.zip",
+      "sha256": "23735400405627d610123e3a43db3e98ae7addb93459cd670e65a7659a5f081b",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38148,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "92d2143c1bd6d97198a6a63e17babadb0732d95c30dc5f34005951ca6886ca5a",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-12.zip",
+      "sha256": "41e977a06b7806ce1398aca5f9075befffd1e6303db891795f3b179c762709ec",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 963,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "af18b5eb8a9b084a66530c0771886268af885b1cd4fcf26fa8d7164754a13256",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2025-12.zip",
+      "sha256": "35318b789f020b0e04c9043112480743855554e52e1d188437cbdaa67246d51d",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38152,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "54989f5663d71e446a4745a9fc9bacafafbe285232563e4fa0d2039e5daa944e",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-01.zip",
+      "sha256": "6c15ac5fd895f26bf8e12b99df6ab9aff637dc94b37128e92c75c19887d0e3b3",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 965,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "37091043b93431ec0657d81fc77b3b2e259966249e5c1a7f320b19567528d4de",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-01.zip",
+      "sha256": "fcdc796484f395830d418588a34a26baed8849dbef0ff2b56173247e493ff51f",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 35154,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "d5f523827c51f605b76e9554a12dd3e59649c8b18c9e8efbde00ed11be444ec2",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-02.zip",
+      "sha256": "886fca9764139a1d71d97ca28e0a2cb30fe7d6f44df9be2539452c02e3c4e775",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 937,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "8d930b2dc0fe7dc8891e8ed1d7e886ec503c2c63bdf518048fed623512deec6c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-02.zip",
+      "sha256": "80df1dd669dc1e3afc360c9da8b9a949a127fce088eedbf5bf708bd37b0a1f58",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 38671,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "3bddb213a163377c99ee488a92709e40c6eee62d0f5c91505d24f1f694499fb3",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-03.zip",
+      "sha256": "41199df2dd62c333ea306d28de331bfffbbfed03609d100c63b2de1d173f7414",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 1008,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "8893f8a1c557467a44651ab2cad0f6dadf2405f044a1b7d5ea54a5a8db1423f1",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-03.zip",
+      "sha256": "5c069d5e9597a44fd0e213395082e59ff223fb99c9eab3a2a5a2a5622ba7867c",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 36965,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "31496607815a0abad9fcc35528f43f8ff1083e3d5545cbcf3952f46f9ef3f6a4",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-04.zip",
+      "sha256": "c822801b16eb317f4672e376a73664f2e5f9180409c57b6c7517707f4f873e8c",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 960,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "4306ccbfbf24cbcfe36ea1226dcdb8aa744ff6bd417018a432b16221415e34fa",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-04.zip",
+      "sha256": "51cdeb4de7d5ef1d4eece80b6115e391bdf7a2d0803bf9ad8371ab23340b22d3",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37968,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "7d22828b27926232e3fb25b5e6925c2be5377d45bdb5e676f1c52006e9f5a2ee",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-05.zip",
+      "sha256": "9a367708c90de999a7a9d3114fd111ff28203b13c8daef77d154b5216fb571f7",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 980,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "d235c278ef78737a6c6ebcee4ea3754c64e67e04d6575c10637b9eb32144be2a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-05.zip",
+      "sha256": "445b65fd6b17bfcfb5e4d035db29fad34f729fa078f0449024db42621be84e6e",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37239,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "c6ac5c043a17678996c8f16cd0f2696091afc5b044f3ef18bdddf347f79c4322",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-06.zip",
+      "sha256": "30bba473837a672a6a00a181a447446852414e6927bbda6684f873571788e9aa",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 964,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "b16df2145a1acd03de19335dcd416e3f9dd85d4dd252ce8a60b205668d23f4a4",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-06.zip",
+      "sha256": "cff97ce688329592bccbbf5873b5c7021649e093f5f5806e332c5b4fb7fd6a00",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 37864,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "d46218572b6c7b1829c6a0c39b09539d546503d57edd6155b491d0fe9012ff3e",
+      "path": "data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2026-07.zip",
+      "sha256": "a09f135066ace6925ce051ddbbdd4345c103423fbe35d32b568942de978dcc7c",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 914,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "50e4e9f408bff433a4b2eb9bbc37ac816a1112dd6d851689ffd48f3014580ff6",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/BTCUSDT/BTCUSDT-fundingRate-2026-07.zip",
+      "sha256": "e36fcc66f493d7d9ec348c852fc22e9f318c79cf7adae17398a3994ae0adc41e",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bytes": 34080,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "14afff177bac32871d763f9643f240454a12af4e44568b73a01d2b693587dfd3",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-02.zip",
+      "sha256": "617fe97855251983542f1bfb8badf2a30f908d4c88ad87d89d6ac205944fc056",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 872,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "a3f2625c110f86cde9e0d1d54903b7ca4f6e4428662a71081e6375d4196df76d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-02.zip",
+      "sha256": "fa3a34848d0a10af64b9e534bf9209ac317fe0da05378d622dc9d406ca88f69d",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 37373,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "327a2875bc435dddb158b569ea7a87247940d2b661b0aba378aeeaa91ad11d41",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-03.zip",
+      "sha256": "adbf47f194daaee202e2de6d4d607b393705d17d3c84bafa84fa79480419d187",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 958,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "ccd373e3df3e1626c3faaa045d25d39a8ba60d3f89643c69a13806fd50e217eb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-03.zip",
+      "sha256": "3d9ac62d34961c5bd7b2e2b9f33abef0bcb295fdfae421bd38abab67598b2482",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36014,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "0d8bdc383dbfb1d033edaac3212cd4ef835f136b6ffb109e7b38a749a8d9a382",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-04.zip",
+      "sha256": "54ac07724ed6db19c0600627b318f1efa36bcacdb727538f9aa0c2085c01be0d",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 895,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "c9c3c0563d469977a819be1075df8a177a2bd26273aa02cc10f151539c44573e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-04.zip",
+      "sha256": "ef81cc81573c727ba251f68e73593322ccf16db7055de77856b4dd5cd1e7cfc8",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 37611,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "4803fae27053a1d9381930c9da85626d3a41c5de15311e3a3d3aea54bdef38d4",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-05.zip",
+      "sha256": "5efb8967b310b24a583a3ee67ee1777519cd4ebb2d6e11cf5521ffe03e899d1d",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 912,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "327f4bcc83abc5dea21412d433a0da79499b3f577c99d64082e9d4d7a6d3e9f4",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-05.zip",
+      "sha256": "408322bd25a392d3fb10b66ebf214e2d7c0426456bfa1d3dab79da804a511188",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 35823,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "814054b3d7cc330bf0ea7953591b013f3e3ecd2a459326aad3d6ae848f4c1c12",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-06.zip",
+      "sha256": "9a15a61f50ede3a051bcd04f31f5989f01bc4d07c4421fa84d53e65bb75eee04",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 945,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "584e385c0d4c287a8e2c1bf298d595b4e247e0465270ecbf44b0c47d8fa47c47",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-06.zip",
+      "sha256": "5a18b464cd2d6a6e106c497a5e265327762cff0ee86ebcf8fd20e0150d5a67a5",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 37840,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "42ff6a69850cfc3e36c8d3e76bb755f2fc636a96b6afedfeedf86a5afe4e2fec",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-07.zip",
+      "sha256": "e69cbf8ea04f67369d12bc54d26e2e041c33a0099b398d7372500efeff0130d7",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 827,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "46de80826ae7113293ef2c85952e5463a5b63af339f2d5bf5807951271e02962",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-07.zip",
+      "sha256": "e56f1173899b2be5b35e14cdd61d6549dfed04bd2eacc1673285fbc067affe11",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 37714,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "d6aeb9fdb8f925aa82a6099effcaa883b35d0b89b8e7c2d923726346c241a3fe",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-08.zip",
+      "sha256": "bc384b2253ad9d7fc4e6633aa053ec91df72339b2dc7760bfa33187d021cdfd5",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 892,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "c922ef93d874c4b94e0e040bd126f0a9644f78ab6af4b2def28f81778dc90e24",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-08.zip",
+      "sha256": "c73e14c91a6e44f2a7a4795c845f54f0c82fac1529dd0852c66c52175d76ff53",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36546,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "de09c0d416cb1138113be32f33139b30dda07dab2fdbdb4eee9cd8324b731a40",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-09.zip",
+      "sha256": "39e138a7cd56e74f5f18eff6569712f86dc87789621c75d8787cc544d6f60881",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 882,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "3b6f7f87ef801c2c009fe79061f7b982e11d1481cf2cf79081261c399d340a49",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-09.zip",
+      "sha256": "1105b391de748f50048b5590f6a5265fcb2a6354ec8a6ac3ba79b5ca734aa9cc",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 37756,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "12123b8ead2cd12beed591b8d0073bcad467eba12dd8d4652c115f7429466034",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-10.zip",
+      "sha256": "df73f1b2509f9d33d2956c8adc42f1d5ceb7c54aa1622cd5b2ca5680a7b38dbe",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 944,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "1e18daf11b4bea1b641bc9ddc67815378712f439eb62247433cea099c53a6f13",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-10.zip",
+      "sha256": "6217d0bc8ab8abe35dd0c56d18cc008e8a8e36adef2be37ed9ccbf3c91c71d0a",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36032,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "a0bd0ecc6b82e718fae1f7834cb91ee41d3346fa68d982665f2d37b32802bed9",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-11.zip",
+      "sha256": "ba04cf65120b38cda631142bf739a7c69f330021d7b568173e4678eb60c81d55",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 967,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "408e7c5aca40c629492a1570cee95cde5843ef6f819e5d2e46eb6e8d035f76ec",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-11.zip",
+      "sha256": "ea4b56653bb13210c5fbdeceb668f632b15a8fe6e7676d1afcbbcb5a019d92f4",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36328,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "bc6edd98d63eef765773755dd401b90a2ffab41119a36c98d2879e68e67fe48d",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2025-12.zip",
+      "sha256": "58a8271d49a8dd9fcf3044849e8fdbb4722b70b4e00061464bdcb069529b5442",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 990,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "5d59b8eebbbb4791cc311a39084904a2967e5e2e2d5884b09165feb4c1d042ab",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2025-12.zip",
+      "sha256": "8e84dea86eb7fe0cb7b2f9278f0df0479b68ae10ac9b6ade872372888769f874",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36584,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "ebe4336bdde664254b085f934c062c17543fb9cb3f3ed03977ecfe67c65d0aad",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-01.zip",
+      "sha256": "cbc685e1bc177a494010c94b040bebcc9eaba60b7650f38fec08cbdfcaa57e2c",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 978,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "2d5d2dcfe9c22c996e8964c8716687ae39aedd1a786f55a3c5551b4a1b5d99cd",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-01.zip",
+      "sha256": "73c2760e0bf4a5dd8af31d1f03ba1e6d213aa1ed42da17a8c537f28c7f033f44",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 33245,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "12c12bfe8ca25db8b4d600f4ededc1a5868685f56c0b18646102eaefcfe9b9fe",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-02.zip",
+      "sha256": "eaf60970a1ec65c6249ea96ab981a2c408c80905a3bf86069b526a0ac3785e93",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 943,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "58c53da5f5512cb5e2683f9795358f45b34f4b5f61d034397b542e9486719373",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-02.zip",
+      "sha256": "5a82031b9e3009265751cf02853ded1e1649bd3c2c3c764d5e50e64edc944a6e",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36320,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "1a37e06e4dbe461eb0ad5038883e7ec0d2c169ad558f3750444e76d06950526d",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-03.zip",
+      "sha256": "a860e9dd8d6f336f8b00ced16765c7204481eb62a8ae07b38cbfc6979b922a41",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 996,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "1a1f9c6bb5cc28185aa16194a86302b7767996b9130ca041c7d90686b10613c9",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-03.zip",
+      "sha256": "f4b2222b88d3cf518939c38a20fdd224629c3844a8d2f710c8c14e4fe9409d85",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 34882,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "050dc3816ea85d47c87232f2d778eab8a3d263ccecb411e8fa79638b2b24998a",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-04.zip",
+      "sha256": "5ff55e9f57612317342b5b7376a173ded35f303b952c2deb46d33d2379449ce0",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 893,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "877181b16254d8ebfcec1d08b5f4774ec329fe2142a9c22d804c1e159ae74b96",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-04.zip",
+      "sha256": "1a041267001c6417220e595f9c723919eec3b2e317012a8cfd22f95ac8105ceb",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 36182,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "0ebbbf10ea1e9a39851412e92fccd4456f28d27ab2cc0715666f58550ae57fce",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-05.zip",
+      "sha256": "57b1a7622b5dc452882376e8aa9374d94a054f68f54719962ac9bbd6d1a10e3b",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 979,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "a960b1af10c355a4246af360b2a9f595a76ef581034064f40cd3371f442ef2e7",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-05.zip",
+      "sha256": "99411bbfdc7508a498204faf9ce3f02958f484828a5ffd309b6c267b89c89ba6",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 34828,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "aa0a4604a16767fe7dc29e8a3d059df67bbf15a9bd861bcb4fd2a21caab852c8",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-06.zip",
+      "sha256": "a7f64ab230b73294500e5e12efcb2ca7e6124e067dc5509f4874909a578f7dfd",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 961,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "2dbe731164d99813c488c60f881ed30359d487974294b19200144f9d15e78506",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-06.zip",
+      "sha256": "b701956a49aa6e9daf692eccbe0c79be94dd3e0dbacde8996852f551a5fbfdba",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 35281,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "cf47ff0f2f06d67b18233d84d3725cb1ac00530180189b30b99cc427cf4f408f",
+      "path": "data_lake/raw/binance_um/monthly/klines/DOGEUSDT/1h/DOGEUSDT-1h-2026-07.zip",
+      "sha256": "74da55c804cb4a3bea951205b24bd2583c360624e0abdc43eb51dd54d4920ccc",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 948,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "515f1cc9910b5cb66d4317cad4d263f142cadf5db35ced16ab40b034de9b2a5c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/DOGEUSDT/DOGEUSDT-fundingRate-2026-07.zip",
+      "sha256": "c057c34d18f83d10284d62eed9d377cb195e8ba12f0cc272a1cb7c34aafdb40b",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bytes": 35832,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "92ead3c7430b38cc26f0136a89d43732579e0a739adadf777d6c9afad1a4208c",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-02.zip",
+      "sha256": "d7466620f50bb4048080ece1deab8eb0298274413a3eb2a9f4c728536ab3c647",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 868,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "da7feaa19da6ec30d1695032420ce59f606878a186bb50f785ca69e775482a11",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-02.zip",
+      "sha256": "9e116dd6754484a19ecc41ced40b8dfa7f62c33d41cdc3317336b1e1f043767f",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39488,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "b14bbc9fdd6020b982eae5763226491aec17ed30100ea342f19dcf2790d39da6",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-03.zip",
+      "sha256": "9dbad1e542ff8344fe8610450cf71d5cb98e1af2e8f2d7a31dbe8679ef263535",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 934,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "3e0e42630eaa87eb23c79ef7f4b5ae6b769467cb91501fba72b7650eef059d53",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-03.zip",
+      "sha256": "62464a8bfb7ba515628acb76d3e2172d33b88805faa2e701a22537c51a17d139",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38095,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "16d9a14bbd0a189b5ba4f465b2025510a410098f485627d4b4e5a1849e518c5b",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-04.zip",
+      "sha256": "238c691129962d9fe08aaca46ea367f911e62c58a820a8e5ded371bff7f4eec4",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 940,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "2a654d7f548281a146422da8cfb720acf5bc9011ddd1d04f6fe34edbc41bc29d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-04.zip",
+      "sha256": "7db62cb5e9f32397dacabb3d571b96397024bda3810bde0799c90f61cb773679",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39704,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "30c2367122407402a5af9b7e525ec1955eb94e7cd3cd3b6e325967831e470500",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-05.zip",
+      "sha256": "201829c864a26677ad0b53df5b0491e9eab00e6f48e1a8bf5204dc7d794dd7ea",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 919,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "a9c99b19d1d1576d54430b072bac7aa69379daf396630350e0ca902688f53538",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-05.zip",
+      "sha256": "996aff38f046b50510301532ac5cbdca115afca971c49cb548f50e5d70e18d99",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38255,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "6d4bf485801cada098718652a65bf863ff7c0f0589eba6be7f5a4b173fbbb0f0",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-06.zip",
+      "sha256": "45763ee27ad110703c6f71d9ec80711de151b8211b14ad98cc978c4d5ede82ce",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 928,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "8d28f9cff6689aedf759967339850d271a8e894b0fea414ea2fb42563446836e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-06.zip",
+      "sha256": "ae7ca242249ca3df06d1222a0c264fe83b18c4b2c19fe656e864f7d081d5e198",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39827,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "048535544403ed1728a0ba95e2cac156410ee9cb13a4a8b964927aa35968cff3",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-07.zip",
+      "sha256": "e9c3dcdc09de72386d465800c665169c9bb011f35d350f9ba9bc7b4d7a69876a",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 854,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "c6cdea45f491c9fcb59022c4e737a80abf08c2fb10633f731827253863466004",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-07.zip",
+      "sha256": "5f2d840c5669ca946529c33f6df32433c5d0cd973eb4adfd40459270c460e7f8",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 40225,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "cd30afd8780f62acb31e6284026e70121a168fa6cd577d985f901d17758d633f",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-08.zip",
+      "sha256": "51e3ca163e71691ebb43b55d32698fc5c25506ee2e663a195d8e5863194908c2",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 922,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "6e17faa87407500a552586907216a6362fb09a904f77d2ffddae4aa6ae799509",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-08.zip",
+      "sha256": "c3fca21c71afb4962e89f8e3d84afe5832019ed8f570ee7c7c299f2436a28b62",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38299,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "1c58cd07410dbb3fb0a7107784473411de8bb25830407c9c38c689ebd23c3e65",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-09.zip",
+      "sha256": "9bab9763c1cb2514df907fe6e746405428c6b92cbba12ff987e4820b2a8726f0",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 934,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "efa8037fb82542388fb0220b07748cd9976ebb7cccaee0925c7c81460838c47f",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-09.zip",
+      "sha256": "2fa09df245aadc73cf43f837a72c3009fcd7d10c8c4e3db48b2d1021c331841a",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39876,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "ccfd22dda39d100e4c1c29fdb0efcbeecd8d3110689c70937639c4dac27a640b",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-10.zip",
+      "sha256": "6c51ad0250f4174431c659a3c78f604be087e844c6357e5feb48ba66e6bb1862",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 953,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "9fc5be172594b7209a8d74a8c333677e595fea3465d03392bf73d8cdae767c16",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-10.zip",
+      "sha256": "1ae86c5fb1f15d8792906b746cc7598ebe7e6e7194b74501db79c874e37d7e14",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38603,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "63ab9eb44ef58b41b306ad24980bf686228b5f4beea2266787f4cb179a5132a1",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-11.zip",
+      "sha256": "4b5622c5a4021b1a0bbd2d1fa754bb9d13f16b996d79b153b423bce0ec154f26",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 956,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "9fd9b52e8ddc85ada12c5555c15fc7c83c2bd42783ccea75c5a85e3c204de975",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-11.zip",
+      "sha256": "a3a8abb219373ec1e02e8d1a47015665d180d6130cfe1df71d2fa8fc9de59e59",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39357,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "6b014a83c48df0b0e74248811d789cb47bc8822f6a6c418fb244489c76030388",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2025-12.zip",
+      "sha256": "80080e1303ab2c291e53103d703b5364ef7a3da36dff5eaf45044cca74e764ca",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 985,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "4599bef569347f7ab0b97d6bbaa3ff73a874b59f95afe95670543473c81215d3",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2025-12.zip",
+      "sha256": "ef9e84f53a5fa07702958c8700077c8be0a90ec8b3e25110f5611109c3c0090c",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39239,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "dcf59915779b644d80a60c36b09deb08367641ceb0e1e7a676e381972d5e3da1",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-01.zip",
+      "sha256": "d710e68cf0dc90759814647dff64be482b4ddd05bf332adb73126885cb2979d7",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 979,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "cdc70bde542182ef031452673f4d8c9c902fbe81f76d2bdaf5d1f317af94bf9a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-01.zip",
+      "sha256": "830cf7797ea6ecdc554ac2d9047a141df1a6a544f4ea58e7028227930462b139",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 36046,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "5582c008f9cab13bf310566a458dc7fe1d8b80c04ff7ca0bb4ea13d668ed56a4",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-02.zip",
+      "sha256": "97a6c569361290917a525d54d5f964af1642dc2d281e162834b4685157016540",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 939,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "9c348f1e515bd64fe830fdf5d91b6057aad92b736004bcd982dd3dfa062db5c0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-02.zip",
+      "sha256": "e445f00c81a7fa8361d99b3660f24b4f58e5d952fe301d70bbc72c319bc01a77",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 39550,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "3a96c0a5a1ae7a0399607520e2136d7910de2655d7e02a5dc82517c391625585",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-03.zip",
+      "sha256": "9ec5e28db1e0cf093d5c756b85329b43db730d6f95d6ed142a9717044b1423c2",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 1002,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "bf7aac493ffc4d6a9bfcb8b27cc0230d9380ee69b25d57b4bf6348aa62a22d45",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-03.zip",
+      "sha256": "9f5625846c503a1e94fcdecd2deb37dc8852e341add353fa48c2b9a0cc70df6a",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 37859,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "21d55e9783c5a44ed2e995546ce59d8c65db0eaea7211a83725c78f1bc945180",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-04.zip",
+      "sha256": "b72f5a102bd468d1e3d0c3b88619f1354a29e81616f9a55935d2e00837958e4b",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 963,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "7493c06d8262aad7e168f685810d4b4fab567cbe284661b3f7b413c3eac16071",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-04.zip",
+      "sha256": "86160f455478a8b262d96d1516f583355e6e0cec7beeb5784e69dda76f599e98",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38839,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "793468272ffe2bab2bb0a7bcc4d0768360d58364151336c5a4e11e6e23e95326",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-05.zip",
+      "sha256": "5353c7cd71f610eca5a58824606ba1016efe34ea62fd6e6cd4b7be4b99277915",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 980,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "8092234ece21a0d65dd3999fa4758c855050f37ab3ba84686a20d1eea3decf70",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-05.zip",
+      "sha256": "ff926ad3fc48493c26c85af16620b19c695cc1854faa1e7f0ea2ab9fdafc2084",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38024,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "8202f60596dcdfe42e2bdb1bce91bcab7597ef0cae9241e5ff7ec53fb3b5a9d8",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-06.zip",
+      "sha256": "138bcb6c7c8be4c5bdd8048fa417be551fbeffe4024f64e5bef5ed30d3069d8c",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 967,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "da7bb1ac323331bcb54b5ccdc9b6c343ef25951fd4bbc2e942c6d745372639cb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-06.zip",
+      "sha256": "cc6fb028a811bc423b711f6b89de067bf92a2eda61303e1ce0b219b5d3210e47",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 38922,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "16a63956d98aeee5faa1d75332ce5aae5eb62ff13c0a7a80e9981da35e3bb65e",
+      "path": "data_lake/raw/binance_um/monthly/klines/ETHUSDT/1h/ETHUSDT-1h-2026-07.zip",
+      "sha256": "2036043c65c50a1d9c817db4c93db0c97366851d7cc972efb8c5e951cb3b5cdd",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 941,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "0324c615464d165ae508134173868add2490efd3af5c3e857e0199536a77af12",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/ETHUSDT/ETHUSDT-fundingRate-2026-07.zip",
+      "sha256": "ece7f6c64d0e45fbd64929dec40bae525fe365381046e367de5ca0827bc623d3",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bytes": 32830,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "af7d807ad56e88e9180fac3f1728036ec4327d0c7d34897aeebe32aa61c75be9",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-02.zip",
+      "sha256": "6888afba85650ae4a9f8a64ba1d975cfbafd7f3bcf8ebcbbc534118afb493ed8",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 852,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "be4a9e4d261a1dec94c75546c0f6c4ae25fb946ce951ea745fc54f7064f49b3d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-02.zip",
+      "sha256": "92d748c5583035811fa307d7f0f039d2fdcaabf59c78095ba61f24426328e77c",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 36099,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "06ba5b3b6b54dd33c8d408e2c2066a90ab2c66bd02dda7bba0024425fe5120ea",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-03.zip",
+      "sha256": "1cbe649d0f91846bbcc1f3563f8179bf875e01b8b6b2bb074c3594234b13fc8a",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 896,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "075cc416494670c293b151dcc77e6e6527ac5ef49785fb85a8aa2976a5791f71",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-03.zip",
+      "sha256": "bb73dc71a95ee0127f66248f1912b605f8bccaaa52b318be42397b4263c42be7",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 34621,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "adc251ef8a905b1b49fe65cbfd879a8d5275161b334ca1e7812f4530aef878ac",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-04.zip",
+      "sha256": "2998afdca7b4d9d2c328ea1261b478d011af0469b9cc00246825c44940d1ef61",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 832,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "c5bbdef696c9e8db1606e42449a00dc9c5569b23f5f4dba2d943ee42287caffd",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-04.zip",
+      "sha256": "17f6f5f71e62fb2478167db581286c36f298d266b5b73a18d954bfca1a61c874",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 35874,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "4881daa73ef6dd8b1cf006503e2c59dba3f6f8c3d7cf4d37fee5122ebd82ff93",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-05.zip",
+      "sha256": "ba574e76e7e394db368df3dae93028f6c1e7039c0513b3cc50d0ab82ec8c18a0",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 891,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "686e993469308800dfb9977ec1709442b9f85085c4e03146b6494a902d0f4598",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-05.zip",
+      "sha256": "7d3b60afb85860117409e2137884e2a01e45a22eb2e4d1353514244f83796002",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 34312,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "fb921d28fd90f795499bda769a9230168d7fe40a70dfe8b5901c39e7e519645a",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-06.zip",
+      "sha256": "e5db5f3c3586190e79f3a07d2de9128ae8f8a8b57e2fd7cf0fdd275954c89f24",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 953,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "c6e7a9db2c2e408b7cc71c8eeaf52b9506c8e4d15c21e71e9495edb19c7adb93",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-06.zip",
+      "sha256": "cbdf6273e84d457b4915139e41a278629cbdfc02855e290b6d9ff34218eb36a5",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 36022,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "71d0f6e7671487ea0c24fa7021cc30efeba80042394d4447b12f2e52f78faa74",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-07.zip",
+      "sha256": "cc46f354c454f6a605d6ba46e297101c3a76c0b3bd3715b9fd0baf3f09a1bef7",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 791,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "2a0c8c882a146c1f584a27fb5e3ec2bea4f8ee0dccb98586133c6393301e13d3",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-07.zip",
+      "sha256": "56651da01247f19d5e63e6c40f8835934735e60915587068e325f2859101b7e4",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 36944,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "f71cf1e12c6b656dd8930e05218f66a6d4ffa980489a8a1ec09eb419945e63eb",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-08.zip",
+      "sha256": "c1fc858b4e8e66b23a44de8fc1425c011a0f7d5ea3de6ce4a353e449d151663d",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 865,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "29c34802b7fc9979e7d16e1eadca9887b8eed3776b2267e9e3f16c706f14cb3e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-08.zip",
+      "sha256": "3fd351cfdd3aa11d1e280740f56a0a244112862fb3a583d7600d658339060f53",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 34978,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "f588427b3959741acb275fb1258435f7e408350edaea8042257d6491f6e7a930",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-09.zip",
+      "sha256": "a2446b829ed50ee36fcc9dcb8ec7f3f13020780038fba463e4b3c4886f7a50e9",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 819,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "3c23857b4dcaa1cd8b6d5b29c7ed98ff14edb11f4f564f9d02d578eb3fce7c89",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-09.zip",
+      "sha256": "5b90724992ead316299b755ec6ff59e70adb6a61dbfa93b58942470a7cf091df",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 36243,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "5b04d2920e105114be364f290620122f45b2cc5d601a3a9c8c003ce4ae72f77f",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-10.zip",
+      "sha256": "14405bb15e83736a3f6dd7002d9c004e7e4ac995048c0a255a3b353ccbf15143",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 905,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "592998ca218b70a62cefb41c234668d86e445a35d5eca87731e008f37144be43",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-10.zip",
+      "sha256": "b13c0df55c83c64e2a8416bd059140f2fbbea0b3b73da9461abbded358c81160",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 34805,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "7954ef944e25bbc5cd5bb3c47458b676e190b77d6b58a5bfed28cb8dda1b5f8c",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-11.zip",
+      "sha256": "7f742dc542fd1a44c939c280a930a60d6cd09f80ecda663b0a4d68a6d78dbffc",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 896,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "fef6f99afaaddd15c9346d9431dbaf24950a28819944c09dd5e38432070825c6",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-11.zip",
+      "sha256": "a964d712cdfecb1efeadaab133468d8658be24c420f3b91b91a51d183281fb19",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 35133,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "039331d552d6710483c9efce2b65d44e7c04607f930dc9b82c1d5e34c4181dd0",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2025-12.zip",
+      "sha256": "c3cce27fef03ab32877eb50b16b5f9e6c1f8cad851d3fc8b8d595acab489c6aa",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 942,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "2b500cb5db5cac976aad97e71c63ee4035f69d7dd7d3025cef07ffbb1e93164b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2025-12.zip",
+      "sha256": "728b6a16940b6189bb1aa97f636160e9b66b4289a8cc1296cefc802e0d0ed098",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 35010,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "42516a69b6a4484f07f28c6a67ec5a372e98452fb0fabea927f69a8389bc06e1",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-01.zip",
+      "sha256": "b7265a8b978b0711cf3052c3636a3a860e4110a6f5b1e3bad860ef0867dbf8a6",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 922,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "1440b6846b871031b3f44f1d1a5743301eb9192d6592d7e4930c164dd81e48cd",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-01.zip",
+      "sha256": "01e4199765b3954d6a110f498ba4dfc015b0e7f92e4b6985cbec9a56b752d66e",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 31527,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "b9d0b5dc4f461537b3e6817c4fe1f94ced3b30a6484ffcdaef128d4fde653e2d",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-02.zip",
+      "sha256": "1fe8d004e6727b305ea2065b0f6e91041fcd0b23b77d7559d23bf6bf6b91eca1",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 914,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "25f168a7f35ae5b6bd5222fdbf591814186cd434d098c25ba31c3301c23dfc5c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-02.zip",
+      "sha256": "1db75bdf9189111e79c0c4e9df854bb716c14c9609462c054c8046d1e03542f0",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 34396,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "3f638b35c23030bc2bf0fc3047c8738c845368e13fffd0fd86c5de8636f76844",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-03.zip",
+      "sha256": "c9ea03089caab7774d455df3a85c99b14b6e11af7b280c84ca380ac48ca52c46",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 961,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "36cf6da77b24ef39f9304dd4ca15fb199d0f1502d4ec9798e918a7820f496fa0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-03.zip",
+      "sha256": "f9f7bf447ea91651ae9a5f28feb1275c97445d912a958cb8f999847996411262",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 32973,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "31077f5a16b685e59904e1e1e18b4dc2138f220df1ddc0c4cb2cf49e2c19bf91",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-04.zip",
+      "sha256": "10c78e9a5dd554125dad89aeb5066a89b42d2895a107921450d5b25e2f5a53a9",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 928,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "55bcacf8c7b6a9a7493d00e9cd6eac8de22c7e82d243194fa68b158f411f8c4e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-04.zip",
+      "sha256": "ff4c11fa47f8a0268f4194e51712a3bc4bb5672d3b1f54860e5d929114a4bf20",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 34460,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "ba827a65e6e38f379847b43e415549fd03566bba0026b68770098a046283bc07",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-05.zip",
+      "sha256": "fece4fba9d49887f6e87063cc24b5ee7bf5aab2d19b347e21b8588323c72e2a5",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 933,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "b021bd8ab4858f6bef0842a2cf9ec824ccab1b11995248113dcfc18f2d3a837e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-05.zip",
+      "sha256": "06536cdd66211e1a25629a54d489493aaab6b3613b9d2207a65af44a3826da1b",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 33095,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "22998994fac2da6dd42a1826bc31b2b125594fde7d434d8b9a9294c606cea153",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-06.zip",
+      "sha256": "1959745f56af66b7c9b6977c213fb828568b766b910d3798ffc3096bf5f00af2",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 964,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "37c61376fc0c0c015c64e071e069e67d33b88134596233d5f685e3f4d4b1c5e2",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-06.zip",
+      "sha256": "33654b89221e8e9c544632cdee76e38c3eedf40aa2c1536ead56e849781e8d07",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 33740,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "1e9c4ba8df342eac579024101f5113d6263ece531701a70c46643a6595a1bc6e",
+      "path": "data_lake/raw/binance_um/monthly/klines/LINKUSDT/1h/LINKUSDT-1h-2026-07.zip",
+      "sha256": "627adcc5610e00deae964e78a60486c273eeb1d821b6124e31f919369925f71e",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 911,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "e65067f666480f368b9169086cf798e0fba47d7c2961698b9c69a5eca4f080eb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/LINKUSDT/LINKUSDT-fundingRate-2026-07.zip",
+      "sha256": "42f06dfc2f6ab34dda1a7ae739d978b11b05384e098be9d556abf9015414ba9f",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bytes": 30836,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "9e152d54d12c253cd42bf4310b3adb35ed345ee6f0318bb313438029909c8169",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-02.zip",
+      "sha256": "863aeb10c3a31a5a9da82bfbcd120740c0dfad5078a579366caf166f58aa9b34",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 872,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "678001e255c0dc3939154653a5955ccc028f99f69d1625ae4d00fd0168952e2c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-02.zip",
+      "sha256": "eeade74c1ca2a6dc9d78ba0d7a1ff145c323be72cfa2c09fcef9edab88baef9f",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 33026,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "19a2dd2a064363ebdaf59b51d7af33879b7beeed4b7c66a7271474a5cf8880f3",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-03.zip",
+      "sha256": "04b504d8b18dd7e1dce1783add7bf40df0132e6aeb9932a46aa950abb36534c8",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 938,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "623e698b831728d5a43243373d770f50f2763b6a2dfd2c0ef6e6357b9624ca32",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-03.zip",
+      "sha256": "3f77a33779c946da6f3082d14fb9a5497e7e4a4e3fff4d68967e6ddf96cf99ea",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 35055,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "68efe556117a14baedf4e82e18a5370db016a4fb53b0ca61d4b67e2f75df40eb",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-04.zip",
+      "sha256": "6d8784d0f2a936547897208aada8b57d65104bd3307cfad32fb39070fdec061c",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 920,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "dca5c8fbd4f1ce50e20ce82559028c1cf0ee5941869ab81da90fb0a46d33553f",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-04.zip",
+      "sha256": "6cd3fb27bae9313e15734d7214f4a83dc37a7a199cfc12c23f7777a5e27f7fd7",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 37400,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "555438a376851fa6eabea428e9a6fc0b8a6b23e4aab5f18b34db16c209567a30",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-05.zip",
+      "sha256": "b20e5bf7b4b3b3d5c0720ab2d845e03933ef08f15d3f06570b009463ba12bad9",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 940,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "ec468b274e73539cf2980671ace305d7ea3f1a0eb8316f0cad3e08ac0944297a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-05.zip",
+      "sha256": "eb03fd0d0b31eef9ee05544ea8dcce097a807d3475f67d0a5f0859c487c5f5c3",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 36082,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "e5a25601680f238ea4a9316664ad98c090cf0a8647595b8f7ba6b5ac8e152dc8",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-06.zip",
+      "sha256": "72d6fb9cab913d98220a06a08eab70a361b5d3fe84ea9701420e5f2cc6600c7c",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 939,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "872b708c9ac065be64dcb1f7dfb1720c38f0fd6afb01b78fb8767ad7ed089f6b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-06.zip",
+      "sha256": "4ccee0a6fd67cb775be49d124b9eb038f26acd09426fcb9aaf9d3de74cf3a24e",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 37422,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "aad7e06a7087892efe02d7800def5e022dcdc4c8e938227548216ca7d7fa570d",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-07.zip",
+      "sha256": "5493328c22d7804c5d64298e8ac475786eba0810cdb31ed6e6134f5720c5a2bc",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 876,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "ad59ebe1910736e3c8020510c739ac917ec161d5d6520528dd0dbf992a32a175",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-07.zip",
+      "sha256": "66ce38d1a8bc4bdd53af29d8ea5c72493ed48fe9894ee5e9ff4600ccec864c4f",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 38009,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "369b090b859a2d00226f6ec833f974d14b46d2a5de8fee340f375d0ba1f8e658",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-08.zip",
+      "sha256": "ff753c960ffa6954d3ffbd9cf6f6a0f8d2b280753cf868ebe4732d0afa5a14fd",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 917,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "f274bbfa796aee01e233d697d50cf0083e8831c32fa3062ef4d3167c818cc3ee",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-08.zip",
+      "sha256": "fe9efc3abe1e4be2a2fa9a4008e6957856387f6783a06b97cac3ee271746915f",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 36707,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "1300c05eca4d8e2d76e1ce8f612b00aa64c779191f0c1324fe767a7af2d0d40c",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-09.zip",
+      "sha256": "9cbc37023b21bc91802c38689466e2bb69eff22e55d6012c6feb0bb0bce56004",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 947,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "921fa07d7df243d3ed9963edeac403f7751bc7e88f1ce732148d25fac82a3c90",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-09.zip",
+      "sha256": "f953315124d20dab98ba710d108103fb4cf054d1535787fd76d35d6b9c18e534",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 37859,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "5ad27b87c77e967474cd7d1c504092c71d2c470878d6da18f4d4fdca1db15336",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-10.zip",
+      "sha256": "8d96a116ab53375ce88316e027fed319d625a35756122ed4af79d75584133b97",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 976,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "b00b7bfb29744c9444f3a62983100af72a790cf48a66fd8dde60baab57e93bcb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-10.zip",
+      "sha256": "d80c5be7660a950ad673a0e82488877c6ca0eb81f084d4c844320f892ad2c020",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 36358,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "97f11cd0d71f0144a6f85a72430f671c349cb88cde669fa337d9fe10ee454777",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-11.zip",
+      "sha256": "2a74a61262338c2cf49d65d3c2d8e5a27ccda3aadedeaeed87da0544b13fb372",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 963,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "14c7ceddd7352e27feff1854f64c129ccac7b0370fb686e2cf7cd5ee04c76b2e",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-11.zip",
+      "sha256": "5134fdf4319d629473f8cff1e66dc74180844ae2846ab41a8128466ab3682c2f",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 36683,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "7cddb2b285a7f4b957293e1ed994ecf9d8207dde2d88ada1134350de0e2f0e21",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2025-12.zip",
+      "sha256": "7c25b753fd893dc697b5e7e8a1d0db904150181be7b7991cc05ba5b08f81cdf8",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 957,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "c5a8803f05748cd9838554c3590b2081bb7b57a7c3ebb81b13cf0a1a05e5f489",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2025-12.zip",
+      "sha256": "01db13c460b0190736e1da019c7fcd7ea0abbf3b047e16d3aa8a9e9acec3101f",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 36611,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "2cc73da5f61ee1fd1c783681650f548e89542bc7946e38b0aa890d073c5b9e36",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-01.zip",
+      "sha256": "cc16e807c075689a73f096b7603c34f1eb289bb2d782ca8f6147e4c42632ed0e",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 962,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "cd0665a13c81a5d3cd83578c26fda53ecfba8fdf545a638bd8e459f97816eaa8",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-01.zip",
+      "sha256": "c53be79aae38a1f35e94880f106df4eceab57bfa74a0b5fc5852fdfabf57ab8e",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 33200,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "a7944101b7dda63b1b9cdb9e249a12f937501158a2f2a2d071f454ecce5e4596",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-02.zip",
+      "sha256": "fa733e5400163477fa7eb544a9a7e04b5c679656720ccb7f92787fcf33b739a3",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 942,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "20c8734c73301d8def31a2e94741fa66c771303d72127a30d0ee000ee86c9941",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-02.zip",
+      "sha256": "84cb9bcf44ba1364b37db876e7c852aa1b831371556b610e2387115addec9d5f",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 36150,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "61ef9a6f8f4b868c4ecd6ab59deec75f23d89ef8b3e71310db35b0fd3cb2a8ee",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-03.zip",
+      "sha256": "5e9440665d3e4209c320e2dab897b5c3cec578800e669e1c8fd3503f157e49f1",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 1010,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "5ed0d61f91b9f0232540aa60bf882555c316b418c7e63a00e94998f47f66c468",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-03.zip",
+      "sha256": "75cfaea075d97779a577c3744ea63e3d83704f281806fb5f76f2d3e0f089fd2c",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 34581,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "1e63d803a06ed1b7d0920ba5f9afd7a2bf59d16cd6fc0c50218b6f316f9c6b6b",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-04.zip",
+      "sha256": "2f466580c7e6d2e02a67a968428c0f9b987108cc1a3d2ba73061e329aacc208d",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 944,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "952807604b0571d56eaea9f167833eb5b6808e2f63c3efeda9be8e9ce5802e64",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-04.zip",
+      "sha256": "951a280e98b6d20fe4be25bf2b71f3cda1c07c7583a88cb874151e2b1fe941f1",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 35689,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "a60d7b92ceb7c390f1b55febd1d298e6e0b9242b6c1c51d89b88623624bcb0a1",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-05.zip",
+      "sha256": "0d1aef19746005c140421825e55e482813330b19a82cbc24c792aaa0464778c2",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 979,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "9b59f6f723c22d8b495b6deb1d34acaaf9d2bfccaa17e50e27d0b605f959980a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-05.zip",
+      "sha256": "c13066e5f7c5d161dbebd488cbeaab1205688c6dc7f9fafcc8f94296f2c1e47b",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 35026,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "46fe18df6d6658b77d50fce7e0f6aadc40faae54f581ef0f1489ff202fe73655",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-06.zip",
+      "sha256": "5b6913a64843d8fbadeb1783a2ef064291355a33e6eee84f1a03c7e8786acfc8",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 973,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "347cf316f99ecff10d3118c93a628d7400ad7c8edf1113dffe054c30384c141c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-06.zip",
+      "sha256": "8d32fa3153d54c58667650e8b2c65e489b3a433b775052a93208bf60541a40d3",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 35322,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "9788ffb1fdcc76493971cf17d1b7fc18adc7e7c01f21abb6e8f793823f81c20e",
+      "path": "data_lake/raw/binance_um/monthly/klines/SOLUSDT/1h/SOLUSDT-1h-2026-07.zip",
+      "sha256": "4a88a47617d14ba94ae2154732ba724497a8cad66b1d7fd0dc4f88216101e0be",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 964,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "3448fe257a299a5bc9ee4a9895f1db2020f0c82423fd15a1920797805af89a0f",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SOLUSDT/SOLUSDT-fundingRate-2026-07.zip",
+      "sha256": "13f655eaa29865b16acc7bd97be74e212bc4c2139fc2f9ead4d150852c2a9ebb",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bytes": 34584,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "327b2c458751dd003286c5c16547de9d91bb32ecfc55f08d141b006fdd014c06",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-02.zip",
+      "sha256": "f1257d71580905d76ea4852e7766340a4666c2d849d42cfc7865351cb48cd700",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 874,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "5eedafcb2933bdc01e4aa200d5383a5037aa818fe7b2d633add6e098c8afb803",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-02.zip",
+      "sha256": "cc0fa8163a829c320ef623ba4b24f339652f46c4a7a7347b4b5b98e28418a0af",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 37588,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "a3d7e7350f948244fca453ef9843495692594b5d6779ec8c165b5fa3a347cd41",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-03.zip",
+      "sha256": "aef15475022d76f3d594cc6846f718ed84ffea2be2c0ebca87b7cf1525c74c49",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 937,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "f2e3f3ce38baf23d9d1a1615746b9c0b531447b3ebc2c9cd9b17262f3f2fda0b",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-03.zip",
+      "sha256": "d8452a53fac06840c31ff2873d422d4848d9c1347d2a714b06736968adee7522",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36882,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "facc3e5a319832d59dfcbac03e56c17e8f982d7a6a75bd78b5a9d72892ad5f5a",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-04.zip",
+      "sha256": "5f199888cdeb3212cac4fc193077fd2fff312360bb9b2c89560e83eb266eae59",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 917,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "fc58515e673a4ba9f0e0493b06cd7c5d93168aded78b3aef6966f3e447c28cb6",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-04.zip",
+      "sha256": "bb525417685e466772d56437db3af6087a59be06ea4c16ad39c4f3a356df2771",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 38175,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "e522f7df2405070795ca2ce4f2df47b167209c5867fc243e9897962827cc8f04",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-05.zip",
+      "sha256": "a426d570ff007165de27f69115ee43752f0c0ec94154d8b8bb08eaf1ce665b08",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 878,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "0a60a2a89b404931edecdf15497a23fe637f78e4ff3d4e6d88b0db5c4d675543",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-05.zip",
+      "sha256": "0b9396f82aae9dec46903885d02a874cf18f629bdabdc86337ca38fb01ee85c8",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36380,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "0f749370a2f37dc23212c354da45c1328587053a601e366475c918eb87831e1f",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-06.zip",
+      "sha256": "1a74bf1ec6784a46a3598abca120d7f6c36558de9f6b676b0a6c0dd880bebad7",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 923,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "d9c7a175c3e085fb62a45d03feb244741844656eb37bb01d19501e64f7fed8d3",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-06.zip",
+      "sha256": "a3eba8d68f2b12047f5f720520260d7b4912dc6557f0de29ec8b23f1fbd24c44",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 37937,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "1f55af13e4c46c229cf29b6aadb2dbb5910a875037a487ef3ec01a91b5a41ca3",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-07.zip",
+      "sha256": "c9ddd21c1145f65dc9008cb9dcfa06704872feb6b4d802f0b32eb6ad18b05c08",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 846,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "7f8e5ae1fd2c0bcb1bbe5a67cdfb4c27bfbb38b4b61b50227b2e6225dde2d7e7",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-07.zip",
+      "sha256": "d220f6f84cefd597808344e9524f90e082f534e2ccd63b90a4a70c8fcbe13e2d",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 37716,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "96852e8254db1b8046507ffe097223c0c884caac4da949add6f7f38f9667870b",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-08.zip",
+      "sha256": "a2865cf41f121baef6b19f2c4c86a73dc74f1c3b651f0e6beb41566a91c2f349",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 896,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "3e5042326d1c28c6576fef5f335b1903f81409849c389e14d7708b614783e5a8",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-08.zip",
+      "sha256": "30cbdfa829555d8bde4e978a9f8f7062cc049a798444c4e3e1d7ae50e3744333",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36112,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "f954f02e9ef712003a37cfd03ced40054f8d43f04725a4c1a0f31f08f56f4377",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-09.zip",
+      "sha256": "51244de764f3d036f6d9a06c310bf0f04213217d51e99fd02777bbfe1855cd64",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 874,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "5a63a3f5a248846b4674dfda6d4249021cb450f1530b481bbe3ea0df8f1b07c0",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-09.zip",
+      "sha256": "541b7a507c7832ee689e36e6a9d6669ad2b97eb070c625ce07284ec5d03cea91",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 37515,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "173d278ba28c102250241172df7b8368dbb8807c7396b81e112f65017d3cd634",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-10.zip",
+      "sha256": "080df03d50967b4a9c569ed122e14d5fff2eea25ed5a47fbc8291065bbf0fc84",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 929,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "e852b62ea4debe5afdf4bd8a7e814bc488dafc0069af8ca34f13a1297d425c79",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-10.zip",
+      "sha256": "3d17720bd7d4a847a2c67817b237ad0ecf454e4a3a4418b63b430d67479e3bb4",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36086,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "47909a78e0b6efd40b2c78512b850606a810e7f088da430b0578db6f1714011e",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-11.zip",
+      "sha256": "0453f5eac93b83f75f7a77fcd1cf7c9b7f825e9648c588f8d4811ba4875b872b",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 944,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "2071f9f32431c13c3a2edec4371c223110a4bbefb9f3300cc2c3780eb8679335",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-11.zip",
+      "sha256": "3523d96d167962967c4e0d43945f1ab7c631e9a15f8e00b2a3f04c8e1a8d062d",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36725,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "b8356930e9bd8dd551e295b8d625ad9b427caf92a63c64d555a16a7fd2eb8974",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2025-12.zip",
+      "sha256": "a95407e4cdd7ac7925c6eacf2eb6472540caadd4cb66b8390f7d9b696751b05c",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 950,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "a9aabb36d99fa3557de670665e5062cfba498bad11a1ff1354c121e50251f0f6",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2025-12.zip",
+      "sha256": "e73cd2ad4b512364bf688deb13967b997961840e21b6c050f82c3ed7f8946b2a",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36783,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "4980387816ef9c4a5101272dbbd80908bba3a64135f3d0e776a46197e87b253b",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-01.zip",
+      "sha256": "98bd1c293e3bb12b64afeec2933ef68e260b2b78a7e3fc6546f21133357ff081",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 976,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "388afd043a01d19b7fbbac516188180fad5e34125bc88f8a205826b4cbdc7edf",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-01.zip",
+      "sha256": "336a32e7e004dc4109ab2b40993cea65b870e2282178fd9c1bef9faa8fe3a52c",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 33132,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "5441d4528bf361f3d46ce0669f27bbf15da23846fee60903b6d3269f0794bb65",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-02.zip",
+      "sha256": "8aa6bd5ec02df88d0b2e35dfd0367237ce2c246c8ff67d0729a7b53a22680288",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 924,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "115eb7300d728ac558fae6dc3903fa09a7e6aa733a7e5b971709437b318cece2",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-02.zip",
+      "sha256": "d429b541e5da2a148bc481858d295d3147a80ceb9d7fd05d3843bd91a8599ba3",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36176,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "ce02a8c82e96817a0a051714be927ac24f4c6fc9d2f6de6493d2afa73db88a66",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-03.zip",
+      "sha256": "bcce75a306f10931ddfc4b4cd5f06e0534b92bf1e10aa96220139bf59bdf2fec",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 991,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "4d0bea213f2b034f4dc398373a7acdf368f0cade84aa22da103ea8d73a482ce7",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-03.zip",
+      "sha256": "39bca5156c67baca72c4c86330cf897cfce99568c04aea7667edff07745aba25",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 34539,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "4040ab7eb6244c99f2a6661301cb1384204b5ddf1813d5fb34be3ecde58e785f",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-04.zip",
+      "sha256": "07185d0fecd4048c4c05feb853101609c5a5b6cdfe95eb46efa1f1de24b799fa",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 964,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "0ebfd2e81589b71947a3c37157afe69f21b0072997351a20385f69488497e734",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-04.zip",
+      "sha256": "0b024451ffbe39c3479147a8824244a2e51a965cf2596c277806ea56083c3fc4",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 36557,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "c85aec85ba361dd4d8308f7bf975e41ad5cf222bf79ea60802dffbc934f09d3f",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-05.zip",
+      "sha256": "cd3d1a5984d6ab0d13d191cf65954844bedcf601b2e507a2d68b65e77fd16464",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 985,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "01af8451e5c5f8a57856c4b1432aa4ddaac05f506b26ca29987e7a5ab22155a4",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-05.zip",
+      "sha256": "f4588310a7697c1cb02293437f72621b17bb8e3818bea295db4d6683872e2b36",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 34946,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "0a16dc256b1ac09830f6c357abfc63c899bb02f4926a6fda634bffd862296e2b",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-06.zip",
+      "sha256": "5d8237fbf1ad0cf4cff17176f3a39391cdf9f0e75d94f70c399239d9963b0f9e",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 948,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "a5c108ee2613a438cd71e7cdaf4659b6cd359ac2c2222ac0d5d1dcaf88fed833",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-06.zip",
+      "sha256": "0da7a8c039ce005ea6c47ebaf850891911dd457831e5fb61f0c64c28394aadb1",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 35275,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "9a67e2cc00a8221aedc33e8c68a5672abff9ab7507fd18a303e824cb14d6340c",
+      "path": "data_lake/raw/binance_um/monthly/klines/SUIUSDT/1h/SUIUSDT-1h-2026-07.zip",
+      "sha256": "f13172472762036b453eb64c8a0ca2cf0bc4ac992e356e5868b77fa7181cfffa",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 939,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "4cdc687d94afb85193a277b7bf80cb6b471de28481a8a3ed5cebccdab30d1f6c",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/SUIUSDT/SUIUSDT-fundingRate-2026-07.zip",
+      "sha256": "bfadd8c56c29e0c379940034065ceabd77d02b33dae5dff0f3a579e1128830ca",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bytes": 34190,
+      "kind": "kline_1h",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "4bb2caca1f167dbe80b8abe3978d6c214edf111578ff9c3f60db81270c56c22d",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-02.zip",
+      "sha256": "924fde9c32553b6d2dc05259a6e963555a0cca9e8fe522d04a0adc71729c0d27",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 862,
+      "kind": "funding",
+      "month": "2025-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-02.zip.CHECKSUM",
+      "official_checksum_sha256": "3c88b4a6c0b1310cd337f817df961bae98152f5f6a8e295fe8fa00a118ff0986",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-02.zip",
+      "sha256": "927da57e3d0a92fa6e024c00397abac93ab5722ca7a353e92e493cfd28de2f3c",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 37566,
+      "kind": "kline_1h",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "03a1ef9afe3a63da5d94b5dcdf55e250411a3e6fb40c1b10beacff50837f620c",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-03.zip",
+      "sha256": "5efb970f41e93decca8a1a63565a96e7e254f005629f2c0eb0658a195441cd9f",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 951,
+      "kind": "funding",
+      "month": "2025-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-03.zip.CHECKSUM",
+      "official_checksum_sha256": "4583fdaedb9639822840caec57eb1d7f6fcf1f0a826cf79d072d5913291308f4",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-03.zip",
+      "sha256": "690fb0f227c2b8b1467428b2e3340ea9928d8ef81ac461bd6f641f100dd21d66",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 36029,
+      "kind": "kline_1h",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "4ed77dd58e3aaeb4b9f85d12c400d1cc12d1e3bdd8b05fbf97d6a08fd0c0eecb",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-04.zip",
+      "sha256": "332087b75ad18a7d26831c6d7f330b8b56ec4a48994ff4f2f631d841a021e91f",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 907,
+      "kind": "funding",
+      "month": "2025-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-04.zip.CHECKSUM",
+      "official_checksum_sha256": "f3c795face6b7823074e784ce6a401753e9bc1321ae79e75af35cfede58545d9",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-04.zip",
+      "sha256": "d47ea402f11ad727be1c1b4adfa8483698151509d90e9cb53b84b0a43ca67de8",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 36926,
+      "kind": "kline_1h",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "2859c21801acbb1a819d5115d3aea07962c80d14a9774617c17146fafc640461",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-05.zip",
+      "sha256": "f915ca779e9a4374fdbf67e4c6fad61d658a1ba88ad6c87ab1c30e4a0e49ed81",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 895,
+      "kind": "funding",
+      "month": "2025-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-05.zip.CHECKSUM",
+      "official_checksum_sha256": "71faa7a05fde762ee5dfc57559bfbb436ce302a7d02a0322241d7d25b7aa7739",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-05.zip",
+      "sha256": "7c664b87b0ae630b033f67ab334a46d433374927e74445c56f4b3be7b9b23092",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 35431,
+      "kind": "kline_1h",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "680a1cf544c9f16e7736b9364bda2ab11298f1f614498f7300f2cfac4398df03",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-06.zip",
+      "sha256": "fdc070996205a34c55c14eeed845d0bd1fe61df6fe88f4425de239e450410895",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 907,
+      "kind": "funding",
+      "month": "2025-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-06.zip.CHECKSUM",
+      "official_checksum_sha256": "5cd2021b68a895ba7266146705234262311ed498e2e6da3d5ee7818cd209cfa4",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-06.zip",
+      "sha256": "5bfb1683c2b8c738a0059ee02078706585b62c1e430685af76e3796a0ee58613",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 37744,
+      "kind": "kline_1h",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "d86e4114de7f69d6e141030c554fba2587e80a95a190deca2671dd94e7ed91df",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-07.zip",
+      "sha256": "0ff42769eeadf4bc0980a5d4d9b072de8d67a2752ba90f90cf8d5f824ffcb6f2",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 817,
+      "kind": "funding",
+      "month": "2025-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-07.zip.CHECKSUM",
+      "official_checksum_sha256": "bc452e1693b07b6581553ce9e8ba867bd15b62bf1c9a6a1a90f1b77fd983d98a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-07.zip",
+      "sha256": "039ff5c8dab9d9f2633f1bd4d191e6a727d6d169d897b6cbcd7fc162ff374723",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 37451,
+      "kind": "kline_1h",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "32b04be7c815e16d35ba2f6193d84fc034b0aa14349c091d1360f6a43bbd8bcf",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-08.zip",
+      "sha256": "7799b5fc05c2c545fb93f138a996e9668b620fb6a2efd8aeb02286c33729be0a",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 910,
+      "kind": "funding",
+      "month": "2025-08",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-08.zip.CHECKSUM",
+      "official_checksum_sha256": "ced9e5b79b64e61157a3fe139b3249069d248fde67eb83c15645920478d423a5",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-08.zip",
+      "sha256": "07a8182394836928094bb6b476fef9e8858e234d0ff05ef41114ff25bab923ba",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 35628,
+      "kind": "kline_1h",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "de324ffe0c7a0f9508c6bcc0a7cae12465bb6e2a9c71327d2d9615ac30066c1c",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-09.zip",
+      "sha256": "71b5dc897f0114388ac7abe9dbc9591179fdd2ccc51eac04cbb95956defa720a",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 881,
+      "kind": "funding",
+      "month": "2025-09",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-09.zip.CHECKSUM",
+      "official_checksum_sha256": "0cb340ba3795951314bdf92cf08bdec3675ce63176fddb9ecfc412ea9dc187fb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-09.zip",
+      "sha256": "1f09cb45eadb64731acaaae997167c54b76c3a08b367cd5acbd89f8562593ee3",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 37142,
+      "kind": "kline_1h",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "51c3c77a4222d65c82298054b8d02d99a63e0eceb773b1e22a01187a2c3dde1a",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-10.zip",
+      "sha256": "f14f961a508616a7729228f99f493f4f33c60baee3dcc5fdde702e903a1ccb78",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 952,
+      "kind": "funding",
+      "month": "2025-10",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-10.zip.CHECKSUM",
+      "official_checksum_sha256": "5022ad403fcfdf37c136cbc9268e2ce8de7b7e22a41e8c33b5e1fca126af11d5",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-10.zip",
+      "sha256": "3fc5b1bcac5579e6cc49e17457282c6bfb970932d2aefcbc0c896d660b81a939",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 36016,
+      "kind": "kline_1h",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "cb642574b886ee201a0f4687e9f85a194bd46870c85d8de1599b324b5224f1ba",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-11.zip",
+      "sha256": "9d79ab1156dca1589557316f7657c898e0dfd20464b5eebdc71b65bd9a98f508",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 983,
+      "kind": "funding",
+      "month": "2025-11",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-11.zip.CHECKSUM",
+      "official_checksum_sha256": "e7971e607fbcca264e0e67313c61044235ec05b64e0370d57a1c45c7598fbabb",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-11.zip",
+      "sha256": "22040d49b1cdce5337571f5641008a81f1374680226b7c7a5ae63d37dcc449fd",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 36261,
+      "kind": "kline_1h",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "e7fab7186e49d8ed3d95fa240be09de94d1035fb768f376d14345f00a67e62f7",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2025-12.zip",
+      "sha256": "50eb3f3519bc4ebea682d886edc2eb61be66c399963fbc11605e1b96a67cee97",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 1007,
+      "kind": "funding",
+      "month": "2025-12",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-12.zip.CHECKSUM",
+      "official_checksum_sha256": "c8b1818baefa776009349d20332b20b5e9252b0cb7b8423a95c32775f437ff72",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2025-12.zip",
+      "sha256": "21c4a5933de28ec693fbe3a43d9ae4504b762e70e7cc0e0de4afd46104abe7f0",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 36571,
+      "kind": "kline_1h",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "759edfb3b61809356c34195bff83b5245cc47d0e9a08a55018de9f4c2ca03b16",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-01.zip",
+      "sha256": "304aeb41cbe641e8e4d39d9c6b839dc372e07efdd49e5b14d9b62a5128f1deb8",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 990,
+      "kind": "funding",
+      "month": "2026-01",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-01.zip.CHECKSUM",
+      "official_checksum_sha256": "da51af77fd40d1b9457d04b77653725eb5fed28118ba00f516e74f457c8a1b4d",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-01.zip",
+      "sha256": "618977f8e0c4d048292fae038094ea9624c96debfbb1d2bd6463ffcdce2fcd2a",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 33416,
+      "kind": "kline_1h",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "26a35529c895d8c55d8ccd45d49318fcbb153259339d703274eb3d6db3a52793",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-02.zip",
+      "sha256": "bd95d4f6cb4988b981b3e6ae88d6a8ab4123364faf44d6e5ddd93956618d5564",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 939,
+      "kind": "funding",
+      "month": "2026-02",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-02.zip.CHECKSUM",
+      "official_checksum_sha256": "0c69526eaded044a7a15f4339900f41ec6b80f8902494c34dd44dc43100b6be4",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-02.zip",
+      "sha256": "8d8be995b48b2085a8384d9e417bfeef2d213b35478baa88cbe5001d0497535d",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 36142,
+      "kind": "kline_1h",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "31b9a190879aa89b377122e5398077fe674ac7a0df6d093a359112b7cd253257",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-03.zip",
+      "sha256": "916f1669dd934c78b9d94c655d9fe20e95ab355e11650f2aced3561efde05f1b",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 999,
+      "kind": "funding",
+      "month": "2026-03",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-03.zip.CHECKSUM",
+      "official_checksum_sha256": "90c80c744c7207cd05536e7e0729a1ca5ad5a4bb670ba939bf4034730c1c742a",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-03.zip",
+      "sha256": "e3399c2e5fd5c18a2716b26530bcedc7fb9ce8adb2641c0882c8ba6e0a336567",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 34504,
+      "kind": "kline_1h",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "531bdedeaaa0e544d3225001f4dc2e44b3fc43f45a334c15e3c10c498ecefa5c",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-04.zip",
+      "sha256": "ab93b4954e1b531766ba46e4a079a06f767a40b16cc14a9f8f321ab80af19ae2",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 974,
+      "kind": "funding",
+      "month": "2026-04",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-04.zip.CHECKSUM",
+      "official_checksum_sha256": "f625917d6f8d283d9200fb63aef89841b3347b73b9c35340ae00a74fce6c8686",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-04.zip",
+      "sha256": "0e586915d578a977ad69482ddc52c11d9c2c1a767d3865078553b3e91fb7716a",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 35689,
+      "kind": "kline_1h",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "a12c26e9b4856872c7b594347dcf4f1e0844bc4791fed729adcec1b97575821d",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-05.zip",
+      "sha256": "30273c8778fab32eff2cc1343b3f0fd1087005bca859786cffe4fe8169b4cd97",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 1002,
+      "kind": "funding",
+      "month": "2026-05",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-05.zip.CHECKSUM",
+      "official_checksum_sha256": "5db5ef74decd265c3744a318759bc2c535682866a886288ba4560cf9b8a17430",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-05.zip",
+      "sha256": "f8c0c09953b112a7f5ac203a826811ead1ac43db8c075b17b2ca69e837828255",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 34886,
+      "kind": "kline_1h",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "2157b08aed262b1a054ade166b1abf59abb16c391216386b0bf19a9b7b04fa1a",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-06.zip",
+      "sha256": "f26db58471a44843813bd757923e999a9d8d8b421fabb11292c015993795d2b6",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 962,
+      "kind": "funding",
+      "month": "2026-06",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-06.zip.CHECKSUM",
+      "official_checksum_sha256": "17abc81e931220560ce90c5aaee26b83364e75934d35467b1cf84d41a27850a3",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-06.zip",
+      "sha256": "f5d1b51767ddc812c4608080adf54cfca0db7cba592d3e62d7416cd358a3ebde",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 35375,
+      "kind": "kline_1h",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "066364bb163692b3140025cf25cfab88adc7ca7fdd5816158cf9a7f1bca9cda7",
+      "path": "data_lake/raw/binance_um/monthly/klines/XRPUSDT/1h/XRPUSDT-1h-2026-07.zip",
+      "sha256": "9dbdf2f4b57be325d70455ac36cdf403cf8b90d56688bbe72e930fdf74b832de",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "bytes": 972,
+      "kind": "funding",
+      "month": "2026-07",
+      "official_checksum_path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-07.zip.CHECKSUM",
+      "official_checksum_sha256": "51e57b5bb92623a666c666807ee35fae29d1d532b39dffb9725baebcd3798825",
+      "path": "data_lake/raw/binance_um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-07.zip",
+      "sha256": "c705d06f311e974474a74dc2c5f572c9180630930cf2d5dbaf08cfb7f3d1948c",
+      "symbol": "XRPUSDT"
+    }
+  ],
+  "holdout_lock": {
+    "file_reference_sha256": "bcd939f8f4a4c6a1c1fb2e98a0f84c9ed1d83c84cfdd26b8ebbe63131afd86bb",
+    "outcome_metrics_read": false,
+    "state": "UNTOUCHED_CLOSED"
+  },
+  "hypothesis_id": "HYP-TREND-TSMOM-0001-V0",
+  "partitions": {
+    "development": {
+      "days": 328,
+      "end_exclusive": "2025-12-26T00:00:00+00:00",
+      "start_inclusive": "2025-02-01T00:00:00+00:00",
+      "state": "OPEN_FOR_WALK_FORWARD"
+    },
+    "holdout": {
+      "days": 109,
+      "end_exclusive": "2026-08-01T00:00:00+00:00",
+      "start_inclusive": "2026-04-14T00:00:00+00:00",
+      "state": "UNTOUCHED_CLOSED"
+    },
+    "total_days": 546,
+    "validation": {
+      "days": 109,
+      "end_exclusive": "2026-04-14T00:00:00+00:00",
+      "start_inclusive": "2025-12-26T00:00:00+00:00",
+      "state": "CLOSED_UNTIL_SINGLE_CHAMPION"
+    }
+  },
+  "promotion_eligibility": "BLOCKED_POINT_IN_TIME_UNIVERSE",
+  "schema_version": "TrendV0DatasetSealV1",
+  "seal_payload_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+  "status": "SEALED_RESEARCH_ONLY",
+  "time_range": {
+    "end_exclusive": "2026-08-01T00:00:00+00:00",
+    "start_inclusive": "2025-02-01T00:00:00+00:00"
+  },
+  "total_bytes": 6531827,
+  "universe": {
+    "label": "FIXED_CURRENT_ARCHIVE_CORE_10_NOT_SURVIVORSHIP_FREE",
+    "point_in_time_membership_complete": false,
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ]
+  }
+}

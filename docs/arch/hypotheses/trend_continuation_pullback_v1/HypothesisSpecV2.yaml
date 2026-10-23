@@ -1,0 +1,115 @@
+schema_version: HypothesisSpecV2
+strategy_id: trend_continuation_pullback_v1
+strategy_version: 2
+supersedes: HypothesisSpecV1 (spec_sha256 8dfef19d97beda7a78e4d17ce4d0d951a905786c3d82ba21a396bf532be2b554)
+author: Claude (Fable 5)
+date: 2026-07-25
+status: DRAFT  # Codex karşı-imza + operatör mührü gerekli; mühürden önce donmuş sayılmaz
+
+change_reason: >
+  v1 FalsifiabilityCard'ı INSUFFICIENT_CAPACITY verdi (Codex karşı-imza + Claude bağımsız
+  doğrulama): sealed-OOS'ta rejim çeşitliliği 2<3 VE regime_state_machine %100 insufficient_data
+  VE funding coverage eksik. Operatör kararı: harness'ı KUR ama yalnız "Validation-only
+  Measurement Harness" olarak, NOT_PROMOTION_ELIGIBLE. v2 bu şartları kodlar. Setup mantığı DEĞİŞMEDİ.
+
+# ---- MADDE 1: Amaç yeniden tanımı (operatör bağlayıcı) ----
+harness_class: validation_only_measurement_harness
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+validates_only: [dataset_contract, regime_measurement, cost_model, replay_mechanism]
+proves_NOT: [edge, promotion, capital_eligibility]
+output_stamp_required: "NOT_PROMOTION_ELIGIBLE"   # her rapor/çıktı bunu açıkça taşır
+
+# ---- MADDE 2: Setup mantığı v1'den MİRAS (değişmedi) ----
+setup_logic:
+  inherited_from: HypothesisSpecV1
+  inherited_sections: [features, setup_long, exits]   # cost_model_structure ARTIK CostModelV1 ile değiştirildi
+  bound_by_spec_sha256: 8dfef19d97beda7a78e4d17ce4d0d951a905786c3d82ba21a396bf532be2b554
+  note: 4h yön → 1h expansion → %30-62 pullback → kapanmış-mum reclaim → next-bar-open taker; sabit stop. AYNEN.
+cost_contract: CostModelV1   # v1 eksik cost_model_structure'ı yerine tam sözleşme (docs/arch/contracts/CostModelV1.yaml)
+
+# ---- MADDE 3: Rejim kaynağı DEĞİŞTİ (legacy YASAK) ----
+regime_source:
+  contract: MarketRegimeV1 (docs/arch/contracts/MarketRegimeV1.yaml)
+  legacy_regime_state_machine: FORBIDDEN_AS_SOURCE   # %100 insufficient_data; eksik timeline memory
+  thresholds_frozen_from: train_only [2026-02-11, 2026-05-20]
+  tuning_after_seeing_oos: FORBIDDEN
+  usage_in_v2: stratify_results_per_regime  # validation-only; >=3 zorunlu değil
+
+# ---- MADDE 4: Funding eksikliği outcome-independent (Codex round-1 düzeltmesi) ----
+funding_handling:
+  policy: outcome_independent   # sonuç görüldükten SONRA eleme YASAK
+  cost_contract: CostModelV1
+  rule_A_exclude_FIXED_HORIZON: >
+    DÜZELTİLDİ: coverage maskesi pozisyonun GERÇEK tutma aralığına ([entry, actual_exit]) DEĞİL,
+    entry'de bilinen SABİT max-horizon aralığına [entry, entry + 24h] göre uygulanır. Bu pencerede
+    herhangi bir funding_timestamp'te coverage yoksa pozisyon entry'de (replay sonucundan ÖNCE)
+    'funding_uncovered' işaretlenir ve ana kohorttan exclude + ayrı raporlanır. Gerçek exit'e
+    göre eleme outcome-dependent selection yaratacağı için YASAK.
+  rule_B_bound: >
+    Alternatif: eksik funding için önceden dondurulmuş MUHAFAZAKÂR funding bound (pozisyon aleyhine
+    en kötü makul funding, [entry, entry+24h] boyunca). Frozen; outcome-independent.
+  chosen: rule_A_exclude_FIXED_HORIZON   # operatör mühründe rule_B'ye çevrilebilir; mühürde sabitlenir
+  max_horizon_hours: 24   # exits.horizon_bars_1h ile tutarlı
+  expected_funding_schedule_PER_SYMBOL_PIT:   # (Codex round-3 fix: sabit 8h, 4h-cadence sembollerin eksik event'ini kaçırıyordu)
+    cadence_detection: "PER-SYMBOL, POINT-IN-TIME: entry'den ÖNCEKI son K=20 funding event'inin ardışık interval'lerinin MODU = beklenen cadence (tipik 4h veya 8h). Yalnız pre-entry veri -> outcome-independent + lookahead'siz."
+    insufficient_history: "entry öncesi <5 funding event varsa cadence belirsiz -> pozisyon 'funding_cadence_unknown' -> exclude (outcome-independent)"
+    expected_timestamps: "entry'den itibaren cadence-grid'e hizalı adımlarla [entry, entry+24h] içindeki beklenen funding timestamp'leri"
+    tolerance: "cadence/8 (ör. 4h cadence -> ±30dk); beklenen timestamp ±tolerance içinde funding_row yoksa o event 'missing'"
+    coverage_rule: "beklenen timestamp'lerden biri missing -> funding_uncovered (entry'de, outcome görülmeden -> exclude, rule_A_FIXED_HORIZON)"
+    note: "adaptif 4h/8h cadence'i per-symbol yakalar; sabit 8h maskesi 4h-eksik event'i kaçırıyordu (Codex: 373 sembol 4h, 82995 event 8h-dışı)"
+  conservative_bound_alternative: "rule_B seçilirse: [entry,entry+24h]'da olası MAX event sayısı (4h -> 6 event) için pozisyon-aleyhine en kötü makul funding uygulanır; frozen"
+
+# ---- MADDE 4b: Dataset hijyeni (Codex round-1: 217 gap + 3 schema varyantı) ----
+dataset_hygiene:
+  as_of_manifest: her koşu, kullanılan parquet dosyalarının listesi + per-dosya sha256 + as_of zaman damgasını mühürler
+  schema_normalization: 3 sayısal schema varyantı kanonik tiplere normalize edilir (open_time int64 ms, ohlcv float64); normalizasyon kuralı sabit
+  gap_policy_feature_window: >
+    Feature penceresi (expansion 6 + pullback 8 + ATR 14 + 4h EMA/slope warmup) bir bar-gap
+    içeriyorsa candidate 'data_gap' işaretlenip exclude + ayrı raporlanır (outcome-independent).
+  gap_policy_outcome_window: >
+    (Codex round-2) Entry sonrası OUTCOME penceresi [entry, entry+24h] içindeki 1h barlardan
+    biri eksikse (gap) outcome GÖZLENEMEZ -> candidate 'outcome_unobservable' işaretlenip exclude
+    + ayrı raporlanır. Outcome-independent: gap konumu, olurdu-outcome'dan bağımsız.
+  duplicate_policy: "symbol+timeframe+open_time üzerinde dedupe (canlı tarama duplicate=0)"
+
+# ---- MADDE 4c: Replay dondurma (Codex round-1: decision_time/endpoint/horizon-fill) ----
+replay_frozen:
+  decision_time: reclaim 1h bar close_time = decision_time; tüm feature'lar close_time <= decision_time
+  rolling_window_endpoints: kapalı-sol/kapalı-sağ [t-n+1 .. t] son kapanmış bar dahil; ATR/EMA/stddev hepsi bu konvansiyon
+  entry_time: decision_time sonrası ilk 1h bar open
+  horizon_timeout_fill: CostModelV1.fill_prices.exit_horizon_timeout (horizon_bar_close adverse)
+
+# ---- MADDE 5: Split — mevcut pencere capacity/audit_only ----
+splits:
+  method: chronological_purged_walk_forward
+  train:      [2026-02-11, 2026-05-20]   # eşikler burada donar
+  validation: [2026-05-20, 2026-06-17]
+  purge_embargo_days: 3
+  current_window_2026_06_20__07_23:
+    role: capacity_audit_only            # bu pencerenin rejim sayısı İNCELENDİ -> pristine OOS değil
+    NOT_promotion_oos: true
+  promotion_oos:
+    role: NEW_forward_sealed_holdout_required   # gerçek promotion için ileriye biriktirilecek yeni mühürlü pencere
+    status: not_yet_accumulated
+
+# ---- MADDE 6: İlk kapsam (yalnız 5 modül; V4/shadow/sermaye YOK) ----
+scope_first_slice:
+  included: [dataset_manifest, regime_labeler_MarketRegimeV1, candidate_replay, cost_model, evaluator]
+  excluded: [v4_connection, shadow_promotion, capital_path, live_order, registry_service, ui]
+  vertical_lane: "sealed dataset → pure setup → MarketRegimeV1 label → replay → sealed evaluator → signed report (NOT_PROMOTION_ELIGIBLE)"
+
+# ---- MADDE 7: Evaluator (validation-only çıktı) ----
+evaluator:
+  reports: [per_regime_stratified_expectancy, MFE_MAE_dist, first_passage_R, cost_sensitivity_1_5x, baselines(no_trade, all_candidate, random_selector), concentration(symbol/day/regime), leakage_checks]
+  gate_application: NONE   # promotion gate UYGULANMAZ; yalnız ölçüm + sonuçları etiketle
+  every_output_carries: NOT_PROMOTION_ELIGIBLE
+
+# ---- MADDE 8: Guard'lar korunur ----
+guards:
+  guard_1_null_is_success: NULL sonuç platformun başarısıdır; bu koşu zaten promotion değil ölçüm doğrulamasıdır.
+  guard_2_capacity_binding: rejim/funding kapasitesi promotion için yetersiz -> bu yüzden validation-only.
+
+# ---- MADDE 9: Mühür kuralı ----
+sealing:
+  implementation_requires: operator_seal
+  before_seal: yalnız spec/card/contract artefaktları + Codex karşı-imza

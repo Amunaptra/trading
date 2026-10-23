@@ -1,0 +1,66 @@
+# Credentials and machine-local configuration
+.env
+.env.*
+!.env.example
+!*.env.example
+*.pem
+*.key
+cookies.txt
+settings.v4.live.json
+**/settings.live*.json
+grid_lab/config/telegram.json
+**/secrets/*
+!**/secrets/*.example
+
+# Python and local environments
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Mutable runtime data and generated output
+runtime/
+**/runtime/
+data/
+output/
+backups/
+**/logs/
+*.log
+*.jsonl
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Local agent and browser scratch state
+.agents/
+.claude/
+.codex/
+.codex_*/
+.playwright-cli/
+.superpowers/
+
+# Scratch/session working files (temporary research/ops artifacts)
+.tmp*
+tmp/
+.claude_entry_review.*
+.audit_mimari_v1_2.txt
+.live_settings_tmp.json
+
+# Deployment copies and ad-hoc backups
+*.bak
+*.bak_*
+*.remote_live
+*~
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp

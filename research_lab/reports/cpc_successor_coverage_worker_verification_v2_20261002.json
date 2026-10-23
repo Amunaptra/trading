@@ -1,0 +1,164 @@
+{
+  "schema_version": "CPCSuccessorCoverageWorkerVerificationV2",
+  "generated_at": "2026-10-02T17:25:58.625605+00:00",
+  "backup": "backups/coverage_worker_v2_20261002T172052Z",
+  "tests": 247,
+  "test_output": "----------------------------------------------------------------------\nRan 247 tests in 9.360s\n\nOK",
+  "installed": {
+    "research_lab/cpc_successor_v1/run_coverage_feed_v2.py": "0723fc895613ed97c037bc1c5130d5de6aacfc00a758e2939169ec3e53945104",
+    "research_lab/config/cpc_successor_coverage_feed_v2.json": "bf7aa21a0e204156ef862dfe6108674f11430376ed0deb3c098ca73722dba549",
+    "research_lab/cpc_successor_v1/tests/test_coverage_worker_v2.py": "5972c61303805220fb284d15b53cbe017390844dc09ee896558d2555619dfc4e",
+    "tools/probe_coverage_worker_v2.py": "1548b45f751f12ef11d0a3128843696932bcb4f172880cb1596cdad02701699d"
+  },
+  "probe_report": "research_lab/reports/cpc_successor_coverage_worker_probe_v2_20261002T1720.json",
+  "probe_elapsed_ms": 283.7385260500014,
+  "probe_counters": {
+    "audit_rows_written": 190,
+    "closed_events": 32,
+    "closed_work_evaluated": 32,
+    "contexts_captured": 32,
+    "demo_commission_get_attempts": 6,
+    "long_ENTRY_WINDOW_OBSERVED": 32,
+    "market_CURRENT_MARKET_EVALUATED": 6,
+    "market_EXPIRED": 26,
+    "market_RESOURCE_DEFERRED": 26,
+    "market_capture_pairs_started": 6,
+    "market_long_ENTRY_MARKET_WINDOW_OBSERVED": 6,
+    "pattern_batches": 8,
+    "public_depth_get_attempts": 6,
+    "public_history_get_attempts": 1,
+    "short_WAIT_BREAKOUT": 32,
+    "ws_connection_attempts": 1,
+    "ws_frames": 33
+  },
+  "durable_rows": 190,
+  "unflushed": 0,
+  "mock_exchange_requests": 0,
+  "installed_documents": {
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "575590bd17af58517ade9c23bfb623b7d7981459eaad30dabd37b47be115bc1f",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "d5f9f564ac543b6b1812dae87f370f7b5abbb60931315dada17049ab426514f4",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "c3b50393bd9818afc4ba4aa0ca95e1254081c7e486fa18791b3e3c1864a08df7",
+    "docs/arch/cpc_successor_v1/COVERAGE_WORKER_INTEGRATION_V2_20261002.md": "0c80800c4e73e33758162ccabe98f2d28064f7376fdd15048ce2e58bb73997f4"
+  },
+  "seals_unchanged": {
+    "research_lab/cpc_successor_v1/run_entry_feed_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_market_scheduler_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_window_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_market_capture_v2.py": true,
+    "research_lab/config/cpc_successor_entry_feed_pilot_v2.json": true,
+    "research_lab/config/cpc_successor_entry_window_v2.json": true,
+    "research_lab/config/cpc_successor_market_scheduler_v2.json": true,
+    "research_lab/cpc_successor_v1/coverage_resources_v2.py": true,
+    "research_lab/cpc_successor_v1/coverage_cohort_v2.py": true,
+    "research_lab/cpc_successor_v1/segmented_audit_v2.py": true
+  },
+  "protected": {
+    "ix-trading-collector-1": {
+      "started": "2026-09-27T10:30:30.234774596Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-shared-public-capture-1": {
+      "started": "2026-09-27T10:30:30.218343664Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-v4-manager-1": {
+      "started": "2026-09-27T10:30:30.192956713Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-v4-sync-1": {
+      "started": "2026-09-27T10:30:30.10912937Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-successor-capture-1": {
+      "started": "2026-10-01T17:30:57.483037638Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-successor-sweep-1": {
+      "started": "2026-10-01T17:03:11.981484297Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-entry-v2-feed-1": {
+      "started": "2026-10-02T12:28:30.003744816Z",
+      "restart": 0,
+      "oom": false
+    }
+  },
+  "protected_unchanged": true,
+  "live_after": {
+    "generated_at_ms": 1790961957485,
+    "health_state": "HEALTHY_SOURCE",
+    "health_reasons": [],
+    "counters": {
+      "audit_rows_written": 1530,
+      "closed_events": 720,
+      "closed_work_evaluated": 720,
+      "contexts_captured": 72,
+      "long_INVALIDATED": 38,
+      "long_UNAVAILABLE": 361,
+      "long_WAIT_BREAKOUT": 267,
+      "long_WAIT_CONTEXT": 1,
+      "long_WAIT_GEOMETRY": 14,
+      "long_WAIT_RETEST": 39,
+      "public_history_get_attempts": 13,
+      "short_ENTRY_WINDOW_OBSERVED": 1,
+      "short_INVALIDATED": 84,
+      "short_UNAVAILABLE": 361,
+      "short_WAIT_BREAKOUT": 236,
+      "short_WAIT_CONTEXT": 1,
+      "short_WAIT_GEOMETRY": 16,
+      "short_WAIT_RETEST": 21,
+      "ws_connection_attempts": 1,
+      "ws_frames": 182192
+    },
+    "missing_context_symbols": [],
+    "context_errors": {},
+    "pilot_symbols": [
+      "0GUSDT",
+      "ARPAUSDT",
+      "BRUSDT",
+      "BTCUSDT",
+      "DOODUSDT",
+      "ETHUSDT",
+      "GRIFFAINUSDT",
+      "KMNOUSDT",
+      "NEARUSDT",
+      "PYTHUSDT",
+      "SPORTFUNUSDT",
+      "USTCUSDT"
+    ],
+    "orders_enabled": false
+  },
+  "live32_deployed": false,
+  "exchange_requests_by_this_phase": 0,
+  "exchange_writes_by_this_phase": 0,
+  "scope_still12": true,
+  "new32_runtime_exists": false,
+  "new32_lake_exists": false,
+  "final_repeat_tests": {
+    "count": 247,
+    "result": "----------------------------------------------------------------------\nRan 247 tests in 8.903s\n\nOK"
+  },
+  "validate_only": {
+    "status": "VALIDATED_NOT_STARTED",
+    "symbols": 32,
+    "membership_sha256": "32d7a9d6e63aa715da53ba2ba36d2d65ffa86882d04f1151b08654ddffbc385a",
+    "orders_enabled": false,
+    "runtime_authority": "NONE"
+  },
+  "nomic": {
+    "service_result": "success",
+    "active_state": "inactive",
+    "new_document_chunks": 6,
+    "semantic_document_retrieved": true,
+    "semantic_query_report": "research_lab/reports/coverage_worker_v2_nomic_document_verify_20261002T1732.json",
+    "backup": "backups/coverage_worker_v2_nomic_20261002T172959Z/",
+    "host": "AI .61"
+  },
+  "final_verified_at": "2026-10-02T17:35:08.546496+00:00"
+}

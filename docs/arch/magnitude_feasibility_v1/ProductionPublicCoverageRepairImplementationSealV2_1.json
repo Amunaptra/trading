@@ -1,0 +1,73 @@
+{
+  "amendment_sha256": "5fcb81cb6ed8c6ff384df535f69cecc09b13c55e68c811acdb5388da14002174",
+  "authority": "VALIDATION_ONLY",
+  "card_sha256": "d41d13b876ef2775638024acc7c43f94786dc1d760b002751382a9b9f8416a88",
+  "corroboration_sha256": "877a7790cb990263be8b3b06b107da5a97225f7f22e04aa454582902b13cabd1",
+  "files": {
+    "docs/arch/contracts/CostModelV1.yaml": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359",
+    "docs/arch/contracts/MarketRegimeV1.yaml": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af",
+    "docs/arch/magnitude_feasibility_v1/ImplementationSealV1.json": "b5505e01ab4c07b1206916fdd3c84b66dc27eb71296c6613ba50c12496dafb5c",
+    "docs/arch/magnitude_feasibility_v1/InputSnapshotManifestV1.json": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "docs/arch/magnitude_feasibility_v1/MagnitudeFeasibilityContractV1.yaml": "f4c1e91cf5e1f0900b4dfff2e041f80dbc8a784be7f794b38ee9c924cf663fb8",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairAmendmentV2_1.yaml": "5fcb81cb6ed8c6ff384df535f69cecc09b13c55e68c811acdb5388da14002174",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairCardV2_1.yaml": "d41d13b876ef2775638024acc7c43f94786dc1d760b002751382a9b9f8416a88",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairSealV2_1.json": "94231dbba5f2d835e76d1f72e2eaaf229192bdb9cc0b221e29ee8353a9e11ae5",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFundingEmptyCorroborationV2_1.json": "877a7790cb990263be8b3b06b107da5a97225f7f22e04aa454582902b13cabd1",
+    "research_lab/validation_harness/alpha_discovery_v1/cost_horizon_adapter.py": "4200d0aa9646b0290d51ede76bb3556297c2a4d791123337db8ea5bb35ea929f",
+    "research_lab/validation_harness/alpha_discovery_v1/dataset_panel.py": "d3649d73a1748be095bd929089504368821335417089a07dfb5d4ef2ae1ecdc1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/__init__.py": "9e546e53e225f62362be9ed39cab229dc73d6c0d1152768632b8e20f8c207046",
+    "research_lab/validation_harness/magnitude_feasibility_v1/coverage_merge.py": "59e31b3eb576ace153f2cd34af8b5a74a5476c8ee959f41ff7ffc958b5d0dcfc",
+    "research_lab/validation_harness/magnitude_feasibility_v1/create_production_public_implementation_seal_v2_1.py": "adc3f37c2e09979eacc6ecdafa7e18b35f643f42f95e78d0baeb105463696092",
+    "research_lab/validation_harness/magnitude_feasibility_v1/integrity.py": "c15ee5f60560647cb6709f2d825fe3864527064cc66c7ab84fc8aa0de43722f1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/attempt_ledger.parquet": "30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f",
+    "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/signed_report.json": "2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299",
+    "research_lab/validation_harness/magnitude_feasibility_v1/path_replay.py": "94305b454f6c301a47592733452c5088efbc181ecfd0d31dc2d408d2b135984f",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2.py": "9ab2268faada790ef95623ecab2af984e188c9918c6f77a7c3fbed2925badac0",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_1.py": "b3944cab65a8c50b55e9c00ea0eb51edbfb466d8e928123b5d2610b49ee877dd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_fetch_v2.py": "ea674d7247be85a115dd3a9f23f11b571dc5e979c0d8dd8f6b7d1e8481253fb1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_fetch_v2_1.py": "732747e9daf5e992e626f1797bf3d69023562459532368e8097a9e401a95267d",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_merge_v2.py": "2e0c9b7a8566e9d61913c1c9a34e0ff0e723b56da30008dcf3ea3103fbf364cd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_merge_v2_1.py": "05c2dd9b6003e4eb39cdd10cdc9bc61d4870d02d16b7873cffc92d21f77d5a52",
+    "research_lab/validation_harness/magnitude_feasibility_v1/report.py": "9ba1f5a80fad2ca47e43fe2203a37db0cc91129eea62a09bfda064e3cd624986",
+    "research_lab/validation_harness/magnitude_feasibility_v1/run_coverage_repaired.py": "403ab314566d766f516c64b8cd6d3998e66b5708dddba701781e7cb8d7202d41",
+    "research_lab/validation_harness/magnitude_feasibility_v1/run_coverage_repaired_v2_1.py": "2ca501dcfc0383c5cc9b6b37f41052305816655c2ed4da51cdf375c025637389",
+    "research_lab/validation_harness/magnitude_feasibility_v1/run_feasibility.py": "f5914f0e00076ec786c997d6d49bcbd410beb0e1117f25906e4afdf09cd5b9df",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_production_public_v2.py": "0128217943aca4e6981a463bc437ad0ad1eacfe0a59ba8e6f6dee1804a5c5d5c",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_production_public_v2_1.py": "ecda30bc8039c62cd049970646c65e0ce754cce3c562dbb0f6d7b84fa1c4c9c0"
+  },
+  "implementation_decisions": {
+    "bounded_kline_completion": "exact 98 AERGOUSDT units only",
+    "carry_forward_funding_artifact_count": 0,
+    "completed_18608_refetch": "FORBIDDEN",
+    "fresh_funding_symbols": 464,
+    "funding_merge_root": "research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay_v2_1",
+    "merged_snapshot_root": "research_lab/validation_harness/magnitude_feasibility_v1/merged_snapshot_v2_1",
+    "observed_empty_symbols": [
+      "FISUSDT",
+      "FXSUSDT",
+      "PORT3USDT",
+      "QUICKUSDT",
+      "SLERFUSDT"
+    ],
+    "old_v2_funding_reuse": "FORBIDDEN",
+    "run2_output": "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run2_v2_1"
+  },
+  "operator_seal_sha256": "94231dbba5f2d835e76d1f72e2eaaf229192bdb9cc0b221e29ee8353a9e11ae5",
+  "runtime_dependencies": {
+    "httpx": "0.28.1",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "pyarrow": "24.0.0",
+    "python": "3.12.3",
+    "pyyaml": "6.0.3"
+  },
+  "schema_version": "ProductionPublicCoverageRepairImplementationSealV2_1",
+  "signature": {
+    "method": "sha256-canonical-json-without-signature",
+    "signer": "OpenAI Codex",
+    "value": "988bff5c2f3b1fd4cb7f0f36c2169f3baacbbafeab2088ffdfa2931a39cdd7b9"
+  },
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "status": "FROZEN_BEFORE_FETCH",
+  "v2_fetch_plan_file_sha256": "99312062c8335ad970557bcdd4fd09f8d30b1cca799975be85e5d9eda6fdd9b4"
+}

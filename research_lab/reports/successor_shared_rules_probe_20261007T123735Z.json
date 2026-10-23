@@ -1,0 +1,136 @@
+{
+  "at_utc": "2026-10-07T12:37:35.903757+00:00",
+  "exchange_writes": 0,
+  "scope": "READ_ONLY_METADATA_PREPARATION_NOT_ORDER_THROUGHPUT",
+  "staged_sha256": "4c71e1bf6924d86932bfa7ba5af49d9db47592d3a0d5aeb8c7c387fb06736b53",
+  "canonical_unchanged": true,
+  "cohort_size": 10,
+  "account_configuration_entry_and_protection_not_measured": true,
+  "results": [
+    {
+      "mode": "INDIVIDUAL_RULES_2_OUTER",
+      "elapsed_ms": 7855,
+      "symbols": [
+        {
+          "symbol": "BTCUSDT",
+          "ok": false,
+          "error_type": "ValueError",
+          "duration_ms": 2332
+        },
+        {
+          "symbol": "ETHUSDT",
+          "ok": true,
+          "duration_ms": 1788
+        },
+        {
+          "symbol": "BNBUSDT",
+          "ok": true,
+          "duration_ms": 886
+        },
+        {
+          "symbol": "SOLUSDT",
+          "ok": true,
+          "duration_ms": 2089
+        },
+        {
+          "symbol": "XRPUSDT",
+          "ok": true,
+          "duration_ms": 1318
+        },
+        {
+          "symbol": "ADAUSDT",
+          "ok": true,
+          "duration_ms": 893
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "ok": true,
+          "duration_ms": 884
+        },
+        {
+          "symbol": "LINKUSDT",
+          "ok": true,
+          "duration_ms": 1148
+        },
+        {
+          "symbol": "DOTUSDT",
+          "ok": true,
+          "duration_ms": 2547
+        },
+        {
+          "symbol": "LTCUSDT",
+          "ok": true,
+          "duration_ms": 888
+        }
+      ],
+      "logical_metadata_gets": 30,
+      "transport_metrics": {
+        "requests": 31,
+        "retries": 1,
+        "deadline_exhausted": 0
+      }
+    },
+    {
+      "mode": "SHARED_RULES_10_OUTER",
+      "elapsed_ms": 2306,
+      "symbols": [
+        {
+          "symbol": "BTCUSDT",
+          "ok": true,
+          "duration_ms": 1593
+        },
+        {
+          "symbol": "ETHUSDT",
+          "ok": true,
+          "duration_ms": 1591
+        },
+        {
+          "symbol": "BNBUSDT",
+          "ok": true,
+          "duration_ms": 1591
+        },
+        {
+          "symbol": "SOLUSDT",
+          "ok": true,
+          "duration_ms": 1590
+        },
+        {
+          "symbol": "XRPUSDT",
+          "ok": true,
+          "duration_ms": 1590
+        },
+        {
+          "symbol": "ADAUSDT",
+          "ok": true,
+          "duration_ms": 1590
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "ok": true,
+          "duration_ms": 1589
+        },
+        {
+          "symbol": "LINKUSDT",
+          "ok": true,
+          "duration_ms": 2299
+        },
+        {
+          "symbol": "DOTUSDT",
+          "ok": true,
+          "duration_ms": 1817
+        },
+        {
+          "symbol": "LTCUSDT",
+          "ok": true,
+          "duration_ms": 1585
+        }
+      ],
+      "logical_metadata_gets": 21,
+      "transport_metrics": {
+        "requests": 21,
+        "retries": 0,
+        "deadline_exhausted": 0
+      }
+    }
+  ]
+}

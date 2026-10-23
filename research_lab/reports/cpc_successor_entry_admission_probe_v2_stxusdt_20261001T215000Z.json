@@ -1,0 +1,137 @@
+{
+  "bootstrap_snapshot": {
+    "cached_bars": 12,
+    "conflicted_symbols": 0,
+    "counters": {
+      "history_seeded_or_repaired": 1
+    },
+    "eligible_for_execution": false,
+    "exchange_writes": 0,
+    "execution_authority": "NONE",
+    "max_cached_bars": 24,
+    "pending_symbols": 0,
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorAdmissionStatusV2",
+    "transport_installed": false,
+    "universe_size": 1
+  },
+  "decision_time": 1790888399999,
+  "economic_validation": false,
+  "eligible_for_execution": false,
+  "evidence_role": "RECORDED_RECEIPT_REPLAY_NOT_NEW_LIVE_OBSERVATION",
+  "exchange_requests": 0,
+  "exchange_writes": 0,
+  "execution_authority": "NONE",
+  "final_snapshot": {
+    "cached_bars": 13,
+    "conflicted_symbols": 0,
+    "counters": {
+      "closed_bar_work_ready": 1,
+      "history_seeded_or_repaired": 1,
+      "live_closes_scheduled": 1
+    },
+    "eligible_for_execution": false,
+    "exchange_writes": 0,
+    "execution_authority": "NONE",
+    "max_cached_bars": 24,
+    "pending_symbols": 0,
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorAdmissionStatusV2",
+    "transport_installed": false,
+    "universe_size": 1
+  },
+  "ingest_result": {
+    "economic_validation": false,
+    "eligible_for_execution": false,
+    "execution_authority": "NONE",
+    "reason_codes": [],
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorClosedBarAdmissionV2",
+    "status": "CLOSED_BAR_QUEUED",
+    "symbol": "STXUSDT"
+  },
+  "pattern_results": {
+    "long": {
+      "as_of_ms": 1790888707587,
+      "base_close_time": 1790888399999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790888399999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.3799,
+      "market_read_requested": false,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 47.87928463933937,
+        "confidence": 0.8052091364512677,
+        "confidence_components": {
+          "direction_strength": 0.4434546755750504,
+          "side_aligned_4h": 1.0,
+          "trend_strength": 1.0
+        },
+        "direction": "UP",
+        "dmi14_1h": 0.2217273377875252,
+        "dmi14_4h": 0.46770331526834835,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "source_evidence_id": "ac37da87781996c487fb2fa8e946bda603eaff552e11d32ef8a2412d5f5fbbd3",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "STXUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+      "work_close_time": 1790888699999
+    },
+    "short": {
+      "as_of_ms": 1790888707587,
+      "base_close_time": 1790888399999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790888399999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.3757,
+      "market_read_requested": false,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 47.87928463933937,
+        "confidence": 0.5552091364512677,
+        "confidence_components": {
+          "direction_strength": 0.4434546755750504,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 1.0
+        },
+        "direction": "UP",
+        "dmi14_1h": 0.2217273377875252,
+        "dmi14_4h": 0.46770331526834835,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "short",
+      "source_evidence_id": "ac37da87781996c487fb2fa8e946bda603eaff552e11d32ef8a2412d5f5fbbd3",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "STXUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+      "work_close_time": 1790888699999
+    }
+  },
+  "policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+  "recorded_close_time": 1790888699999,
+  "recorded_evaluation_at_ms": 1790888707587,
+  "recorded_received_at_ms": 1790888700701,
+  "runtime_authority": "NONE",
+  "schema_version": "CPCSuccessorAdmissionReplayProbeV2",
+  "source_path": "research_lab/runtime/cpc_successor_entry_market_probe_v2_stxusdt_20261001T210130Z.json",
+  "source_sha256": "a2715db0d92b07da154611af93be1d1cc344f551e62e2f8d1427b374972d0b78",
+  "status": "SAVED_SOURCE_REPLAY_VERIFIED",
+  "symbol": "STXUSDT"
+}

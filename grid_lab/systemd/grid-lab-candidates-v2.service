@@ -1,0 +1,13 @@
+[Unit]
+Description=Grid Lab candidate V2 shadow builder (live public evidence, no orders)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/scripts/build_grid_candidates_v2.py
+Nice=10
+
+[Install]
+WantedBy=default.target

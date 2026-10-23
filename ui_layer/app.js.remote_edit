@@ -1,0 +1,195 @@
+const $ = id => document.getElementById(id);
+const esc = v => String(v ?? "-").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[ch]));
+const num = v => { const n = Number(v); return Number.isFinite(n) ? n : null; };
+const fmt = (v, d=3) => { const n = num(v); return n === null ? esc(v) : n.toFixed(d).replace(/\.?0+$/, ""); };
+const cls = v => v === true || v === "fresh" || Number(v) > 0 ? "ok" : v === false || v === "stale" || Number(v) < 0 ? "bad" : "muted";
+const card = (label, value, klass="") => `<div class="card"><div class="label">${esc(label)}</div><div class="value ${klass}">${esc(value)}</div></div>`;
+let COLLECTOR = null;
+let PIPELINES = [];
+let selectedPipeline = "";
+let terminalAuto = null;
+
+async function getJson(path) {
+  const res = await fetch(path + (path.includes("?") ? "&" : "?") + "_ts=" + Date.now(), {cache:"no-store"});
+  if (!res.ok) throw new Error(path + " " + res.status);
+  return res.json();
+}
+
+async function loadOverview() {
+  const [collector, execution] = await Promise.allSettled([
+    getJson("/api/proxy/collector/ws-collector/health"),
+    getJson("/api/proxy/execution/api/status"),
+  ]);
+  const c = collector.status === "fulfilled" ? collector.value : {};
+  const e = execution.status === "fulfilled" ? execution.value : {};
+  $("cards").innerHTML = [
+    card("Collector", c.connected ? "OK" : "DOWN", c.connected ? "ok" : "bad"),
+    card("Quote", c.quote_connected === undefined ? "-" : c.quote_connected ? "OK" : "DOWN", c.quote_connected ? "ok" : "bad"),
+    card("Symbols", c.symbols_count ?? "-"),
+    card("Streams", c.streams_count ?? "-"),
+    card("Execution Open", e.counts?.open ?? "-"),
+    card("Closed", e.closed_positions?.length ?? "-"),
+  ].join("");
+  $("services").innerHTML = [
+    ["collector", c.connected ? "OK" : "DOWN", `age=${fmt(c.last_message_age_seconds)}s`],
+    ["execution_v3", execution.status === "fulfilled" ? "OK" : "DOWN", e.settings?.mode ?? execution.reason],
+  ].map(r => `<tr><td>${esc(r[0])}</td><td class="${r[1]==="OK"?"ok":"bad"}">${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join("");
+}
+const load = loadOverview;
+
+async function loadHub() {
+  const v4Url = `${location.protocol}//${location.hostname}:8094/`;
+  const [collectorStatus, shadowSummary, experimentalSummary, researchOverlay, v4Page] = await Promise.allSettled([
+    getJson("/api/proxy/collector/ws-collector/status"),
+    getJson("/api/proxy/shadow/runtime/shadow_summary.json"),
+    getJson("/api/proxy/shadow/runtime/experimental_relaxed_tp1_shadow_summary.json"),
+    getJson("/api/proxy/shadow/runtime/research_ui_overlay.json"),
+    fetch(v4Url, {cache:"no-store", mode:"no-cors"}),
+  ]);
+  const c = collectorStatus.status === "fulfilled" ? (collectorStatus.value.status || collectorStatus.value || {}) : {};
+  const s = shadowSummary.status === "fulfilled" ? shadowSummary.value : {};
+  const x = experimentalSummary.status === "fulfilled" ? experimentalSummary.value : {};
+  const r = researchOverlay.status === "fulfilled" ? researchOverlay.value : {};
+  setState("collectorState", collectorStatus.status === "fulfilled" && c.connected, collectorStatus.status === "fulfilled" ? `symbols ${c.symbols_count ?? "-"}` : "ulasim yok");
+  setState("shadowState", shadowSummary.status === "fulfilled", shadowSummary.status === "fulfilled" ? `${s.active_count ?? 0} aktif / ${s.closed_count ?? 0} kapali` : "ulasim yok");
+  setState("experimentalState", experimentalSummary.status === "fulfilled", experimentalSummary.status === "fulfilled" ? `${x.active_count ?? 0} aktif / ${x.closed_count ?? 0} kapali` : "ulasim yok");
+  setState("researchState", researchOverlay.status === "fulfilled", researchOverlay.status === "fulfilled" ? `${r.trading_mode || "ok"} / ${r.market_bias || "-"}` : "ulasim yok");
+  setState("v4State", v4Page.status === "fulfilled", v4Page.status === "fulfilled" ? "UI ayakta" : "ulasim yok");
+  $("cards").innerHTML = [
+    card("Collector", c.connected ? "OK" : "DOWN", c.connected ? "ok" : "bad"),
+    card("Collector Symbols", c.symbols_count ?? "-"),
+    card("Shadow Active", s.active_count ?? "-"),
+    card("Shadow Closed", s.closed_count ?? "-"),
+    card("Experimental Active", x.active_count ?? "-"),
+    card("Experimental Closed", x.closed_count ?? "-"),
+    card("Research Mode", r.trading_mode ?? "-"),
+    card("Research Bias", r.market_bias ?? "-"),
+  ].join("");
+  if ($("hubUpdated")) $("hubUpdated").textContent = new Date().toLocaleString("tr-TR");
+  await loadPipelines();
+}
+
+function setState(id, ok, text) {
+  const el = $(id);
+  if (!el) return;
+  el.className = ok ? "ok" : "bad";
+  el.textContent = text;
+}
+
+async function loadPipelines() {
+  const payload = await getJson("/api/pipelines");
+  PIPELINES = payload.pipelines || [];
+  const tbody = $("pipelineRows");
+  if (tbody) tbody.innerHTML = PIPELINES.map(pipelineRow).join("");
+  const select = $("terminalPipeline");
+  if (select) {
+    const current = selectedPipeline || select.value || PIPELINES[0]?.id || "";
+    select.innerHTML = PIPELINES.map(p => `<option value="${esc(p.id)}">${esc(p.label)}</option>`).join("");
+    select.value = PIPELINES.some(p => p.id === current) ? current : (PIPELINES[0]?.id || "");
+    selectedPipeline = select.value;
+  }
+}
+
+function pipelineRow(p) {
+  const serviceState = p.service?.ActiveState || (p.scope === "log_only" ? "log" : "-");
+  const timerState = p.timer_status?.ActiveState || "-";
+  const serviceClass = serviceState === "active" ? "ok" : serviceState === "inactive" && p.last_result === "success" ? "ok" : p.scope === "log_only" ? "muted" : "bad";
+  const timerClass = timerState === "active" ? "ok" : p.timer ? "bad" : "muted";
+  const result = p.running ? "running" : (p.last_result || "-");
+  const resultClass = p.running ? "warn" : result === "success" ? "ok" : result === "-" ? "muted" : "bad";
+  const logName = p.log_path ? p.log_path.split("/").pop() : (p.unit || "-");
+  const startBtn = p.can_start ? `<button class="btn" onclick="startPipeline('${esc(p.id)}')">Tetikle</button>` : `<span class="mini">log only</span>`;
+  return `<tr>
+    <td><span class="tag">${esc(p.label)}</span><div class="mini">${esc(p.id)}</div></td>
+    <td class="${serviceClass}"><span class="ops-dot ${serviceClass}"></span>${esc(serviceState)}<div class="mini">${esc(p.service?.SubState || "")}</div></td>
+    <td class="${timerClass}"><span class="ops-dot ${timerClass}"></span>${esc(timerState)}<div class="mini">${esc(p.timer || "")}</div></td>
+    <td class="${resultClass}">${esc(result)}<div class="mini">exit ${esc(p.exec_status ?? "-")}</div></td>
+    <td><button class="btn" onclick="selectPipelineLog('${esc(p.id)}')">Log</button><div class="mini">${esc(logName)}</div></td>
+    <td><div class="ops-actions">${startBtn}</div></td>
+  </tr>`;
+}
+
+async function startPipeline(id) {
+  const row = PIPELINES.find(p => p.id === id);
+  if (!row || !confirm(`${row.label} manuel tetiklensin mi?`)) return;
+  $("terminalBox").textContent = `${row.label} tetikleniyor...\n`;
+  selectedPipeline = id;
+  const res = await fetch(`/api/pipelines/${encodeURIComponent(id)}/start`, {method:"POST"});
+  const payload = await res.json();
+  $("terminalBox").textContent += JSON.stringify(payload, null, 2) + "\n";
+  await loadPipelines();
+  await refreshTerminal();
+}
+
+function selectPipelineLog(id) {
+  selectedPipeline = id;
+  const select = $("terminalPipeline");
+  if (select) select.value = id;
+  refreshTerminal();
+}
+
+async function refreshTerminal() {
+  if (!selectedPipeline) selectedPipeline = PIPELINES[0]?.id || "";
+  if (!selectedPipeline) return;
+  const payload = await getJson(`/api/pipelines/${encodeURIComponent(selectedPipeline)}/log?lines=220`);
+  if ($("terminalSource")) $("terminalSource").textContent = payload.source || "-";
+  if ($("terminalBox")) {
+    $("terminalBox").textContent = payload.text || "";
+    $("terminalBox").scrollTop = $("terminalBox").scrollHeight;
+  }
+}
+
+function toggleTerminalAuto() {
+  if (terminalAuto) {
+    clearInterval(terminalAuto);
+    terminalAuto = null;
+    $("terminalAutoBtn").textContent = "Auto: Kapali";
+    return;
+  }
+  terminalAuto = setInterval(refreshTerminal, 5000);
+  $("terminalAutoBtn").textContent = "Auto: Acik";
+  refreshTerminal();
+}
+
+async function loadCollector() {
+  const [status, freshness] = await Promise.all([
+    getJson("/api/proxy/collector/ws-collector/status"),
+    getJson("/api/proxy/collector/ws-collector/freshness"),
+  ]);
+  COLLECTOR = {status: status.status || {}, rows: freshness.freshness?.rows || []};
+  renderCollector();
+}
+
+function renderCollector() {
+  if (!COLLECTOR) return;
+  const s = COLLECTOR.status;
+  $("collectorCards").innerHTML = [
+    card("Kline", s.connected ? "CONNECTED" : "DOWN", s.connected ? "ok" : "bad"),
+    card("Quote", s.quote_connected ? "CONNECTED" : "DOWN", s.quote_connected ? "ok" : "bad"),
+    card("Symbols", s.symbols_count ?? "-"),
+    card("Streams", s.streams_count ?? "-"),
+    card("Msg Age", fmt(s.last_message_age_seconds) + "s", num(s.last_message_age_seconds) < 5 ? "ok" : "bad"),
+    card("Stale", COLLECTOR.rows.filter(r => r.stale).length),
+  ].join("");
+  const q = ($("search")?.value || "").toUpperCase().trim();
+  const tf = $("tf")?.value || "";
+  const only = $("only")?.value || "";
+  const rows = COLLECTOR.rows.filter(r => (!q || String(r.symbol).includes(q)) && (!tf || r.timeframe === tf) && (!only || (only === "stale" ? r.stale : !r.stale))).slice(0, 600);
+  $("freshInfo").textContent = `Gosterilen: ${rows.length} / ${COLLECTOR.rows.length}`;
+  $("freshRows").innerHTML = rows.map(r => `<tr><td><span class="tag">${esc(r.symbol)}</span></td><td>${esc(r.timeframe)}</td><td class="${cls(r.status)}">${esc(r.status)}</td><td>${fmt(r.last_message_age_seconds)}s</td><td>${fmt(r.bar_elapsed_seconds,1)}s / ${fmt(r.bar_elapsed_pct,1)}%</td><td>${fmt(r.close,8)}</td><td>${fmt(r.volume,2)}</td></tr>`).join("");
+}
+
+async function loadExecution() {
+  const data = await getJson("/api/proxy/execution/api/status");
+  $("executionCards").innerHTML = [
+    card("Mode", data.settings?.mode ?? "-"),
+    card("Submit", data.settings?.allow_order_submit ? "ON" : "OFF", data.settings?.allow_order_submit ? "warn" : "muted"),
+    card("Open", data.counts?.open ?? "-"),
+    card("Closed", data.closed_positions?.length ?? "-"),
+    card("Unprotected", data.counts?.unprotected ?? "-", data.counts?.unprotected ? "bad" : "ok"),
+    card("Needs Stop", data.counts?.needs_stop_update ?? "-", data.counts?.needs_stop_update ? "warn" : "ok"),
+  ].join("");
+  const rows = data.closed_positions || [];
+  $("closedInfo").textContent = `${rows.length} kayit`;
+  $("closedRows").innerHTML = rows.slice(0, 200).map(r => `<tr><td><span class="tag">${esc(r.symbol)}</span></td><td>${esc(r.engine)}</td><td>${esc(r.timeframe)}</td><td>${esc(r.outcome_display)}</td><td>${fmt(r.entry_price,8)}</td><td>${fmt(r.last_price,8)}</td><td class="${cls(r.realized_pnl_usdt)}">${fmt(r.realized_pnl_usdt,4)} USDT</td><td class="${cls(r.realized_r)}">${fmt(r.realized_r,3)}R</td><td>${esc(r.closed_at)}</td></tr>`).join("");
+}

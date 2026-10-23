@@ -1,0 +1,206 @@
+{
+  "cost_model": {
+    "required_views": [
+      "gross",
+      "cost_model_v2_base",
+      "cost_model_v2_stress",
+      "legacy_26bp_round_trip",
+      "legacy_39bp_round_trip",
+      "break_even_round_trip_bps"
+    ],
+    "unchanged_from_b3": true
+  },
+  "economic_thesis": "Negative extreme displacement under a pre-shock low-trend state exhibits short-horizon positive reversal expectancy; liquidation, OI and order-flow mechanisms are not claimed by this OHLCV test",
+  "excluded": [
+    "B4 Development run",
+    "threshold or exit tuning",
+    "symbol/month/regime exclusion after outcomes",
+    "RSI, volume, BTC, OI, liquidation or order-flow filters",
+    "Validation access during preregistration",
+    "Holdout access before separate authorization",
+    "V4, Collector, allocator, service, exchange or capital changes"
+  ],
+  "failure_policy": {
+    "outcome_affecting_bug_after_validation": "Validation loses confirmatory status; corrected version requires new unseen data",
+    "reporting_only_bug": "prove outcome hashes unchanged before continuing",
+    "validation_any_gate_fail": "retire B4 and the directional RSR descendant; do not add filters or retune",
+    "validation_pass": "permits Holdout consideration only; no runtime, execution, capital or deployment authority"
+  },
+  "holdout_gate_frozen_before_validation": {
+    "all_gates_required": true,
+    "base_mean_bps": ">= 5.0",
+    "bootstrap": {
+      "base_expectancy_ci_lower_bound": "> 0",
+      "confidence": 0.95,
+      "method": "whole 7-calendar-day blocks anchored at partition start",
+      "resamples": 10000,
+      "seed": 1701
+    },
+    "concentration": {
+      "maximum_positive_symbol_share": "<= 0.35",
+      "method": "positive BASE contribution share by symbol"
+    },
+    "coverage": "at least 6 fixed core-10 symbols each with at least 5 completed campaigns",
+    "decision_variant": "RSR_LONG_CONFIRMATORY",
+    "failure_result": "B4_HOLDOUT_FAIL_RETIRED",
+    "gross_mean_bps": "> 0",
+    "legacy_26_mean_bps": ">= 0",
+    "low_n_is_inconclusive_not_pass_or_fail": true,
+    "low_n_result": "B4_HOLDOUT_INCONCLUSIVE_LOW_N",
+    "minimum_completed_campaigns": 100,
+    "partition": "HOLDOUT",
+    "pass_result": "B4_HOLDOUT_PASS_RESEARCH_CONFIRMED_NOT_DEPLOYMENT_AUTHORIZED",
+    "read_exactly_once": true,
+    "stress_mean_bps": ">= 0",
+    "validation_must_pass_independently_first": true
+  },
+  "hypothesis_id": "HYP-RSR-LONG-0001-V0",
+  "hypothesis_origin": "POST_HOC_FROM_B3_DEVELOPMENT_SIDE_DECOMPOSITION",
+  "immutable_after_seal": [
+    "direction",
+    "lookback",
+    "event threshold",
+    "ADX condition",
+    "entry",
+    "target",
+    "ATR multiplier",
+    "holding horizon",
+    "same-bar ordering",
+    "overlap rule",
+    "cost model",
+    "fixed core-10 universe",
+    "Validation and Holdout gates"
+  ],
+  "inheritance": {
+    "frozen_values": {
+      "adx14_t_minus_1_max_exclusive": 20.0,
+      "atr14_stop_multiplier": 1.5,
+      "barrier_fill": "exact target/stop barrier",
+      "entry": "immediately following 1h bar open",
+      "event_direction": "negative shock only; metric <= -3.0",
+      "extreme_threshold": 3.0,
+      "lookback_returns": 168,
+      "maximum_held_closed_bars": 12,
+      "notional": "1x; leverage excluded",
+      "overlap": "one campaign per symbol; ignore new eligible events while open",
+      "population_ddof": 0,
+      "same_bar_ordering": "ADVERSE_FIRST",
+      "target": "pre-shock close C_(t-1)"
+    },
+    "metric": {
+      "canonical_feature_engine_promotion": false,
+      "consumption": "reuse parent transform; B4 is a descendant, not an independent shared-feature consumer",
+      "feature_id": "rsr.signed_return_sigma_1h_168",
+      "metric_version": "rsr_signed_return_sigma_1h_168_v1",
+      "owner": "benchmark:B3_RSR_V0"
+    },
+    "mode": "B3_RSR_MECHANICS_EXACTLY_PLUS_LONG_ONLY",
+    "only_new_degree_of_freedom": "direction=LONG_ONLY"
+  },
+  "lab": "simple_indicator_benchmark_lab",
+  "outcome_integrity": {
+    "b4_holdout_outcomes_observed_before_seal": false,
+    "b4_validation_outcomes_observed_before_seal": false,
+    "first_confirmatory_partition": "VALIDATION",
+    "holdout_read_at_registration": false,
+    "no_b4_development_pass_or_runner": true,
+    "parent_development_outcomes_observed_before_b4_seal": true,
+    "validation_read_at_registration": false
+  },
+  "parent": {
+    "cannot_rescue_or_mutate_parent": true,
+    "development_evidence_role": "HYPOTHESIS_GENERATION_ONLY",
+    "hypothesis_id": "HYP-RSR-0001-V0",
+    "result": "B3_RANGE_DEVELOPMENT_FAIL",
+    "result_file_sha256": "0e97a8c4d3bdde1858a0d7c133d797bb7b186802f68f1a703655b6d0c5747ec5",
+    "selected_observation": "LONG_SIDE_POSITIVE_COST_ADJUSTED_EXPECTANCY",
+    "spec_payload_sha256": "4da5f53e87c55c568896284b4e2a20dfa04ecb142c8884592392a888f0091c00",
+    "strategy_id": "simple_indicator_benchmark_range_shock_reversion_b3_v1"
+  },
+  "partitions": {
+    "development": {
+      "b4_access": "PROHIBITED",
+      "b4_role": "PARENT_HYPOTHESIS_GENERATION_ONLY_ALREADY_OBSERVED",
+      "days": 328,
+      "end_exclusive": "2025-12-26T00:00:00+00:00",
+      "start_inclusive": "2025-02-01T00:00:00+00:00",
+      "state": "OPEN_FOR_DEVELOPMENT_ONLY"
+    },
+    "holdout": {
+      "b4_access": "UNTOUCHED_CLOSED_UNTIL_SEPARATE_USER_ACTION",
+      "b4_role": "REPLICATION_ONLY_AFTER_VALIDATION_PASS",
+      "days": 109,
+      "end_exclusive": "2026-08-01T00:00:00+00:00",
+      "read_limit": "ONE_SHOT",
+      "start_inclusive": "2026-04-14T00:00:00+00:00",
+      "state": "UNTOUCHED_CLOSED"
+    },
+    "reused_from": {
+      "dataset_seal_payload_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+      "schema_version": "TrendV0DatasetSealV1",
+      "source": "docs/arch/alpha_program_v1/TrendV0DatasetSealResultV1.md"
+    },
+    "validation": {
+      "b4_access": "CLOSED_UNTIL_EXPLICIT_USER_ACTION",
+      "b4_role": "FIRST_CONFIRMATORY_SAMPLE",
+      "days": 109,
+      "end_exclusive": "2026-04-14T00:00:00+00:00",
+      "read_limit": "ONE_SHOT",
+      "start_inclusive": "2025-12-26T00:00:00+00:00",
+      "state": "CLOSED_UNTIL_EXPLICIT_LATER_ACTION"
+    }
+  },
+  "promotion_eligible": false,
+  "runtime_authority": "NONE",
+  "schema_version": "SimpleIndicatorBenchmarkConfirmatorySpecV1",
+  "spec_payload_sha256": "51d8064fa66742bdb2ce327f74f8108efa324d1dc3fbf614b0f7d1afa853015c",
+  "status": "B4_PREREGISTERED_CONFIRMATORY_ONLY",
+  "strategy_id": "simple_indicator_benchmark_long_range_shock_reversion_b4_v1",
+  "universe": {
+    "label": "FIXED_CURRENT_ARCHIVE_CORE_10_NOT_SURVIVORSHIP_FREE",
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ]
+  },
+  "validation_gate": {
+    "all_gates_required": true,
+    "base_mean_bps": ">= 5.0",
+    "bootstrap": {
+      "base_expectancy_ci_lower_bound": "> 0",
+      "confidence": 0.95,
+      "method": "whole 7-calendar-day blocks anchored at partition start",
+      "resamples": 10000,
+      "seed": 1701
+    },
+    "concentration": {
+      "maximum_positive_symbol_share": "<= 0.35",
+      "method": "positive BASE contribution share by symbol"
+    },
+    "coverage": "at least 6 fixed core-10 symbols each with at least 5 completed campaigns",
+    "decision_variant": "RSR_LONG_CONFIRMATORY",
+    "failure_result": "B4_VALIDATION_FAIL_RETIRED",
+    "gross_mean_bps": "> 0",
+    "legacy_26_mean_bps": ">= 0",
+    "low_n_is_inconclusive_not_pass_or_fail": true,
+    "low_n_result": "B4_VALIDATION_INCONCLUSIVE_LOW_N",
+    "minimum_completed_campaigns": 100,
+    "partition": "VALIDATION",
+    "pass_result": "B4_VALIDATION_PASS",
+    "read_exactly_once": true,
+    "stress_mean_bps": ">= 0"
+  },
+  "variant": {
+    "eligibility": "metric <= -3.0 AND canonical ADX14_(t-1) < 20.0",
+    "side": "LONG_ONLY",
+    "variant_id": "RSR_LONG_CONFIRMATORY"
+  }
+}

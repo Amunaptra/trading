@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "Successor V2 32 -> 64 coin kapasite devri WAITING_FIRST_PUBLISHED_PLAN 9371ms lexical quantile",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2414,
+  "matches": [
+    {
+      "score": 0.5944681167602539,
+      "source_path": "docs/arch/cpc_successor_v1/SUCCESSOR_COVERAGE64_20261005.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-04T23:05:10.347800+00:00",
+      "text": "# Successor V2 — 32 -> 64 coin kapasite devri\n\nTarih: 2026-10-05 yerel / 2026-10-04 UTC.\nYetkili host: `192.168.100.197:/mnt/SlotEng/Project/trading`.\n\n## Durum ve sınır\n\n64 coin kaynak servisi 01:37:33 yerel saatinde başladı. Devir sırasında\nDemo girişleri ENTRY_DISABLED tutuldu;64/64 history+context+current close hazır\nolduktan sonra ilk01:54:52 enable yapıldı; quiet-start kusuru için tekrar durduruldu.\nFix +133tests + gerçek saat değişimi sonrası **02:02:25 yerel ACTIVE_DEMO final\nyeniden açıldı**. Aşağıdaki son\ndoğrulama bölümü tamamlanmış devir için esas alınır.\nBu değişiklik bir kârlılık veya doğal işlem/fill kanıtı değildir.\n\n## Harita ve sahiplik\n\n```text\nPublic kapalı 5m WS — aynı t"
+    },
+    {
+      "score": 0.5633049011230469,
+      "source_path": "docs/arch/cpc_successor_v1/COVERAGE_CAPACITY_PLAN_V2_20261002.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T15:53:15.659778+00:00",
+      "text": "# V2 kapsam genisletme: kaynak butcesi ve uygulama plani\n\nDurum: HAZIRLANMIS PLAN; 32 coin deploy edilmedi. Tarih: 2026-10-02.\nYetki: NONE; orders_enabled=false. Collector ve V4 degismeyecek.\nCanli hedef: 192.168.100.197:/mnt/SlotEng/Project/trading.\n\n## Sonuc ve karar\n\nIlk adim 12 -> 32 kaynak coin; dogrudan 525 degil. Bu bir kar/edge veya\n32-coin yuk testi sonucu degildir. Gerekce: kapanis basina en az iki audit\nsatiri 32 coinde64, 64 coinde128 uretir; mevcut kuyruk128'dir. Ayrica32'nin\nlineer gunluk audit tahmini mevcut64MiB sinirina cok yakindir. Sadece\npilot_symbols veya max12 dogrulamalarini artirmak guvenli bir deploy degildir.\n\n32-kapsam implementasyonu once kaynak, audit ve schedule"
+    }
+  ]
+}

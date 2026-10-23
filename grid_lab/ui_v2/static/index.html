@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grid Lab V2 | Paper İzleme</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="grid-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+      <div><h1>Grid Lab V2</h1><p>Event-driven paper izleme</p></div>
+    </div>
+    <div class="top-status">
+      <span class="mode-badge">PAPER · EMİR YOK</span>
+      <span class="status-pill loading" id="transportStatus"><i></i><b>Bağlanıyor</b></span>
+      <button class="refresh-button" id="refreshButton" type="button" title="Veriyi yenile" aria-label="Veriyi yenile">↻</button>
+    </div>
+  </header>
+
+  <nav class="tabs" aria-label="Grid V2 görünümleri">
+    <button class="tab active" data-tab="overview" type="button">Genel Bakış</button>
+    <button class="tab" data-tab="signals" type="button">Tavsiyeler</button>
+    <button class="tab" data-tab="book" type="button">Emir / Lot</button>
+    <button class="tab" data-tab="events" type="button">Ledger</button>
+    <button class="tab" data-tab="closed" type="button">Kapananlar</button>
+    <button class="tab" data-tab="legacy" type="button">Legacy V1</button>
+    <span class="updated" id="updatedAt">-</span>
+  </nav>
+
+  <main>
+    <section class="view active" id="view-overview">
+      <div class="metric-strip" id="metrics"></div>
+
+      <div class="quality-band" id="qualityBand">
+        <div><span class="eyebrow">VERİ KALİTESİ</span><strong id="qualityTitle">Bekleniyor</strong></div>
+        <div class="quality-facts" id="qualityFacts"></div>
+      </div>
+
+      <section class="plain-summary" id="plainSummary" aria-label="Mevcut durumun sade özeti"></section>
+
+      <div class="analysis-grid">
+        <section class="panel chart-panel">
+          <div class="section-head"><div><span class="eyebrow">AKTİF KOHORT</span><h2>Net PnL Dağılımı</h2></div><span class="unit">USDT</span></div>
+          <canvas id="pnlChart" height="220" aria-label="Sembol bazında net PnL grafiği"></canvas>
+        </section>
+        <section class="panel source-panel">
+          <div class="section-head"><div><span class="eyebrow">CANLI KAYNAKLAR</span><h2>Veri Hattı</h2></div></div>
+          <dl id="sourceList"></dl>
+        </section>
+      </div>
+
+      <section class="table-section">
+        <div class="section-head"><div><span class="eyebrow">V2 TAVSİYE + BINANCE LIVE ADMISSION</span><h2>Aktif V2 Gridleri</h2></div><span class="selection-note" id="activeNote"></span></div>
+        <div class="table-wrap"><table>
+          <thead><tr>
+            <th>Sembol</th><th>Durum</th><th>Mark</th><th>Net</th><th>Realized</th><th>Unrealized</th>
+            <th>Fee</th><th>Funding</th><th>MFE / MAE</th><th>Spread</th><th>RT</th><th>Gap</th>
+          </tr></thead>
+          <tbody id="activeRows"></tbody>
+        </table></div>
+      </section>
+
+      <section class="detail-panel" id="detailPanel" hidden>
+        <div class="section-head"><div><span class="eyebrow">SEMBOL DETAYI</span><h2 id="detailTitle">-</h2></div><button class="close-button" id="closeDetail" type="button" aria-label="Detayı kapat">×</button></div>
+        <div class="detail-metrics" id="detailMetrics"></div>
+        <div class="range-visual" id="rangeVisual"><i class="stop-zone lower"></i><i class="band-zone"></i><i class="stop-zone upper"></i><progress class="range-progress" id="rangeProgress" max="100" value="50"></progress></div>
+        <div class="range-labels" id="rangeLabels"></div>
+      </section>
+
+      <details class="glossary">
+        <summary>Terimler ne anlama geliyor?</summary>
+        <div class="glossary-grid">
+          <div><b>Net PnL</b><span>Gerçekleşen ve açık pozisyon sonucu; fee ve funding dahil toplam paper sonuç.</span></div>
+          <div><b>Unrealized</b><span>Henüz kapanmamış lotların güncel mark fiyatına göre kârı veya zararı.</span></div>
+          <div><b>MFE / MAE</b><span>Takip boyunca görülen en iyi kâr ve en kötü zarar noktası.</span></div>
+          <div><b>RT</b><span>Bir giriş lotunun karşı grid seviyesinde kapanarak tamamladığı tur.</span></div>
+          <div><b>Gap</b><span>Public trade akışında eksik sıra tespitidir; bilinmeyen aralıkta fill üretilmez.</span></div>
+          <div><b>Promotion Gate</b><span>Modelin değerlendirme örnek sayısıdır; gerçek emir yetkisi vermez.</span></div>
+          <div><b>Mark Price</b><span>Binance Futures risk ve açık PnL hesaplarında kullanılan referans fiyat.</span></div>
+          <div><b>Paper</b><span>Gerçek piyasa verisiyle simülasyondur; Binance’a emir gönderilmez.</span></div>
+        </div>
+      </details>
+    </section>
+
+    <section class="view" id="view-signals">
+      <div class="view-toolbar">
+        <div><span class="eyebrow">COLLECTOR DEĞERLENDİRME · DEMO VERİ · EMİR YOK</span><h2>V2 Grid Ön Elemesi</h2></div>
+        <span class="selection-note" id="signalUpdated">-</span>
+      </div>
+      <div class="candidate-notice" id="candidateNotice"></div>
+      <section class="signal-summary" id="signalSummary"></section>
+      <div class="candidate-context" id="candidateContext"></div>
+      <div class="table-wrap candidate-table"><table>
+        <thead><tr>
+          <th>Sembol</th><th title="Range, execution ve expectancy kanıtlarının birleşik puanı">Fırsat</th><th>Marjin</th><th>Kaldıraç</th><th>Notional</th>
+          <th>Grid / Seviye</th><th title="Maker fee ve spread kaynaklı adverse-selection payı sonrası konservatif oran">Net / Adım</th>
+          <th title="Bir grid turunun tahmini net USDT sonucu">Tur Kazancı</th><th title="Toplam 1,5 USDT için gereken yaklaşık tamamlanmış tur">1,5 $ İçin</th>
+          <th>Spread</th><th>24s Hacim</th><th>Stop Mesafesi</th><th>Maks. Zarar</th><th>Kaynak</th>
+        </tr></thead>
+        <tbody id="signalRows"></tbody>
+      </table></div>
+      <section class="reason-section">
+        <div class="section-head"><div><span class="eyebrow">COLLECTOR EVRENİ KARAR DAĞILIMI</span><h2>Neden Tavsiye Edilmedi?</h2></div></div>
+        <div class="reason-grid" id="candidateReasons"></div>
+      </section>
+      <details class="legacy-compare">
+        <summary>V1 ve V2 collector sonuçları neden farklı?</summary>
+        <p>İki liste de bilinçli olarak collector evreni ve demo piyasa verisini kullanır. V2; bütçe, exchange minimumu, fee/spread beklentisi ve görünür üst kademe kapasitesini daha ayrıntılı değerlendirir.</p>
+        <div class="table-wrap"><table><thead><tr><th>Sembol</th><th>V1 Skor</th><th>V1 Notional</th><th>V2 Kararı</th></tr></thead><tbody id="legacyCompareRows"></tbody></table></div>
+      </details>
+      <details class="glossary signal-glossary">
+        <summary>Bu liste ne anlama geliyor?</summary>
+        <div class="glossary-grid">
+          <div><b>V2 Collector Ön Elemesi</b><span>Collector demo mum ve kotasyonlarıyla üretilir. Takibe alınmadan önce funding, gerçek depth ve kayma Binance canlı verisiyle ayrıca doğrulanmalıdır.</span></div>
+          <div><b>Fırsat Puanı</b><span>Range uyumu, execution kalitesi ve fee/spread sonrası beklentinin ayrı hesaplanıp birleşmesidir.</span></div>
+          <div><b>Marjin</b><span>Exchange minimumlarını karşılayan en küçük 10, 20 veya 30 USDT basamağıdır; 30 USDT aşılmaz.</span></div>
+          <div><b>Maks. Zarar</b><span>Plan stopuna kadar beklenen envanter kaybıdır; slippage ve gerçek fill belirsizliği nedeniyle garanti değildir.</span></div>
+        </div>
+      </details>
+    </section>
+
+    <section class="view" id="view-book">
+      <div class="view-toolbar">
+        <div><span class="eyebrow">EXPLICIT STATE</span><h2>Emir ve Lot Defteri</h2></div>
+        <label>Sembol<select id="bookSymbol"></select></label>
+      </div>
+      <div class="book-summary" id="bookSummary"></div>
+      <section class="table-section">
+        <div class="section-head"><h2>Emirler</h2><span class="selection-note" id="orderCount"></span></div>
+        <div class="table-wrap"><table><thead><tr><th>Order ID</th><th>Side</th><th>Rol</th><th>Seviye</th><th>Fiyat</th><th>Miktar</th><th>Dolan</th><th>Kalan</th><th>Durum</th><th>Parent Fill</th></tr></thead><tbody id="orderRows"></tbody></table></div>
+      </section>
+      <section class="table-section">
+        <div class="section-head"><h2>Açık Lotlar</h2><span class="selection-note" id="lotCount"></span></div>
+        <div class="table-wrap"><table><thead><tr><th>Lot ID</th><th>Yön</th><th>Miktar</th><th>Giriş Fiyatı</th><th>Giriş Fill</th><th>Mark PnL</th></tr></thead><tbody id="lotRows"></tbody></table></div>
+      </section>
+    </section>
+
+    <section class="view" id="view-events">
+      <div class="view-toolbar">
+        <div><span class="eyebrow">BOUNDED TAIL · MAX 200</span><h2>Event Ledger</h2></div>
+        <div class="filters">
+          <label>Sembol<select id="eventSymbol"><option value="">Tümü</option></select></label>
+          <label>Olay<select id="eventType">
+            <option value="">Tüm olaylar</option>
+            <option value="candidate_admission_accepted">Canlı kabul geçti</option>
+            <option value="candidate_admission_rejected">Canlı kabul reddedildi</option>
+            <option value="advice_admitted">Tavsiye takibe alındı</option>
+            <option value="order_placed">Grid emri oluşturuldu</option>
+            <option value="order_fill">Grid emri doldu</option>
+            <option value="valuation">Güncel değerleme yapıldı</option>
+            <option value="funding_applied">Funding işlendi</option>
+            <option value="forced_exit_fill">Zorunlu çıkış gerçekleşti</option>
+            <option value="record_closed">Takip kapandı</option>
+            <option value="gap_recovery_failed">Eksik trade verisi alınamadı</option>
+          </select></label>
+        </div>
+      </div>
+      <div class="event-meaning" id="eventMeaning"></div>
+      <div class="table-wrap event-table"><table><thead><tr><th>Zaman</th><th>Sembol</th><th>Olay</th><th>Side</th><th>Miktar</th><th>Fill / Mark</th><th>Fee</th><th>Trade ID</th><th>Detay</th></tr></thead><tbody id="eventRows"></tbody></table></div>
+    </section>
+
+    <section class="view" id="view-closed">
+      <div class="view-toolbar"><div><span class="eyebrow">FINAL TOTAL NET</span><h2>Kapanan Takipler</h2></div><span class="selection-note" id="closedCount"></span></div>
+      <div class="table-wrap"><table><thead><tr><th>Sembol</th><th>Başlangıç</th><th>Kapanış</th><th>Neden</th><th>Realized</th><th>Fee</th><th>Funding</th><th>Net</th><th>RT</th><th>MFE / MAE</th><th>Kalite</th></tr></thead><tbody id="closedRows"></tbody></table></div>
+    </section>
+
+    <section class="view" id="view-legacy">
+      <div class="view-toolbar">
+        <div><span class="eyebrow">KESİM ANINDA DONDURULAN KOHORT</span><h2>Legacy V1 Takipleri</h2></div>
+        <span class="selection-note" id="legacyCount"></span>
+      </div>
+      <div class="candidate-notice warn"><b>V2 performansına dahil değildir</b><span>Bu kayıtlar eski V1 tavsiye kaynağından gelmiştir. Geçmiş kaybolmasın diye salt okunur tutulur; yeni fill veya takip üretmez.</span></div>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Sembol</th><th>Kesim Durumu</th><th>Mark</th><th>Net</th><th>Realized</th><th>Unrealized</th><th>Fee</th><th>Funding</th><th>MFE / MAE</th><th>RT</th><th>Gap</th></tr></thead>
+        <tbody id="legacyRows"></tbody>
+      </table></div>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

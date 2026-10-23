@@ -1,0 +1,32 @@
+{
+  "schema_version": "CPCSuccessorOrchestratorPolicyV1",
+  "policy_id": "cpc_successor_orchestrator_v1_20261001",
+  "mode": "INERT_BOUNDED_STRUCTURE_SWEEP",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false,
+  "resource_bounds": {
+    "max_universe_symbols": 600,
+    "max_shortlist": 12,
+    "minimum_symbols_at_decision_boundary": 500,
+    "worker_processes": 4,
+    "max_scan_seconds": 1800,
+    "required_1h_bars": 1600
+  },
+  "selection_contract": {
+    "require_evidence_ready": true,
+    "require_directional_regime_alignment": true,
+    "require_measurement_policy_bounds": true,
+    "sort_order": [
+      "regime_confidence_desc",
+      "remaining_target_space_r_desc",
+      "pre_entry_extension_r_asc",
+      "quote_volume_24h_desc",
+      "symbol_asc",
+      "side_asc"
+    ],
+    "weighted_score": false,
+    "v7_score_or_rank_allowed": false
+  },
+  "notes": "Full-universe structure scan uses only the existing read-only shared public cache. The shortlist is a resource bound for later 5m/depth/commission/MARK_PRICE measurement, not a trade ranking or execution permission."
+}

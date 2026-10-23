@@ -1,0 +1,35 @@
+{
+  "schema_version": "FundingCarryMeasurementBuildSealV1",
+  "hypothesis_id": "funding_carry_persistence_v1",
+  "authority": "MEASUREMENT_BUILD_ONLY",
+  "promotion_eligibility": "NOT_PROMOTION_ELIGIBLE",
+  "operator_authorization": {
+    "message": "devam et ozaman",
+    "interpreted_scope": "Proceed with the bounded measurement build described in the immediately preceding report; no harness, V4, exchange orders, or capital binding.",
+    "authorized_at": "2026-08-09T20:35:00Z"
+  },
+  "contract_sha256": "488c0e0c59d027f84959a8daa6a1e6ef1b5aca3a67e2252b7b64d1e6561f99f2",
+  "spec_sha256": "98e261d2f4057b46a420d338c7501a731e957f4e8ff1c277f25b7c074cb58e4c",
+  "card_prebuild_sha256": "70f1b618d77064a650ae60a13a84f1c869bddcd7d97a92db6ba0301880962649",
+  "execution_order": [
+    "funding_only_prebuild_economic_gate",
+    "download_market_data_only_if_at_least_one_frozen_entry_is_eligible",
+    "measure_coverage_and_capacity",
+    "stop_before_harness_and_request_separate_operator_seal"
+  ],
+  "prebuild_gate": {
+    "outcome_data_forbidden": true,
+    "spot_or_aggTrades_download_before_gate": false,
+    "pass_condition": "full_cost_pass_windows > 0",
+    "fail_action": "REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE and do not download archives"
+  },
+  "forbidden": [
+    "outcome_evaluation",
+    "harness_implementation",
+    "V4_binding",
+    "runtime_or_config_change",
+    "exchange_orders",
+    "capital_allocation"
+  ],
+  "signature": "Operator authorization transcribed by Codex (OpenAI)"
+}

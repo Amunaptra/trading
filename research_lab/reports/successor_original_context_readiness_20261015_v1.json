@@ -1,0 +1,337 @@
+{
+  "arrival_sha256": "237647180b0b235511caf1c00e93b649a3fac7b5f41f95afc7c110517f97e691",
+  "captured_at": "2026-10-14T22:15:23.075669+00:00",
+  "context_implementation_hashes": {
+    "research_lab/alpha_program_v1/cpc_feature_snapshot.py": "aceec0e4eb4fce487c4b6990891d6e24c19a9893a0af1a18a36dff0e38047e57",
+    "research_lab/cpc_successor_v1/causal_structure.py": "939adc761d488d2fdc7c683ed2d794ff554a89b811e6254591505f4eed050497",
+    "research_lab/cpc_successor_v1/entry_context_v2.py": "c15cc2d43a7c88be77b5643361295cfdc03a389098f56f9ee7873edae5836f5f"
+  },
+  "exchange_requests": 0,
+  "implementation_sha256": "7b4ca330b161ff42211492816b1ef401f84209623a36342e0bd2aca1437ca6c3",
+  "original_context_archive_available": false,
+  "pointer_bytes_read": 87228,
+  "role": "CURRENT_READER_RECONSTRUCTION_FROM_CURRENT_CACHE_WITH_ORIGINAL_RECEIPT_CUTOFF_NOT_ORIGINAL_CACHE_PROOF",
+  "rows": [
+    {
+      "close_time": 1791996599999,
+      "context_rebuilt": false,
+      "decision_time": 1791993599999,
+      "earliest_raw_received_at_ms": 1791993671110,
+      "elapsed_seconds": 0.05867719801608473,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791996602132,
+      "pointer": {
+        "bytes": 7220,
+        "offset": 19865719,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "7167c458e5e8f4f6fcc142105cbb4a01f318f7c0da1d87ad30e26b55bcaacdbd"
+      },
+      "recorded_at_ms": 1791996602133,
+      "symbol": "CTUSDT"
+    },
+    {
+      "close_time": 1791996599999,
+      "context_rebuilt": false,
+      "decision_time": 1791993599999,
+      "earliest_raw_received_at_ms": 1791993679674,
+      "elapsed_seconds": 0.14374591899104416,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791996602563,
+      "pointer": {
+        "bytes": 7007,
+        "offset": 20789370,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "64d9ba4d8fe7b625b6cf241655f9a236cf9031cfa43c79c4e2d6a31f11882744"
+      },
+      "recorded_at_ms": 1791996602565,
+      "symbol": "DOSUSDT"
+    },
+    {
+      "bridges": {
+        "long": {
+          "as_of_ms": 1791996600591,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1605,
+          "required_bar_count": 1600
+        },
+        "short": {
+          "as_of_ms": 1791996600591,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1605,
+          "required_bar_count": 1600
+        }
+      },
+      "close_time": 1791996599999,
+      "context_rebuilt": true,
+      "decision_time": 1791993599999,
+      "earliest_raw_received_at_ms": 1791993629241,
+      "elapsed_seconds": 0.46998949901899323,
+      "evaluated_at_ms": 1791996600591,
+      "pointer": {
+        "bytes": 6985,
+        "offset": 18385333,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "ba65df625ee8d1e7bd2ebb2dd2c53a46978e05f3185f35158bab7f2b8677b1b6"
+      },
+      "recorded_at_ms": 1791996600592,
+      "statuses": {
+        "long": "EVIDENCE_READY",
+        "short": "EVIDENCE_READY"
+      },
+      "symbol": "HBARUSDT"
+    },
+    {
+      "bridges": {
+        "long": {
+          "as_of_ms": 1791996600956,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1600,
+          "required_bar_count": 1600
+        },
+        "short": {
+          "as_of_ms": 1791996600956,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1600,
+          "required_bar_count": 1600
+        }
+      },
+      "close_time": 1791996599999,
+      "context_rebuilt": true,
+      "decision_time": 1791993599999,
+      "earliest_raw_received_at_ms": 1791993652057,
+      "elapsed_seconds": 0.4221555630210787,
+      "evaluated_at_ms": 1791996600956,
+      "pointer": {
+        "bytes": 7238,
+        "offset": 19180353,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "ea661823cc20bb702346331f01859d77f7b337745c189ffc2bef157768756eab"
+      },
+      "recorded_at_ms": 1791996600958,
+      "statuses": {
+        "long": "EVIDENCE_READY",
+        "short": "EVIDENCE_READY"
+      },
+      "symbol": "\u6211\u8e0f\u9a6c\u6765\u4e86USDT"
+    },
+    {
+      "close_time": 1791996599999,
+      "context_rebuilt": false,
+      "decision_time": 1791993599999,
+      "earliest_raw_received_at_ms": 1791993618188,
+      "elapsed_seconds": 0.09986688598291948,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791996602098,
+      "pointer": {
+        "bytes": 7180,
+        "offset": 19747427,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "4782658d42049b745bd6df92a5846914555faf0bd02a6e8edeab66c08abd2284"
+      },
+      "recorded_at_ms": 1791996602099,
+      "symbol": "\u725b\u6765USDT"
+    },
+    {
+      "bridges": {
+        "long": {
+          "as_of_ms": 1791996600737,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1644,
+          "required_bar_count": 1600
+        },
+        "short": {
+          "as_of_ms": 1791996600737,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1644,
+          "required_bar_count": 1600
+        }
+      },
+      "close_time": 1791996599999,
+      "context_rebuilt": true,
+      "decision_time": 1791993599999,
+      "earliest_raw_received_at_ms": 1791993636789,
+      "elapsed_seconds": 0.4232991359895095,
+      "evaluated_at_ms": 1791996600737,
+      "pointer": {
+        "bytes": 7207,
+        "offset": 18651634,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "fd3d9415cb7a0e504007b72713d58c07d5b9668819c29c94d0ceeebc5cb407d4"
+      },
+      "recorded_at_ms": 1791996600739,
+      "statuses": {
+        "long": "EVIDENCE_READY",
+        "short": "EVIDENCE_READY"
+      },
+      "symbol": "\u9f99\u867eUSDT"
+    },
+    {
+      "close_time": 1791997499999,
+      "context_rebuilt": false,
+      "decision_time": 1791997199999,
+      "earliest_raw_received_at_ms": 1791997215450,
+      "elapsed_seconds": 0.03197536600055173,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791997502858,
+      "pointer": {
+        "bytes": 7592,
+        "offset": 53111262,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "c89ae67561a716cda06978781ebba145068fcde2c86477187cf03ff71c945d61"
+      },
+      "recorded_at_ms": 1791997502863,
+      "symbol": "CTUSDT"
+    },
+    {
+      "close_time": 1791997499999,
+      "context_rebuilt": false,
+      "decision_time": 1791997199999,
+      "earliest_raw_received_at_ms": 1791997250058,
+      "elapsed_seconds": 0.11189146700780839,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791997503283,
+      "pointer": {
+        "bytes": 7307,
+        "offset": 53363370,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "564e69b067cdce3392bd38994b24e8362b27d484448d011cfc4ffbec05559588"
+      },
+      "recorded_at_ms": 1791997503285,
+      "symbol": "DOSUSDT"
+    },
+    {
+      "bridges": {
+        "long": {
+          "as_of_ms": 1791997500260,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1601,
+          "required_bar_count": 1600
+        },
+        "short": {
+          "as_of_ms": 1791997500260,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1601,
+          "required_bar_count": 1600
+        }
+      },
+      "close_time": 1791997499999,
+      "context_rebuilt": true,
+      "decision_time": 1791997199999,
+      "earliest_raw_received_at_ms": 1791997272031,
+      "elapsed_seconds": 0.40144819201668724,
+      "evaluated_at_ms": 1791997500260,
+      "pointer": {
+        "bytes": 7401,
+        "offset": 50690097,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "4295a974cdf3a959af9b104200ef18fb6bc25fa3f9117885f26662d8e75d734a"
+      },
+      "recorded_at_ms": 1791997500262,
+      "statuses": {
+        "long": "EVIDENCE_READY",
+        "short": "EVIDENCE_READY"
+      },
+      "symbol": "IOTAUSDT"
+    },
+    {
+      "bridges": {
+        "long": {
+          "as_of_ms": 1791997507298,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1600,
+          "required_bar_count": 1600
+        },
+        "short": {
+          "as_of_ms": 1791997507298,
+          "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+          "canonical_bar_count": 1600,
+          "canonicalizer": "CPCFeatureSnapshotV1._bars",
+          "conflict_count": 0,
+          "raw_observation_count": 1600,
+          "required_bar_count": 1600
+        }
+      },
+      "close_time": 1791997499999,
+      "context_rebuilt": true,
+      "decision_time": 1791997199999,
+      "earliest_raw_received_at_ms": 1791997300813,
+      "elapsed_seconds": 0.4906634989893064,
+      "evaluated_at_ms": 1791997507298,
+      "pointer": {
+        "bytes": 7218,
+        "offset": 56347593,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "7730ef7e1f087f328ab17fa653abd986c5a96a49d8a70ce4d59c7af750ff123b"
+      },
+      "recorded_at_ms": 1791997507299,
+      "statuses": {
+        "long": "EVIDENCE_READY",
+        "short": "EVIDENCE_READY"
+      },
+      "symbol": "ROBOUSDT"
+    },
+    {
+      "close_time": 1791997499999,
+      "context_rebuilt": false,
+      "decision_time": 1791997199999,
+      "earliest_raw_received_at_ms": 1791997209647,
+      "elapsed_seconds": 0.0764108010334894,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791997503864,
+      "pointer": {
+        "bytes": 7389,
+        "offset": 53807012,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "cbe2e75ffc4befa9770739fb674131e02dedb87f0324d3473dab1f66b1f28e20"
+      },
+      "recorded_at_ms": 1791997503878,
+      "symbol": "\u54c8\u57fa\u7c73USDT"
+    },
+    {
+      "close_time": 1791997499999,
+      "context_rebuilt": false,
+      "decision_time": 1791997199999,
+      "earliest_raw_received_at_ms": 1791997224586,
+      "elapsed_seconds": 0.07127279200358316,
+      "error": "canonical_1h_context_missing_or_conflicting",
+      "evaluated_at_ms": 1791997503838,
+      "pointer": {
+        "bytes": 7484,
+        "offset": 53789792,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "cc1730de8dd4d996485deb5d8c3a4f817c79bd04d7ea5bcdf4516bffd56a05a7"
+      },
+      "recorded_at_ms": 1791997503840,
+      "symbol": "\u725b\u6765USDT"
+    }
+  ],
+  "runtime_writes": 0,
+  "selection": "FIRST_LAST_THREE_NAMES_AT_TWO_LARGEST_WAIT_CONTEXT_CLOCKS"
+}

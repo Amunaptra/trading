@@ -1,0 +1,49 @@
+{
+  "schema_version": "ProductionPublicCorrectionImplementationReviewV2_3",
+  "reviewed_at_utc": "2026-07-29T14:44:01Z",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "PASS_PRE_RUN",
+  "finding_counts": {
+    "blocker": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "reviewers": {
+    "primary": "Claude Opus 4.8",
+    "claude_session_id": "d479a830-7bd6-4f9a-80cb-246e0b999f3d",
+    "operator_agent": "OpenAI Codex"
+  },
+  "reviewed_source_sha256": {
+    "research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3.py": "6341616253e90610b9a90c3a6c1545a96010916cb5988edf62fdaab51444a612",
+    "research_lab/validation_harness/magnitude_feasibility_v1/create_correction_implementation_seal_v2_3.py": "826caa9ae2a8ecccc0389af7cc6f5f6378e664b273dd1816e372aca10d6c77d9",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_correction_v2_3.py": "84d75f71706605158abd0cc21b580ea0852f76076c0d69894fd70a6e8adcd178",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_path_replay.py": "d9055c2899429289f9f490e1ecf0e3993e8395112f347c9412806a603db1023c"
+  },
+  "test_evidence": {
+    "py_compile": "PASS",
+    "v2_3_tests": {
+      "passed": 22,
+      "failed": 0
+    },
+    "broader_runnable_regression": {
+      "passed": 81,
+      "failed": 0,
+      "environmental_import_skip": "test_backfill_fetch.py requires aiohttp, which is absent from research_lab/.venv"
+    },
+    "same_bar_loss_first": "PASS"
+  },
+  "closed_round_1_findings": [
+    "derive_exposure path-only funding-mark-only and both-role golden coverage",
+    "implementation-seal runtime dependency revalidation",
+    "funding-mark final_close_time equality invariant",
+    "fail-closed cross-directory publication recovery guidance"
+  ],
+  "constraints": {
+    "corrected_compute_executed": false,
+    "implementation_seal_created": false,
+    "runtime_or_config_changed": false,
+    "v4_shadow_collector_chronos_exchange_capital_changed": false
+  }
+}

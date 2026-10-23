@@ -1,0 +1,101 @@
+schema_version: CPCSuccessorRegimeEligibilityGateFalsifiabilityCardV1
+experiment_id: cpc_successor_v1_regime_eligibility_gate
+status: RETROACTIVE_OPERATOR_EXCEPTION
+authority: BOUNDED_REPLAY_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+companion_spec: docs/arch/cpc_successor_v1/ADR-001-successor-boundary-and-decision-contract.md
+
+claim:
+  mechanism: >-
+    research_lab/cpc_successor_v1/decision.py and orchestrator.py use market
+    regime direction and a composite confidence score (causal_structure.py:
+    0.40*trend_strength + 0.35*direction_strength + 0.25*aligned_4h) as a
+    hard eligibility (reject) condition, not telemetry. This replaces V7's
+    blindness to regime, documented in ADR-001 as one reason V7 produced
+    technically valid but economically late entries.
+  falsifiable_outcome: >-
+    Once real forward outcomes exist (post Phase 8B/8D), candidates admitted
+    by the regime gate must show better net-of-cost outcome quality than a
+    matched cohort replayed with the gate disabled. Absent that comparison,
+    this gate is an unvalidated structural filter, not a proven improvement.
+
+adversarial_boundaries:
+  - >-
+    CPC's own sealed FalsifiabilityCardV1 (coordinated_participation_continuation_v1,
+    2026-08-09, codex_countersign.notes) states - "Any threshold relaxation,
+    subset search or regime eligibility gate requires a new card and operator
+    seal." This document is that new card for cpc_successor_v1 specifically.
+    It does not reopen or amend the original CPC card, which remains
+    FALSIFIED_VALIDATION and untouched.
+  - >-
+    This card is written RETROACTIVELY. The gate was already live and had
+    already produced rejection counts (2026-10-01 one-shot proof referenced
+    in docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md,
+    1036 structure rows, 150 rejected specifically for
+    regime_confidence_below_bound) before this card existed. This does NOT
+    meet the project's own pre-registration standard (card before outcome
+    exposure) and must never be cited as if it did.
+  - >-
+    The regime_confidence formula and its constants (ADX pivot 20.0, DMI
+    normalizer 0.50, 4h alignment threshold 0.20, min_regime_confidence 0.6)
+    are asserted, not empirically derived. research_lab/config/
+    cpc_successor_measurement_policy_v1.json already labels its thresholds
+    INITIAL_FALSIFIABLE_MEASUREMENT_BOUNDS_NOT_LIVE_PARAMETERS; this card
+    does not upgrade that status.
+  - >-
+    This gate does not reuse the sealed MarketRegimeV1 contract
+    (docs/arch/contracts/MarketRegimeV1.yaml); it is an independently
+    authored classifier specific to cpc_successor_v1 and inherits none of
+    MarketRegimeV1's prior validation.
+
+what_this_authorizes:
+  - >-
+    Continuing to use regime direction and confidence as a Phase 1 / Phase 7
+    eligibility (reject) condition during the current BOUNDED_REPLAY_ONLY,
+    zero-execution-authority (runtime_authority=NONE, execution_authority=NONE)
+    measurement phase.
+  - >-
+    It does NOT authorize promotion of any successor decision to the V4 Demo
+    path. ADR-001's existing promotion contract (causal replay with no
+    future-bar leakage, chronological development/validation separation, net
+    expectancy after observed Demo costs, multi-block stability, explicit V4
+    intent-boundary mapping, Binance Demo verification) applies in full and
+    is unaffected by this card.
+
+falsified_when_any:
+  - a later ablation on frozen snapshots (gate present vs. gate removed)
+    fails to show the regime gate improves net-of-cost outcome quality once
+    real forward outcomes exist
+  - the regime_confidence formula is shown to carry no causal relationship to
+    outcomes once validated against real forward data
+  - any further threshold relaxation or subset search is applied to this
+    gate without a card revision and a new operator seal
+  - this card, or its rejection counts from before it was written, is cited
+    anywhere as evidence of economic promotion eligibility
+
+operator_seal:
+  status: SEALED_RETROACTIVE
+  verdict: ACKNOWLEDGED_EXCEPTION_MEASUREMENT_ONLY_NOT_PROMOTION_EVIDENCE
+  signature: "tamam dır devam edebilirsin okudum"
+  signed_at: 2026-10-01
+  approval_context: >-
+    Given in direct response to a condensed written summary of this card's
+    exact claim, adversarial_boundaries and falsified_when_any content,
+    presented in chat for review before this file was written. Not a
+    pre-registration seal; see status above.
+  scope_note: >-
+    This seal authorizes continued measurement-only use of the existing
+    regime gate. It does not waive ADR-001's promotion contract and does not
+    retroactively claim pre-registration rigor for rejection counts already
+    produced before this card existed.
+
+auditor_note:
+  recorded_by: Claude (Sonnet 5), independent audit session, 2026-10-01
+  basis: >-
+    Drafted at the operator's explicit instruction, given in direct response
+    to this exact open item being presented as requiring an operator
+    decision. The auditor's assessment is that the honest state remains
+    RETROACTIVE, not pre-registered; this card closes the
+    "no card or seal exists at all" governance gap identified during the
+    independent audit, but does not manufacture ex-ante rigor that was not
+    actually present when the gate first went live.

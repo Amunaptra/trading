@@ -1,0 +1,199 @@
+{
+  "schema_version": "DataCoverageRepairContractV1",
+  "status": "FROZEN_BEFORE_BUILD",
+  "authority": "operator-approved demo-only offline measurement build",
+  "promotion_eligibility": "NOT_PROMOTION_ELIGIBLE",
+  "capital_connection": "FORBIDDEN",
+  "objective": "Fill missing research observations needed to adjudicate MagnitudeFeasibilityV1 without changing the live collector or frozen economic hypothesis.",
+  "boundaries": {
+    "live_components_unchanged": [
+      "crypto-ws-collector",
+      "collector dynamic universe",
+      "Chronos feed",
+      "Shadow",
+      "V4",
+      "services and timers",
+      "runtime config",
+      "exchange and capital paths"
+    ],
+    "source_base_url": "https://demo-fapi.binance.com",
+    "production_fallback": "FORBIDDEN",
+    "source_snapshot": "research_lab/validation_harness/magnitude_feasibility_v1/input_snapshot",
+    "overlay_root": "research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay",
+    "merged_snapshot_root": "research_lab/validation_harness/magnitude_feasibility_v1/merged_snapshot_v1",
+    "run1_preservation": "byte-exact; never overwrite"
+  },
+  "frozen_inputs": {
+    "run1_signed_report_sha256": "2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299",
+    "run1_attempt_ledger_sha256": "30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f",
+    "magnitude_contract_sha256": "f4c1e91cf5e1f0900b4dfff2e041f80dbc8a784be7f794b38ee9c924cf663fb8",
+    "run1_implementation_seal_sha256": "b5505e01ab4c07b1206916fdd3c84b66dc27eb71296c6613ba50c12496dafb5c",
+    "path_replay_sha256": "94305b454f6c301a47592733452c5088efbc181ecfd0d31dc2d408d2b135984f",
+    "report_module_sha256": "9ba1f5a80fad2ca47e43fe2203a37db0cc91129eea62a09bfda064e3cd624986",
+    "cost_model_contract_sha256": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359",
+    "market_regime_contract_sha256": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af",
+    "input_snapshot_manifest_sha256": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "symbol_set_path": "docs/arch/magnitude_feasibility_v1/BackfillSymbolSetV1.json",
+    "symbol_set_file_sha256": "49f0b0ea4b3486c3ac15cd4425d47e8bb4fbaa6b84cac98432d300e75c39eeef",
+    "symbol_set_payload_sha256": "ffeb7811ba239061e41a0c962da72738964361a7eb9b39547be86033afa56de0",
+    "symbol_count": 464
+  },
+  "window": {
+    "start_inclusive": "2026-02-11T00:00:00Z",
+    "end_exclusive": "2026-07-27T00:00:00Z",
+    "closed_observations_only": true
+  },
+  "paired_control": {
+    "population_source": "run1 attempt_ledger.parquet only",
+    "population_rows": 727201,
+    "identity_key": ["cohort", "symbol", "decision_time"],
+    "identity_rule": "run2 must contain exactly the same identity-key set as run1; no added, removed or duplicated attempts",
+    "membership_recalculation": "FORBIDDEN",
+    "newly_eligible_symbols_or_anchors": "FORBIDDEN",
+    "purpose": "repair outcome paths and funding coverage only; preserve the run1 PIT population",
+    "run2_regime": "reuse market_regime persisted on each run1 attempt row"
+  },
+  "endpoints": {
+    "klines": {
+      "path": "/fapi/v1/klines",
+      "timeframes": ["15m", "1h"],
+      "limit": 1000,
+      "page_start": "startTime inclusive",
+      "page_end": "endTime=end_exclusive_ms-1 inclusive",
+      "next_page": "last_open_time + timeframe_ms",
+      "terminal_condition": "empty response or last_open_time + timeframe_ms >= end_exclusive_ms",
+      "maximum_pages_per_symbol_timeframe": 32,
+      "required_columns": [
+        "open_time",
+        "open",
+        "high",
+        "low",
+        "close",
+        "volume",
+        "close_time",
+        "quote_volume",
+        "trade_count",
+        "taker_buy_quote"
+      ]
+    },
+    "funding": {
+      "path": "/fapi/v1/fundingRate",
+      "limit": 1000,
+      "page_start": "startTime inclusive",
+      "page_end": "endTime=end_exclusive_ms-1 inclusive",
+      "next_page": "last_funding_time + 1 millisecond",
+      "terminal_condition": "empty response or last_funding_time + 1 >= end_exclusive_ms",
+      "maximum_pages_per_symbol": 4,
+      "required_columns": ["timestamp", "funding_rate"]
+    }
+  },
+  "request_policy": {
+    "global_max_requests_per_second": 4,
+    "max_concurrency": 4,
+    "timeout_seconds": 20,
+    "max_attempts": 5,
+    "retry_backoff_seconds": [1, 2, 4, 8, 16],
+    "retry_http_status": [418, 429, 500, 502, 503, 504],
+    "user_agent": "trading-research-DataCoverageRepairV1",
+    "resume": "idempotent only after exact run-meta and page-marker verification",
+    "source_url_assertion": "every response final URL host must equal demo-fapi.binance.com",
+    "transport_authority": {
+      "scheme": "https only",
+      "host": "demo-fapi.binance.com exact match before every request",
+      "redirects": "disabled",
+      "tls_verification": "required",
+      "intermediate_or_final_other_host": "fatal SOURCE_AUTHORITY_VIOLATION"
+    }
+  },
+  "pagination_validation": {
+    "response_type": "JSON array only",
+    "row_order": "strictly increasing event key after exact-key dedupe",
+    "duplicate_within_page": "exact duplicate deduped and counted; conflicting duplicate is fatal",
+    "out_of_order": "sort is forbidden; fatal response contract violation",
+    "outside_requested_bounds": "fatal",
+    "non_advancing_page": "fatal",
+    "full_page_rule": "a full page must advance next_page and continue unless end bound reached",
+    "short_page_rule": "short non-empty page may terminate only when a one-row probe at next_page is empty; probe is provenance-recorded",
+    "empty_page_rule": "terminal for that bounded series",
+    "maximum_page_exceeded": "fatal",
+    "completion": "series complete only after a validated terminal condition"
+  },
+  "provenance": {
+    "raw_response_storage": "gzip JSON, one immutable file per request page",
+    "request_ledger": "JSONL append-only audit output; never a live decision input",
+    "required_fields": [
+      "request_id",
+      "endpoint",
+      "symbol",
+      "timeframe",
+      "startTime",
+      "endTime",
+      "limit",
+      "attempt",
+      "http_status",
+      "final_url_host",
+      "fetched_at_utc",
+      "response_sha256",
+      "raw_path",
+      "row_count"
+    ],
+    "request_identity": "sha256 canonical JSON of endpoint, symbol, timeframe, startTime, endTime and limit",
+    "run_meta": [
+      "contract_sha256",
+      "implementation_seal_sha256",
+      "symbol_set_sha256",
+      "window",
+      "base_url"
+    ],
+    "page_commit": "raw gzip written and fsynced, response hash verified, then atomic completion marker rename",
+    "resume_verification": "run_meta exact match; request identity exact match; raw file exists; gzip decodes; raw response sha256 matches marker; otherwise fatal",
+    "cross_contract_resume": "FORBIDDEN"
+  },
+  "merge_policy": {
+    "existing_rows": "authoritative",
+    "klines_key": ["symbol", "timeframe", "open_time"],
+    "funding_key": ["symbol", "timestamp"],
+    "fill": "missing keys only",
+    "duplicates": "dedupe exact duplicate keys; conflicting duplicate is fatal",
+    "kline_conflict_columns": ["open", "high", "low", "close", "close_time"],
+    "canonical_decimal": {
+      "parser": "Python Decimal from REST string and Decimal(str(existing_float))",
+      "rounding": "ROUND_HALF_EVEN",
+      "ohlc_quantum": "0.000000000001",
+      "funding_rate_quantum": "0.000000000001",
+      "comparison": "quantized canonical decimals must be exactly equal"
+    },
+    "funding_conflict": "same key and different funding_rate is fatal",
+    "conflict_action": "write conflict report and stop before merged snapshot or run2",
+    "partitioning": "same symbol/timeframe/year/month parquet layout as source snapshot",
+    "base_copy": "copy-on-write/reflink when supported; source snapshot remains immutable"
+  },
+  "acceptance": {
+    "path_gap_rate_rule": "strictly less than 0.01",
+    "funding_exclusion_rate_rule": "strictly less than 0.10",
+    "minimum_symbols_per_anchor": 50,
+    "minimum_utc_days": 20,
+    "minimum_regimes": 3,
+    "unresolved_series_failures": 0,
+    "transient_failed_attempts": "retained as provenance but do not fail acceptance after a verified successful page commit",
+    "conflicts": 0,
+    "manifest_required": true
+  },
+  "remeasurement": {
+    "contract": "MagnitudeFeasibilityV1",
+    "frozen_contract_and_replay_hash_verification": "required before run2",
+    "target_stop_horizon_cost_threshold_changes": "FORBIDDEN",
+    "new_output": "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run2_coverage_repaired",
+    "run1_overwrite": "FORBIDDEN",
+    "new_seal_required": true
+  },
+  "rollback": {
+    "delete_only": [
+      "backfill_overlay",
+      "merged_snapshot_v1",
+      "run2_coverage_repaired",
+      "new generated manifests"
+    ],
+    "live_service_rollback": "not applicable because no live component changes"
+  }
+}

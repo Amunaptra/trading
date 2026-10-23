@@ -1,0 +1,182 @@
+{
+  "schema_version": "CoveragePrimitivesV2Verification",
+  "tests": 232,
+  "new_tests": 25,
+  "installed_sha256": {
+    "research_lab/cpc_successor_v1/coverage_resources_v2.py": "1f359f2e4e3b516d215cf0bf5af7cad8c799e40e8cd99fe86ba5e087b53185f3",
+    "research_lab/cpc_successor_v1/coverage_cohort_v2.py": "cd1076a4774b00bd28ca80f3cf40b8178ee1cf083ae5d78f088461e8f9a6c83f",
+    "research_lab/cpc_successor_v1/segmented_audit_v2.py": "051db4ee56852b69d303b413b4831c53ee59437add040c5ed0ab13ec463dc8f1",
+    "research_lab/cpc_successor_v1/tests/test_coverage_primitives_v2.py": "72de63ba544bb618c1329f8a7e3f5622d6598e8d513b19633d3299a242925260",
+    "research_lab/config/cpc_successor_coverage_resources_v2.json": "da5ecc6ffa9e38aa6d1bab53565d4f755bca1ad38b8a8c3c006709d3962fbd01",
+    "tools/probe_coverage_components_v2.py": "a27c7b3e50e2fc6029d96f9f6bc9309166375f90cc006c1039dfd8d384e86010",
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "f4ce1cfa9dc016f8ff18d707df17ddff9e86009772a78470c3ac365d86d7a5e4",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "264d13a8a66788f500146e4c45665e82cba5f7f9cee99e1c7eb253dbff486378",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "1fd8972e82a83a97a3927c9d69120e426eb3052ddee5a4e42b512a5831c47a39",
+    "docs/arch/cpc_successor_v1/COVERAGE_PRIMITIVES_V2_20261002.md": "5f652f82f1e069c9b6696439b49d6e66b9d48dc539fe4a659afd99459e97759b"
+  },
+  "seals_unchanged": {
+    "research_lab/cpc_successor_v1/run_entry_feed_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_market_scheduler_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_window_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_market_capture_v2.py": true,
+    "research_lab/config/cpc_successor_entry_feed_pilot_v2.json": true,
+    "research_lab/config/cpc_successor_entry_window_v2.json": true,
+    "research_lab/config/cpc_successor_market_scheduler_v2.json": true
+  },
+  "protected": {
+    "ix-trading-collector-1": {
+      "started": "2026-09-27T10:30:30.234774596Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-shared-public-capture-1": {
+      "started": "2026-09-27T10:30:30.218343664Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-v4-manager-1": {
+      "started": "2026-09-27T10:30:30.192956713Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-v4-sync-1": {
+      "started": "2026-09-27T10:30:30.10912937Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-successor-capture-1": {
+      "started": "2026-10-01T17:30:57.483037638Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-successor-sweep-1": {
+      "started": "2026-10-01T17:03:11.981484297Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-entry-v2-feed-1": {
+      "started": "2026-10-02T12:28:30.003744816Z",
+      "restart": 0,
+      "oom": false
+    }
+  },
+  "probe": {
+    "schema_version": "CPCSuccessorCoverageComponentProbeV2",
+    "source": "SYNTHETIC_CLONED_UNIT_FIXTURES_NOT_NATURAL_MARKET",
+    "loaded_symbols": 32,
+    "source_cache": {
+      "schema_version": "CPCSuccessorAdmissionStatusV2",
+      "runtime_authority": "NONE",
+      "execution_authority": "NONE",
+      "eligible_for_execution": false,
+      "transport_installed": false,
+      "universe_size": 32,
+      "cached_bars": 416,
+      "max_cached_bars": 768,
+      "pending_symbols": 0,
+      "conflicted_symbols": 0,
+      "counters": {
+        "history_seeded_or_repaired": 32,
+        "live_closes_scheduled": 32,
+        "closed_bar_work_ready": 32
+      },
+      "exchange_writes": 0
+    },
+    "pattern_states": {
+      "long_ENTRY_WINDOW_OBSERVED": 32,
+      "short_WAIT_BREAKOUT": 32
+    },
+    "mock_market_states": {
+      "ENTRY_MARKET_WINDOW_OBSERVED": 6
+    },
+    "resource_deferral": {
+      "status": "RESOURCE_DEFERRED",
+      "reason_codes": [
+        "market_read_resource_budget"
+      ],
+      "pending": 26,
+      "strategy_rejection": false
+    },
+    "cohort": {
+      "pending": 0,
+      "inflight": 0,
+      "current_close_time": 3899999,
+      "counters": {
+        "EXPIRED_SUPERSEDED_COHORT": 0,
+        "STRUCTURAL_JOB_OFFERED": 32,
+        "MARKET_PAIR_STARTED": 6,
+        "EXPIRED": 26
+      },
+      "max_pairs_per_minute": 6,
+      "runtime_authority": "NONE",
+      "execution_authority": "NONE",
+      "eligible_for_execution": false,
+      "orders_enabled": false
+    },
+    "audit": {
+      "queued_rows": 0,
+      "uncommitted_rows": 0,
+      "uncommitted_bytes": 0,
+      "high_water_rows": 70,
+      "high_water_bytes": 153450,
+      "max_rows": 256,
+      "max_bytes": 8388608,
+      "reserved_close_rows": 64
+    },
+    "durable_rows": 70,
+    "recovered_rows_on_clean_restart": 0,
+    "elapsed_ms": 111.37664713896811,
+    "simulated_clock": true,
+    "timing_caveat": "Not WS/network latency,512MiB proof,expanded live coverage or economic performance",
+    "exchange_requests": 0,
+    "exchange_writes": 0,
+    "orders_enabled": false,
+    "runtime_authority": "NONE",
+    "execution_authority": "NONE",
+    "eligible_for_execution": false
+  },
+  "active_status": {
+    "health_state": "HEALTHY_SOURCE",
+    "generated_at_ms": 1790958664092,
+    "pilot_symbols": [
+      "0GUSDT",
+      "ARPAUSDT",
+      "BRUSDT",
+      "BTCUSDT",
+      "DOODUSDT",
+      "ETHUSDT",
+      "GRIFFAINUSDT",
+      "KMNOUSDT",
+      "NEARUSDT",
+      "PYTHUSDT",
+      "SPORTFUNUSDT",
+      "USTCUSDT"
+    ],
+    "orders_enabled": false,
+    "audit_queue_size": 0,
+    "runtime_authority": "NONE",
+    "counters": {
+      "audit_rows_written": 1252,
+      "closed_events": 588,
+      "closed_work_evaluated": 588,
+      "contexts_captured": 60,
+      "long_INVALIDATED": 32,
+      "long_UNAVAILABLE": 296,
+      "long_WAIT_BREAKOUT": 213,
+      "long_WAIT_GEOMETRY": 14,
+      "long_WAIT_RETEST": 33,
+      "public_history_get_attempts": 13,
+      "short_INVALIDATED": 72,
+      "short_UNAVAILABLE": 296,
+      "short_WAIT_BREAKOUT": 195,
+      "short_WAIT_GEOMETRY": 12,
+      "short_WAIT_RETEST": 13,
+      "ws_connection_attempts": 1,
+      "ws_frames": 151696
+    }
+  },
+  "scope_deployed": false,
+  "worker_integrated": false,
+  "exchange_requests": 0,
+  "exchange_writes": 0
+}

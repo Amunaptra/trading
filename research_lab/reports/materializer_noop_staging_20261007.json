@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "tests": 32,
+  "skips": 0,
+  "baseline": {
+    "execution_layer_v4/materialize_closed_trades_duckdb.py": "8f2dae390f3220c9962a39327421e4172b9aafc2b61a56ea225039181dbdb715",
+    "execution_layer_v4/tests/test_materialize_closed_trades_duckdb.py": "cb77737d271fc0863d0472100aea78279615704ac2fdfa01f125182e2e168e36"
+  },
+  "hashes": {
+    "execution_layer_v4/materialize_closed_trades_duckdb.py": "42e1dd96aba0ce54383832eef82d9957711a62726fbeaff0154b5d6c9872c595",
+    "execution_layer_v4/tests/test_materialize_closed_trades_duckdb.py": "fbf86d371042dbab2b726ec84db40cb8823c0250014fa8044ed3669533eb4dc9"
+  },
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "isolated_actual_ledger_rows": 153,
+  "isolated_database_bytes_and_mtime_unchanged": true,
+  "isolated_full_parity": true,
+  "source_sha256": "2e5dd5c67ff1f9d5c85bcda0bd1668e7672e3d2ce069c776a778798f4b00d1ca"
+}

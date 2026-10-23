@@ -1,0 +1,317 @@
+from __future__ import annotations
+
+import json
+import os
+import glob
+import subprocess
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from dataclasses import dataclass
+from typing import Any
+
+from flask import Flask, Response, jsonify, render_template, request
+
+
+APP_VERSION = "trading_ui_layer_v2_hub"
+
+
+PIPELINES: dict[str, dict[str, Any]] = {
+    "signal-layer-cycle": {
+        "label": "Signal Layer Cycle",
+        "scope": "system",
+        "unit": "signal-layer-cycle.service",
+        "timer": "signal-layer-cycle.timer",
+        "log_unit": "signal-layer-cycle.service",
+        "kind": "short",
+    },
+    "signal-experimental-cycle": {
+        "label": "Experimental Cycle",
+        "scope": "system",
+        "unit": "signal-experimental-cycle.service",
+        "timer": "signal-experimental-cycle.timer",
+        "log_unit": "signal-experimental-cycle.service",
+        "kind": "short",
+    },
+    "ws-collector-watchdog": {
+        "label": "Collector Watchdog",
+        "scope": "system",
+        "unit": "ws-collector-watchdog.service",
+        "timer": "ws-collector-watchdog.timer",
+        "log_unit": "ws-collector-watchdog.service",
+        "kind": "short",
+    },
+    "research-cycle": {
+        "label": "Research Cycle",
+        "scope": "system",
+        "unit": "trading-research-cycle.service",
+        "timer": "trading-research-cycle.timer",
+        "log_glob": "/srv/ai-server/trading/research_lab/logs/research_cycle_*.log",
+        "kind": "medium",
+    },
+    "research-daily-pipeline": {
+        "label": "Research Daily Pipeline",
+        "scope": "system",
+        "unit": "trading-research-daily-pipeline.service",
+        "timer": "trading-research-daily-pipeline.timer",
+        "log_glob": "/srv/ai-server/trading/research_lab/logs/research_daily_pipeline_*.log",
+        "kind": "long",
+    },
+    "data-backfill-pending": {
+        "label": "90D Pending Backfill",
+        "scope": "log_only",
+        "log_glob": "/srv/ai-server/trading/data_lake/logs/backfill_pending_symbols_90d_*.log",
+        "kind": "long",
+    },
+    "execution-v4-manage": {
+        "label": "Execution V4 Manage",
+        "scope": "user",
+        "unit": "execution-layer-v4-manage.service",
+        "timer": "execution-layer-v4-manage.timer",
+        "log_unit": "execution-layer-v4-manage.service",
+        "kind": "short",
+    },
+}
+
+
+@dataclass(frozen=True)
+class Upstream:
+    name: str
+    base_url: str
+    timeout: float = 4.0
+
+
+def _env(name: str, default: str) -> str:
+    return os.environ.get(name, default).rstrip("/")
+
+
+def _public_url(port: int, path: str = "") -> str:
+    host = request.host.split(":", 1)[0]
+    scheme = request.headers.get("X-Forwarded-Proto", request.scheme)
+    suffix = path if path.startswith("/") or not path else f"/{path}"
+    return f"{scheme}://{host}:{port}{suffix}"
+
+
+def _public_links() -> dict[str, str]:
+    return {
+        "hub": _public_url(8740),
+        "v4_ui": _public_url(8094),
+        "shadow_ui": _public_url(8721),
+        "experimental_ui": _public_url(8721, "/dashboard/experimental.html"),
+        "research_ui": _public_url(8721, "/dashboard/research_intelligence.html"),
+        "collector_ui": _public_url(8740, "/collector"),
+        "collector_api": _public_url(8000),
+    }
+
+
+UPSTREAMS = {
+    "collector": Upstream("collector", _env("COLLECTOR_API_URL", "http://127.0.0.1:8000")),
+    "execution": Upstream("execution", _env("EXECUTION_V4_UI_URL", "http://127.0.0.1:8094")),
+    "shadow": Upstream("shadow", _env("SHADOW_DASHBOARD_URL", "http://127.0.0.1:8721")),
+}
+
+
+def create_app() -> Flask:
+    app = Flask(__name__)
+
+    @app.context_processor
+    def inject_links() -> dict[str, Any]:
+        return {"links": _public_links()}
+
+    @app.get("/")
+    def index() -> str:
+        return render_template("index.html", version=APP_VERSION)
+
+    @app.get("/collector")
+    def collector() -> str:
+        return render_template("collector.html", version=APP_VERSION)
+
+    @app.get("/execution")
+    def execution() -> str:
+        return render_template("execution.html", version=APP_VERSION)
+
+    @app.get("/api/health")
+    def health() -> Response:
+        return jsonify(
+            {
+                "ok": True,
+                "version": APP_VERSION,
+                "updated_at": time.time(),
+                "upstreams": {name: item.base_url for name, item in UPSTREAMS.items()},
+            }
+        )
+
+    @app.get("/api/pipelines")
+    def pipelines() -> Response:
+        return jsonify({"ok": True, "updated_at": time.time(), "pipelines": [_pipeline_status(k, v) for k, v in PIPELINES.items()]})
+
+    @app.post("/api/pipelines/<pipeline_id>/start")
+    def pipeline_start(pipeline_id: str) -> Response:
+        item = PIPELINES.get(pipeline_id)
+        if not item:
+            return jsonify({"ok": False, "error": "unknown_pipeline", "pipeline": pipeline_id}), 404
+        if item.get("scope") == "log_only":
+            return jsonify({"ok": False, "error": "log_only_pipeline", "pipeline": pipeline_id}), 400
+        cmd = _systemctl_cmd(item, "start", item["unit"])
+        res = _run(cmd, timeout=12)
+        return jsonify({"ok": res["returncode"] == 0, "pipeline": pipeline_id, "command": cmd, **res})
+
+    @app.get("/api/pipelines/<pipeline_id>/log")
+    def pipeline_log(pipeline_id: str) -> Response:
+        item = PIPELINES.get(pipeline_id)
+        if not item:
+            return jsonify({"ok": False, "error": "unknown_pipeline", "pipeline": pipeline_id}), 404
+        lines = max(20, min(int(request.args.get("lines", "160")), 800))
+        return jsonify({"ok": True, "pipeline": pipeline_id, **_read_pipeline_log(item, lines)})
+
+    @app.get("/api/proxy/<upstream>/<path:path>")
+    def proxy(upstream: str, path: str) -> Response:
+        target = UPSTREAMS.get(upstream)
+        if not target:
+            return jsonify({"ok": False, "error": "unknown_upstream", "upstream": upstream}), 404
+        return _proxy_json(target, path, request.query_string.decode("utf-8"))
+
+    return app
+
+
+def _run(cmd: list[str], timeout: float = 5.0) -> dict[str, Any]:
+    started = time.time()
+    try:
+        p = subprocess.run(cmd, text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=timeout)
+        return {
+            "returncode": p.returncode,
+            "stdout": p.stdout[-4000:],
+            "stderr": p.stderr[-4000:],
+            "latency_ms": round((time.time() - started) * 1000, 2),
+        }
+    except Exception as exc:
+        return {"returncode": -1, "stdout": "", "stderr": str(exc), "latency_ms": round((time.time() - started) * 1000, 2)}
+
+
+def _systemctl_cmd(item: dict[str, Any], action: str, unit: str) -> list[str]:
+    if item.get("scope") == "user":
+        return ["systemctl", "--user", action, unit]
+    return ["sudo", "-n", "systemctl", action, unit]
+
+
+def _systemctl_show(item: dict[str, Any], unit: str) -> dict[str, Any]:
+    if not unit:
+        return {}
+    cmd = _systemctl_cmd(item, "show", unit) + ["-p", "ActiveState", "-p", "SubState", "-p", "Result", "-p", "ExecMainStatus", "-p", "ActiveEnterTimestamp", "-p", "InactiveEnterTimestamp"]
+    res = _run(cmd)
+    out: dict[str, Any] = {"ok": res["returncode"] == 0}
+    for line in res.get("stdout", "").splitlines():
+        if "=" in line:
+            k, v = line.split("=", 1)
+            out[k] = v
+    if not out["ok"]:
+        out["error"] = res.get("stderr") or res.get("stdout")
+    return out
+
+
+def _latest_log(glob_pattern: str | None) -> str | None:
+    if not glob_pattern:
+        return None
+    matches = glob.glob(glob_pattern)
+    if not matches:
+        return None
+    return max(matches, key=lambda p: os.path.getmtime(p))
+
+
+def _tail_file(path: str, lines: int) -> str:
+    try:
+        p = subprocess.run(["tail", "-n", str(lines), path], text=True, stdout=subprocess.PIPE, stderr=subprocess.PIPE, timeout=4)
+        return p.stdout if p.returncode == 0 else p.stderr
+    except Exception as exc:
+        return str(exc)
+
+
+def _journal_tail(unit: str, lines: int, user: bool = False) -> str:
+    cmd = ["journalctl"]
+    if user:
+        cmd.append("--user")
+    cmd += ["-u", unit, "-n", str(lines), "--no-pager"]
+    res = _run(cmd, timeout=5)
+    return res.get("stdout") or res.get("stderr") or ""
+
+
+def _read_pipeline_log(item: dict[str, Any], lines: int) -> dict[str, Any]:
+    path = _latest_log(item.get("log_glob"))
+    if path:
+        return {"source": path, "text": _tail_file(path, lines)}
+    unit = item.get("log_unit") or item.get("unit")
+    if unit:
+        return {"source": f"journalctl:{unit}", "text": _journal_tail(unit, lines, item.get("scope") == "user")}
+    return {"source": None, "text": "Log kaynagi bulunamadi."}
+
+
+def _pipeline_status(pipeline_id: str, item: dict[str, Any]) -> dict[str, Any]:
+    service = _systemctl_show(item, item.get("unit", "")) if item.get("scope") != "log_only" else {}
+    timer = _systemctl_show(item, item.get("timer", "")) if item.get("timer") else {}
+    log_path = _latest_log(item.get("log_glob"))
+    log_mtime = os.path.getmtime(log_path) if log_path else None
+    running = (
+        service.get("ActiveState") == "active"
+        or service.get("ActiveState") == "activating"
+        or service.get("SubState") in {"running", "start", "activating"}
+    )
+    return {
+        "id": pipeline_id,
+        "label": item["label"],
+        "kind": item.get("kind"),
+        "scope": item.get("scope"),
+        "unit": item.get("unit"),
+        "timer": item.get("timer"),
+        "service": service,
+        "timer_status": timer,
+        "running": running,
+        "last_result": service.get("Result"),
+        "exec_status": service.get("ExecMainStatus"),
+        "log_path": log_path,
+        "log_updated_at": log_mtime,
+        "can_start": item.get("scope") in {"system", "user"},
+    }
+
+
+def _proxy_json(upstream: Upstream, path: str, query: str = "") -> Response:
+    safe_path = "/".join(urllib.parse.quote(part) for part in path.split("/"))
+    url = f"{upstream.base_url}/{safe_path}"
+    if query:
+        url = f"{url}?{query}"
+    started = time.time()
+    try:
+        req = urllib.request.Request(url, headers={"Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=upstream.timeout) as res:
+            raw = res.read()
+            content_type = res.headers.get("Content-Type") or "application/json"
+            status = res.status
+    except urllib.error.HTTPError as exc:
+        raw = exc.read() or json.dumps({"ok": False, "error": str(exc)}).encode("utf-8")
+        content_type = exc.headers.get("Content-Type") or "application/json"
+        status = exc.code
+    except Exception as exc:
+        return jsonify(
+            {
+                "ok": False,
+                "error": "upstream_unreachable",
+                "upstream": upstream.name,
+                "url": url,
+                "message": str(exc),
+                "latency_ms": round((time.time() - started) * 1000, 2),
+            }
+        ), 502
+    response = Response(raw, status=status, content_type=content_type)
+    response.headers["Cache-Control"] = "no-store"
+    response.headers["X-UI-Upstream"] = upstream.name
+    response.headers["X-UI-Upstream-Latency-Ms"] = str(round((time.time() - started) * 1000, 2))
+    return response
+
+
+app = create_app()
+
+
+if __name__ == "__main__":
+    host = os.environ.get("UI_HOST", "0.0.0.0")
+    port = int(os.environ.get("UI_PORT", "8740"))
+    app.run(host=host, port=port)

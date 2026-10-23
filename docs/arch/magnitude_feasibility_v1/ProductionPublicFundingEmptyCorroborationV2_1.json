@@ -1,0 +1,79 @@
+{
+  "schema_version": "ProductionPublicFundingEmptyCorroborationV2_1",
+  "status": "PRESEAL_EVIDENCE",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "fetched_at_utc": "2026-07-28T04:27:05Z",
+  "source": {
+    "scheme": "https",
+    "host": "data.binance.vision",
+    "redirects_followed": true,
+    "tls_verification": true,
+    "purpose": "preseal_corroboration_only",
+    "merge_input": false
+  },
+  "symbols": [
+    "FISUSDT",
+    "FXSUSDT",
+    "PORT3USDT",
+    "QUICKUSDT",
+    "SLERFUSDT"
+  ],
+  "probes": [
+    {
+      "kind": "monthly_archive",
+      "path_template": "/data/futures/um/monthly/fundingRate/{symbol}/{symbol}-fundingRate-2026-06.zip",
+      "expected_http_status": 404,
+      "results": {
+        "FISUSDT": 404,
+        "FXSUSDT": 404,
+        "PORT3USDT": 404,
+        "QUICKUSDT": 404,
+        "SLERFUSDT": 404
+      }
+    },
+    {
+      "kind": "monthly_checksum",
+      "path_template": "/data/futures/um/monthly/fundingRate/{symbol}/{symbol}-fundingRate-2026-06.zip.CHECKSUM",
+      "expected_http_status": 404,
+      "results": {
+        "FISUSDT": 404,
+        "FXSUSDT": 404,
+        "PORT3USDT": 404,
+        "QUICKUSDT": 404,
+        "SLERFUSDT": 404
+      }
+    },
+    {
+      "kind": "daily_archive",
+      "path_template": "/data/futures/um/daily/fundingRate/{symbol}/{symbol}-fundingRate-2026-06-15.zip",
+      "expected_http_status": 404,
+      "results": {
+        "FISUSDT": 404,
+        "FXSUSDT": 404,
+        "PORT3USDT": 404,
+        "QUICKUSDT": 404,
+        "SLERFUSDT": 404
+      }
+    },
+    {
+      "kind": "daily_checksum",
+      "path_template": "/data/futures/um/daily/fundingRate/{symbol}/{symbol}-fundingRate-2026-06-15.zip.CHECKSUM",
+      "expected_http_status": 404,
+      "results": {
+        "FISUSDT": 404,
+        "FXSUSDT": 404,
+        "PORT3USDT": 404,
+        "QUICKUSDT": 404,
+        "SLERFUSDT": 404
+      }
+    }
+  ],
+  "summary": {
+    "request_count": 20,
+    "http_404_count": 20,
+    "other_status_count": 0,
+    "all_expected_404": true
+  },
+  "interpretation": "Corroborates the pre-frozen REST HTTP-200-empty observation; it is not a funding source and cannot be merged."
+}

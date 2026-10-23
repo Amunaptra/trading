@@ -1,0 +1,756 @@
+{
+  "causal_loss_explanation_verified": false,
+  "denominator": 6,
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "implementation_sha256": "8807252da918950b492b974b1f012f04ae92d9dae5b02e4b5bc7b787943b75d6",
+  "input_pins": {
+    "policy": "5567657975b32079730088fe1fa197fbf97dc74dbddfcf65c546d59c75a8362c",
+    "risk": "0ba22688f56fa6a38b1b4027e07f631d20dffc1491c0f41e4bf618d21df71796",
+    "source": "9d22261bc960faa64965246709331f5383fee10c751c3bf7a713090616c66e62"
+  },
+  "native_replay": {
+    "comparables": 6,
+    "economic_validation": false,
+    "exchange_requests": 0,
+    "financial_writes": 0,
+    "live_rule_changed": false,
+    "outcomes": {
+      "profit_lock": 2,
+      "stop": 2,
+      "tp1": 2
+    },
+    "rows": [
+      {
+        "baseline": {
+          "entry_extension_r": 0.14804845222072932,
+          "first_breakout_close_time": 1791761699999,
+          "frozen_breakout_level": 0.001965,
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "remaining_target_space_r": 6.682368775235549,
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791761699999,
+          "signal_reference": 0.001954,
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "stop_price": 0.0020283,
+          "target_price": 0.0018054000000000004
+        },
+        "candidate": "29bc78c533deb8bac1a87370de14ab727caa945ec32a23468a7bd2d3b75f14a3",
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE",
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "original_native_reproduced": true,
+        "outcome": "profit_lock",
+        "side": "short",
+        "symbol": "CKBUSDT",
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true
+      },
+      {
+        "baseline": {
+          "entry_extension_r": 0.19302949061662242,
+          "first_breakout_close_time": 1791750299999,
+          "frozen_breakout_level": 0.13328,
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "remaining_target_space_r": 2.624664879356582,
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791750299999,
+          "signal_reference": 0.13256,
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "stop_price": 0.13629,
+          "target_price": 0.12510000000000004
+        },
+        "candidate": "e44d437a68aff4c395d5cb62d09e46c33fdd24912d35da7cf3e67a2c7474f0ad",
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE",
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "original_native_reproduced": true,
+        "outcome": "profit_lock",
+        "side": "short",
+        "symbol": "MAGICUSDT",
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true
+      },
+      {
+        "baseline": {
+          "entry_extension_r": 0.05263157894736227,
+          "first_breakout_close_time": 1791741899999,
+          "frozen_breakout_level": 2.381,
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "remaining_target_space_r": 2.2631578947368114,
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791741899999,
+          "signal_reference": 2.38,
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "stop_price": 2.399,
+          "target_price": 2.3419999999999996
+        },
+        "candidate": "798c17cf0e4df7661af0e70a14ca121ece824f4bba98c742689969db85e7e899",
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE",
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "original_native_reproduced": true,
+        "outcome": "tp1",
+        "side": "short",
+        "symbol": "ORCAUSDT",
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true
+      },
+      {
+        "baseline": {
+          "entry_extension_r": 0.06849315068493333,
+          "first_breakout_close_time": 1791749399999,
+          "frozen_breakout_level": 0.06406,
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "remaining_target_space_r": 11.623287671232857,
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791749399999,
+          "signal_reference": 0.06396,
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "stop_price": 0.06542,
+          "target_price": 0.06104
+        },
+        "candidate": "365324245211db85d5b1abd70b89560b50fba32d3d6a60213415e6e7cd4b74c9",
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE",
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "original_native_reproduced": true,
+        "outcome": "stop",
+        "side": "short",
+        "symbol": "SUSDT",
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true
+      },
+      {
+        "baseline": {
+          "entry_extension_r": 0.23922413793103534,
+          "first_breakout_close_time": 1791743699999,
+          "frozen_breakout_level": 0.0017054,
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "remaining_target_space_r": 3.737068965517255,
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791743699999,
+          "signal_reference": 0.0017165,
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "stop_price": 0.0016701,
+          "target_price": 0.0018092999999999996
+        },
+        "candidate": "9896caebad67db2899e61f139139460c8617c80a873716939abeaae690d05a67",
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE",
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "original_native_reproduced": true,
+        "outcome": "tp1",
+        "side": "long",
+        "symbol": "CKBUSDT",
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true
+      },
+      {
+        "baseline": {
+          "entry_extension_r": 0.2647058823529421,
+          "first_breakout_close_time": 1791749099999,
+          "frozen_breakout_level": 0.9182,
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "remaining_target_space_r": 4.372549019607798,
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791749099999,
+          "signal_reference": 0.9209,
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "stop_price": 0.9107,
+          "target_price": 0.9413000000000002
+        },
+        "candidate": "ed1b33753f7bec4fdb3ff21f9e8bafc66b326321e709dd111f268fa9a7d06a40",
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE",
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "original_native_reproduced": true,
+        "outcome": "stop",
+        "side": "long",
+        "symbol": "APTUSDT",
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true
+      }
+    ],
+    "unavailable": [],
+    "unchanged_without_momentum_movement": 6,
+    "unchanged_zero_5m_volume": 6
+  },
+  "rows": [
+    {
+      "candidate": "29bc78c533deb8bac1a87370de14ab727caa945ec32a23468a7bd2d3b75f14a3",
+      "current_is_first_closed_cross": true,
+      "first_closed_cross": 1791761699999,
+      "net": "1.35322158",
+      "origin": {
+        "ambiguous_pivots": 0,
+        "bars_since_first_cross": 0,
+        "bars_since_origin": 7,
+        "clock_basis": "CLOSED_5M_PRICE_PROJECTION_NOT_TICK_OR_RECEIPT_REPLAY",
+        "directional_origin_to_close_pct": 5.599304314218076,
+        "directional_origin_to_peak_pct": 6.343301608773371,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "leg": {
+          "boundary": {
+            "confirmed_at": 1791759599999,
+            "kind": "LOW",
+            "pivot_at": 1791758999999,
+            "price": 0.001965
+          },
+          "failed_at": null,
+          "first_cross": 1791761699999,
+          "identity": "0465dcf89733e2e4b5746153c4999c908f7f0ea6abf7ff31970f7ea1217302e5",
+          "origin": {
+            "confirmed_at": 1791760199999,
+            "kind": "HIGH",
+            "pivot_at": 1791759599999,
+            "price": 0.0020699
+          },
+          "peak": 0.0019386,
+          "side": "short"
+        },
+        "observed_at": 1791761699999,
+        "retained_prefix_start": 1791737999999,
+        "retracement_from_peak_pct": 0.7943877024656995,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorTwoTurnImpulseOriginV3.0.0-research",
+        "side": "short",
+        "status": "OBSERVED_ACTIVE_LEG",
+        "symbol": "CKBUSDT",
+        "unknown_pre_prefix_history": true
+      },
+      "original_source_evidence_id": "3dcf10ef58f86b15ae0f7d9bb6c8c26424e2916a75787524456dd4f4acb3c98a",
+      "outcome": "profit_lock",
+      "semantics": {
+        "candidate": "29bc78c533deb8bac1a87370de14ab727caa945ec32a23468a7bd2d3b75f14a3",
+        "cohort": "NEW_SIX_AFTER206",
+        "context_archetype": "OPPOSED/OPPOSED",
+        "hourly_extension_r": 0.0,
+        "hourly_impulse_age": 0,
+        "hourly_reference": 0.0020561,
+        "hourly_remaining_room_r": 4.128153144022934,
+        "hourly_risk_distance": 0.0001450043104303677,
+        "hourly_to_native_risk_ratio": 1.9516057931408894,
+        "initial_risk": "3.6138366",
+        "native_extension_r": 0.14804845222072932,
+        "native_reference": 0.001954,
+        "native_remaining_room_r": 6.682368775235549,
+        "native_risk_distance": 7.42999999999998e-05,
+        "net": "1.35322158",
+        "net_r": "0.3744556629926211937750588945",
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R",
+        "side": "short",
+        "symbol": "CKBUSDT"
+      },
+      "shape": {
+        "candidate": "29bc78c533deb8bac1a87370de14ab727caa945ec32a23468a7bd2d3b75f14a3",
+        "cohort": "NEW_SIX_AFTER206",
+        "decision_time": 1791759599999,
+        "directional_body_label": "FAVORABLE",
+        "features": {
+          "base_directional_displacement_fraction": "0.05360824742268041237113402062",
+          "base_path_efficiency": "0.03291139240506329113924050633",
+          "base_start_to_signal_fraction": "0.5798969072164948453608247423",
+          "base_start_to_signal_r": "1.514131897711978465679676985",
+          "last_three_directional_displacement_r": "0.8882907133243606998654104980",
+          "signal_directional_body_fraction": "0.7256778309409888357256778309",
+          "signal_directional_close_location": "0.7543859649122807017543859649"
+        },
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "side": "short",
+        "signal_close": 1791761699999,
+        "symbol": "CKBUSDT",
+        "undefined_fields": [],
+        "volume_status": "CAPTURED_NOT_ANALYZED"
+      },
+      "side": "short",
+      "signal_close": 1791761699999,
+      "symbol": "CKBUSDT"
+    },
+    {
+      "candidate": "e44d437a68aff4c395d5cb62d09e46c33fdd24912d35da7cf3e67a2c7474f0ad",
+      "current_is_first_closed_cross": true,
+      "first_closed_cross": 1791750299999,
+      "net": "2.05063281",
+      "origin": {
+        "ambiguous_pivots": 2,
+        "bars_since_first_cross": 49,
+        "bars_since_origin": 56,
+        "clock_basis": "CLOSED_5M_PRICE_PROJECTION_NOT_TICK_OR_RECEIPT_REPLAY",
+        "directional_origin_to_close_pct": -2.6165041028023084,
+        "directional_origin_to_peak_pct": 4.962068431645754,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "leg": {
+          "boundary": {
+            "confirmed_at": 1791733799999,
+            "kind": "LOW",
+            "pivot_at": 1791733199999,
+            "price": 0.12641
+          },
+          "failed_at": 1791739799999,
+          "first_cross": 1791735599999,
+          "identity": "a7120199e88c5163721180505dd213ca127737da88d981329c8ed389bf912192",
+          "origin": {
+            "confirmed_at": 1791734099999,
+            "kind": "HIGH",
+            "pivot_at": 1791733499999,
+            "price": 0.12918
+          },
+          "peak": 0.12277,
+          "side": "short"
+        },
+        "observed_at": 1791750299999,
+        "retained_prefix_start": 1791727199999,
+        "retracement_from_peak_pct": 7.97426081290218,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorTwoTurnImpulseOriginV3.0.0-research",
+        "side": "short",
+        "status": "FAILED_ORIGIN",
+        "symbol": "MAGICUSDT",
+        "unknown_pre_prefix_history": true
+      },
+      "original_source_evidence_id": "6eefec69baba3822a3e82c7a873dc1e5c91966544ad1406abb6fa13aa42a9eef",
+      "outcome": "profit_lock",
+      "semantics": {
+        "candidate": "e44d437a68aff4c395d5cb62d09e46c33fdd24912d35da7cf3e67a2c7474f0ad",
+        "cohort": "NEW_SIX_AFTER206",
+        "context_archetype": "OPPOSED/OPPOSED",
+        "hourly_extension_r": 0.0,
+        "hourly_impulse_age": 0,
+        "hourly_reference": 0.13475,
+        "hourly_remaining_room_r": 1.1395713377751477,
+        "hourly_risk_distance": 0.010512724919344905,
+        "hourly_to_native_risk_ratio": 2.818424911352534,
+        "initial_risk": "2.5606130",
+        "native_extension_r": 0.19302949061662242,
+        "native_reference": 0.13256,
+        "native_remaining_room_r": 2.624664879356582,
+        "native_risk_distance": 0.0037299999999999833,
+        "net": "2.05063281",
+        "net_r": "0.8008366785609539590715192026",
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R",
+        "side": "short",
+        "symbol": "MAGICUSDT"
+      },
+      "shape": {
+        "candidate": "e44d437a68aff4c395d5cb62d09e46c33fdd24912d35da7cf3e67a2c7474f0ad",
+        "cohort": "NEW_SIX_AFTER206",
+        "decision_time": 1791748799999,
+        "directional_body_label": "FAVORABLE",
+        "features": {
+          "base_directional_displacement_fraction": "0.1482300884955752212389380531",
+          "base_path_efficiency": "0.09318497913769123783031988873",
+          "base_start_to_signal_fraction": "0.6327433628318584070796460177",
+          "base_start_to_signal_r": "0.7667560321715817694369973190",
+          "last_three_directional_displacement_r": "0.7292225201072386058981233244",
+          "signal_directional_body_fraction": "0.5480769230769230769230769231",
+          "signal_directional_close_location": "0.8846153846153846153846153846"
+        },
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "side": "short",
+        "signal_close": 1791750299999,
+        "symbol": "MAGICUSDT",
+        "undefined_fields": [],
+        "volume_status": "CAPTURED_NOT_ANALYZED"
+      },
+      "side": "short",
+      "signal_close": 1791750299999,
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "candidate": "798c17cf0e4df7661af0e70a14ca121ece824f4bba98c742689969db85e7e899",
+      "current_is_first_closed_cross": true,
+      "first_closed_cross": 1791741899999,
+      "net": "0.97997280",
+      "origin": {
+        "ambiguous_pivots": 0,
+        "bars_since_first_cross": 0,
+        "bars_since_origin": 5,
+        "clock_basis": "CLOSED_5M_PRICE_PROJECTION_NOT_TICK_OR_RECEIPT_REPLAY",
+        "directional_origin_to_close_pct": 1.1217282924802714,
+        "directional_origin_to_peak_pct": 1.2879102617366074,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "leg": {
+          "boundary": {
+            "confirmed_at": 1791738899999,
+            "kind": "LOW",
+            "pivot_at": 1791738299999,
+            "price": 2.381
+          },
+          "failed_at": null,
+          "first_cross": 1791741899999,
+          "identity": "59b396b2f7f804c73aa5f11b4c0781c2f6b7fb600db407a6a13d7a5dbd700b9f",
+          "origin": {
+            "confirmed_at": 1791740999999,
+            "kind": "HIGH",
+            "pivot_at": 1791740399999,
+            "price": 2.407
+          },
+          "peak": 2.376,
+          "side": "short"
+        },
+        "observed_at": 1791741899999,
+        "retained_prefix_start": 1791719999999,
+        "retracement_from_peak_pct": 0.1683501683501685,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorTwoTurnImpulseOriginV3.0.0-research",
+        "side": "short",
+        "status": "OBSERVED_ACTIVE_LEG",
+        "symbol": "ORCAUSDT",
+        "unknown_pre_prefix_history": true
+      },
+      "original_source_evidence_id": "62244da25314030d96c6b30e300b60bba69ac9fd750bb7e8e68550818e62c74b",
+      "outcome": "tp1",
+      "semantics": {
+        "candidate": "798c17cf0e4df7661af0e70a14ca121ece824f4bba98c742689969db85e7e899",
+        "cohort": "NEW_SIX_AFTER206",
+        "context_archetype": "OPPOSED/OPPOSED",
+        "hourly_extension_r": 0.0,
+        "hourly_impulse_age": 0,
+        "hourly_reference": 2.386,
+        "hourly_remaining_room_r": 0.887652055502943,
+        "hourly_risk_distance": 0.05520180987159047,
+        "hourly_to_native_risk_ratio": 2.905358414294216,
+        "initial_risk": "0.83200000",
+        "native_extension_r": 0.05263157894736227,
+        "native_reference": 2.38,
+        "native_remaining_room_r": 2.2631578947368114,
+        "native_risk_distance": 0.019000000000000128,
+        "net": "0.97997280",
+        "net_r": "1.177851923076923076923076923",
+        "outcome": "tp1",
+        "route": "CLOSED_5M_BREAKOUT",
+        "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R",
+        "side": "short",
+        "symbol": "ORCAUSDT"
+      },
+      "shape": {
+        "candidate": "798c17cf0e4df7661af0e70a14ca121ece824f4bba98c742689969db85e7e899",
+        "cohort": "NEW_SIX_AFTER206",
+        "decision_time": 1791741599999,
+        "directional_body_label": "FAVORABLE",
+        "features": {
+          "base_directional_displacement_fraction": "0.3846153846153846153846153846",
+          "base_path_efficiency": "0.1724137931034482758620689655",
+          "base_start_to_signal_fraction": "0.6153846153846153846153846154",
+          "base_start_to_signal_r": "0.8421052631578947368421052632",
+          "last_three_directional_displacement_r": "0.8421052631578947368421052632",
+          "signal_directional_body_fraction": "0.5",
+          "signal_directional_close_location": "0.6666666666666666666666666667"
+        },
+        "outcome": "tp1",
+        "route": "CLOSED_5M_BREAKOUT",
+        "side": "short",
+        "signal_close": 1791741899999,
+        "symbol": "ORCAUSDT",
+        "undefined_fields": [],
+        "volume_status": "CAPTURED_NOT_ANALYZED"
+      },
+      "side": "short",
+      "signal_close": 1791741899999,
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "candidate": "365324245211db85d5b1abd70b89560b50fba32d3d6a60213415e6e7cd4b74c9",
+      "current_is_first_closed_cross": true,
+      "first_closed_cross": 1791749399999,
+      "net": "-2.23775600",
+      "origin": {
+        "ambiguous_pivots": 0,
+        "clock_basis": "CLOSED_5M_PRICE_PROJECTION_NOT_TICK_OR_RECEIPT_REPLAY",
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "leg": null,
+        "observed_at": 1791749399999,
+        "retained_prefix_start": 1791727199999,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorTwoTurnImpulseOriginV3.0.0-research",
+        "side": "short",
+        "status": "NO_CAUSAL_TWO_TURN_LEG_OBSERVED",
+        "symbol": "SUSDT",
+        "unknown_pre_prefix_history": true
+      },
+      "original_source_evidence_id": "4fecfa645ac10a7b5e3f22893f0e785a5144198a2fd8520f82492380a2973490",
+      "outcome": "stop",
+      "semantics": {
+        "candidate": "365324245211db85d5b1abd70b89560b50fba32d3d6a60213415e6e7cd4b74c9",
+        "cohort": "NEW_SIX_AFTER206",
+        "context_archetype": "OPPOSED/OPPOSED",
+        "hourly_extension_r": 0.0,
+        "hourly_impulse_age": 0,
+        "hourly_reference": 0.06521,
+        "hourly_remaining_room_r": 5.455639475463313,
+        "hourly_risk_distance": 0.0033396634953508724,
+        "hourly_to_native_risk_ratio": 2.287440750240319,
+        "initial_risk": "2.4753600",
+        "native_extension_r": 0.06849315068493333,
+        "native_reference": 0.06396,
+        "native_remaining_room_r": 11.623287671232857,
+        "native_risk_distance": 0.001460000000000003,
+        "net": "-2.23775600",
+        "net_r": "-0.9040123456790123456790123457",
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R",
+        "side": "short",
+        "symbol": "SUSDT"
+      },
+      "shape": {
+        "candidate": "365324245211db85d5b1abd70b89560b50fba32d3d6a60213415e6e7cd4b74c9",
+        "cohort": "NEW_SIX_AFTER206",
+        "decision_time": 1791748799999,
+        "directional_body_label": "FAVORABLE",
+        "features": {
+          "base_directional_displacement_fraction": "0.1890243902439024390243902439",
+          "base_path_efficiency": "0.1085180863477246207701283547",
+          "base_start_to_signal_fraction": "0.4207317073170731707317073171",
+          "base_start_to_signal_r": "1.417808219178082191780821918",
+          "last_three_directional_displacement_r": "0.7054794520547945205479452055",
+          "signal_directional_body_fraction": "0.4186046511627906976744186047",
+          "signal_directional_close_location": "0.5581395348837209302325581395"
+        },
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "side": "short",
+        "signal_close": 1791749399999,
+        "symbol": "SUSDT",
+        "undefined_fields": [],
+        "volume_status": "CAPTURED_NOT_ANALYZED"
+      },
+      "side": "short",
+      "signal_close": 1791749399999,
+      "symbol": "SUSDT"
+    },
+    {
+      "candidate": "9896caebad67db2899e61f139139460c8617c80a873716939abeaae690d05a67",
+      "current_is_first_closed_cross": true,
+      "first_closed_cross": 1791743699999,
+      "net": "4.94521904",
+      "origin": {
+        "ambiguous_pivots": 0,
+        "bars_since_first_cross": 64,
+        "bars_since_origin": 72,
+        "clock_basis": "CLOSED_5M_PRICE_PROJECTION_NOT_TICK_OR_RECEIPT_REPLAY",
+        "directional_origin_to_close_pct": 17.77015437392795,
+        "directional_origin_to_peak_pct": 29.667238421955393,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "leg": {
+          "boundary": {
+            "confirmed_at": 1791722099999,
+            "kind": "HIGH",
+            "pivot_at": 1791721499999,
+            "price": 0.001505
+          },
+          "failed_at": null,
+          "first_cross": 1791724499999,
+          "identity": "59055273bae5db7232cfac866d04726daf701fe4a5e8e5ae99432cdd72455474",
+          "origin": {
+            "confirmed_at": 1791722699999,
+            "kind": "LOW",
+            "pivot_at": 1791722099999,
+            "price": 0.0014575
+          },
+          "peak": 0.0018899,
+          "side": "long"
+        },
+        "observed_at": 1791743699999,
+        "retained_prefix_start": 1791719999999,
+        "retracement_from_peak_pct": 9.17508862902799,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorTwoTurnImpulseOriginV3.0.0-research",
+        "side": "long",
+        "status": "OBSERVED_ACTIVE_LEG",
+        "symbol": "CKBUSDT",
+        "unknown_pre_prefix_history": true
+      },
+      "original_source_evidence_id": "555c3aec5edc425057fc509a1fcf7f9bc767484c4bf87b8300d61d79db19db61",
+      "outcome": "tp1",
+      "semantics": {
+        "candidate": "9896caebad67db2899e61f139139460c8617c80a873716939abeaae690d05a67",
+        "cohort": "NEW_SIX_AFTER206",
+        "context_archetype": "ALIGNED/ALIGNED",
+        "hourly_extension_r": 2.8161707520606076,
+        "hourly_impulse_age": 14,
+        "hourly_reference": 0.0016669,
+        "hourly_remaining_room_r": 2.246891154595761,
+        "hourly_risk_distance": 9.924824330892873e-05,
+        "hourly_to_native_risk_ratio": 2.1389707609682995,
+        "initial_risk": "2.8253442",
+        "native_extension_r": 0.23922413793103534,
+        "native_reference": 0.0017165,
+        "native_remaining_room_r": 3.737068965517255,
+        "native_risk_distance": 4.639999999999983e-05,
+        "net": "4.94521904",
+        "net_r": "1.750306755545041202413497088",
+        "outcome": "tp1",
+        "route": "CLOSED_5M_BREAKOUT",
+        "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R",
+        "side": "long",
+        "symbol": "CKBUSDT"
+      },
+      "shape": {
+        "candidate": "9896caebad67db2899e61f139139460c8617c80a873716939abeaae690d05a67",
+        "cohort": "NEW_SIX_AFTER206",
+        "decision_time": 1791741599999,
+        "directional_body_label": "FAVORABLE",
+        "features": {
+          "base_directional_displacement_fraction": "-0.2256880733944954128440366972",
+          "base_path_efficiency": "0.09816440542697525937749401437",
+          "base_start_to_signal_fraction": "0.6844036697247706422018348624",
+          "base_start_to_signal_r": "0.8038793103448275862068965517",
+          "last_three_directional_displacement_r": "0.9913793103448275862068965517",
+          "signal_directional_body_fraction": "0.7313829787234042553191489362",
+          "signal_directional_close_location": "0.8351063829787234042553191489"
+        },
+        "outcome": "tp1",
+        "route": "CLOSED_5M_BREAKOUT",
+        "side": "long",
+        "signal_close": 1791743699999,
+        "symbol": "CKBUSDT",
+        "undefined_fields": [],
+        "volume_status": "CAPTURED_NOT_ANALYZED"
+      },
+      "side": "long",
+      "signal_close": 1791743699999,
+      "symbol": "CKBUSDT"
+    },
+    {
+      "candidate": "ed1b33753f7bec4fdb3ff21f9e8bafc66b326321e709dd111f268fa9a7d06a40",
+      "current_is_first_closed_cross": true,
+      "first_closed_cross": 1791749099999,
+      "net": "-1.10193471",
+      "origin": {
+        "ambiguous_pivots": 0,
+        "bars_since_first_cross": 0,
+        "bars_since_origin": 2,
+        "clock_basis": "CLOSED_5M_PRICE_PROJECTION_NOT_TICK_OR_RECEIPT_REPLAY",
+        "directional_origin_to_close_pct": 1.1200175689030525,
+        "directional_origin_to_peak_pct": 1.2517843417151726,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "leg": {
+          "boundary": {
+            "confirmed_at": 1791748499999,
+            "kind": "HIGH",
+            "pivot_at": 1791747899999,
+            "price": 0.9153
+          },
+          "failed_at": null,
+          "first_cross": 1791749099999,
+          "identity": "39c1b9efd6a9a56a06335550ee0618a2f2035bba12b8dde6d98be88e5dd5735d",
+          "origin": {
+            "confirmed_at": 1791749099999,
+            "kind": "LOW",
+            "pivot_at": 1791748499999,
+            "price": 0.9107
+          },
+          "peak": 0.9221,
+          "side": "long"
+        },
+        "observed_at": 1791749099999,
+        "retained_prefix_start": 1791727199999,
+        "retracement_from_peak_pct": 0.13013772909662497,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorTwoTurnImpulseOriginV3.0.0-research",
+        "side": "long",
+        "status": "OBSERVED_ACTIVE_LEG",
+        "symbol": "APTUSDT",
+        "unknown_pre_prefix_history": true
+      },
+      "original_source_evidence_id": "b574ba08aab4853b1625013aa7b3dc7a2f7fdffbbb0fa525aa1bec99f926f70a",
+      "outcome": "stop",
+      "semantics": {
+        "candidate": "ed1b33753f7bec4fdb3ff21f9e8bafc66b326321e709dd111f268fa9a7d06a40",
+        "cohort": "NEW_SIX_AFTER206",
+        "context_archetype": "ALIGNED/ALIGNED",
+        "hourly_extension_r": 2.817478266461994,
+        "hourly_impulse_age": 9,
+        "hourly_reference": 0.9146,
+        "hourly_remaining_room_r": 1.9070431351451567,
+        "hourly_risk_distance": 0.026690534189792066,
+        "hourly_to_native_risk_ratio": 2.6167190382148835,
+        "initial_risk": "1.017080",
+        "native_extension_r": 0.2647058823529421,
+        "native_reference": 0.9209,
+        "native_remaining_room_r": 4.372549019607798,
+        "native_risk_distance": 0.010200000000000098,
+        "net": "-1.10193471",
+        "net_r": "-1.083429730208046564675345106",
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R",
+        "side": "long",
+        "symbol": "APTUSDT"
+      },
+      "shape": {
+        "candidate": "ed1b33753f7bec4fdb3ff21f9e8bafc66b326321e709dd111f268fa9a7d06a40",
+        "cohort": "NEW_SIX_AFTER206",
+        "decision_time": 1791748799999,
+        "directional_body_label": "FAVORABLE",
+        "features": {
+          "base_directional_displacement_fraction": "0.2804878048780487804878048780",
+          "base_path_efficiency": "0.1284916201117318435754189944",
+          "base_start_to_signal_fraction": "1.048780487804878048780487805",
+          "base_start_to_signal_r": "0.8431372549019607843137254902",
+          "last_three_directional_displacement_r": "0.8529411764705882352941176471",
+          "signal_directional_body_fraction": "0.7901234567901234567901234568",
+          "signal_directional_close_location": "0.8518518518518518518518518519"
+        },
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "side": "long",
+        "signal_close": 1791749099999,
+        "symbol": "APTUSDT",
+        "undefined_fields": [],
+        "volume_status": "CAPTURED_NOT_ANALYZED"
+      },
+      "side": "long",
+      "signal_close": 1791749099999,
+      "symbol": "APTUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "threshold_search": false,
+  "unknown": []
+}

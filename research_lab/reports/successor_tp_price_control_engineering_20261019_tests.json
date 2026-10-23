@@ -1,0 +1,33 @@
+{
+  "tests_run": 33,
+  "errors": 0,
+  "failures": 0,
+  "skipped": 0,
+  "passed": true,
+  "baseline_unchanged": true,
+  "baseline_hashes": {
+    "execution_layer_v4/config/settings.json": "8fe46552279e5a8f98c912794ae1ff67b546a565c7e7bb87b0c1f44e3f372c95",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a",
+    "execution_layer_v4/config/successor_evaluation_v2.json": "59fcad046b9c532b18f7c7243acf45e96b0f8b87ae2bcc090e1389f5c987778d",
+    "execution_layer_v4/successor_demo_consumer_v2.py": "7667bee5c7b8b63a888a46ac6bf8e8e32905037202c896cb1a8f98089820e81a",
+    "execution_layer_v4/successor_demo_gateway_v2.py": "17ef11eb578f2ca767c09ac6a7f26c11e21f1e45612b3d95508e1148b5f1b671",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "fe2cb84bd79b4fcb53ebf3d50ee20b84a1994e3053c8f897893c990808efb960",
+    "execution_layer_v4/src/successor_reservations_v2.py": "c94f2e7a4119c676b958659b0fd491a5c85b3ffe0bfff7d798bd69cf89ebc708",
+    "execution_layer_v4/src/successor_exit_execution_v2.py": "601bb422f678e3f68019837dd0fb69cdfcd3a2170ebbdc2b87847667e8bc83c3",
+    "execution_layer_v4/protect_position_once.py": "e2c6998fc3f127e76a045d0c42674700fb0263d2286684f6580f0af819f55ac7"
+  },
+  "candidate_hashes": {
+    "successor_tp_price_control_v1.py": "d84586dc48429907bab6c08cea1aec04fbad8987aeb9e672e22a19b7cb392cb4",
+    "test_tp_price_control_in_image_20261019.py": "16fd261c81f0cc0dd24524400f869ab2d24fb2ddc8ea8b86b131b194badaf1db",
+    "test_successor_tp_price_control_v1.py": "f2e4663dfde0482defe67154880d5b5740ad1e62130426d25945524c1b6b05d2"
+  },
+  "network_denied": true,
+  "production_file_writes_denied": true,
+  "consumer_state": "ACTIVE_DEMO",
+  "orders_enabled": true,
+  "status_age_ms": 583,
+  "consumer_epoch_unchanged": true,
+  "natural_activation_changed": false,
+  "actual_exchange_acceptance": false,
+  "overall_goal_complete": false
+}

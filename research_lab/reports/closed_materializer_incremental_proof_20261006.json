@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "tests": 6,
+  "skips": 0,
+  "baseline_sha": "81daabaf82a6775cefa8ca27212bfb70b382c95ae63609c487e3c1dda3d62da9",
+  "installed_sha": "9756bff1cc2e0e4df7eb3538de16ebe6b001512f87d44f564770ff7bf4fe16f1",
+  "timings": {
+    "baseline": {
+      "seconds": 0.4361955170024885,
+      "rows": 119,
+      "parity": {
+        "count_match": true,
+        "outcome_match": true,
+        "latest_20_match": true,
+        "net_pnl_match": true
+      },
+      "changed_rows": null
+    },
+    "incremental": {
+      "seconds": 0.15037888099323027,
+      "rows": 119,
+      "parity": {
+        "count_match": true,
+        "outcome_match": true,
+        "latest_20_match": true,
+        "net_pnl_match": true,
+        "full_payload_match": true
+      },
+      "changed_rows": 0
+    }
+  },
+  "source_rows": 119,
+  "exchange_writes": 0,
+  "ledger_changed": false,
+  "policy_changed": false,
+  "restart": false
+}

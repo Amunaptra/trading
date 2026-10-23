@@ -1,0 +1,19 @@
+{
+  "backup": "/mnt/SlotEng/Project/trading/backups/external_close_contract_stage_20261008T225252Z",
+  "tests": 9,
+  "skips": 0,
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "network": "none",
+  "hashes": {
+    "successor_external_close_v2.py": "b4847f4426060e087c8d18ae0e7eb35dbbb22356dae29db16dfab717a8672e1c",
+    "test_successor_external_close_v2.py": "cff7f6d909b196dff9eb0e88dab11502d2188fa43b57f5dc4b2176a649d30ae5",
+    "replay_successor_external_close_contract.py": "ca7db58ed2f6ec964092da3e062a4f302bd6498d95471ce2c32689128c5a1969"
+  },
+  "passed": true,
+  "canonical_code_changed": false,
+  "actual_replay": "/mnt/SlotEng/Project/trading/research_lab/reports/successor_external_contract_replay_20261008T225221Z.json",
+  "actual_signed_demo_gets": 10,
+  "exchange_writes": 0,
+  "ledger_writes": 0,
+  "automatic_recovery_enabled": false
+}

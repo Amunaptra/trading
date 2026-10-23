@@ -1,0 +1,1670 @@
+{
+  "manifest_sha256": "26bacba886204f2be8a9ffd85b37513cdc27e68d057795e3a52308429ea86f87",
+  "source_manifest": {
+    "results": [
+      {
+        "symbol": "ADAUSDT",
+        "sha256": "dd438a0c0556c755b56a2d2b26746bce21259e7c5b889625a583858183b94325",
+        "events": 64
+      },
+      {
+        "symbol": "XRPUSDT",
+        "sha256": "f087e3b625d9b698681ae5ab534496099ee1d5b5e0fbf6b0fa73d0d2de5c2a61",
+        "events": 58
+      },
+      {
+        "symbol": "AVAXUSDT",
+        "sha256": "8b0f024b2e875023c5da903382070c06e4571010d024f94eaf430ea857e30ea0",
+        "events": 80
+      },
+      {
+        "symbol": "BNBUSDT",
+        "sha256": "23106c290b0b71181f93f389163cc8798a84319a63fe1e53f63ee76fce8cd861",
+        "events": 86
+      },
+      {
+        "symbol": "LINKUSDT",
+        "sha256": "9e3c5ba732a22d8e574433724bdfeae48899c44259bac8e4c9e836c081c330df",
+        "events": 38
+      },
+      {
+        "symbol": "DOGEUSDT",
+        "sha256": "449d0c2094f340d17bb6439f3673128e40cd627a93f478efebc413035558baed",
+        "events": 52
+      },
+      {
+        "symbol": "BTCUSDT",
+        "sha256": "0ce5cc3b0c58a74efabab087c49246a8cefeb4eccc19266907fd866d69080122",
+        "events": 60
+      },
+      {
+        "symbol": "SUIUSDT",
+        "sha256": "6f2e33aeaa431154a5a399daf53f7e67c2422eba0bb9d4486ca47d376cfa56eb",
+        "events": 72
+      },
+      {
+        "symbol": "SOLUSDT",
+        "sha256": "d75a705d67cfc6e8fb7975fb29413971ac418dc30804fd123962110ac82cbe35",
+        "events": 52
+      },
+      {
+        "symbol": "ETHUSDT",
+        "sha256": "f58f0bccc8d5bc44cf134a9b98ee76200e56c5d7a63e3ef2ab8a67a52a1c7fcc",
+        "events": 82
+      }
+    ],
+    "errors": [],
+    "all_symbols_completed": true,
+    "observer_sha256": "5646fdec38866802a9a2bceef72a99d7741cb9d7304a16ba690960ad0bb265ba",
+    "implementation_sha256": "f4e7cda0b72878512fd65845a4f2ef92bf6976ea5afbbf53c63b36d0c0746de4",
+    "contract_sha256": "6f0eb1190833261e101c6b85630254e44aa513f36a61ae9e9907166d70defe14",
+    "dependency_sha256": {
+      "analyze_successor_historical_price_layer.py": "1f68142d935dcf8822a42188158333c80c792f61ae150bfdd883f939b755d09b",
+      "analyze_successor_impulse_birth_payoff.py": "3d1b76ed4aa4856712903ba5b79af3572a760114824ae1449fe233c21e46e6ee",
+      "analyze_successor_motif_payoff.py": "1eeca23094a77a66149f11b31d7ce56e1cab75ef743d1ee7ebc30ad6650322d7",
+      "impulse_origin_v3.py": "5646fdec38866802a9a2bceef72a99d7741cb9d7304a16ba690960ad0bb265ba"
+    },
+    "threshold_search": false,
+    "economic_validation": false,
+    "financial_writes": 0,
+    "exchange_requests": 0
+  },
+  "total_births": 644,
+  "groups": [
+    {
+      "side": "all",
+      "n": 644,
+      "states": {
+        "TARGET_FIRST": 101,
+        "STOP_FIRST": 336,
+        "NO_TOUCH": 207
+      },
+      "resolved": 437,
+      "ideal_mean_r": "-0.3066361556064073226544622426",
+      "stress_10bp_mean_r": "-0.4973023681844158703660104423"
+    },
+    {
+      "side": "long",
+      "n": 455,
+      "states": {
+        "TARGET_FIRST": 60,
+        "NO_TOUCH": 146,
+        "STOP_FIRST": 249
+      },
+      "resolved": 309,
+      "ideal_mean_r": "-0.4174757281553398058252427184",
+      "stress_10bp_mean_r": "-0.5715378244169745556918005437"
+    },
+    {
+      "side": "short",
+      "n": 189,
+      "states": {
+        "STOP_FIRST": 87,
+        "NO_TOUCH": 61,
+        "TARGET_FIRST": 41
+      },
+      "resolved": 128,
+      "ideal_mean_r": "-0.0390625",
+      "stress_10bp_mean_r": "-0.3180933371230046690717202748"
+    }
+  ],
+  "partitions": [
+    {
+      "scope": "month",
+      "label": "2025-02",
+      "side": "all",
+      "n": 174,
+      "states": {
+        "TARGET_FIRST": 13,
+        "STOP_FIRST": 101,
+        "NO_TOUCH": 60
+      },
+      "resolved": 114,
+      "ideal_mean_r": "-0.6578947368421052631578947368",
+      "stress_10bp_mean_r": "-0.8285395631454707676811886375"
+    },
+    {
+      "scope": "month",
+      "label": "2025-02",
+      "side": "long",
+      "n": 159,
+      "states": {
+        "TARGET_FIRST": 11,
+        "NO_TOUCH": 52,
+        "STOP_FIRST": 96
+      },
+      "resolved": 107,
+      "ideal_mean_r": "-0.6915887850467289719626168224",
+      "stress_10bp_mean_r": "-0.8589737810760901612136160507"
+    },
+    {
+      "scope": "month",
+      "label": "2025-02",
+      "side": "short",
+      "n": 15,
+      "states": {
+        "STOP_FIRST": 5,
+        "TARGET_FIRST": 2,
+        "NO_TOUCH": 8
+      },
+      "resolved": 7,
+      "ideal_mean_r": "-0.1428571428571428571428571429",
+      "stress_10bp_mean_r": "-0.363330803348860037971226749"
+    },
+    {
+      "scope": "month",
+      "label": "2025-03",
+      "side": "all",
+      "n": 71,
+      "states": {
+        "STOP_FIRST": 41,
+        "NO_TOUCH": 14,
+        "TARGET_FIRST": 16
+      },
+      "resolved": 57,
+      "ideal_mean_r": "-0.1578947368421052631578947368",
+      "stress_10bp_mean_r": "-0.2924595956258058074156492907"
+    },
+    {
+      "scope": "month",
+      "label": "2025-03",
+      "side": "long",
+      "n": 69,
+      "states": {
+        "TARGET_FIRST": 16,
+        "NO_TOUCH": 13,
+        "STOP_FIRST": 40
+      },
+      "resolved": 56,
+      "ideal_mean_r": "-0.1428571428571428571428571429",
+      "stress_10bp_mean_r": "-0.2794078296447302372650527312"
+    },
+    {
+      "scope": "month",
+      "label": "2025-03",
+      "side": "short",
+      "n": 2,
+      "states": {
+        "STOP_FIRST": 1,
+        "NO_TOUCH": 1
+      },
+      "resolved": 1,
+      "ideal_mean_r": "-1",
+      "stress_10bp_mean_r": "-1.023358490566037735849056604"
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "all",
+      "n": 34,
+      "states": {
+        "NO_TOUCH": 13,
+        "TARGET_FIRST": 4,
+        "STOP_FIRST": 17
+      },
+      "resolved": 21,
+      "ideal_mean_r": "-0.4285714285714285714285714286",
+      "stress_10bp_mean_r": "-0.5298787862604780456296250733"
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "n": 34,
+      "states": {
+        "NO_TOUCH": 13,
+        "TARGET_FIRST": 4,
+        "STOP_FIRST": 17
+      },
+      "resolved": 21,
+      "ideal_mean_r": "-0.4285714285714285714285714286",
+      "stress_10bp_mean_r": "-0.5298787862604780456296250733"
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "all",
+      "n": 20,
+      "states": {
+        "NO_TOUCH": 10,
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 3
+      },
+      "resolved": 10,
+      "ideal_mean_r": "-0.1",
+      "stress_10bp_mean_r": "-0.3707919140207057181973411502"
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "n": 20,
+      "states": {
+        "NO_TOUCH": 10,
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 3
+      },
+      "resolved": 10,
+      "ideal_mean_r": "-0.1",
+      "stress_10bp_mean_r": "-0.3707919140207057181973411502"
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "all",
+      "n": 1,
+      "states": {
+        "NO_TOUCH": 1
+      },
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "n": 1,
+      "states": {
+        "NO_TOUCH": 1
+      },
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "all",
+      "n": 63,
+      "states": {
+        "STOP_FIRST": 32,
+        "NO_TOUCH": 15,
+        "TARGET_FIRST": 16
+      },
+      "resolved": 48,
+      "ideal_mean_r": "0",
+      "stress_10bp_mean_r": "-0.2923126888003821079549121546"
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "n": 63,
+      "states": {
+        "STOP_FIRST": 32,
+        "NO_TOUCH": 15,
+        "TARGET_FIRST": 16
+      },
+      "resolved": 48,
+      "ideal_mean_r": "0",
+      "stress_10bp_mean_r": "-0.2923126888003821079549121546"
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "all",
+      "n": 38,
+      "states": {
+        "STOP_FIRST": 17,
+        "NO_TOUCH": 10,
+        "TARGET_FIRST": 11
+      },
+      "resolved": 28,
+      "ideal_mean_r": "0.1785714285714285714285714286",
+      "stress_10bp_mean_r": "-0.08525124219136976012288073214"
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "n": 38,
+      "states": {
+        "STOP_FIRST": 17,
+        "NO_TOUCH": 10,
+        "TARGET_FIRST": 11
+      },
+      "resolved": 28,
+      "ideal_mean_r": "0.1785714285714285714285714286",
+      "stress_10bp_mean_r": "-0.08525124219136976012288073214"
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "all",
+      "n": 30,
+      "states": {
+        "NO_TOUCH": 11,
+        "STOP_FIRST": 13,
+        "TARGET_FIRST": 6
+      },
+      "resolved": 19,
+      "ideal_mean_r": "-0.05263157894736842105263157895",
+      "stress_10bp_mean_r": "-0.4027168202112135710249324782"
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "n": 30,
+      "states": {
+        "NO_TOUCH": 11,
+        "STOP_FIRST": 13,
+        "TARGET_FIRST": 6
+      },
+      "resolved": 19,
+      "ideal_mean_r": "-0.05263157894736842105263157895",
+      "stress_10bp_mean_r": "-0.4027168202112135710249324782"
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "all",
+      "n": 42,
+      "states": {
+        "STOP_FIRST": 23,
+        "TARGET_FIRST": 4,
+        "NO_TOUCH": 15
+      },
+      "resolved": 27,
+      "ideal_mean_r": "-0.5555555555555555555555555556",
+      "stress_10bp_mean_r": "-0.7168822292007087056365995459"
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "n": 21,
+      "states": {
+        "STOP_FIRST": 11,
+        "TARGET_FIRST": 1,
+        "NO_TOUCH": 9
+      },
+      "resolved": 12,
+      "ideal_mean_r": "-0.75",
+      "stress_10bp_mean_r": "-0.8320108098899504091149340762"
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "n": 21,
+      "states": {
+        "STOP_FIRST": 12,
+        "NO_TOUCH": 6,
+        "TARGET_FIRST": 3
+      },
+      "resolved": 15,
+      "ideal_mean_r": "-0.4",
+      "stress_10bp_mean_r": "-0.6247793646493153428539319214"
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "all",
+      "n": 92,
+      "states": {
+        "NO_TOUCH": 36,
+        "STOP_FIRST": 48,
+        "TARGET_FIRST": 8
+      },
+      "resolved": 56,
+      "ideal_mean_r": "-0.5714285714285714285714285714",
+      "stress_10bp_mean_r": "-0.7114854336921098983488559757"
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "n": 92,
+      "states": {
+        "NO_TOUCH": 36,
+        "STOP_FIRST": 48,
+        "TARGET_FIRST": 8
+      },
+      "resolved": 56,
+      "ideal_mean_r": "-0.5714285714285714285714285714",
+      "stress_10bp_mean_r": "-0.7114854336921098983488559757"
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "all",
+      "n": 37,
+      "states": {
+        "NO_TOUCH": 14,
+        "STOP_FIRST": 16,
+        "TARGET_FIRST": 7
+      },
+      "resolved": 23,
+      "ideal_mean_r": "-0.08695652173913043478260869565",
+      "stress_10bp_mean_r": "-0.2859573876489867984139146863"
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "n": 37,
+      "states": {
+        "NO_TOUCH": 14,
+        "STOP_FIRST": 16,
+        "TARGET_FIRST": 7
+      },
+      "resolved": 23,
+      "ideal_mean_r": "-0.08695652173913043478260869565",
+      "stress_10bp_mean_r": "-0.2859573876489867984139146863"
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "all",
+      "n": 42,
+      "states": {
+        "STOP_FIRST": 21,
+        "NO_TOUCH": 8,
+        "TARGET_FIRST": 13
+      },
+      "resolved": 34,
+      "ideal_mean_r": "0.1470588235294117647058823529",
+      "stress_10bp_mean_r": "-0.04459900814012654804144675174"
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "n": 42,
+      "states": {
+        "STOP_FIRST": 21,
+        "NO_TOUCH": 8,
+        "TARGET_FIRST": 13
+      },
+      "resolved": 34,
+      "ideal_mean_r": "0.1470588235294117647058823529",
+      "stress_10bp_mean_r": "-0.04459900814012654804144675174"
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "n": 0,
+      "states": {},
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "symbol",
+      "label": "ADAUSDT",
+      "side": "all",
+      "n": 64,
+      "states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 31,
+        "NO_TOUCH": 23
+      },
+      "resolved": 41,
+      "ideal_mean_r": "-0.2682926829268292682926829268",
+      "stress_10bp_mean_r": "-0.4228413194390073450620531029"
+    },
+    {
+      "scope": "symbol",
+      "label": "ADAUSDT",
+      "side": "long",
+      "n": 61,
+      "states": {
+        "TARGET_FIRST": 10,
+        "NO_TOUCH": 22,
+        "STOP_FIRST": 29
+      },
+      "resolved": 39,
+      "ideal_mean_r": "-0.2307692307692307692307692308",
+      "stress_10bp_mean_r": "-0.3875948232418785490178236051"
+    },
+    {
+      "scope": "symbol",
+      "label": "ADAUSDT",
+      "side": "short",
+      "n": 3,
+      "states": {
+        "STOP_FIRST": 2,
+        "NO_TOUCH": 1
+      },
+      "resolved": 2,
+      "ideal_mean_r": "-1",
+      "stress_10bp_mean_r": "-1.110147995283018867924528302"
+    },
+    {
+      "scope": "symbol",
+      "label": "XRPUSDT",
+      "side": "all",
+      "n": 58,
+      "states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 31,
+        "NO_TOUCH": 17
+      },
+      "resolved": 41,
+      "ideal_mean_r": "-0.2682926829268292682926829268",
+      "stress_10bp_mean_r": "-0.4443792186901987268505042712"
+    },
+    {
+      "scope": "symbol",
+      "label": "XRPUSDT",
+      "side": "long",
+      "n": 52,
+      "states": {
+        "TARGET_FIRST": 8,
+        "STOP_FIRST": 28,
+        "NO_TOUCH": 16
+      },
+      "resolved": 36,
+      "ideal_mean_r": "-0.3333333333333333333333333333",
+      "stress_10bp_mean_r": "-0.4976656458898425771587836667"
+    },
+    {
+      "scope": "symbol",
+      "label": "XRPUSDT",
+      "side": "short",
+      "n": 6,
+      "states": {
+        "TARGET_FIRST": 2,
+        "STOP_FIRST": 3,
+        "NO_TOUCH": 1
+      },
+      "resolved": 5,
+      "ideal_mean_r": "0.2",
+      "stress_10bp_mean_r": "-0.0607169428527630046308926228"
+    },
+    {
+      "scope": "symbol",
+      "label": "AVAXUSDT",
+      "side": "all",
+      "n": 80,
+      "states": {
+        "TARGET_FIRST": 9,
+        "STOP_FIRST": 46,
+        "NO_TOUCH": 25
+      },
+      "resolved": 55,
+      "ideal_mean_r": "-0.5090909090909090909090909091",
+      "stress_10bp_mean_r": "-0.6458294718360531601484478451"
+    },
+    {
+      "scope": "symbol",
+      "label": "AVAXUSDT",
+      "side": "long",
+      "n": 76,
+      "states": {
+        "TARGET_FIRST": 9,
+        "STOP_FIRST": 45,
+        "NO_TOUCH": 22
+      },
+      "resolved": 54,
+      "ideal_mean_r": "-0.5",
+      "stress_10bp_mean_r": "-0.6360381136465291120253826226"
+    },
+    {
+      "scope": "symbol",
+      "label": "AVAXUSDT",
+      "side": "short",
+      "n": 4,
+      "states": {
+        "STOP_FIRST": 1,
+        "NO_TOUCH": 3
+      },
+      "resolved": 1,
+      "ideal_mean_r": "-1",
+      "stress_10bp_mean_r": "-1.174562814070351758793969849"
+    },
+    {
+      "scope": "symbol",
+      "label": "BNBUSDT",
+      "side": "all",
+      "n": 86,
+      "states": {
+        "NO_TOUCH": 21,
+        "STOP_FIRST": 46,
+        "TARGET_FIRST": 19
+      },
+      "resolved": 65,
+      "ideal_mean_r": "-0.1230769230769230769230769231",
+      "stress_10bp_mean_r": "-0.4005319909536318235999474812"
+    },
+    {
+      "scope": "symbol",
+      "label": "BNBUSDT",
+      "side": "long",
+      "n": 11,
+      "states": {
+        "STOP_FIRST": 6,
+        "NO_TOUCH": 5
+      },
+      "resolved": 6,
+      "ideal_mean_r": "-1",
+      "stress_10bp_mean_r": "-1.321886409593596125248168114"
+    },
+    {
+      "scope": "symbol",
+      "label": "BNBUSDT",
+      "side": "short",
+      "n": 75,
+      "states": {
+        "NO_TOUCH": 16,
+        "STOP_FIRST": 40,
+        "TARGET_FIRST": 19
+      },
+      "resolved": 59,
+      "ideal_mean_r": "-0.03389830508474576271186440678",
+      "stress_10bp_mean_r": "-0.3068349314309235895340267390"
+    },
+    {
+      "scope": "symbol",
+      "label": "LINKUSDT",
+      "side": "all",
+      "n": 38,
+      "states": {
+        "NO_TOUCH": 15,
+        "STOP_FIRST": 20,
+        "TARGET_FIRST": 3
+      },
+      "resolved": 23,
+      "ideal_mean_r": "-0.6086956521739130434782608696",
+      "stress_10bp_mean_r": "-0.6928503492164247987962951209"
+    },
+    {
+      "scope": "symbol",
+      "label": "LINKUSDT",
+      "side": "long",
+      "n": 31,
+      "states": {
+        "NO_TOUCH": 10,
+        "STOP_FIRST": 18,
+        "TARGET_FIRST": 3
+      },
+      "resolved": 21,
+      "ideal_mean_r": "-0.5714285714285714285714285714",
+      "stress_10bp_mean_r": "-0.6521748024836358780719788119"
+    },
+    {
+      "scope": "symbol",
+      "label": "LINKUSDT",
+      "side": "short",
+      "n": 7,
+      "states": {
+        "STOP_FIRST": 2,
+        "NO_TOUCH": 5
+      },
+      "resolved": 2,
+      "ideal_mean_r": "-1",
+      "stress_10bp_mean_r": "-1.119943589910708466401616372"
+    },
+    {
+      "scope": "symbol",
+      "label": "DOGEUSDT",
+      "side": "all",
+      "n": 52,
+      "states": {
+        "NO_TOUCH": 20,
+        "STOP_FIRST": 25,
+        "TARGET_FIRST": 7
+      },
+      "resolved": 32,
+      "ideal_mean_r": "-0.34375",
+      "stress_10bp_mean_r": "-0.4945563402007742348842358453"
+    },
+    {
+      "scope": "symbol",
+      "label": "DOGEUSDT",
+      "side": "long",
+      "n": 51,
+      "states": {
+        "NO_TOUCH": 19,
+        "STOP_FIRST": 25,
+        "TARGET_FIRST": 7
+      },
+      "resolved": 32,
+      "ideal_mean_r": "-0.34375",
+      "stress_10bp_mean_r": "-0.4945563402007742348842358453"
+    },
+    {
+      "scope": "symbol",
+      "label": "DOGEUSDT",
+      "side": "short",
+      "n": 1,
+      "states": {
+        "NO_TOUCH": 1
+      },
+      "resolved": 0,
+      "ideal_mean_r": null,
+      "stress_10bp_mean_r": null
+    },
+    {
+      "scope": "symbol",
+      "label": "BTCUSDT",
+      "side": "all",
+      "n": 60,
+      "states": {
+        "STOP_FIRST": 24,
+        "NO_TOUCH": 26,
+        "TARGET_FIRST": 10
+      },
+      "resolved": 34,
+      "ideal_mean_r": "-0.1176470588235294117647058824",
+      "stress_10bp_mean_r": "-0.5419364863013598063444094385"
+    },
+    {
+      "scope": "symbol",
+      "label": "BTCUSDT",
+      "side": "long",
+      "n": 22,
+      "states": {
+        "STOP_FIRST": 9,
+        "NO_TOUCH": 9,
+        "TARGET_FIRST": 4
+      },
+      "resolved": 13,
+      "ideal_mean_r": "-0.07692307692307692307692307692",
+      "stress_10bp_mean_r": "-0.4533751742703080214735689851"
+    },
+    {
+      "scope": "symbol",
+      "label": "BTCUSDT",
+      "side": "short",
+      "n": 38,
+      "states": {
+        "NO_TOUCH": 17,
+        "STOP_FIRST": 15,
+        "TARGET_FIRST": 6
+      },
+      "resolved": 21,
+      "ideal_mean_r": "-0.1428571428571428571428571429",
+      "stress_10bp_mean_r": "-0.5967601556539156731692154333"
+    },
+    {
+      "scope": "symbol",
+      "label": "SUIUSDT",
+      "side": "all",
+      "n": 72,
+      "states": {
+        "STOP_FIRST": 37,
+        "NO_TOUCH": 24,
+        "TARGET_FIRST": 11
+      },
+      "resolved": 48,
+      "ideal_mean_r": "-0.3125",
+      "stress_10bp_mean_r": "-0.4206917047941870069410436802"
+    },
+    {
+      "scope": "symbol",
+      "label": "SUIUSDT",
+      "side": "long",
+      "n": 64,
+      "states": {
+        "STOP_FIRST": 35,
+        "NO_TOUCH": 21,
+        "TARGET_FIRST": 8
+      },
+      "resolved": 43,
+      "ideal_mean_r": "-0.4418604651162790697674418605",
+      "stress_10bp_mean_r": "-0.5457892711159867379938395672"
+    },
+    {
+      "scope": "symbol",
+      "label": "SUIUSDT",
+      "side": "short",
+      "n": 8,
+      "states": {
+        "NO_TOUCH": 3,
+        "TARGET_FIRST": 3,
+        "STOP_FIRST": 2
+      },
+      "resolved": 5,
+      "ideal_mean_r": "0.8",
+      "stress_10bp_mean_r": "0.6551473655732906801130009466"
+    },
+    {
+      "scope": "symbol",
+      "label": "SOLUSDT",
+      "side": "all",
+      "n": 52,
+      "states": {
+        "STOP_FIRST": 30,
+        "NO_TOUCH": 18,
+        "TARGET_FIRST": 4
+      },
+      "resolved": 34,
+      "ideal_mean_r": "-0.6470588235294117647058823529",
+      "stress_10bp_mean_r": "-0.8038310780981790953105678621"
+    },
+    {
+      "scope": "symbol",
+      "label": "SOLUSDT",
+      "side": "long",
+      "n": 44,
+      "states": {
+        "STOP_FIRST": 28,
+        "NO_TOUCH": 14,
+        "TARGET_FIRST": 2
+      },
+      "resolved": 30,
+      "ideal_mean_r": "-0.8",
+      "stress_10bp_mean_r": "-0.9423080826866387131848907313"
+    },
+    {
+      "scope": "symbol",
+      "label": "SOLUSDT",
+      "side": "short",
+      "n": 8,
+      "states": {
+        "NO_TOUCH": 4,
+        "STOP_FIRST": 2,
+        "TARGET_FIRST": 2
+      },
+      "resolved": 4,
+      "ideal_mean_r": "0.5",
+      "stress_10bp_mean_r": "0.2347464563152680387468536562"
+    },
+    {
+      "scope": "symbol",
+      "label": "ETHUSDT",
+      "side": "all",
+      "n": 82,
+      "states": {
+        "TARGET_FIRST": 18,
+        "NO_TOUCH": 18,
+        "STOP_FIRST": 46
+      },
+      "resolved": 64,
+      "ideal_mean_r": "-0.15625",
+      "stress_10bp_mean_r": "-0.3515505083158663934581380184"
+    },
+    {
+      "scope": "symbol",
+      "label": "ETHUSDT",
+      "side": "long",
+      "n": 43,
+      "states": {
+        "TARGET_FIRST": 9,
+        "STOP_FIRST": 26,
+        "NO_TOUCH": 8
+      },
+      "resolved": 35,
+      "ideal_mean_r": "-0.2285714285714285714285714286",
+      "stress_10bp_mean_r": "-0.4040605042634762386928583611"
+    },
+    {
+      "scope": "symbol",
+      "label": "ETHUSDT",
+      "side": "short",
+      "n": 39,
+      "states": {
+        "NO_TOUCH": 10,
+        "STOP_FIRST": 20,
+        "TARGET_FIRST": 9
+      },
+      "resolved": 29,
+      "ideal_mean_r": "-0.06896551724137931034482758621",
+      "stress_10bp_mean_r": "-0.2881763752756476147265789838"
+    }
+  ],
+  "proof": [
+    {
+      "symbol": "ADAUSDT",
+      "result_sha256": "dd438a0c0556c755b56a2d2b26746bce21259e7c5b889625a583858183b94325",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-02.zip",
+          "sha256": "d332d2aa82ac0e702f8d22e498a0f21c1e08b1a98b305aa83aea612d19a753bf",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-03.zip",
+          "sha256": "353f7b94434fccb77f83efdc25d154ce1a2c829ca1b51dc86d9ffa1843c35c96",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-04.zip",
+          "sha256": "fc0286fef2fafa5654a4e2f1bbf40c22227d1bedd5d46ae4f96aac78338d3de2",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-05.zip",
+          "sha256": "bc80a9bc19896a254774c2df931fcae611600c135cb3f6023af097cf77fe6a19",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-06.zip",
+          "sha256": "bddd3c4165dc2e6bc52b1dbb9e543c7ae4043b1567b2262d415bef6ae2118f84",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-07.zip",
+          "sha256": "a3809adae25f2b771c997f24c76f5a30392fe8ed77827baa48de552e72471604",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-08.zip",
+          "sha256": "133e24fd8f17cdbe1c06730ffa4bd022153652128dcc833fc05b7be704abebea",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-09.zip",
+          "sha256": "f098e76ddd288cfc43168f8825e5962e513b2250eb067ef34802abb2d0fcf7ca",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-10.zip",
+          "sha256": "a70a391652b31e486a8e3fbcf8ed242fcc7805d7034f978a7b9566bb450a1e98",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-11.zip",
+          "sha256": "80df2f9e79b5ae6f49819e8b69ef17951d27f9c9c5846d3dd6f08011ffb5ab52",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2025-12.zip",
+          "sha256": "7c54971dcaee1e4fd0f494831034aedc07d1d0cb6db8c9030bc71447f5c30062",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/5m/ADAUSDT-5m-2026-01.zip",
+          "sha256": "67b9b17af5ce8be294e7edb2a347aae0512154947d6e67aff60ae19f1d22ccf9",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "XRPUSDT",
+      "result_sha256": "f087e3b625d9b698681ae5ab534496099ee1d5b5e0fbf6b0fa73d0d2de5c2a61",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-02.zip",
+          "sha256": "be6168df3f10489a7fa4f5a027852a2143116a66e581ff78c800c9c93d65f0ab",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-03.zip",
+          "sha256": "eb1664e591ef679f77866c86d507d9ae037f0b5c57e5c76065f06f3566c0cf85",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-04.zip",
+          "sha256": "5ac75e26b0eca00ceb65fcd6ee9259166cbf46d0800f88064e06b588dee82824",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-05.zip",
+          "sha256": "d7d9a608b3871a762c43df0a210bbf0fe529f8a9d7a5a482ba0cf41c9f1caace",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-06.zip",
+          "sha256": "49804ab782f8245ac3d91b206aa06960bc5a6ebedca84f7a994bb4e582284e6a",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-07.zip",
+          "sha256": "5869b00e6f64a8fa848ebd80b0383d34b7ee72e3335ec47a0501c8b4251679f2",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-08.zip",
+          "sha256": "85be15dac005103b9ad573633474cda084eecb93d6b6e5c0a959fa23b0a2ba72",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-09.zip",
+          "sha256": "5c3b186e6b1f28cad3b11f0fe87d21c4a75d43a47f24c91be030cf4c99c12931",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-10.zip",
+          "sha256": "55ebcdb4149379434796d0cd8c8c3c498233a5ad2b19e240d29b717378829d04",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-11.zip",
+          "sha256": "3fd9fa3976726a95cd774f5f2cec7c2cbfc56c152e9f9f5425c6f70e42cdd279",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2025-12.zip",
+          "sha256": "2cbffc01c05d216978cd5a48ff5073d8b7d622906b5d46b658e3be8d93d443fe",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2026-01.zip",
+          "sha256": "df729cb88d94399ecf78f6babe2d51bb3d4423cad17c6fd5e95986711fe83871",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "AVAXUSDT",
+      "result_sha256": "8b0f024b2e875023c5da903382070c06e4571010d024f94eaf430ea857e30ea0",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-02.zip",
+          "sha256": "6de3f7d70fc04db48ab89e5a593bd565592c14e2bc8442a59f9fd2186d181d58",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-03.zip",
+          "sha256": "2d07c6f204e3aa65bbb637d1b3e37044a7439a219359db64e1342a5525bac31c",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-04.zip",
+          "sha256": "97eaeb98829ab5e74c8ef31d21e4c57b6f6e9af91688f5ddab63f97e17c69575",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-05.zip",
+          "sha256": "0eaa63c555a0bb51ddcf7357bb1925b966820c16d3efc9e819ddcb47ae27cf47",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-06.zip",
+          "sha256": "c8a2aa3364f40e34a8a00a26eac6a9332b1de848340d97eff6b7cc5a5b6dbc34",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-07.zip",
+          "sha256": "fedbf98cb32b74e3248d8b17379ec1d9493f7c905883481c3809674a2ec4188c",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-08.zip",
+          "sha256": "8e29fdb801202da0fb8e93e8bc2a15aaee565b0e3430b68266caac428aecc0da",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-09.zip",
+          "sha256": "f5df84b3f471c4c732aa18a456c179af9c9813a9841a6c92e72b1948a31430ee",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-10.zip",
+          "sha256": "4c29a6215021badb73c4889b68a79b8d39bb1aadafd9e6db199d82a36e634010",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-11.zip",
+          "sha256": "794ea72bf6297740c688d9f17b70e26423e98c5790a81a5cff4d1aec63581b9d",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2025-12.zip",
+          "sha256": "3657bd8ccaa4f236c80fe05e5b098a7b4dd788e8954227ad0720a3ec72cebc01",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/5m/AVAXUSDT-5m-2026-01.zip",
+          "sha256": "9baf3877589c10a3289bb57130075b477788760503c921e84147c3ddb09cfd7e",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "BNBUSDT",
+      "result_sha256": "23106c290b0b71181f93f389163cc8798a84319a63fe1e53f63ee76fce8cd861",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-02.zip",
+          "sha256": "11d76f5a67f7600741da753949d07a4e3f34f6876a9e85a0a8f108fd4b3f6b61",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-03.zip",
+          "sha256": "e295e714a074cb6f0761759d64a8065d53f392637697ef0f04450c4b12a08552",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-04.zip",
+          "sha256": "7735dfca3dd690825a743f816be5c3039cd626867eeccf46a3f5e0fd2d8a7683",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-05.zip",
+          "sha256": "6ed5a2bb6143a1c09680b473408b6628663bc7ecad62322d8c1a34532e557941",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-06.zip",
+          "sha256": "e683588f2be6c2835a95cc9bfa60616f66e0dd227ebd32c515f677d4ad63e906",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-07.zip",
+          "sha256": "a2f6d98970824eed785fac826f4d4b817409685c601dc9e14bce9eb0aabf321a",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-08.zip",
+          "sha256": "78f8b628e7f22f8b31bad7b00cffeab2b5220dd1ee3fb7582ae4015020f455ca",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-09.zip",
+          "sha256": "5ce670f46a3c87d5770d6d584b66cc2252b5db0f86510ccee12cb8c665059ab3",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-10.zip",
+          "sha256": "688f1b22151e44487f0966566b02c5f8d30207a8cac32232830da864d40f3d50",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-11.zip",
+          "sha256": "170e786f15bc6a367a18ba1f636134db7477b3930108860d414e6775e960f78f",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2025-12.zip",
+          "sha256": "fcc7a8f8657fc1d9ae7ad2f41464eac7d4ed1299035aca99479c67d01ee24250",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2026-01.zip",
+          "sha256": "c7f246c1b5ce4e56db910d110914aa01aad24d1d37fe7f4b0783dfa95c477a8f",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "LINKUSDT",
+      "result_sha256": "9e3c5ba732a22d8e574433724bdfeae48899c44259bac8e4c9e836c081c330df",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-02.zip",
+          "sha256": "fd45d546d29dbe9d416a83f3b060b75b2de6f5baf41f0952fbe4d339afbd965f",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-03.zip",
+          "sha256": "50fb58e2d1d82d7b04d4fbc06b7e8ee791ee40027320b671862ae667ed4b79b9",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-04.zip",
+          "sha256": "6ec5234b3bc5b9c74b42757179315e8515a13fab10a27ff3e42a6408b9652699",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-05.zip",
+          "sha256": "df4b8b18811de77c95cc43447e04d8615afcd84218dae3f9d7f24e8270715197",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-06.zip",
+          "sha256": "cf790451682a1cd984ecad6fff48527bb88239823d83f978f224516f47e6d785",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-07.zip",
+          "sha256": "7dd71063033210b2b69c2a50867ac5f47b8907c7099917e18711be8dec123e1f",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-08.zip",
+          "sha256": "9e9cf4f36efbc2d0dadb824ac9b274e13f807865e877e6662575e1609abd3221",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-09.zip",
+          "sha256": "ddd13bd452dcd799c90b489328bfc12bb778a80301617569af0079003fa9699d",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-10.zip",
+          "sha256": "b241fe086d620f7b8da72a04b36bbf7fd8c715d75b735972b4210073b57489d1",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-11.zip",
+          "sha256": "a571b4705b888365b350b64cc05c6b0e4f1bc0e92b1dab3025d555a0440bf5c8",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2025-12.zip",
+          "sha256": "4a30f0034ba51fe70d826e94c2415674e360e441bbe66d10d0e9939454e07c1b",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/LINKUSDT/5m/LINKUSDT-5m-2026-01.zip",
+          "sha256": "5c973b903f170f471a602d342406ef6199ab089ed25932f9b6fca9044f67db01",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "result_sha256": "449d0c2094f340d17bb6439f3673128e40cd627a93f478efebc413035558baed",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-02.zip",
+          "sha256": "1a8e8451cd534b5a11ac7b56f88bf472424fe4337df2739d78eb64bc668192c0",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-03.zip",
+          "sha256": "a02cd29a9261d47c43dfd784360bcb3c8fb31d545d4a6d07e1dcf5f1ea48c521",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-04.zip",
+          "sha256": "b98b3f647035a6b3080e559860bc6bec52e53966d1cf4636e4641627deeab740",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-05.zip",
+          "sha256": "f413a4e1ea8effef2b293bed352297c36b4c879549bd0d41792f18a63549c0e4",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-06.zip",
+          "sha256": "aca45d60a675c1bd0ca53009470c89899f07fa262431bd184ae6e6592507f4d1",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-07.zip",
+          "sha256": "62528cb8c169ad1780acf0d0efb4fc40d046020900f5b667092fbee19d12fdf7",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-08.zip",
+          "sha256": "9d41f89b683ef8bcdca3fe4625858b9cb068451ca78a1b5e75195b4274175314",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-09.zip",
+          "sha256": "8db747b710a6c70bdeb48f21dea3af8183813bea640997949a41933b389156cd",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-10.zip",
+          "sha256": "a5afbc1b3d19db3d0974533a8a58ed4ee1e974ffa9c5754644c06c054765fcb8",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-11.zip",
+          "sha256": "d7bd84cc6cce26b250716b58018cba0c10fc5b656cd4a08c443610ed2c221ecb",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2025-12.zip",
+          "sha256": "6912fd75cc77b271f5879856a280e0eb28c980f1983bef08e0743b90d81c107d",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/DOGEUSDT/5m/DOGEUSDT-5m-2026-01.zip",
+          "sha256": "983b4dae5818ec0702630222fb6801251a9ff8f42f7ea402d3e69e0922d6881e",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "BTCUSDT",
+      "result_sha256": "0ce5cc3b0c58a74efabab087c49246a8cefeb4eccc19266907fd866d69080122",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-02.zip",
+          "sha256": "fdd6fb92b75bae5c02dd583b5be44ca6673d1807ce4b0c08160d3c5cf7677a46",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-03.zip",
+          "sha256": "46f83773b9cec38a09be429727a5a300ccca6d11c8e8ca5fa9545fad6eda131f",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-04.zip",
+          "sha256": "9eda69fd858e9ced7e72cfbb75bffe34458763c37c8ee73910e572b4baba21ed",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-05.zip",
+          "sha256": "073da284f178e72777abbfbcf79faa99fcf77bd69c4a678938abbf6cd7d14f5b",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-06.zip",
+          "sha256": "da39c04e24a90c87406b9030e1aaf376655ad59d4bc0496f38e4162a9babf514",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-07.zip",
+          "sha256": "2cea4750d51d9c064d674ec8d0d8d1f39448960284272fdc74698562c873bf0f",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-08.zip",
+          "sha256": "7f78f6f88ae1946f8bd8312a37d1d74b24e24d6b13bc37d2909ad7c8c0c7e9ae",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-09.zip",
+          "sha256": "dbfb8bc2f9343107c7a702acd6919d77060a8f7ea4b25359c71e5fc018a85209",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-10.zip",
+          "sha256": "fab262ca4318f8f65164ae33a020458439adc6f7bc2e59bbfce1886118d05a48",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-11.zip",
+          "sha256": "2759d4be0fe68cc2be3d4d91940fcd95abc69f0c31f25d0b6cb5e0629c625d2d",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-12.zip",
+          "sha256": "0e923a3d2ac4f6711d8c841220f4e5d2e479c1bdb40b41515eb250e16808304f",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-01.zip",
+          "sha256": "c092f3b26036f203bb5b11c28958574aa8501315ed26dd0f8c017051b9fb3abf",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "SUIUSDT",
+      "result_sha256": "6f2e33aeaa431154a5a399daf53f7e67c2422eba0bb9d4486ca47d376cfa56eb",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-02.zip",
+          "sha256": "d84c51a2ddcfd3807e2a46d8ca96c216d703269a07711e5c5eac2c978ee661f9",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-03.zip",
+          "sha256": "d05683d9eda4ee9347c1fe0cc94b415b080bddb6d7513cbc435a5a33cf5219fe",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-04.zip",
+          "sha256": "a52b72b5e4ba70e361dcc12149f113f3956bafbc6ad694fa66363d2df11db661",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-05.zip",
+          "sha256": "036de45c77a2257dbe6d095538127d44e5e258c29cd6f38be6fee8ae4379dec0",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-06.zip",
+          "sha256": "cedc6a0cc224969f1cfe813d5497a857f3e7081aa4834d18d73d6a42932c3f70",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-07.zip",
+          "sha256": "ad232756ae48ce14b0cdecc19b480852e762773f3c9cf09755d3984b14f0667a",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-08.zip",
+          "sha256": "4fd0809977e2a500fa87bda8c286df2a7a45d26fd6783c6d39685565583710ff",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-09.zip",
+          "sha256": "f85c39b22bf4af4fb8c813d3d74faee91b0bfd8600370c46fe57a389bfa74657",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-10.zip",
+          "sha256": "1c7625723efb5330e76fca4a720dfc6bf79a001806f8af705251cb1cd9983b12",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-11.zip",
+          "sha256": "02453bb6761c8a0beaee2c57dc810850e4bec7b461e9548460a7c403c1835488",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2025-12.zip",
+          "sha256": "09f1392035ed817040d565c95b6aaaa2b0d46a3713baf9417bc96852ec26320e",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SUIUSDT/5m/SUIUSDT-5m-2026-01.zip",
+          "sha256": "554af3ae94fc426337dbb7b19a8ffabbaf1f57609dec50a2ed745588106f37cc",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "SOLUSDT",
+      "result_sha256": "d75a705d67cfc6e8fb7975fb29413971ac418dc30804fd123962110ac82cbe35",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-02.zip",
+          "sha256": "949401dc2bb45a2129724f76980ac7bf1b727dbd99c11ba2a00dbe5dd1e2d5d7",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-03.zip",
+          "sha256": "8cd26ec13a57b7c00b8d7b1841897b3a7cebdf5e3b8a3597eceedf6d2d4acf36",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-04.zip",
+          "sha256": "195ff9c242b05b31f57fa26deb539ced27bf073b18f64f46f42c7fc6ff5ada0a",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-05.zip",
+          "sha256": "7529a74ab947967b3e197b19bae8f2f8a44b5631e356613317e6e074e7b57770",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-06.zip",
+          "sha256": "556c4bf5500f8e38cadd89239cf1b8f7cf84c66846e17d783b7e7d3f691978f3",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-07.zip",
+          "sha256": "7c3e09670eaa371e8575989bab8c0e73552f44ff390743ab9bea85550f0643ed",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-08.zip",
+          "sha256": "e3e36ffade2e1919d2e07bbccaa291f9f00b1ad0c2059df167c7a42181dd7860",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-09.zip",
+          "sha256": "4de20e68d09fb85ac8c33aeeb47fa923690c9d9f15a598ff66c8001e36ff3bc9",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-10.zip",
+          "sha256": "e218797f9e469136e06517289ebadff27a29a0cfe62209bd6bc3e006c54c422f",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-11.zip",
+          "sha256": "e1195984b59422e96b41327e37b4393cdec94c8afeadd9948e6e992b1e44ffc2",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-12.zip",
+          "sha256": "9caad04f478be09d9e71d51c7d0c1914c7dd5d93ab615f48d98d64593b386ae5",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2026-01.zip",
+          "sha256": "cf084f88d2a4fc9d69b3533e6292b22d3f63451d2a8d3a894d5a8abbe02bbb05",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    },
+    {
+      "symbol": "ETHUSDT",
+      "result_sha256": "f58f0bccc8d5bc44cf134a9b98ee76200e56c5d7a63e3ef2ab8a67a52a1c7fcc",
+      "archives": [
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-02.zip",
+          "sha256": "fd6d5b1919b937798227d73f96ee87c33f0181dd279df4652f2c626344ced507",
+          "rows": 8064
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-03.zip",
+          "sha256": "9f73747db3c7dd2e48574ddb8696dd2a7b685760ffc62a735d04b758afd09d8b",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-04.zip",
+          "sha256": "08402491b8db2e1e7dcb20cef48fb670706640f1ba5345b366de3522a57d3782",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-05.zip",
+          "sha256": "478f3a5333295e8a28864ed3561f5597acdc9d2017077d2e9850ea30e435d2a6",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-06.zip",
+          "sha256": "a546295240e8786b3f48670ae5e24f79381b338af97ed904de02adc73c03ce83",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-07.zip",
+          "sha256": "fd2af89a8b6dfddd3a2769bb5bd0244454340487a513ba99c86bb7425979c4d6",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-08.zip",
+          "sha256": "f2d7687eecda432ce840b1320f868f56ab9ea0c2304b5fc83cefc5684696b344",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-09.zip",
+          "sha256": "71ee9f99652c07dcea827cd8f870cce49e77203d4c938f80b1c15ac9a4cef473",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-10.zip",
+          "sha256": "597747fb89e6a6d2ed8029663a7f6310a5b8044b756cc59f4ce83dd3c34e95b2",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-11.zip",
+          "sha256": "49d6fe077f2f2da4febe18952866ff1b607d72a390306cd9fc74863dbfde4b89",
+          "rows": 8640
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-12.zip",
+          "sha256": "0723e20236ff44ecc65bc98b7e344fe6d1bcefd204e72684054064c295ca5c5e",
+          "rows": 8928
+        },
+        {
+          "path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2026-01.zip",
+          "sha256": "c0bd8615649919f64250f8a254b4a282933117e203f8cc9a831d3efd5a4e59d0",
+          "rows": 8928
+        }
+      ],
+      "input_bars": 105120
+    }
+  ],
+  "economic_validation": false,
+  "portfolio_simulated": false,
+  "book_cost_fills_reconstructed": false,
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "financial_writes": 0,
+  "exchange_requests": 0,
+  "scope": "HISTORICAL_TWO_TURN_FIRST_BIRTH_FIXED_2R_120M_CONDITIONAL_PRICE_TOUCH_NOT_NET_PNL"
+}

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "tests": 147,
+  "skips": 0,
+  "hashes": {
+    "execution_layer_v4/successor_demo_consumer_v2.py": "ab5c7ac8dd2da0bd0bb2ae3e73ccd78410484c6cec3a4cda344d4872d665e2d7",
+    "execution_layer_v4/tests/test_successor_full_prefetch_v2.py": "99f7160bf543990b73b76c4ffc484abcca6587bf8d8669c376e452c8d0731279"
+  },
+  "baseline": {
+    "execution_layer_v4/successor_demo_consumer_v2.py": "d0c16559e8c7eb69af233f48ca8d830fd0db9b846b9f83124a1a4739fbd6dcf7",
+    "execution_layer_v4/tests/test_successor_full_prefetch_v2.py": "7c593493fe6eddc63aba4fb8a323967e6186d7590120ab6fcd7b622ea4131c4a"
+  },
+  "modules": [
+    "research_lab.cpc_successor_v1.tests.test_full_universe_core",
+    "research_lab.cpc_successor_v1.tests.test_coverage_worker_v2",
+    "research_lab.cpc_successor_v1.tests.test_coverage_capacity64",
+    "execution_layer_v4.tests.test_successor_full_consumer_v2",
+    "execution_layer_v4.tests.test_successor_full_prefetch_v2",
+    "execution_layer_v4.tests.test_successor_demo_quotes_v2",
+    "tools.test_successor_full_universe_ops",
+    "execution_layer_v4.tests.test_successor_consumer_batch_v2",
+    "execution_layer_v4.tests.test_successor_dispatch_v2",
+    "execution_layer_v4.tests.test_ui_coverage_overview",
+    "tools.test_successor_full_qa_safety",
+    "execution_layer_v4.tests.test_successor_protection_v2",
+    "execution_layer_v4.tests.test_successor_v4_intent_v2",
+    "execution_layer_v4.tests.test_successor_exit_execution_v2",
+    "execution_layer_v4.tests.test_successor_partial_exit_v2"
+  ],
+  "exchange_writes": 0,
+  "canonical_code_changed": false
+}

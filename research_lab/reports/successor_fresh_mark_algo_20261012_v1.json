@@ -1,0 +1,564 @@
+{
+  "anonymous_demo_gets": 6,
+  "current_exchange_inventory_verified": false,
+  "denominator": 6,
+  "economic_validation": false,
+  "exchange_writes": 0,
+  "implementation_sha256": "0186a55e6e00b6ea4031127186f9fc956b531fd2aca4d48fe9a30bfc6312fdb3",
+  "input_sha256": {
+    "algos": "4ef35334abc5747e313afd88020c7b944621b71939e8714b73e1b5d11c531f1a",
+    "cohort": "2cc3f1d7bb9bc736ff315f398997627e8e64902de25e77b98d54442d3368334f",
+    "mark": "de45094b6760e2e56945a624a8c3d71317233531763f54d10367c3384682ce0c",
+    "public": "7c65ce4e02a304c6079ed952a4574487f48225acb83cd726a3042e174df1fed6"
+  },
+  "price_bases_not_assumed_equal": true,
+  "rows": [
+    {
+      "candidate": "3e0ae3f512da3b82e026ee02fbfeee71d223de94e2b6726eaf5b4d6837ff4aa5",
+      "closing_stop_was_original": false,
+      "entry_fill_to_closing_stop_create_ms": 522351,
+      "exact_owned_child": true,
+      "initial_emitted_stop": "0.02296",
+      "last_matched_point": {
+        "close_time": 1791769499999,
+        "mark_close": "0.02205000",
+        "mark_r": "0.7169811320754716981132075472",
+        "public_close": "0.0220700",
+        "public_r": "0.6792452830188679245283018868",
+        "signed_basis_r": "0.03773584905660377358490566038"
+      },
+      "mark_tick_price_at_trigger_unavailable": true,
+      "outcome": "profit_lock",
+      "points": [
+        {
+          "close_time": 1791768899999,
+          "mark_close": "0.02219000",
+          "mark_r": "0.4528301886792452830188679245",
+          "public_close": "0.0222100",
+          "public_r": "0.4150943396226415094339622642",
+          "signed_basis_r": "0.03773584905660377358490566038"
+        },
+        {
+          "close_time": 1791769199999,
+          "mark_close": "0.02197000",
+          "mark_r": "0.8679245283018867924528301887",
+          "public_close": "0.0220300",
+          "public_r": "0.7547169811320754716981132075",
+          "signed_basis_r": "0.1132075471698113207547169811"
+        },
+        {
+          "close_time": 1791769499999,
+          "mark_close": "0.02205000",
+          "mark_r": "0.7169811320754716981132075472",
+          "public_close": "0.0220700",
+          "public_r": "0.6792452830188679245283018868",
+          "signed_basis_r": "0.03773584905660377358490566038"
+        }
+      ],
+      "raw_initial_stop": "0.02296",
+      "realized_exit": "0.0220800",
+      "side": "short",
+      "symbol": "PLUMEUSDT",
+      "trigger_minute_ohlc_compatible": true,
+      "trigger_price": "0.0221400",
+      "trigger_time": 1791769766053,
+      "trigger_to_exit_update_ms": 2,
+      "working_type": "MARK_PRICE"
+    },
+    {
+      "candidate": "8297099edaa485298e81f93893b87f5253161ed905e93ac3ae7b91f0073374cb",
+      "closing_stop_was_original": false,
+      "entry_fill_to_closing_stop_create_ms": 2195433,
+      "exact_owned_child": true,
+      "initial_emitted_stop": "0.001887",
+      "last_matched_point": {
+        "close_time": 1791770099999,
+        "mark_close": "0.00176629",
+        "mark_r": "1.561652542372881355932203390",
+        "public_close": "0.0017658",
+        "public_r": "1.572033898305084745762711864",
+        "signed_basis_r": "-0.01038135593220338983050847458"
+      },
+      "mark_tick_price_at_trigger_unavailable": true,
+      "outcome": "profit_lock",
+      "points": [
+        {
+          "close_time": 1791767999999,
+          "mark_close": "0.00184187",
+          "mark_r": "-0.03961864406779661016949152542",
+          "public_close": "0.0018402",
+          "public_r": "-0.004237288135593220338983050847",
+          "signed_basis_r": "-0.03538135593220338983050847458"
+        },
+        {
+          "close_time": 1791768299999,
+          "mark_close": "0.00183694",
+          "mark_r": "0.06483050847457627118644067797",
+          "public_close": "0.0018395",
+          "public_r": "0.01059322033898305084745762712",
+          "signed_basis_r": "0.05423728813559322033898305085"
+        },
+        {
+          "close_time": 1791768599999,
+          "mark_close": "0.00182654",
+          "mark_r": "0.2851694915254237288135593220",
+          "public_close": "0.0018274",
+          "public_r": "0.2669491525423728813559322034",
+          "signed_basis_r": "0.01822033898305084745762711864"
+        },
+        {
+          "close_time": 1791768899999,
+          "mark_close": "0.00179500",
+          "mark_r": "0.9533898305084745762711864407",
+          "public_close": "0.0017949",
+          "public_r": "0.9555084745762711864406779661",
+          "signed_basis_r": "-0.002118644067796610169491525424"
+        },
+        {
+          "close_time": 1791769199999,
+          "mark_close": "0.00179000",
+          "mark_r": "1.059322033898305084745762712",
+          "public_close": "0.0017881",
+          "public_r": "1.099576271186440677966101695",
+          "signed_basis_r": "-0.04025423728813559322033898305"
+        },
+        {
+          "close_time": 1791769499999,
+          "mark_close": "0.00180000",
+          "mark_r": "0.8474576271186440677966101695",
+          "public_close": "0.0017982",
+          "public_r": "0.8855932203389830508474576271",
+          "signed_basis_r": "-0.03813559322033898305084745763"
+        },
+        {
+          "close_time": 1791769799999,
+          "mark_close": "0.00178815",
+          "mark_r": "1.098516949152542372881355932",
+          "public_close": "0.0017874",
+          "public_r": "1.114406779661016949152542373",
+          "signed_basis_r": "-0.01588983050847457627118644068"
+        },
+        {
+          "close_time": 1791770099999,
+          "mark_close": "0.00176629",
+          "mark_r": "1.561652542372881355932203390",
+          "public_close": "0.0017658",
+          "public_r": "1.572033898305084745762711864",
+          "signed_basis_r": "-0.01038135593220338983050847458"
+        }
+      ],
+      "raw_initial_stop": "0.0018872",
+      "realized_exit": "0.0018000",
+      "side": "short",
+      "symbol": "CKBUSDT",
+      "trigger_minute_ohlc_compatible": true,
+      "trigger_price": "0.0018020",
+      "trigger_time": 1791770381047,
+      "trigger_to_exit_update_ms": 2,
+      "working_type": "MARK_PRICE"
+    },
+    {
+      "candidate": "8cdcc243737fabcb6beb1cd177b39f4e4010800d5dffd5af7fbe6a556fa15041",
+      "closing_stop_was_original": true,
+      "entry_fill_to_closing_stop_create_ms": 1318,
+      "exact_owned_child": true,
+      "initial_emitted_stop": "0.5726",
+      "last_matched_point": {
+        "close_time": 1791767399999,
+        "mark_close": "0.57396902",
+        "mark_r": "-0.7755704918032786885245901639",
+        "public_close": "0.5732000",
+        "public_r": "-0.9016393442622950819672131148",
+        "signed_basis_r": "0.1260688524590163934426229508"
+      },
+      "mark_tick_price_at_trigger_unavailable": true,
+      "outcome": "stop",
+      "points": [
+        {
+          "close_time": 1791758699999,
+          "mark_close": "0.57770000",
+          "mark_r": "-0.1639344262295081967213114754",
+          "public_close": "0.5778000",
+          "public_r": "-0.1475409836065573770491803279",
+          "signed_basis_r": "-0.01639344262295081967213114754"
+        },
+        {
+          "close_time": 1791758999999,
+          "mark_close": "0.57820000",
+          "mark_r": "-0.08196721311475409836065573770",
+          "public_close": "0.5781000",
+          "public_r": "-0.09836065573770491803278688525",
+          "signed_basis_r": "0.01639344262295081967213114754"
+        },
+        {
+          "close_time": 1791759299999,
+          "mark_close": "0.57760000",
+          "mark_r": "-0.1803278688524590163934426230",
+          "public_close": "0.5776000",
+          "public_r": "-0.1803278688524590163934426230",
+          "signed_basis_r": "0.0"
+        },
+        {
+          "close_time": 1791759599999,
+          "mark_close": "0.57763476",
+          "mark_r": "-0.1746295081967213114754098361",
+          "public_close": "0.5776000",
+          "public_r": "-0.1803278688524590163934426230",
+          "signed_basis_r": "0.005698360655737704918032786885"
+        },
+        {
+          "close_time": 1791759899999,
+          "mark_close": "0.57830000",
+          "mark_r": "-0.06557377049180327868852459016",
+          "public_close": "0.5783000",
+          "public_r": "-0.06557377049180327868852459016",
+          "signed_basis_r": "0.0"
+        },
+        {
+          "close_time": 1791760199999,
+          "mark_close": "0.57820000",
+          "mark_r": "-0.08196721311475409836065573770",
+          "public_close": "0.5781000",
+          "public_r": "-0.09836065573770491803278688525",
+          "signed_basis_r": "0.01639344262295081967213114754"
+        },
+        {
+          "close_time": 1791760499999,
+          "mark_close": "0.57595174",
+          "mark_r": "-0.4505344262295081967213114754",
+          "public_close": "0.5754000",
+          "public_r": "-0.5409836065573770491803278689",
+          "signed_basis_r": "0.09044918032786885245901639344"
+        },
+        {
+          "close_time": 1791760799999,
+          "mark_close": "0.57348071",
+          "mark_r": "-0.8556213114754098360655737705",
+          "public_close": "0.5736000",
+          "public_r": "-0.8360655737704918032786885246",
+          "signed_basis_r": "-0.01955573770491803278688524590"
+        },
+        {
+          "close_time": 1791761099999,
+          "mark_close": "0.57741230",
+          "mark_r": "-0.2110983606557377049180327869",
+          "public_close": "0.5771000",
+          "public_r": "-0.2622950819672131147540983607",
+          "signed_basis_r": "0.05119672131147540983606557377"
+        },
+        {
+          "close_time": 1791761399999,
+          "mark_close": "0.57950000",
+          "mark_r": "0.1311475409836065573770491803",
+          "public_close": "0.5794000",
+          "public_r": "0.1147540983606557377049180328",
+          "signed_basis_r": "0.01639344262295081967213114754"
+        },
+        {
+          "close_time": 1791761699999,
+          "mark_close": "0.58136286",
+          "mark_r": "0.4365344262295081967213114754",
+          "public_close": "0.5815000",
+          "public_r": "0.4590163934426229508196721311",
+          "signed_basis_r": "-0.02248196721311475409836065574"
+        },
+        {
+          "close_time": 1791761999999,
+          "mark_close": "0.57980000",
+          "mark_r": "0.1803278688524590163934426230",
+          "public_close": "0.5776000",
+          "public_r": "-0.1803278688524590163934426230",
+          "signed_basis_r": "0.3606557377049180327868852459"
+        },
+        {
+          "close_time": 1791762299999,
+          "mark_close": "0.57980000",
+          "mark_r": "0.1803278688524590163934426230",
+          "public_close": "0.5781000",
+          "public_r": "-0.09836065573770491803278688525",
+          "signed_basis_r": "0.2786885245901639344262295082"
+        },
+        {
+          "close_time": 1791762599999,
+          "mark_close": "0.57980000",
+          "mark_r": "0.1803278688524590163934426230",
+          "public_close": "0.5784000",
+          "public_r": "-0.04918032786885245901639344262",
+          "signed_basis_r": "0.2295081967213114754098360656"
+        },
+        {
+          "close_time": 1791762899999,
+          "mark_close": "0.57974690",
+          "mark_r": "0.1716229508196721311475409836",
+          "public_close": "0.5777000",
+          "public_r": "-0.1639344262295081967213114754",
+          "signed_basis_r": "0.3355573770491803278688524590"
+        },
+        {
+          "close_time": 1791763199999,
+          "mark_close": "0.58000000",
+          "mark_r": "0.2131147540983606557377049180",
+          "public_close": "0.5804000",
+          "public_r": "0.2786885245901639344262295082",
+          "signed_basis_r": "-0.06557377049180327868852459016"
+        },
+        {
+          "close_time": 1791763499999,
+          "mark_close": "0.58130000",
+          "mark_r": "0.4262295081967213114754098361",
+          "public_close": "0.5812000",
+          "public_r": "0.4098360655737704918032786885",
+          "signed_basis_r": "0.01639344262295081967213114754"
+        },
+        {
+          "close_time": 1791763799999,
+          "mark_close": "0.58150000",
+          "mark_r": "0.4590163934426229508196721311",
+          "public_close": "0.5811000",
+          "public_r": "0.3934426229508196721311475410",
+          "signed_basis_r": "0.06557377049180327868852459016"
+        },
+        {
+          "close_time": 1791764099999,
+          "mark_close": "0.57890000",
+          "mark_r": "0.03278688524590163934426229508",
+          "public_close": "0.5782000",
+          "public_r": "-0.08196721311475409836065573770",
+          "signed_basis_r": "0.1147540983606557377049180328"
+        },
+        {
+          "close_time": 1791764399999,
+          "mark_close": "0.57683631",
+          "mark_r": "-0.3055229508196721311475409836",
+          "public_close": "0.5767000",
+          "public_r": "-0.3278688524590163934426229508",
+          "signed_basis_r": "0.02234590163934426229508196721"
+        },
+        {
+          "close_time": 1791764699999,
+          "mark_close": "0.57770000",
+          "mark_r": "-0.1639344262295081967213114754",
+          "public_close": "0.5782000",
+          "public_r": "-0.08196721311475409836065573770",
+          "signed_basis_r": "-0.08196721311475409836065573770"
+        },
+        {
+          "close_time": 1791764999999,
+          "mark_close": "0.57646857",
+          "mark_r": "-0.3658081967213114754098360656",
+          "public_close": "0.5750000",
+          "public_r": "-0.6065573770491803278688524590",
+          "signed_basis_r": "0.2407491803278688524590163934"
+        },
+        {
+          "close_time": 1791765299999,
+          "mark_close": "0.57777655",
+          "mark_r": "-0.1513852459016393442622950820",
+          "public_close": "0.5778000",
+          "public_r": "-0.1475409836065573770491803279",
+          "signed_basis_r": "-0.003844262295081967213114754098"
+        },
+        {
+          "close_time": 1791765599999,
+          "mark_close": "0.57830000",
+          "mark_r": "-0.06557377049180327868852459016",
+          "public_close": "0.5791000",
+          "public_r": "0.06557377049180327868852459016",
+          "signed_basis_r": "-0.1311475409836065573770491803"
+        },
+        {
+          "close_time": 1791765899999,
+          "mark_close": "0.57873816",
+          "mark_r": "0.006255737704918032786885245902",
+          "public_close": "0.5783000",
+          "public_r": "-0.06557377049180327868852459016",
+          "signed_basis_r": "0.07182950819672131147540983607"
+        },
+        {
+          "close_time": 1791766199999,
+          "mark_close": "0.57785417",
+          "mark_r": "-0.1386606557377049180327868852",
+          "public_close": "0.5776000",
+          "public_r": "-0.1803278688524590163934426230",
+          "signed_basis_r": "0.04166721311475409836065573770"
+        },
+        {
+          "close_time": 1791766499999,
+          "mark_close": "0.57797974",
+          "mark_r": "-0.1180754098360655737704918033",
+          "public_close": "0.5777000",
+          "public_r": "-0.1639344262295081967213114754",
+          "signed_basis_r": "0.04585901639344262295081967213"
+        },
+        {
+          "close_time": 1791766799999,
+          "mark_close": "0.57920496",
+          "mark_r": "0.08278032786885245901639344262",
+          "public_close": "0.5787000",
+          "public_r": "0",
+          "signed_basis_r": "0.08278032786885245901639344262"
+        },
+        {
+          "close_time": 1791767099999,
+          "mark_close": "0.57949524",
+          "mark_r": "0.1303672131147540983606557377",
+          "public_close": "0.5792000",
+          "public_r": "0.08196721311475409836065573770",
+          "signed_basis_r": "0.0484"
+        },
+        {
+          "close_time": 1791767399999,
+          "mark_close": "0.57396902",
+          "mark_r": "-0.7755704918032786885245901639",
+          "public_close": "0.5732000",
+          "public_r": "-0.9016393442622950819672131148",
+          "signed_basis_r": "0.1260688524590163934426229508"
+        }
+      ],
+      "raw_initial_stop": "0.5726",
+      "realized_exit": "0.5733000",
+      "side": "long",
+      "symbol": "TIAUSDT",
+      "trigger_minute_ohlc_compatible": true,
+      "trigger_price": "0.5726000",
+      "trigger_time": 1791767446059,
+      "trigger_to_exit_update_ms": 2,
+      "working_type": "MARK_PRICE"
+    },
+    {
+      "candidate": "8f2985ebf66ea3e95c7478e435b0e2c44e824c1dc5c634cf4cb4f4667c1dbcd0",
+      "closing_stop_was_original": true,
+      "entry_fill_to_closing_stop_create_ms": 1313,
+      "exact_owned_child": true,
+      "initial_emitted_stop": "0.2229",
+      "last_matched_point": {
+        "close_time": 1791771899999,
+        "mark_close": "0.22360000",
+        "mark_r": "-0.5882352941176470588235294118",
+        "public_close": "0.223350",
+        "public_r": "-0.7352941176470588235294117647",
+        "signed_basis_r": "0.1470588235294117647058823529"
+      },
+      "mark_tick_price_at_trigger_unavailable": true,
+      "outcome": "stop",
+      "points": [
+        {
+          "close_time": 1791771899999,
+          "mark_close": "0.22360000",
+          "mark_r": "-0.5882352941176470588235294118",
+          "public_close": "0.223350",
+          "public_r": "-0.7352941176470588235294117647",
+          "signed_basis_r": "0.1470588235294117647058823529"
+        }
+      ],
+      "raw_initial_stop": "0.2229",
+      "realized_exit": "0.222900",
+      "side": "long",
+      "symbol": "LSKUSDT",
+      "trigger_minute_ohlc_compatible": true,
+      "trigger_price": "0.222900",
+      "trigger_time": 1791772031058,
+      "trigger_to_exit_update_ms": 0,
+      "working_type": "MARK_PRICE"
+    },
+    {
+      "candidate": "b58a7c4fdb7256490b2e9621003dab7ac8e771985a8d4fd4de208d6d98728204",
+      "closing_stop_was_original": true,
+      "entry_fill_to_closing_stop_create_ms": 1259,
+      "exact_owned_child": true,
+      "initial_emitted_stop": "0.0746",
+      "last_matched_point": {
+        "close_time": 1791772799999,
+        "mark_close": "0.07484962",
+        "mark_r": "-0.6254318181818181818181818182",
+        "public_close": "0.0748000",
+        "public_r": "-0.6818181818181818181818181818",
+        "signed_basis_r": "0.05638636363636363636363636364"
+      },
+      "mark_tick_price_at_trigger_unavailable": true,
+      "outcome": "stop",
+      "points": [
+        {
+          "close_time": 1791771899999,
+          "mark_close": "0.07504697",
+          "mark_r": "-0.4011704545454545454545454545",
+          "public_close": "0.0749400",
+          "public_r": "-0.5227272727272727272727272727",
+          "signed_basis_r": "0.1215568181818181818181818182"
+        },
+        {
+          "close_time": 1791772199999,
+          "mark_close": "0.07490797",
+          "mark_r": "-0.559125",
+          "public_close": "0.0748500",
+          "public_r": "-0.625",
+          "signed_basis_r": "0.065875"
+        },
+        {
+          "close_time": 1791772499999,
+          "mark_close": "0.07510000",
+          "mark_r": "-0.3409090909090909090909090909",
+          "public_close": "0.0750500",
+          "public_r": "-0.3977272727272727272727272727",
+          "signed_basis_r": "0.05681818181818181818181818182"
+        },
+        {
+          "close_time": 1791772799999,
+          "mark_close": "0.07484962",
+          "mark_r": "-0.6254318181818181818181818182",
+          "public_close": "0.0748000",
+          "public_r": "-0.6818181818181818181818181818",
+          "signed_basis_r": "0.05638636363636363636363636364"
+        }
+      ],
+      "raw_initial_stop": "0.07452",
+      "realized_exit": "0.0745000",
+      "side": "long",
+      "symbol": "ERAUSDT",
+      "trigger_minute_ohlc_compatible": true,
+      "trigger_price": "0.0746000",
+      "trigger_time": 1791773029049,
+      "trigger_to_exit_update_ms": 0,
+      "working_type": "MARK_PRICE"
+    },
+    {
+      "candidate": "dc0af2d116eed3009f5ff4d93cd2d43f2481112b80d69d652c4913973342ddd4",
+      "closing_stop_was_original": false,
+      "entry_fill_to_closing_stop_create_ms": 415316,
+      "exact_owned_child": true,
+      "initial_emitted_stop": "0.16072",
+      "last_matched_point": {
+        "close_time": 1791767399999,
+        "mark_close": "0.15557999",
+        "mark_r": "0.2786094527363184079601990050",
+        "public_close": "0.156000",
+        "public_r": "0.1741293532338308457711442786",
+        "signed_basis_r": "0.1044800995024875621890547264"
+      },
+      "mark_tick_price_at_trigger_unavailable": true,
+      "outcome": "profit_lock",
+      "points": [
+        {
+          "close_time": 1791767399999,
+          "mark_close": "0.15557999",
+          "mark_r": "0.2786094527363184079601990050",
+          "public_close": "0.156000",
+          "public_r": "0.1741293532338308457711442786",
+          "signed_basis_r": "0.1044800995024875621890547264"
+        }
+      ],
+      "raw_initial_stop": "0.16072",
+      "realized_exit": "0.1558800",
+      "side": "short",
+      "symbol": "BATUSDT",
+      "trigger_minute_ohlc_compatible": true,
+      "trigger_price": "0.155490",
+      "trigger_time": 1791767599061,
+      "trigger_to_exit_update_ms": 10,
+      "working_type": "MARK_PRICE"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "runtime_writes": 0,
+  "signed_demo_gets": 6
+}

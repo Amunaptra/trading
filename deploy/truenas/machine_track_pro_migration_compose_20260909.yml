@@ -1,0 +1,40 @@
+services:
+  track-pro3-api:
+    image: trackpro3-track-pro3-api:latest
+    container_name: track-pro3-api
+    environment:
+      DATABASE_URL: sqlite:////app/data/trackpro3.db
+      HOST: 0.0.0.0
+      PORT: 8004
+      # Keep the old NAS bot authoritative during staged migration.
+      BOT_AUTOSTART: "0"
+    ports:
+      - "8004:8004"
+    volumes:
+      - ./backend/data/trackpro3.db:/app/data/trackpro3.db
+      - ./backend/uploads:/app/uploads
+      - ./backend/bot.log:/app/bot.log
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8004/api/health', timeout=5).read()\""]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+      - machine-track-pro
+
+  track-pro3-ui:
+    image: track_pro3-track-pro3-ui:20260909-migration2
+    container_name: track-pro3-ui
+    ports:
+      - "8001:80"
+    restart: unless-stopped
+    depends_on:
+      track-pro3-api:
+        condition: service_healthy
+    networks:
+      - machine-track-pro
+
+networks:
+  machine-track-pro:
+    name: machine-track-pro_default

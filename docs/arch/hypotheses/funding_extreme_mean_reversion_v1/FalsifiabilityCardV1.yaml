@@ -1,0 +1,223 @@
+schema_version: FalsifiabilityCardV1
+hypothesis_id: funding_extreme_mean_reversion_v1
+spec_ref: HypothesisSpecV1.yaml  # sha256 ff196a5bf0e5986885d6386fb7293eae74a20d0b43d76df15698467daab1feb9
+author: Claude (Fable 5)
+date: 2026-07-26
+status_note: DRAFT — Codex karşı-imza + operatör mührü bekliyor
+
+economic_thesis: "Ekstrem funding = kalabalık tek-taraflı kaldıraç; fade et (mean-reversion). Aşırı+ funding -> SHORT, aşırı- -> LONG."
+counterparty_and_payment: "Ekstrem funding ödeyen sıkışmış kaldıraçlılar; unwind/likidasyon akışı fade'e likidite sağlar."
+payoff_mechanism: directional_mean_reversion   # carry DEĞİL
+
+required_observables:
+  - name: funding_rate
+    source: "data_lake funding parquet (Codex 501 sembol, ~194188 event)"
+    event_time_semantics: "funding_timestamp = decision_time; z-score yalnız T'den önceki 30 event (PIT)"
+    resolution: per-symbol PIT cadence (4h/8h)
+    coverage: CODEX_CONFIRM   # event-time coverage + per-symbol cadence + eksik-event (round-3 funding bulguları geçerli)
+    direct_or_proxy: direct   # funding LİTERAL sinyal — doğrudan gözlenir (trend v1'e göre daha güçlü sinyal-observability)
+  - name: closed_1h_ohlcv
+    source: klines 1h
+    event_time_semantics: entry next-1h-open, close_time<=decision_time features
+    resolution: 1h
+    coverage: "511 sembol, 2026-02-11..07-23"
+    direct_or_proxy: direct
+  - name: closed_4h_ohlcv_for_regime
+    source: klines 4h -> MarketRegimeV1
+    direct_or_proxy: direct
+  - name: atr_1h
+    source: derived
+    direct_or_proxy: direct
+  - name: bid_ask_spread_depth
+    source: YOK
+    direct_or_proxy: proxy   # cost muhafazakâr bound (CostModelV1) — trend v1 ile aynı
+
+execution_dependencies:
+  queue_position: NO      # entry taker (next-bar-open)
+  partial_fill: NO
+  latency: LOW            # funding olayı + sonraki 1h open; HFT değil
+  cross_venue_legging: NO # tek bacak, tek venue
+  borrow_or_transfer: NO
+  account_fee_tier: MATTERS
+  v4_applicability: YES   # tek-yön/tek-pozisyon: her funding-extreme işlemi tek directional pozisyon -> V4 one-way BOTH uygular (operatör avantajı; maker/basis'in aksine)
+
+identifiability:
+  entry_observable_without_lookahead: YES   # funding olayı T'de bilinir, entry T sonrası ilk 1h open; z-score yalnız pre-T funding
+  exit_order_resolvable: YES                # stop/2R/horizon first-passage kapanmış barlarda
+  same_bar_ambiguity_policy: pessimistic_sl_first
+  counterfactual_fill_model: next_bar_open_taker + CostModelV1 conservative bound
+
+cost_completeness:
+  reuse: CostModelV1   # taker-adverse tüm-exit, mark-proxy as-of, per-symbol PIT funding, spread/slippage bound
+  net_test_possible_under_bound: YES
+
+sample_capacity:
+  data_window: [2026-02-11, 2026-07-23]
+  gross_event_capacity: "funding EKSTREM = tail olay (|z|>=~95pct -> ~%5); 194188 event -> gross ~binlerce ama SEYREK"
+  CODEX_MEASURED_round1:   # 'yalnız 2 rejim' iddiam MarketRegimeV1 ile ÇÜRÜTÜLDÜ
+    train: {fixed_24h_nonoverlap: 139, independent_days: 8, marketregimev1_regimes: 5}
+    validation: {fixed_24h_nonoverlap: 768, independent_days: 28, marketregimev1_regimes: 8}
+    audit: {fixed_24h_nonoverlap: 1030, independent_days: 34, marketregimev1_regimes: 8}
+  binding_constraint: "KAPASİTE YETERLİ (MarketRegimeV1 8 rejim). Kalan: independence unit fixed-24h-nonoverlap dondu (spec round-2) + promotion için pristine YENİ forward-sealed OOS (mevcut pencere design'da kullanıldı)"
+
+domain_gap:
+  demo_vs_live: LOW_for_this_class   # funding + yönlü; mikroyapı DEĞİL
+  historical_vs_realtime: LOW
+  proxy_sensitivity: "cost spread/slippage proxy -> 1.5x stress zorunlu"
+
+pre_registered_falsifier: >
+  Sealed-OOS'ta (yeni forward fold): fee-sonrası beklenti %95 alt GA <=0, VEYA PF<1.15,
+  VEYA edge tek rejim/sembol/haftaca taşınıyor, VEYA 1.5x cost-stress'te <0 -> REJECTED.
+  Sonraki aday: breakout_reclaim_v1.
+
+decision:
+  status: PASS_CONSERVATIVE_BOUND   # sinyal (funding) DOĞRUDAN gözlenir; yalnız fill maliyeti conservative bound
+  signal_observability: PASS_OBSERVABLE   # funding literal sinyal -> trend v1'den güçlü
+  capacity_flag: CAPACITY_SUFFICIENT_PROMOTION_NEEDS_PRISTINE_OOS   # DÜZELTİLDİ: MarketRegimeV1 train5/val8/audit8 rejim; kapasite yeterli. Yalnız pristine forward OOS + independence-unit-frozen gerekir
+  reasons:
+    - funding_is_direct_observable_signal_no_queue
+    - v4_single_direction_applicable
+    - economically_independent_from_failed_trend_thesis
+    - cost_conservative_bound_reused_CostModelV1
+    - binding_risk_is_oos_regime_diversity_platform_level
+  guard_ack: null_result_is_platform_success; carry_confusion_avoided_directional_only
+
+codex_countersign_round1_archive:   # 2026-07-26T08:10Z MEASUREMENT_BUILD_REQUIRED — KALICI KAYIT (round-1; REJECT değil, kapasite yeterli, 5 spec-tekilleştirme)
+  funding_event_time_coverage_ok: >-
+    PASS_CONSERVATIVE_BOUND: 2026-02-11..2026-07-23 event-time penceresinde
+    501 sembol / 192376 funding event, duplicate symbol+timestamp=0. Funding
+    timestamp literal sinyal olarak dogrudan gozleniyor; ancak observed_at yok.
+    Secili extreme kohortunda fixed [entry,entry+24h] coverage eksik/unknown
+    219/3369 (%6.5004); bunlar outcome-independent exclude veya onceden
+    dondurulmus bound olmadan ana kohorta alinmamali.
+  per_symbol_cadence_ok: >-
+    PASS_WITH_EXCLUSIONS: round-3 adaptive per-symbol PIT cadence bulgusu
+    gecerli. Tum eventlerde pre-event last-20 mode: 4h=154088, 8h=31283,
+    unknown=7005; ham interval 4h=154783, 8h=31720, other=5372.
+    Extreme kohort cadence: 4h=2845, 8h=414, unknown=110. Sabit 8h takvim
+    kullanmak 4h eventleri kacirir; CostModelV1/HypothesisSpecV2 PIT cadence
+    authority olarak korunmali.
+  sample_capacity_measured:
+    measurement_window:
+      train: "[2026-02-11,2026-05-20)"
+      validation: "[2026-05-20,2026-06-17)"
+      audit: "[2026-06-20,2026-07-24)"
+    theta_sensitivity:
+      ddof0_linear_p95: 2.7143000032
+      ddof1_linear_p95: 2.6686782665
+      eligible_train_observations: 4269
+      selected_counts_identical_in_both_variants: true
+    train:
+      raw_symbol_events: 214
+      fixed_24h_nonoverlap_symbol_events: 139
+      symbol_day_events: 152
+      independent_utc_days: 8
+      marketregimev1_regime_count: 5
+    validation:
+      raw_symbol_events: 1352
+      fixed_24h_nonoverlap_symbol_events: 768
+      symbol_day_events: 898
+      independent_utc_days: 28
+      marketregimev1_regime_count: 8
+    audit:
+      raw_symbol_events: 1803
+      fixed_24h_nonoverlap_symbol_events: 1030
+      symbol_day_events: 1211
+      independent_utc_days: 34
+      marketregimev1_regime_count: 8
+    finding: >-
+      Kapasite validation/audit icin yetersiz degil; karttaki "mevcut OOS
+      yalniz 2 rejim" iddiasi MarketRegimeV1 ile curutuldu. Ancak independence
+      unit spec'te dondurulmamis oldugu icin raw symbol-event promotion
+      opportunity sayisi olarak kullanilamaz.
+  v4_applicability_ok: >-
+    PASS_ARCHITECTURAL_WITH_CURRENT_POLICY_GAP: Hipotez tek venue/tek bacak/tek
+    directional pozisyondur; live settings one_way_mode_only=true, exchange
+    order/position kaniti positionSide=BOTH ve submit path ayni sembolde acik
+    pozisyonu symbol_position_already_open ile engelliyor. Dolayisiyla V4
+    mekanik olarak uygular. Fakat mevcut live_execution_policy deterministic
+    rule-engine'i yalniz 4h icin aciyor; funding-event + next-1h-open lane'i
+    bugun promotion/registry adapter olmadan live-eligible degil. Bu countersign
+    runtime/config degisikligi yetkisi vermez.
+  fee_ok: >-
+    PASS_CONSERVATIVE_BOUND: CostModelV1 taker fee 0.0005/side, spread
+    0.0003/side, slippage 0.0005/side ve 1.5x stress uygular. Demo exchange
+    user-trade kanitinda DOGE taker 0.0004, TON taker 0.0005; fee bound gozlenen
+    taker orani kapsiyor. Tarihsel bid/ask/depth olmadigi icin PASS_OBSERVABLE
+    degil.
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >-
+    Hipotez REJECT degil ve INSUFFICIENT_CAPACITY degil; funding sinyali
+    gozlenebilir, validation/audit kapasitesi yeterli. Harness/operator seal
+    oncesi spec ikinci turda tekillestirilmeli: (1) trailing_std ddof=0 veya
+    ddof=1 ve percentile quantile algoritmasi; (2) independence unit/ayni
+    funding timestamp'indeki cross-symbol cluster ve fixed-24h same-symbol
+    dedupe; (3) "24h veya bir sonraki funding" yerine tek exit/horizon kurali;
+    (4) audit tarih sinirlari; (5) %6.5004 missing/unknown funding coverage icin
+    outcome-independent exclude/bound secimi. Bu maddeler sonuc gorulmeden
+    dondurulmadan PASS_CONSERVATIVE_BOUND verilemez.
+  signed_by: "Codex (GPT-5) funding-extreme round-1"
+  signed_at: "2026-07-26T08:10:22Z"
+
+round1_findings_addressed:   # Claude ikinci-göz: hepsi geçerli + düzeltildi (biri benim hatamı düzeltti)
+  capacity_2regime_claim: "DÜZELTİLDİ -> kartımdaki 'yalnız 2 rejim' YANLIŞ (trend hipotezinin bozuk meta_regime_forecast'ından taşıdım); MarketRegimeV1 train5/val8/audit8 -> kapasite yeterli"
+  determinism: "FROZEN -> trailing_std ddof=0 (Codex: ddof0/1 seçili sayı AYNI) + numpy linear quantile; theta_p95_ddof0=2.7143000032 dondu"
+  independence_unit: "FROZEN -> promotion opportunity = fixed_24h_nonoverlap_per_symbol; CI cluster = aynı funding_ts cross-symbol + UTC-gün"
+  single_exit: "FIXED -> horizon TEK kural 24x1h ('veya bir sonraki funding' belirsizliği kaldırıldı)"
+  audit_dates: "FIXED -> audit_window [2026-06-20, 2026-07-24) explicit"
+  funding_coverage_6_5pct: "FIXED -> rule_A_exclude_FIXED_HORIZON [entry,entry+24h] per-symbol PIT; exclusion ayrı raporlanır + yüksekse funding_coverage_constrained flag"
+
+codex_countersign:   # ROUND-2 (5 spec-tekilleştirme sonrası yeni hash)
+  funding_event_time_coverage_ok: >-
+    PASS_CARRY_FORWARD_ROUND1: Literal funding event-time signal coverage was
+    measured independently. The selected fixed-24h cohort has 219/3369
+    missing-or-unknown funding coverage cases; the frozen outcome-independent
+    exclusion rule keeps these outside the evaluated cohort.
+  per_symbol_cadence_ok: >-
+    PASS_CARRY_FORWARD_ROUND1: Per-symbol point-in-time cadence supports the
+    observed 4h and 8h schedules. Unknown cadence is not imputed and is handled
+    by the frozen coverage exclusion.
+  determinism_ok: >-
+    PASS: trailing_std uses ddof=0; theta uses
+    numpy.quantile(method='linear') over train-eligible abs(z), rounded to 10
+    decimals through canonical JSON. Frozen theta is 2.7143000032.
+  independence_unit_ok: >-
+    PASS: fixed_24h_nonoverlap_per_symbol is the promotion opportunity count;
+    raw symbol-events are not authority. UTC day is the CI bootstrap cluster
+    and subsumes same-timestamp cross-symbol dependence.
+  single_exit_ok: >-
+    PASS: The only time horizon is 24 closed 1h bars. Exit is the first of stop,
+    2R target, or horizon, with same-bar stop-first handling; the alternative
+    next-funding horizon was removed.
+  funding_coverage_rule_ok: >-
+    PASS_OUTCOME_INDEPENDENT: rule_A_exclude_FIXED_HORIZON evaluates adaptive
+    per-symbol PIT cadence over [entry, entry+24h]. Unknown or uncovered
+    positions are excluded at entry and reported separately.
+  verdict: PASS_CONSERVATIVE_BOUND
+  notes: >-
+    All five round-1 measurement blockers are closed. The signal itself is
+    observable, but missing historical bid/ask depth and absent observed_at
+    provenance keep the complete test under conservative spread/slippage and
+    coverage bounds. Existing validation/audit windows establish design and
+    capacity only; they are not promotion evidence, and a pristine forward OOS
+    remains mandatory. This countersign grants no harness, runtime, V4, live,
+    or capital authority. Operator seal is still required.
+  signed_by: "Codex (GPT-5) funding-extreme round-2"
+  signed_at: "2026-07-26T09:45:02Z"
+
+operator_seal:
+  spec_sha256: ff196a5bf0e5986885d6386fb7293eae74a20d0b43d76df15698467daab1feb9
+  card_preseal_sha256: eaab0a3f77d1eab7dfa9d888f9a7a7e2e6b1966e12ad8ac7d0214d58ff57c637   # PRE-seal kart durumu (Codex round-2 PASS imzaladığı hâl)
+  reused_sealed_contracts: {MarketRegimeV1: 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af, CostModelV1: 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359}
+  funding_rule_frozen: rule_A_exclude_FIXED_HORIZON
+  authority: VALIDATION_ONLY
+  verdict: PASS_CONSERVATIVE_BOUND
+  seal_conditions:
+    - "Excluded (funding_uncovered/cadence_unknown) pozisyonların SAYISI/ORANI/SEMBOL/CADENCE/ZAMAN'ı ayrı raporlanacak"
+    - "Exclusion oranı yüksekse ana sonuç 'funding_coverage_constrained' olarak işaretlenecek"
+    - "NOT_PROMOTION_ELIGIBLE; harness yalnız offline validation; canlı V4/exchange/sermaye yetkisi YOK"
+    - "Promotion için pristine YENİ forward-sealed OOS ZORUNLU"
+  scope_binding: "validation_only_measurement_harness; reuse dataset_manifest+regime_labeler(MarketRegimeV1)+cost_model(CostModelV1)+evaluator + YENİ funding-signal/candidate modülü"
+  post_seal_card_sha256_recorded_in: SEAL_RECORD.json   # (operatör notu: mühür yazıldıktan sonraki kart hash'i ayrı kaydedilir)
+  sealed_at: 2026-07-26
+  signature: "Operatör — operatör onayı ile (karar+koşullar operatör tarafından verildi, Claude transkript etti)"

@@ -1,0 +1,46 @@
+{
+  "costs": "18bp BASE / 26bp STRESS round-trip plus PIT Binance funding",
+  "entry": "Binance 5m open at first Hyperliquid trigger-bin close (t+15m)",
+  "exit": "Binance 5m open exactly 1440 minutes after entry",
+  "holdout": {
+    "end_exclusive": "2025-10-09T00:00:00Z",
+    "low_sample": "LOW_EVIDENCE, not automatic promotion or mechanism falsification",
+    "no_retuning": true,
+    "outcome": "POSITIVE_HOLDOUT only when BASE and STRESS means are both >0; otherwise MIXED_HOLDOUT or NEGATIVE_HOLDOUT",
+    "read": "ONE_SHOT",
+    "start_inclusive": "2025-10-06T00:00:00Z"
+  },
+  "holdout_read": "ONE_SHOT_ONLY",
+  "hypothesis_id": "HYP-HL-LIQUIDATION-SHOCK-REVERSAL-0001-V0",
+  "origin": {
+    "validation_metrics": {
+      "base_hit_rate": 0.7142857142857143,
+      "events": 7,
+      "mean_base_net_bps": 51.98240396354858,
+      "mean_stress_net_bps": 43.98240396354858,
+      "worst_leave_one_out_stress_mean_bps": 14.972710081319201
+    },
+    "validation_report_payload_sha256": "8f147c6ca50fd653a96354fb4457af0d1040fe710126ad3a3ae7a275a4a18e6a",
+    "validation_spec_sha256": "41430509fd1711fdb3c8f70fc759beb0246038159593b5744f01f878de441c499",
+    "validation_status": "POSITIVE_OOS_LOW_EVIDENCE"
+  },
+  "prohibited": [
+    "asset filtering after outcome",
+    "Holdout retuning",
+    "additional Holdout reads under changed parameters",
+    "V4 or exchange mutation"
+  ],
+  "runtime_authority": "NONE",
+  "schema_version": "LiquidationShockQ95H24HoldoutSpecV1",
+  "side": "LONG",
+  "source_event_path": "research_lab/artifacts/liquidation_shock_oi_free_v1/liquidation_shock_preoutcome_events.json",
+  "source_event_sha256": "2412b2992e211041b302738d42666ea04cc00ecf209841ff90377490380f8dc7",
+  "spec_payload_sha256": "10e11b8acae5573714bca6b8f87f4f206fe0e3ebdba5516bab77dd0e33788670",
+  "status": "FROZEN_BEFORE_HOLDOUT",
+  "trigger_percentile": "0.95",
+  "universe": [
+    "BTC",
+    "ETH"
+  ],
+  "validation_read_count": 1
+}

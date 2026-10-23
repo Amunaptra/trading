@@ -1,0 +1,57 @@
+{
+  "authority": "VALIDATION_ONLY",
+  "files": {
+    "docs/arch/magnitude_feasibility_v1/InputSnapshotManifestV1.json": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditCardV2_2.yaml": "5fb1eb754359dcd2f1d59608e300c6e61228156a1720a2a17b9aaaec4840a19e",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditClaudeReviewV2_2.json": "e7def0e79a33d41890d5dd52072bbf747e00735c99d3ed2ab9ecf14feed115ff",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditContractV2_2.yaml": "863085a7273f3cfea39a9359bbb19b6fbb2c16b0844016ffb756eea4e81b9366",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditPlanV2_2.md": "3612cb7d4ba260965925ba7583b082def390bc37fa13d91f0ddc6cbf887529b2",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditSealV2_2.json": "fa3dbce6a08a20f40db20d7502e8a2d501a9ec85def7bf7d3b8b48b62670ad0e",
+    "docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/path_key_plan.json": "b5e342a4c08a688b8d4e9c4be05d74661fa16ea88f977f84b0e0249bed1bcb5e",
+    "docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/path_key_plan.parquet": "abdb896603e1793b9ec019b2dad117445cd216669b172e53e54378e260766b2c",
+    "docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/utc_day_fetch_plan.json": "e1870ceb95240f6f4c8209cc9e5cd539684d93e1d9c26db226f180bb4f889958",
+    "research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay_v2_1/kline_carry_forward_manifest.json": "96fd9939b9a0a92e80dcda6ac1ab994e4cc6a391640e3af4dc09d6087c0d57a3",
+    "research_lab/validation_harness/magnitude_feasibility_v1/create_finality_audit_implementation_seal_v2_2.py": "a4012f69d96a281a3d1b0355968af76f8233205cfd49e29a707731fcf7bb14b1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2.py": "2b6dd30c904451d42996a3ea3d3a4a70eaaf1a2187ab376cd737320dcf93c285",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/reuse_verification.json": "928c719888cb2477f46f19c61f9df5211f0fcbf313f03b9f5bd11a396bf65011",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/sealed_plan_verification.json": "23c9dce9fb040cbf510e05e986abb39e2210f96135b82fbbd91d9e03693fa45d",
+    "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/attempt_ledger.parquet": "30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f",
+    "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/paired_outcomes.parquet": "1c89cb14645bf15594bb7fc35e44731b151c1594acda71dbb919420017db0b10",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2.py": "9ab2268faada790ef95623ecab2af984e188c9918c6f77a7c3fbed2925badac0",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_1.py": "b3944cab65a8c50b55e9c00ea0eb51edbfb466d8e928123b5d2610b49ee877dd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_1_1.py": "58d473d72eb474dff10cfbd6df2f10dabffa9cbee671c122daf1afc512f67a6f",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_2.py": "5969dd7dfd7fb340ab866e335e9297fe39b62089342ea752bdd6868c9dcb10c0",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_fetch_v2.py": "ea674d7247be85a115dd3a9f23f11b571dc5e979c0d8dd8f6b7d1e8481253fb1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_fetch_v2_1.py": "7b81cdfd22fa8d8842e619debaff69c1278aef99d4f06f63a9a6367d0c58d50c",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_merge_v2.py": "2e0c9b7a8566e9d61913c1c9a34e0ff0e723b56da30008dcf3ea3103fbf364cd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_finality_audit_v2_2.py": "4f24cacc05df3a6064dde1a92b888d48cb48fa694e2b22d04fea7be7ea990b21"
+  },
+  "frozen_scope": {
+    "additional_fetch_units": 29747,
+    "capital_connection": "FORBIDDEN",
+    "corrected_snapshot": "FORBIDDEN",
+    "economic_outcome_calculation": "FORBIDDEN",
+    "run1_or_run2_replay": "FORBIDDEN",
+    "total_unique_audit_keys": 1878461,
+    "total_utc_day_units": 31027,
+    "verified_reuse_units": 1280
+  },
+  "operator_seal_payload_sha256": "7d8ba8cd615aabbda39ff91ce4026e355c1af648803dc25fe3c61d8c39382c03",
+  "operator_seal_sha256": "fa3dbce6a08a20f40db20d7502e8a2d501a9ec85def7bf7d3b8b48b62670ad0e",
+  "runtime_dependencies": {
+    "httpx": "0.28.1",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "pyarrow": "24.0.0",
+    "python": "3.12.3",
+    "pyyaml": "6.0.3"
+  },
+  "schema_version": "ProductionPublicFinalityAuditImplementationSealV2_2",
+  "signature": {
+    "method": "sha256-canonical-json-without-signature",
+    "signer": "OpenAI Codex",
+    "value": "fafa65fd2676a25bc91ea653e331372f9a06c0f334078b7e93910082644569c8"
+  },
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "status": "FROZEN_BEFORE_FIRST_ADDITIONAL_REQUEST"
+}

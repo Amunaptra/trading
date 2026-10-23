@@ -1,0 +1,38 @@
+schema_version: CPCFundingQualitySensitivityFalsifiabilityCardV1
+experiment_id: cpc_funding_quality_sensitivity_v1
+status: IMPLEMENTATION_ONLY
+authority: RESEARCH_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+companion_spec: docs/arch/experiments/cpc_funding_quality_sensitivity_v1/ExperimentSpecV1.yaml
+
+claim:
+  statement: >-
+    A sufficiently populated constant funding window is valid evidence with an
+    undefined raw z-score, and can be represented by a separate neutral decision
+    signal without treating missing or corrupt evidence as neutral.
+  scope: funding_quality_classification_only
+
+must_hold:
+  - raw_funding_z30_remains_null_for_NO_VARIATION
+  - decision_funding_signal_is_zero_only_for_NO_VARIATION
+  - missing_insufficient_nonfinite_and_invalid_inputs_fail_closed
+  - nonzero_variance_arithmetic_matches_the_frozen_population_zscore
+  - absolute_funding_remains_telemetry_only
+  - current_observation_is_not_part_of_the_reference_window
+  - no_runtime_v4_exchange_config_or_collector_binding
+
+falsified_when_any:
+  - a_missing_or_invalid_value_receives_a_neutral_decision_signal
+  - a_zero_variance_window_receives_a_numeric_raw_zscore
+  - a_nonzero_variance_window_diverges_from_population_zscore_arithmetic
+  - an_absolute_funding_value_changes_decision_eligibility
+  - the_experiment_mutates_or_relabels_the_sealed_v1_result
+
+result_boundary:
+  retrospective_result_label: RETROSPECTIVE_SENSITIVITY_ONLY
+  runtime_authority: NONE
+  demo_execution_authority: NONE
+  capital_authority: NONE
+  operator_seal_required_before_any_historical_outcome_replay: true
+  fresh_forward_oos_required_before_any_future_promotion_claim: true
+

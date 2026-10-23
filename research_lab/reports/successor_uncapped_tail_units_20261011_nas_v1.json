@@ -1,0 +1,340 @@
+{
+  "parent_sha256": "3f55a0f37cb438040d6ddb57cf9dc90798499d548bd6ca5f9052a2f08990b879",
+  "implementation_sha256": "a4c0d900c265c4650eb1147258ff09115e77ebbacc423b4fe0f35f53b321cd3e",
+  "groups": [
+    {
+      "side": "long",
+      "policy": "capped",
+      "common_known": 3375,
+      "sum_gross_return_fraction": "-2.082908545402130840429374968",
+      "mean_gross_return_fraction": "-0.0006171580875265572860531481387",
+      "mean_gross_basis_points": "-6.171580875265572860531481387",
+      "top10_sum_gross_return_fraction": "0.4596488037123190850967568542",
+      "sum_without_top10_gross_fraction": "-2.542557349114449925526131822",
+      "top10": [
+        {
+          "symbol": "ETHUSDT",
+          "signal_close_time": 1762293899999,
+          "entry": 3230.26,
+          "stop": 3112.2,
+          "return_fraction": "0.07309628327131593122535028137"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1760281799999,
+          "entry": 0.20126,
+          "stop": 0.1955,
+          "return_fraction": "0.05723939183146164165755738845"
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "signal_close_time": 1763316599999,
+          "entry": 14.942,
+          "stop": 14.605,
+          "return_fraction": "0.04510774996653727747289519475"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1750630199999,
+          "entry": 2.4066,
+          "stop": 2.3549,
+          "return_fraction": "0.04296517909083354109532120003"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1760699699999,
+          "entry": 2.3758,
+          "stop": 2.3253,
+          "return_fraction": "0.04251199595925582961528748211"
+        },
+        {
+          "symbol": "XRPUSDT",
+          "signal_close_time": 1750630199999,
+          "entry": 1.9832,
+          "stop": 1.942,
+          "return_fraction": "0.04154901169826558087938684953"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1760149499999,
+          "entry": 2.6907,
+          "stop": 2.6357,
+          "return_fraction": "0.04088155498569160441520793845"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1760238599999,
+          "entry": 17.055,
+          "stop": 16.717,
+          "return_fraction": "0.03963647024333040164174728819"
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "signal_close_time": 1750630199999,
+          "entry": 16.225,
+          "stop": 15.911,
+          "return_fraction": "0.03870570107858274268104776579"
+        },
+        {
+          "symbol": "XRPUSDT",
+          "signal_close_time": 1750625699999,
+          "entry": 1.976,
+          "stop": 1.9385,
+          "return_fraction": "0.03795546558704453441295546559"
+        }
+      ]
+    },
+    {
+      "side": "long",
+      "policy": "uncapped",
+      "common_known": 3375,
+      "sum_gross_return_fraction": "0.3754246856448984306473900766",
+      "mean_gross_return_fraction": "0.0001112369438947847201918192820",
+      "mean_gross_basis_points": "1.112369438947847201918192820",
+      "top10_sum_gross_return_fraction": "1.487382333321588739239087506",
+      "sum_without_top10_gross_fraction": "-1.111957647676690308591697429",
+      "top10": [
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1764684599999,
+          "entry": 1.4211,
+          "stop": 1.4071,
+          "return_fraction": "0.1851382731686721553725986912"
+        },
+        {
+          "symbol": "XRPUSDT",
+          "signal_close_time": 1752726599999,
+          "entry": 3.0559,
+          "stop": 3.0369,
+          "return_fraction": "0.1759874341437874275990706502"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1764684599999,
+          "entry": 12.395,
+          "stop": 12.337,
+          "return_fraction": "0.1573215006050826946349334409"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1750630199999,
+          "entry": 2.4066,
+          "stop": 2.3549,
+          "return_fraction": "0.1509598603839441535776614311"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1746811199999,
+          "entry": 0.20457,
+          "stop": 0.20164,
+          "return_fraction": "0.1447426308842938847338319402"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1750625699999,
+          "entry": 2.3834,
+          "stop": 2.3512,
+          "return_fraction": "0.1418981287236720651170596626"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1746652199999,
+          "entry": 0.17055,
+          "stop": 0.16983,
+          "return_fraction": "0.1364409264145411902667839343"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1744172099999,
+          "entry": 10.842,
+          "stop": 10.661,
+          "return_fraction": "0.1344770337576092971776425014"
+        },
+        {
+          "symbol": "ETHUSDT",
+          "signal_close_time": 1744171499999,
+          "entry": 1426.04,
+          "stop": 1412.69,
+          "return_fraction": "0.1327592493899189363552214525"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1752178499999,
+          "entry": 0.18675,
+          "stop": 0.18567,
+          "return_fraction": "0.1276572958500669344042838019"
+        }
+      ]
+    },
+    {
+      "side": "short",
+      "policy": "capped",
+      "common_known": 2976,
+      "sum_gross_return_fraction": "-0.7375565794553495528410089228",
+      "mean_gross_return_fraction": "-0.0002478348721288136938309841810",
+      "mean_gross_basis_points": "-2.478348721288136938309841810",
+      "top10_sum_gross_return_fraction": "0.4310832189779069364941518777",
+      "sum_without_top10_gross_fraction": "-1.168639798433256489335160800",
+      "top10": [
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1745595599999,
+          "entry": 3.635,
+          "stop": 3.7401,
+          "return_fraction": "0.05782668500687774415405777166"
+        },
+        {
+          "symbol": "ADAUSDT",
+          "signal_close_time": 1752848699999,
+          "entry": 0.8407,
+          "stop": 0.863,
+          "return_fraction": "0.05305102890448435827286784822"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1760684999999,
+          "entry": 16.494,
+          "stop": 16.877,
+          "return_fraction": "0.04644113010791790954286407177"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1757783099999,
+          "entry": 0.28961,
+          "stop": 0.29563,
+          "return_fraction": "0.04157315009840844584095853044"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1760684999999,
+          "entry": 2.3903,
+          "stop": 2.4398,
+          "return_fraction": "0.04141739530602865749069154499"
+        },
+        {
+          "symbol": "ETHUSDT",
+          "signal_close_time": 1747187699999,
+          "entry": 2670.73,
+          "stop": 2724.96,
+          "return_fraction": "0.04061061956843260082449367776"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1752923699999,
+          "entry": 0.24801,
+          "stop": 0.25282,
+          "return_fraction": "0.03878875851780149993951856781"
+        },
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1763748299999,
+          "entry": 1.3877,
+          "stop": 1.4137,
+          "return_fraction": "0.03747207609713922317503783238"
+        },
+        {
+          "symbol": "ADAUSDT",
+          "signal_close_time": 1755168299999,
+          "entry": 0.9672,
+          "stop": 0.9851,
+          "return_fraction": "0.03701406120760969809760132341"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1757782199999,
+          "entry": 0.29386,
+          "stop": 0.29928,
+          "return_fraction": "0.03688831416320679915606070918"
+        }
+      ]
+    },
+    {
+      "side": "short",
+      "policy": "uncapped",
+      "common_known": 2976,
+      "sum_gross_return_fraction": "-3.859102096630789951493386937",
+      "mean_gross_return_fraction": "-0.001296741295910883720259874643",
+      "mean_gross_basis_points": "-12.96741295910883720259874643",
+      "top10_sum_gross_return_fraction": "1.040024064946881689404953489",
+      "sum_without_top10_gross_fraction": "-4.899126161577671640898340426",
+      "top10": [
+        {
+          "symbol": "SUIUSDT",
+          "signal_close_time": 1763654699999,
+          "entry": 1.5701,
+          "stop": 1.5917,
+          "return_fraction": "0.1408827463218903254569772626"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1749697499999,
+          "entry": 14.683,
+          "stop": 14.776,
+          "return_fraction": "0.1189811346455084110876523871"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1758439199999,
+          "entry": 0.26829,
+          "stop": 0.2687,
+          "return_fraction": "0.1083156286108315628610831563"
+        },
+        {
+          "symbol": "SOLUSDT",
+          "signal_close_time": 1756094999999,
+          "entry": 208.72,
+          "stop": 210.32,
+          "return_fraction": "0.1037274817937907244154848601"
+        },
+        {
+          "symbol": "ETHUSDT",
+          "signal_close_time": 1750513499999,
+          "entry": 2431.25,
+          "stop": 2441.48,
+          "return_fraction": "0.1025933161953727506426735219"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1749688499999,
+          "entry": 14.771,
+          "stop": 14.919,
+          "return_fraction": "0.1009410331054092478505179066"
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "signal_close_time": 1757845499999,
+          "entry": 0.28964,
+          "stop": 0.29091,
+          "return_fraction": "0.09380610412926391382405745063"
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "signal_close_time": 1758782699999,
+          "entry": 31.08,
+          "stop": 31.222,
+          "return_fraction": "0.09140926640926640926640926641"
+        },
+        {
+          "symbol": "LINKUSDT",
+          "signal_close_time": 1750513199999,
+          "entry": 12.563,
+          "stop": 12.622,
+          "return_fraction": "0.08970787232348961235373716469"
+        },
+        {
+          "symbol": "AVAXUSDT",
+          "signal_close_time": 1756092599999,
+          "entry": 25.608,
+          "stop": 25.76,
+          "return_fraction": "0.08965948141205873164636051234"
+        }
+      ]
+    }
+  ],
+  "fee_assumption": null,
+  "independent_observations": false,
+  "portfolio_simulated": false,
+  "interpretation": "IDEAL_FRACTIONAL_RETURNS_NOT_NET_EXPECTANCY",
+  "exchange_requests": 0,
+  "financial_writes": 0
+}

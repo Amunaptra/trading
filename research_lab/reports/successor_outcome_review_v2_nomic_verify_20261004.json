@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "V2 cold outcome review original26 Long Short frozen cost target stop 20261004",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2376,
+  "matches": [
+    {
+      "score": 0.5224514007568359,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-04T10:45:42.799101+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-04 — V2 cold outcome review installed; no execution activation\n\nRead-only outcome_review_v2.py reviews frozen successful V2 market joi"
+    },
+    {
+      "score": 0.4601030647754669,
+      "source_path": "research_lab/reports/cpc_long_stop_wave_20260923.md",
+      "chunk_index": 0,
+      "updated_at": "2026-09-22T22:12:26.472367+00:00",
+      "text": "# CPC Long stop-wave diagnosis — 2026-09-23\n\nAuthority: read-only research. Runtime and execution authority: none.\n\nThe canonical close ledger contains eleven Long stops from BLESS"
+    }
+  ]
+}

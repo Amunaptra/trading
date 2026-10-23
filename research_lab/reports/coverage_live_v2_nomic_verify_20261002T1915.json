@@ -1,0 +1,31 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "Coverage32 live deployment 64 receipts 31 contexts DOSUSDT 1252 history 3260ms NONE",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 3,
+  "index_size": 2349,
+  "matches": [
+    {
+      "score": 0.6152892112731934,
+      "source_path": "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md",
+      "chunk_index": 1,
+      "updated_at": "2026-10-02T19:14:13.254705+00:00",
+      "text": "ignals.\nSee COVERAGE_LIVE_DEPLOY_V2_20261002.md; next approved DOS membership revision,\nbounded UI source switch and V4 Demo adapter remain distinct work.\n\n### Coverage32 worker integrated, NOT live d"
+    },
+    {
+      "score": 0.6132675409317017,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T19:14:14.175955+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-02 — Coverage32 App live; partial source acceptance, NOT V4 orders\n\nUser approved12->32 App/scope substitution. ONLY trading-entry-v2 updated;\nmiddleware6"
+    },
+    {
+      "score": 0.6030874848365784,
+      "source_path": "docs/arch/cpc_successor_v1/COVERAGE_LIVE_DEPLOY_V2_20261002.md",
+      "chunk_index": 2,
+      "updated_at": "2026-10-02T19:14:13.254705+00:00",
+      "text": "testi Linux'ta geçti; devir/verifier için\n5 ek test geçti. CLI önce VALIDATED_NOT_STARTED verdi. Testler gerçek\ncanlı kapanış/gecikme ölçümü yerine geçmez.\n\nDOSUSDT için canonical geçmişin ayrıntılı s"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "allocator": "same frozen Trend V0 event-time portfolio/risk/correlation contract",
+  "context": {
+    "shock": false,
+    "trendiness": "RANGING",
+    "version": "MarketContextV0.1.0",
+    "volatility": "NORMAL"
+  },
+  "cooldown_hours": {
+    "other": 4,
+    "protective_stop": 12
+  },
+  "cost_model": {
+    "fee_per_side": 0.0005,
+    "price_adverse_per_side": 0.0008,
+    "stress_multiplier": 1.5
+  },
+  "created_at": "2026-08-16T00:06:53.443156+00:00",
+  "dataset_seal_payload_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+  "economic_thesis": "Ranging-normal markets can revert from causal EMA/ATR and RSI extremes after measured recovery.",
+  "entry": "next executable 1h open with adverse taker research fill",
+  "exit": {
+    "center": "closed 1h reaches EMA48 then next open",
+    "context_break": [
+      "TRENDING",
+      "SHOCK"
+    ],
+    "max_hold_hours": 48
+  },
+  "falsification": "No Development gate pass => RETIRED; no tuning and no Validation/Holdout read.",
+  "hypothesis_id": "HYP-RANGE-REVERSION-0002-V0",
+  "immutable_after_first_run": true,
+  "invalidation": "previous-168 range boundary plus trial ATR buffer",
+  "ledger_payload_sha256": "8572c6e52f78a489b69da5c9ff46e572194d70ee1c9b86af89e461ed30ef1996",
+  "primary_trial_id": "D2.0_R30_B0.25",
+  "schema_version": "RangeReversionV0ExperimentLedgerV1",
+  "scope": {
+    "development_end_exclusive": "2025-12-26T00:00:00+00:00",
+    "start": "2025-02-01T00:00:00+00:00",
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ]
+  },
+  "setup": {
+    "recovery": "RSI threshold cross toward neutral AND absolute EMA/ATR distance contracts",
+    "ttl_closed_1h_bars": 12
+  },
+  "trials": [
+    {
+      "boundary_buffer_atr": 0.25,
+      "distance_atr": 1.5,
+      "rsi_extreme": 25.0,
+      "trial_id": "D1.5_R25_B0.25"
+    },
+    {
+      "boundary_buffer_atr": 0.5,
+      "distance_atr": 1.5,
+      "rsi_extreme": 25.0,
+      "trial_id": "D1.5_R25_B0.50"
+    },
+    {
+      "boundary_buffer_atr": 0.25,
+      "distance_atr": 1.5,
+      "rsi_extreme": 30.0,
+      "trial_id": "D1.5_R30_B0.25"
+    },
+    {
+      "boundary_buffer_atr": 0.5,
+      "distance_atr": 1.5,
+      "rsi_extreme": 30.0,
+      "trial_id": "D1.5_R30_B0.50"
+    },
+    {
+      "boundary_buffer_atr": 0.25,
+      "distance_atr": 2.0,
+      "rsi_extreme": 25.0,
+      "trial_id": "D2.0_R25_B0.25"
+    },
+    {
+      "boundary_buffer_atr": 0.5,
+      "distance_atr": 2.0,
+      "rsi_extreme": 25.0,
+      "trial_id": "D2.0_R25_B0.50"
+    },
+    {
+      "boundary_buffer_atr": 0.25,
+      "distance_atr": 2.0,
+      "rsi_extreme": 30.0,
+      "trial_id": "D2.0_R30_B0.25"
+    },
+    {
+      "boundary_buffer_atr": 0.5,
+      "distance_atr": 2.0,
+      "rsi_extreme": 30.0,
+      "trial_id": "D2.0_R30_B0.50"
+    }
+  ]
+}

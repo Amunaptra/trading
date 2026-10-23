@@ -1,0 +1,129 @@
+{
+  "captured_at_ms": 1791911169515,
+  "consumer_sha256": "7667bee5c7b8b63a888a46ac6bf8e8e32905037202c896cb1a8f98089820e81a",
+  "consumer_started_at_ms": 1791910932999,
+  "consumer_state": "ACTIVE_DEMO",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "natural_sample_count": 2,
+  "natural_timed_attempts": [
+    {
+      "candidate_id": "c4dd474b77adbcf65193fd7ea639e43ea242c464a3cbcca65181f5ffa6edbecf",
+      "finished_at_ms": 1791911105034,
+      "original_expires_at_ms": 1791911114999,
+      "plan_hash": "5094423da79df0eb7f695d3ce4f839849d90639a6e3439b806d879e42e38478f",
+      "preparation_trace": {
+        "current_stage": "initial_facts_and_account",
+        "initial_read_timing": {
+          "account_wait_finished_at_ms": 1791911104958,
+          "account_wait_started_at_ms": 1791911104045,
+          "clock_basis": "OUTER_PREPARATION_JOB_NOT_HTTP_ENDPOINT_REQUEST_START",
+          "completion": "RESULT",
+          "dispatch_started_at_ms": 1791911105028,
+          "facts_finished_at_ms": 1791911104045,
+          "facts_started_at_ms": 1791911103317,
+          "outer_read_duration_ms": 1641,
+          "queue_wait_ms": 0,
+          "queued_at_ms": 1791911103317,
+          "read_ready_at_ms": 1791911104958,
+          "ready_to_dispatch_ms": 70,
+          "shared_account": {
+            "completion": "RESULT",
+            "queued_at_ms": 1791911102427,
+            "read_ready_at_ms": 1791911104955,
+            "worker_started_at_ms": 1791911102427
+          },
+          "worker_started_at_ms": 1791911103317
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          }
+        ],
+        "started_at_ms": 1791911105028
+      },
+      "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "symbol": "APRUSDT"
+    },
+    {
+      "candidate_id": "9a7713b36f033133a533d43fbcbfbdfd47966e97ced21ca0a6214bac3dbf2d4e",
+      "finished_at_ms": 1791911106319,
+      "original_expires_at_ms": 1791911114999,
+      "plan_hash": "26eaa9f72149aa888eb1134c9ab6d7d4a8233adda1958e8a418725d9f0895742",
+      "preparation_trace": {
+        "current_stage": "demo_quote",
+        "entry_identity_preflight": {
+          "duration_ms": 436,
+          "finished_at_ms": 1791911105467,
+          "started_at_ms": 1791911105031,
+          "status": "NOT_FOUND",
+          "symbol": "XRPUSDT"
+        },
+        "initial_read_timing": {
+          "account_wait_finished_at_ms": 1791911104957,
+          "account_wait_started_at_ms": 1791911104045,
+          "clock_basis": "OUTER_PREPARATION_JOB_NOT_HTTP_ENDPOINT_REQUEST_START",
+          "completion": "RESULT",
+          "dispatch_started_at_ms": 1791911105029,
+          "facts_finished_at_ms": 1791911104045,
+          "facts_started_at_ms": 1791911102430,
+          "outer_read_duration_ms": 2528,
+          "queue_wait_ms": 2,
+          "queued_at_ms": 1791911102427,
+          "read_ready_at_ms": 1791911104957,
+          "ready_to_dispatch_ms": 72,
+          "shared_account": {
+            "completion": "RESULT",
+            "queued_at_ms": 1791911102427,
+            "read_ready_at_ms": 1791911104955,
+            "worker_started_at_ms": 1791911102427
+          },
+          "worker_started_at_ms": 1791911102429
+        },
+        "quote": {
+          "age_ms": 1106,
+          "best_ask": "1.3661",
+          "best_bid": "1.3653",
+          "observed_at_ms": 1791911105209,
+          "recovery_reason": null,
+          "spread_bp": "5.857801859852090503038734715",
+          "spread_limit_bp": "20",
+          "transport": "DEMO_WEBSOCKET"
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 955,
+            "stage": "configure"
+          },
+          {
+            "duration_ms": 330,
+            "stage": "final_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 1,
+            "stage": "batch_admission_dispatch_and_protection"
+          }
+        ],
+        "started_at_ms": 1791911105029
+      },
+      "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "symbol": "XRPUSDT"
+    }
+  ],
+  "new_signed_test_orders_forced": false,
+  "source_loss_cure": false,
+  "status_snapshot_sha256": "5f0af81b7bc24aa9648e56ac2f5198268c742a0e2415ac3242d6b38edaf8976c"
+}

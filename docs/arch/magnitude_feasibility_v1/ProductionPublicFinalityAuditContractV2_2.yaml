@@ -1,0 +1,305 @@
+schema_version: ProductionPublicFinalityAuditContractV2_2
+status: COUNTERSIGNED_AWAITING_OPERATOR_SEAL
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+capital_connection: FORBIDDEN
+
+objective: >-
+  Measure finalized production-public kline equality for every path bar
+  consumed by the frozen included run1 population, without correcting data or
+  calculating any economic outcome.
+
+frozen_inputs:
+  run1_attempt_ledger:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/attempt_ledger.parquet
+    sha256: 30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f
+    rows: 727201
+    included_rows: 469460
+    identity_key: [cohort, symbol, decision_time]
+  run1_paired_outcomes:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/paired_outcomes.parquet
+    sha256: 1c89cb14645bf15594bb7fc35e44731b151c1594acda71dbb919420017db0b10
+    use: lineage_and_exposure_join_only
+    economic_field_use: FORBIDDEN
+  run1_signed_report_sha256: 2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299
+  input_snapshot_manifest_sha256: 956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3
+  source_conflict_evidence:
+    path: docs/arch/magnitude_feasibility_v1/ProductionPublicSourceConflictEvidenceV2_1_1.json
+    sha256: 5a909e70fafe941998d3aa4de863984509d6b05ce618fb15e1d9fd88ec030c3c
+    scope_note: >-
+      Its 30690/1217/29473 day-unit counts cover path keys only and are
+      superseded for V2.2 by the sealed path-plus-funding-mark plans.
+  magnitude_contract_sha256: f4c1e91cf5e1f0900b4dfff2e041f80dbc8a784be7f794b38ee9c924cf663fb8
+  market_regime_contract_sha256: 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af
+  cost_model_contract_sha256: 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359
+  carry_manifest:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay_v2_1/kline_carry_forward_manifest.json
+    sha256: 96fd9939b9a0a92e80dcda6ac1ab994e4cc6a391640e3af4dc09d6087c0d57a3
+
+population:
+  source_rows: run1_attempt_ledger where included is true
+  included_attempts: 469460
+  path_rules:
+    15m_to_1h:
+      timeframe: 15m
+      first_open_time: decision_time + 1
+      bars: 4
+      step_ms: 900000
+    1h_to_4h:
+      timeframe: 1h
+      first_open_time: decision_time + 1
+      bars: 4
+      step_ms: 3600000
+  unique_path_keys: 1877840
+  key: [symbol, timeframe, open_time]
+  funding_mark_proxy_rule: >-
+    Enumerate every last-closed-1h mark used by a funding event through the
+    full four-bar horizon and union it with the path-key population before
+    fetch.
+  funding_mark_source:
+    root: frozen input_snapshot funding used by run1
+    manifest_sha256: 956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3
+    event_interval: entry_time exclusive through full_horizon_close inclusive
+    algorithm: >-
+      Exact fidelity to cost_horizon_adapter.last_closed_price: select the
+      final one-hour row with close_time less than or equal to event_time.
+    fresh_v2_1_funding_use: FORBIDDEN_FOR_MARK_PLAN
+  funding_mark_uses: 76180
+  funding_mark_uses_by_cohort:
+    15m_to_1h: 40595
+    1h_to_4h: 35585
+  unique_funding_mark_keys: 36037
+  funding_mark_keys_outside_path: 621
+  total_unique_audit_keys: 1878461
+  utc_day_units:
+    total: 31027
+    reusable_verified_v2_1_1: 1280
+    additional:
+      total: 29747
+      15m: 15815
+      1h: 13932
+      maximum_rows: 1852608
+
+sealed_plans:
+  path_key_manifest:
+    path: docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/path_key_plan.json
+    file_sha256: b5e342a4c08a688b8d4e9c4be05d74661fa16ea88f977f84b0e0249bed1bcb5e
+    payload_sha256: 8a7399e9a905716514b5862825c95e5b319111737d8fbea72a67275e9a2e48f4
+  path_key_parquet:
+    path: docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/path_key_plan.parquet
+    file_sha256: abdb896603e1793b9ec019b2dad117445cd216669b172e53e54378e260766b2c
+    rows: 1878461
+    ordered_content_sha256: 0e47d3f24e7b13cbded79c94b1d94432f1c90f8c262670bc5392561aeef1d6af
+  utc_day_plan:
+    path: docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/utc_day_fetch_plan.json
+    file_sha256: e1870ceb95240f6f4c8209cc9e5cd539684d93e1d9c26db226f180bb4f889958
+    payload_sha256: a2d13d26554f12a4bec7de1df9afe83761ee2e3e0cdd13b719396c730e4cbd3d
+  pre_fetch_gate:
+    - independently rederive the path and frozen-funding mark union in memory
+    - match all population and day-unit counts
+    - match path ordered_content_sha256
+    - match both canonical plan payload hashes
+    - verify every plan file hash in the implementation seal
+
+source_authority:
+  authentication: FORBIDDEN
+  account_order_position_endpoints: FORBIDDEN
+  fapi_rest:
+    scheme: https
+    host: fapi.binance.com
+    path: /fapi/v1/klines
+  binance_vision:
+    scheme: https
+    host: data.binance.vision
+    tier: daily_klines_only
+  selection_unit: [symbol, timeframe, UTC_day]
+  rest_authority_rule: >-
+    A REST day with one or more in-window rows is authoritative; Vision is not
+    fetched or merged for that day.
+  vision_eligible_only_if:
+    - REST HTTP 200 has zero in-window rows
+    - REST HTTP 400 Binance code is -1121 or -1122
+  vision_requirements:
+    archive_http: 200_or_path_gap_404
+    checksum_http: 200_required_when_archive_200
+    checksum_match: required
+    zip_members: exactly_one_regular_csv
+    accepted_headers:
+      - [open_time, open, high, low, close, volume, close_time, quote_volume, trade_count, taker_buy_base, taker_buy_quote, ignore]
+      - [open_time, open, high, low, close, volume, close_time, quote_volume, count, taker_buy_volume, taker_buy_quote_volume, ignore]
+  verified_reuse:
+    source: V2_1_1 carry manifest
+    permitted_units: exact intersection with the V2_2 day-unit plan only
+    verification: revalidate every raw hash, HTTP marker, checksum, row and day marker
+    mutation: FORBIDDEN
+  old_snapshot_authority: comparison_side_only_not_final_authority
+
+provenance_and_resume:
+  inheritance: V2_1_1 immutable ArtifactStore request/raw/marker discipline
+  request_id: canonical request identity including host path params and kind
+  raw_body:
+    storage: immutable_gzip
+    sha256_required: true
+    overwrite: FORBIDDEN
+  http_marker:
+    atomic: true
+    binds:
+      - request identity
+      - status
+      - raw path
+      - response sha256
+      - validation outcome
+  day_marker:
+    atomic: true
+    created_only_after: all required source and row validations pass
+    overwrite: FORBIDDEN
+  resume:
+    existing_artifact_action: revalidate bytes hash marker request and semantics
+    schedule: exact unfinished complement of sealed utc_day_plan only
+    plan_expansion: FORBIDDEN
+    completed_unit_refetch: FORBIDDEN
+  completion_gate:
+    - exact day-marker identity set equals all 31027 sealed units
+    - exact reuse set equals 1280
+    - exact additional set equals 29747
+    - every referenced raw artifact and checksum revalidates
+    - every one of 1878461 audit keys resolves exactly once
+    - no unplanned source unit or key exists
+
+request_policy:
+  global_max_requests_per_second: 4
+  max_concurrency: 4
+  timeout_seconds: 20
+  max_attempts: 5
+  retry_backoff_seconds: [1, 2, 4, 8, 16]
+  retry_http_status: [418, 429, 500, 502, 503, 504]
+  redirects: disabled
+  tls_verification: required
+  non_retryable_or_exhausted: UNRESOLVED_SOURCE_FAILURE
+
+row_validation:
+  maximum_rows_per_day:
+    15m: 96
+    1h: 24
+  required_columns:
+    - open_time
+    - open
+    - high
+    - low
+    - close
+    - volume
+    - close_time
+    - quote_volume
+    - trade_count
+    - taker_buy_base
+    - taker_buy_quote
+  canonical_decimal_quantum: "0.000000000001"
+  bounds: exact requested UTC day and frozen research window
+  order: strictly increasing after exact-key dedupe
+  duplicate: exact duplicates may dedupe; conflicting duplicates are fatal
+  ohlc: positive finite valid envelope
+  accumulation_fields: finite non_negative
+  closed_only: close_time below frozen end_exclusive
+  fetch_finalization_guard:
+    request_time: after 2026-07-27T00:05:00Z
+    required: every returned close_time is earlier than frozen end_exclusive
+
+classification:
+  FINAL_EXACT:
+    rule: all compared fields canonically equal
+  PROVISIONAL_MONOTONIC:
+    all_required:
+      - same symbol timeframe open_time
+      - final open equals old open
+      - final close_time equals old close_time
+      - final high greater than or equal to old high
+      - final low less than or equal to old low
+      - old close inside final low high envelope
+      - final volume greater than or equal to old volume
+      - final quote_volume greater than or equal to old quote_volume
+      - final trade_count greater than or equal to old trade_count
+      - final taker_buy_base greater than or equal to old taker_buy_base
+      - final taker_buy_quote greater than or equal to old taker_buy_quote
+      - at least one compared final field strictly exceeds or differs from old
+  SOURCE_CONFLICT_NON_MONOTONIC:
+    rule: any overlap difference not satisfying PROVISIONAL_MONOTONIC
+    result: FATAL
+  PUBLIC_SOURCE_PATH_GAP:
+    rule: authoritative final row unavailable under frozen REST then Vision policy
+  UNRESOLVED_SOURCE_FAILURE:
+    rule: malformed response, checksum, identity, bounds, ordering, duplicate or exhausted request failure
+
+outputs:
+  isolated_root: research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2
+  required:
+    - sealed path-key plan verification report
+    - sealed UTC-day plan verification report
+    - request_ledger.jsonl
+    - finality_ledger.parquet
+    - finality_summary.json
+    - included_attempt_exposure.parquet
+    - signed_report.json
+  finality_ledger_fields:
+    - symbol
+    - timeframe
+    - open_time
+    - old_ohlcv
+    - final_ohlcv
+    - old_quote_volume
+    - final_quote_volume
+    - old_trade_count
+    - final_trade_count
+    - old_taker_buy_base
+    - final_taker_buy_base
+    - old_taker_buy_quote
+    - final_taker_buy_quote
+    - invariant_booleans
+    - classification
+    - source
+    - request_id
+    - raw_sha256
+  every_output_stamp: NOT_PROMOTION_ELIGIBLE
+  corrected_snapshot: FORBIDDEN
+  economic_outcome_calculation: FORBIDDEN
+  run1_or_run2_write: FORBIDDEN
+
+verdicts:
+  PASS_FINALITY_MEASURED:
+    requires:
+      - every required path and mark key resolved
+      - every difference FINAL_EXACT or PROVISIONAL_MONOTONIC
+      - zero population, lineage and provenance drift
+  SOURCE_CONFLICT:
+    when: any SOURCE_CONFLICT_NON_MONOTONIC
+  MEASUREMENT_BUILD_INCOMPLETE:
+    when: any PUBLIC_SOURCE_PATH_GAP or UNRESOLVED_SOURCE_FAILURE
+  REJECT:
+    when: any source-authority, population, seal, live-boundary or mutation violation
+
+post_audit:
+  correction_authority: NONE
+  replay_authority: NONE
+  next_step_if_pass: separate countersigned and operator-sealed correction contract
+  run1_policy: >-
+    Because known provisional rows already touch included attempts, corrected
+    data must re-derive run1 rather than merely unblock run2.
+
+live_boundaries:
+  unchanged:
+    - V4
+    - Shadow
+    - collector
+    - Chronos
+    - services_and_timers
+    - runtime_config
+    - exchange_account_orders_positions
+    - capital
+
+implementation_before_operator_seal: FORBIDDEN
+
+countersign:
+  codex: PASS_PRE_SEAL
+  claude: PASS_PRE_SEAL
+  claude_session: 6153f999-06bc-49d1-89fd-27583ea2d357
+  adversarial_rounds: 2
+  operator: PENDING

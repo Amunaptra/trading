@@ -1,0 +1,27 @@
+{
+  "attempts_exposed_to_any_monotonic_key": 5050,
+  "classification_counts": {
+    "FINAL_EXACT": 1878009,
+    "PROVISIONAL_MONOTONIC": 452
+  },
+  "corrected_snapshot_created": false,
+  "economic_outcome_calculated": false,
+  "exact_rows_rechecked": 1878009,
+  "implementation": "independent_pyarrow_decimal_no_harness_classifier_import",
+  "included_attempts": 469460,
+  "ledger_sha256": "61fc16e820981a67f13415e00cc33541817811e32e52cbc076f4473580d989e4",
+  "monotonic_rows_rechecked": 452,
+  "role_counts": {
+    "funding_mark_keys": 36037,
+    "path_keys": 1877840
+  },
+  "schema_version": "ProductionPublicFinalityIndependentRecalcV2_2",
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "signer": "OpenAI Codex independent implementation",
+    "value": "715df3c4f6e22590f0a4fd7f276fd8a364221c385af084cc7be3590a1768283e"
+  },
+  "signed_report_signature_recomputed": "45e4713d2c814676403f1084dac418eef2c529a107941158909ae09fd2eacb0e",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "PASS_INDEPENDENT_RECALC"
+}

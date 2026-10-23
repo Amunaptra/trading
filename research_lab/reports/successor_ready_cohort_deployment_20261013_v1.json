@@ -1,0 +1,30 @@
+{
+  "activation_verified": false,
+  "applied": true,
+  "backup": "/srv/ai-server/trading/backups/successor_ready_cohort_20261013T170204Z",
+  "collector_or_manager_restarted": false,
+  "exchange_protection_freshly_verified": false,
+  "old_container_pid": 517196,
+  "paired_versions": {
+    "execution_layer_v4/src/successor_batch_v2.py": [
+      "37956496735cfb896c28193aa1da227c1ed7013709e78b489071056573ea253b",
+      "0af5d73670c3ea0ac2187ed2b2434896a3a3ebf1350007ff009001fe59504fb8"
+    ],
+    "execution_layer_v4/successor_demo_consumer_v2.py": [
+      "47bafd47cfc86f61a43750522bc9987782a5afc035f758cf5650906e45abd338",
+      "7667bee5c7b8b63a888a46ac6bf8e8e32905037202c896cb1a8f98089820e81a"
+    ]
+  },
+  "preflight_at_ms": 1791910924820,
+  "recorded_protected_positions": 4,
+  "shared_write_lock_held": true,
+  "stopped_at_ms": 1791910924839,
+  "stopped_only_idle_consumer": true,
+  "unchanged_files": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a",
+    "research_lab/config/cpc_successor_entry_window_v2.json": "5567657975b32079730088fe1fa197fbf97dc74dbddfcf65c546d59c75a8362c",
+    "research_lab/config/cpc_successor_operator_limits_v2.json": "37e8c388c07b8ca7555bf3653b2dee8127706dc7ad0392e0065ff34ecf7ea1b6",
+    "research_lab/cpc_successor_v1/entry_window_v2.py": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224"
+  }
+}

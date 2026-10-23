@@ -1,0 +1,16 @@
+{
+  "schema_version": "SuccessorPriceOwnedEntryResearchPolicyV3",
+  "policy_id": "cpc_successor_price_owned_trigger_isolation_20261014",
+  "price_owner_contract": "SuccessorPersistentPriceHierarchyOwnerV3.0.0-research",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false,
+  "gross_target_r": "2",
+  "min_known_reference_distance_r": "2.25",
+  "original_close_deadline_ms": 15000,
+  "stop_basis": "CURRENT_CLOSED_3X5M_ENVELOPE",
+  "target_reference_scope": "OBSERVED_FROZEN_1H_RANGES_AND_CONFIRMED_CONTEXT_PIVOTS",
+  "retest_definition": "SINGLE_BAR_TOUCH_AND_DIRECTIONAL_CLOSE_NOT_CLOSED_CORRECTION_PROOF",
+  "threshold_status": "UNCHANGED_NUMERICAL_GEOMETRY_RULES_NOT_ECONOMICALLY_VALIDATED",
+  "notes": "Component isolation, not a new profitable strategy claim. Keep existing three-closed-5m stop convention independent of price-owned setup identity; do not automatically move the stop to the parent origin. No parameter optimization or symbol exceptions. Missing complete reference/book/fee evidence remains unknown. No live execution authority."
+}

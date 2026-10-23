@@ -1,0 +1,22 @@
+{
+  "schema_version": "CPCFundingQualityDatasetSnapshotSealV1",
+  "experiment_id": "cpc_funding_quality_sensitivity_v1",
+  "sealed_at_utc": "2026-09-20T19:45:00Z",
+  "sealed_before_outcome_replay": true,
+  "dataset_manifest_sha256": "99eaf4115721c88775befdaeae0a2a2452d8fb77304015378faa7f150609ea79",
+  "baseline_capacity_before_outcome": {
+    "total": 705,
+    "validation_total": 367,
+    "folds": {"A": 118, "B": 150, "C": 99},
+    "utc_days": 74,
+    "symbols": 263,
+    "regimes": [
+      "down_high", "down_low", "down_normal", "range_high",
+      "range_low", "range_normal", "up_low", "up_normal"
+    ]
+  },
+  "outcomes_observed_when_sealed": false,
+  "comparison_scope": "CURRENT_SNAPSHOT_PAIRED_SENSITIVITY_ONLY",
+  "older_sealed_v1_dataset_manifest_sha256": "608e15cb4659999a18d964220a2965c5092dfacab72b9953eea18c666acf53d2",
+  "older_sealed_v1_verdict_mutation": "FORBIDDEN"
+}

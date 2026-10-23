@@ -1,0 +1,163 @@
+{
+  "evidence_grade": "LOW",
+  "interpretation": {
+    "low_sample_is_uncertainty_not_mechanism_failure": true,
+    "no_validation_retuning": true,
+    "positive_is_not_live_authority": true
+  },
+  "mean_gross_bps": -74.49058144838475,
+  "metrics": {
+    "campaigns": 23,
+    "folds": [
+      {
+        "campaigns": 11,
+        "fold": 1,
+        "hit_rate_base": 0.09090909090909091,
+        "mean_base_net_bps": -76.91421008562055,
+        "mean_stress_net_bps": -84.94527732307387
+      },
+      {
+        "campaigns": 1,
+        "fold": 2,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -208.545772296552,
+        "mean_stress_net_bps": -216.545772296552
+      },
+      {
+        "campaigns": 11,
+        "fold": 3,
+        "hit_rate_base": 0.09090909090909091,
+        "mean_base_net_bps": -96.81535225658126,
+        "mean_stress_net_bps": -105.73929159813211
+      }
+    ],
+    "hit_rate_base": 0.08695652173913043,
+    "mean_base_net_bps": -92.15525904612049,
+    "mean_stress_net_bps": -100.61200132303556,
+    "months": {
+      "2025-12": {
+        "campaigns": 6,
+        "hit_rate_base": 0.16666666666666666,
+        "mean_base_net_bps": -58.47432729662639,
+        "mean_stress_net_bps": -66.47432729662638
+      },
+      "2026-01": {
+        "campaigns": 5,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -99.04206943241357,
+        "mean_stress_net_bps": -107.11041735481083
+      },
+      "2026-02": {
+        "campaigns": 1,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -208.545772296552,
+        "mean_stress_net_bps": -216.545772296552
+      },
+      "2026-03": {
+        "campaigns": 6,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -106.0137074529825,
+        "mean_stress_net_bps": -114.7124277168367
+      },
+      "2026-04": {
+        "campaigns": 5,
+        "hit_rate_base": 0.2,
+        "mean_base_net_bps": -85.77732602089978,
+        "mean_stress_net_bps": -94.97152825568662
+      }
+    },
+    "observed_months": 5,
+    "positive_folds": 0,
+    "positive_months": 0,
+    "symbols": {
+      "ADAUSDT": {
+        "campaigns": 2,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -131.9144853446605,
+        "mean_stress_net_bps": -141.2489113648561
+      },
+      "AVAXUSDT": {
+        "campaigns": 3,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -126.63577621339125,
+        "mean_stress_net_bps": -135.7833789462226
+      },
+      "BNBUSDT": {
+        "campaigns": 4,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -84.8668774737417,
+        "mean_stress_net_bps": -92.99639290245209
+      },
+      "BTCUSDT": {
+        "campaigns": 4,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -79.57564063052538,
+        "mean_stress_net_bps": -87.57564063052538
+      },
+      "DOGEUSDT": {
+        "campaigns": 2,
+        "hit_rate_base": 0.5,
+        "mean_base_net_bps": -92.29291178282094,
+        "mean_stress_net_bps": -101.49483977974435
+      },
+      "ETHUSDT": {
+        "campaigns": 1,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -96.24929085181795,
+        "mean_stress_net_bps": -104.24929085181795
+      },
+      "LINKUSDT": {
+        "campaigns": 3,
+        "hit_rate_base": 0.3333333333333333,
+        "mean_base_net_bps": -36.55597346863162,
+        "mean_stress_net_bps": -44.58070494245565
+      },
+      "SOLUSDT": {
+        "campaigns": 2,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -103.90025529500292,
+        "mean_stress_net_bps": -112.54995529500293
+      },
+      "SUIUSDT": {
+        "campaigns": 1,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -125.9900530254523,
+        "mean_stress_net_bps": -134.0879530254523
+      },
+      "XRPUSDT": {
+        "campaigns": 1,
+        "hit_rate_base": 0.0,
+        "mean_base_net_bps": -93.77098787539617,
+        "mean_stress_net_bps": -101.77098787539617
+      }
+    }
+  },
+  "report_payload_sha256": "619829d96ad79b4b84dc02e21511c15bfb7f02b5ac4eb964168763ec50fc2c9e",
+  "runtime_authority": "NONE",
+  "schema_version": "ConditionalLongRsrB5ValidationReportV1",
+  "scope": {
+    "holdout_read": false,
+    "partition": {
+      "days": 109,
+      "end_exclusive": "2026-04-14T00:00:00+00:00",
+      "start_inclusive": "2025-12-26T00:00:00+00:00",
+      "state": "CLOSED_UNTIL_EXPLICIT_LATER_ACTION"
+    },
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ],
+    "validation_read": true,
+    "validation_read_count": 1
+  },
+  "spec_payload_sha256": "c84215d8027fe4ab6fc228c66f981ee7dd0f0c51d2be3c38c97dcb7b13a7936f",
+  "status": "NEGATIVE_OOS"
+}

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{% block title %}Trading UI{% endblock %}</title>
+  <link rel="stylesheet" href="/static/app.css?v=20260816-retired-strategy-ui" />
+</head>
+<body>
+  <nav class="topbar">
+    <div>
+      <strong>Trading Control Hub</strong>
+      <span class="muted">{{ version }}</span>
+    </div>
+    <div class="navlinks">
+      <a href="/">Ana Sayfa</a>
+      <a href="/collector">Collector</a>
+      <a href="{{ links.v4_ui }}" target="_blank">Execution V4</a>
+      <a href="{{ links.v4_admin }}" target="_blank">V4 Admin</a>
+      <a href="{{ links.shadow_ui }}" target="_blank">Shadow</a>
+      <a href="{{ links.research_ui }}" target="_blank">Research</a>
+      <a href="{{ links.data_lake_ui }}">Data Lake</a>
+      <a href="{{ links.db_report_lab }}">DB Report Lab</a>
+      <a href="{{ links.project_memory }}">Proje Hafizasi</a>
+    </div>
+  </nav>
+  <main class="wrap">
+    {% block content %}{% endblock %}
+  </main>
+  {% block scripts %}{% endblock %}
+</body>
+</html>

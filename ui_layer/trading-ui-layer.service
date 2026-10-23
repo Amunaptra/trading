@@ -1,0 +1,19 @@
+[Unit]
+Description=Trading Flask UI Layer
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/ai-server/trading/ui_layer
+Environment=PYTHONUNBUFFERED=1
+Environment=UI_HOST=0.0.0.0
+Environment=UI_PORT=8740
+Environment=COLLECTOR_API_URL=http://127.0.0.1:8000
+Environment=EXECUTION_V3_API_URL=http://127.0.0.1:8733
+Environment=SHADOW_DASHBOARD_URL=http://127.0.0.1:8721
+ExecStart=/srv/ai-server/trading/ui_layer/.venv/bin/python /srv/ai-server/trading/ui_layer/app.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

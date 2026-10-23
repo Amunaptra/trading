@@ -1,0 +1,107 @@
+schema_version: CPCFundingQualitySensitivityExperimentSpecV1
+experiment_id: cpc_funding_quality_sensitivity_v1
+status: IMPLEMENTATION_ONLY
+authority: RESEARCH_ONLY
+runtime_authority: NONE
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+
+purpose: >-
+  Separate a mathematically undefined funding z-score caused by a constant,
+  sufficiently populated reference window from genuinely missing, insufficient,
+  invalid, or non-finite funding evidence. This experiment does not modify the
+  sealed coordinated_participation_continuation_v1 result or live CPC behavior.
+
+protected_lineage:
+  strategy_id: coordinated_participation_continuation_v1
+  validation_result: docs/arch/hypotheses/coordinated_participation_continuation_v1/ValidationResultV1.md
+  mutation_forbidden:
+    - docs/arch/hypotheses/coordinated_participation_continuation_v1/HypothesisSpecV1.yaml
+    - docs/arch/hypotheses/coordinated_participation_continuation_v1/FalsifiabilityCardV1.yaml
+    - research_lab/validation_harness/generic_runner/strategies/coordinated_participation_plugin.py
+    - research_lab/validation_harness/generic_runner/seals/coordinated_participation_seal.py
+
+input_contract:
+  current_funding_rate:
+    type: finite_real
+    meaning: current settled funding observation
+  prior_funding_rates:
+    type: ordered_finite_real_sequence
+    meaning: observations strictly preceding current_funding_rate
+    minimum_count: 20
+    maximum_count: 30
+  current_observation_in_prior_window: forbidden
+  imputation: forbidden
+  forward_fill: forbidden
+
+classification_contract:
+  OK:
+    condition: 20_to_30_prior_finite_observations_and_population_std_gt_0
+    raw_funding_z30: calculate_current_minus_prior_mean_divided_by_prior_population_std
+    decision_funding_signal: raw_funding_z30
+    decision_eligible: true
+  NO_VARIATION:
+    condition: 20_to_30_prior_finite_observations_and_population_std_eq_0
+    raw_funding_z30: null
+    decision_funding_signal: 0.0
+    decision_eligible: true
+  MISSING:
+    condition: current_or_prior_window_or_any_prior_observation_is_missing
+    raw_funding_z30: null
+    decision_funding_signal: null
+    decision_eligible: false
+  INSUFFICIENT_HISTORY:
+    condition: prior_window_is_present_and_has_fewer_than_20_finite_observations
+    raw_funding_z30: null
+    decision_funding_signal: null
+    decision_eligible: false
+  NONFINITE:
+    condition: current_or_any_prior_observation_is_nan_or_infinite
+    raw_funding_z30: null
+    decision_funding_signal: null
+    decision_eligible: false
+  INVALID_INPUT:
+    condition: boolean_non_numeric_or_more_than_30_prior_observations
+    raw_funding_z30: null
+    decision_funding_signal: null
+    decision_eligible: false
+
+absolute_funding:
+  fields:
+    - current_rate
+    - absolute_rate
+    - direction
+  authority: TELEMETRY_ONLY
+  hard_gate: forbidden
+  threshold_search: forbidden
+  note: >-
+    A constant high funding level and a constant ordinary funding level both
+    have zero variance. Any future absolute-funding gate requires a separately
+    preregistered threshold and evidence; this classifier does not choose one.
+
+evaluation_boundary:
+  historical_same_partition_use: RETROSPECTIVE_SENSITIVITY_ONLY
+  proves_not:
+    - edge
+    - promotion
+    - capital_eligibility
+    - live_readiness
+  forward_oos_required_for_future_promotion_claim: true
+
+paired_replay_contract:
+  materialized_panel: one_shared_immutable_panel_per_run
+  dataset_snapshot: >-
+    separately sealed after outcome-free materialization and baseline capacity
+    measurement; it is not the older 608e15 sealed V1 dataset snapshot
+  baseline_selector: exact_v1_eligible_panel_then_exact_v1_top1_and_cooldown
+  treatment_selector: >-
+    exact V1 selector on a copy where funding_z30 is replaced by 0.0 only for
+    rows classified NO_VARIATION; every other row retains its original value
+  outcome_and_cost: shared_identical_implementation_for_both_cohorts
+  lineage_classes:
+    - UNCHANGED
+    - ADDED
+    - DISPLACED
+    - REMOVED
+  output_overwrite: forbidden
+  sealed_v1_output_path_write: forbidden
+  experiment_snapshot_manifest_and_baseline_capacity_required_before_outcome_replay: true

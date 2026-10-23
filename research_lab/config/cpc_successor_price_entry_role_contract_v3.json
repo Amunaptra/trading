@@ -1,0 +1,18 @@
+{
+  "schema_version": "SuccessorPriceOwnedEntryResearchPolicyV3",
+  "policy_id": "cpc_successor_price_entry_role_contract_20261014",
+  "price_owner_contract": "SuccessorPersistentPriceHierarchyOwnerV3.0.0-research",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false,
+  "gross_target_r": "2",
+  "min_known_reference_distance_r": "2.25",
+  "original_close_deadline_ms": 15000,
+  "stop_basis": "CURRENT_CLOSED_3X5M_ENVELOPE",
+  "target_reference_scope": "OBSERVED_FROZEN_1H_RANGES_AND_CONFIRMED_CONTEXT_PIVOTS",
+  "retest_definition": "SINGLE_BAR_TOUCH_AND_DIRECTIONAL_CLOSE_NOT_CLOSED_CORRECTION_PROOF",
+  "price_owner_role": "CONTEXT_NOT_MANDATORY_ENTRY_PERMISSION",
+  "frozen_range_role": "TRIGGER_AND_CONTEXT_NOT_TARGET_VETO",
+  "threshold_status": "UNCHANGED_NUMERICAL_RULES_EXPLICIT_ROLE_REPLACEMENT_NOT_ECONOMICALLY_QUALIFIED",
+  "notes": "Structural ancestry is evidence, not a universal entry permission. Original physical range close-cross/rejection can be evaluated without an active two-turn parent. Retain earlier ranges as trigger/context evidence; do not assert they are validated economic barriers. Keep original three-bar financial stop, confirmed-1h-pivot geometry, costs and liquidity responsibilities separate. No live/mainnet authority."
+}

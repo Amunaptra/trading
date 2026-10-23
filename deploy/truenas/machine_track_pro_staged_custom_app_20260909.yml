@@ -1,0 +1,55 @@
+# Machine Track Pro: TrueNAS Custom App staging spec (2026-09-09)
+#
+# This is a staging bridge, not a cutover file.  It deliberately keeps the
+# API/UI functional while preventing the staged API/bot from reaching external
+# Telegram endpoints.  The old .142 pair remains authoritative.
+#
+# Both image IDs below were independently verified for this staged target.
+
+services:
+  track-pro3-api:
+    # Verified source API image ID from MACHINE_TRACK_PRO_MIGRATION_STATUS_20260909.md.
+    image: sha256:21902950d6b57da849e489e88ba7998dff648ab46b3de54e1d3f4b1123000af3
+    pull_policy: never
+    environment:
+      DATABASE_URL: sqlite:////app/data/trackpro3.db
+      HOST: 0.0.0.0
+      PORT: "8004"
+      # Prevent a second polling/notification worker during staging.
+      BOT_AUTOSTART: "0"
+    ports:
+      - "8004:8004"
+    volumes:
+      # Bind the whole data directory so SQLite -wal/-shm sidecars persist.
+      - /mnt/SlotEng/Project/machine-track-pro/backend/data:/app/data
+      - /mnt/SlotEng/Project/machine-track-pro/backend/uploads:/app/uploads
+      - /mnt/SlotEng/Project/machine-track-pro/backend/bot.log:/app/bot.log
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://127.0.0.1:8004/api/health', timeout=5).read()\""]
+      interval: 30s
+      timeout: 5s
+      retries: 5
+    networks:
+      - machine-track-pro-staging
+      - machine-track-pro-ingress
+
+  track-pro3-ui:
+    image: sha256:b3c254dbc065bd34a5844529f494bd03142fe38c2cb83ee16dd0a9b23969f52e
+    pull_policy: never
+    ports:
+      - "8001:80"
+    restart: unless-stopped
+    depends_on:
+      track-pro3-api:
+        condition: service_healthy
+    networks:
+      - machine-track-pro-staging
+      - machine-track-pro-ingress
+
+networks:
+  machine-track-pro-staging:
+    # Keeps the staged API/bot from making external Telegram calls. Published
+    # host ports and API/UI communication remain available.
+    internal: true
+  machine-track-pro-ingress: {}

@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "SUCCESSOR_COVERAGE64_20261005 64 133 ACTIVE_DEMO",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2413,
+  "matches": [
+    {
+      "score": 0.4982171952724457,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-04T23:05:10.347800+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-05 local — Coverage64 + V4 ACTIVE_DEMO\n\nAuthority .197 unchanged. Same trading-entry-v2 App/same feed worker now64\nsymbols/1GiB/2CPU;4 outer market workers/8persistent GET transports/16pairs per\nrolling minute. Original15s/strategy/SLTP/operator10slots/100notional/5–20x\nunchanged. Source NONE, separate V4 wrapper ACTIVE_DEMO final enabled02:02:25local\nafter64/64 history+context+current-close readiness and actual hour rollover.\nFirst enable01:54:52 wa"
+    },
+    {
+      "score": 0.46282142400741577,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 13,
+      "updated_at": "2026-10-04T23:05:10.814770+00:00",
+      "text": "61002T1911.json.\nDetail/rollback docs/arch/cpc_successor_v1/COVERAGE_LIVE_DEPLOY_V2_20261002.md.\n32 source processing initial proof passes,32 context readiness fails (DOS).\nLast cohort19 volume-floor/12 no-breakout/1 DOS context-wait each side,0 windows.\n5 deployment/verifier tests +247 existing passed. GET-rate proof successful-only.\nNext DOS history-eligible membership revision needs approval; do not wait14+days\nor weaken history silently. Then bounded UI source switch/V4 Demo adapter separate"
+    }
+  ]
+}

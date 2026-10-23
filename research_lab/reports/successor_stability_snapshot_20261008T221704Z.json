@@ -1,0 +1,88 @@
+{
+  "at_utc": "2026-10-08T22:17:04.464205+00:00",
+  "exchange_calls": 0,
+  "financial_writes": 0,
+  "source_generated_at_ms": 1791497821800,
+  "source_age_ms": 2224,
+  "source_health": "DEGRADED",
+  "source_health_reasons": [
+    "context_warming_or_unavailable"
+  ],
+  "scope": 522,
+  "history_repairs_remaining": 0,
+  "history_checkpoint": {
+    "error_code": null,
+    "last_save_at_ms": 1791497720404,
+    "loaded_save_at_ms": 1791480155448,
+    "rejected_symbols": 0,
+    "restored_symbols": 25,
+    "save_error_code": null,
+    "saved_bytes": 6879286,
+    "saved_symbols": 522,
+    "state": "RESTORED"
+  },
+  "close_processing": {
+    "current_close_time": 1791497699999,
+    "current_evaluated_symbols": 522,
+    "max_close_to_evaluation_ms": 3573,
+    "over_original_15s_count": 0
+  },
+  "history_conflicts": 0,
+  "context_gaps": [
+    {
+      "symbol": "CTUSDT",
+      "raw_observations": 188,
+      "canonical_bars": 183,
+      "required_bars": 1600,
+      "conflicts": 0,
+      "missing_bars": 1417,
+      "state": "INSUFFICIENT_CANONICAL_HISTORY"
+    },
+    {
+      "symbol": "DOSUSDT",
+      "raw_observations": 1400,
+      "canonical_bars": 1399,
+      "required_bars": 1600,
+      "conflicts": 0,
+      "missing_bars": 201,
+      "state": "INSUFFICIENT_CANONICAL_HISTORY"
+    },
+    {
+      "symbol": "MARSCOINUSDT",
+      "raw_observations": 911,
+      "canonical_bars": 901,
+      "required_bars": 1600,
+      "conflicts": 0,
+      "missing_bars": 699,
+      "state": "INSUFFICIENT_CANONICAL_HISTORY"
+    },
+    {
+      "symbol": "PONSUSDT",
+      "raw_observations": 793,
+      "canonical_bars": 784,
+      "required_bars": 1600,
+      "conflicts": 0,
+      "missing_bars": 816,
+      "state": "INSUFFICIENT_CANONICAL_HISTORY"
+    },
+    {
+      "symbol": "哈基米USDT",
+      "raw_observations": 786,
+      "canonical_bars": 783,
+      "required_bars": 1600,
+      "conflicts": 0,
+      "missing_bars": 817,
+      "state": "INSUFFICIENT_CANONICAL_HISTORY"
+    },
+    {
+      "symbol": "牛来USDT",
+      "raw_observations": 954,
+      "canonical_bars": 947,
+      "required_bars": 1600,
+      "conflicts": 0,
+      "missing_bars": 653,
+      "state": "INSUFFICIENT_CANONICAL_HISTORY"
+    }
+  ],
+  "full_stability_proven": false
+}

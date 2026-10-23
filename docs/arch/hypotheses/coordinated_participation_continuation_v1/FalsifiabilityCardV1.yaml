@@ -1,0 +1,120 @@
+schema_version: FalsifiabilityCardV1
+hypothesis_id: coordinated_participation_continuation_v1
+status: SEALED_VALIDATION_ONLY
+authority: VALIDATION_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+companion_spec: docs/arch/hypotheses/coordinated_participation_continuation_v1/HypothesisSpecV1.yaml
+
+claim:
+  mechanism: >-
+    Directional continuation after synchronized price, aggressive-flow,
+    open-interest and volume participation, before funding crowding.
+  falsifiable_outcome: >-
+    The frozen intersection must produce positive, stable net-of-cost
+    expectancy in both purged validation and capacity-audit cohorts.
+
+adversarial_boundaries:
+  - The six Alpha Discovery families already failed as standalone selectors.
+  - This card permits exactly one nonlinear intersection and one timeframe.
+  - No threshold, weight, timeframe, stop, target or horizon sweep is allowed.
+  - MarketRegimeV1 cannot exclude candidates because it is TELEMETRY_ONLY.
+  - Sparse output is not success unless the minimum independent capacity holds.
+
+observable_inventory:
+  closed_1h_ohlcv: PASS_369115_PANEL_ROWS_465_SYMBOLS
+  taker_buy_volume: PASS_365206_ROWS_98_9410_PERCENT
+  open_interest_point_in_time: PASS_347487_ROWS_94_1406_PERCENT
+  funding_point_in_time: PASS_317977_ROWS_86_1458_PERCENT
+  membership_history: PASS_465_OF_534_SYMBOLS_AT_2160_BAR_RULE
+  spread_and_slippage: CONSERVATIVE_COST_BOUND
+
+capacity_requirements:
+  aggregate_validation_minimum_events: 300
+  aggregate_validation_minimum_utc_days: 30
+  aggregate_validation_minimum_symbols: 100
+  aggregate_validation_minimum_distinct_MarketRegimeV1_labels: 3
+  each_validation_fold_minimum_events: 80
+  each_validation_fold_minimum_utc_days: 10
+  each_validation_fold_minimum_distinct_MarketRegimeV1_labels: 3
+  maximum_single_symbol_share: 0.10
+  maximum_single_utc_day_share: 0.10
+  event_independence: per_symbol_fixed_24h_nonoverlap
+  failure_state: INSUFFICIENT_CAPACITY
+
+economic_pass_gate:
+  aggregate_validation_net_expectancy_gt_0: true
+  every_validation_fold_net_expectancy_gt_0: true
+  aggregate_validation_profit_factor_gte: 1.15
+  aggregate_validation_cluster_ci95_lower_gt_0: true
+  cost_stress_1_5x_expectancy_gte_0: true
+  concentration_limits_pass: true
+  note: PASS means forward observation eligibility only, never promotion.
+
+falsification:
+  verdict: REJECT
+  when_any:
+    - any economic_pass_gate condition fails
+    - gross expectancy is non-positive in validation or audit
+    - lookahead or point-in-time violation exists
+    - threshold mutation or subset search occurs
+    - result is driven by forbidden concentration
+
+codex_countersign:
+  round: 1
+  dataset_contract_ok: PASS
+  oi_event_time_coverage_ok: PASS_94_1406_PERCENT
+  funding_event_time_coverage_ok: PASS_86_1458_PERCENT
+  taker_flow_coverage_ok: PASS_98_9410_PERCENT
+  sample_capacity_measured:
+    source_as_of_exclusive: 2026-07-27T00:00:00Z
+    outcomes_read: false
+    all_required_pit_rows: 303270
+    all_required_pit_percent: 82.1614
+    frozen_intersection_independent_total:
+      events: 717
+      utc_days: 74
+      symbols: 266
+      regimes: 8
+    aggregate_validation:
+      events: 369
+      utc_days: 37
+      symbols: 202
+      regimes: 8
+      max_symbol_share: 0.01897019
+      max_utc_day_share: 0.04336043
+    fold_A_validation: {events: 116, utc_days: 11, symbols: 89, regimes: 7}
+    fold_B_validation: {events: 153, utc_days: 14, symbols: 117, regimes: 8}
+    fold_C_validation: {events: 100, utc_days: 12, symbols: 74, regimes: 3}
+    result: PASS
+  v4_applicability_ok: PASS_ONE_WAY_BOTH_SINGLE_SYMBOL
+  cost_model_ok: PASS_SHA256_27c971b8
+  regime_telemetry_only_ok: PASS_REPORT_ONLY_NO_ELIGIBILITY
+  prior_family_overlap_risk: HIGH_BUT_BOUNDED_ONE_INTERSECTION_NO_SEARCH
+  verdict: PASS_VALIDATION_ONLY
+  notes: >-
+    Capacity was measured without reading outcome or PnL fields. The candidate
+    is observable and V4-shaped, but it remains a high-overlap nonlinear
+    conjunction of previously null standalone families. A pass authorizes only
+    one sealed validation run. Any threshold relaxation, subset search or
+    regime eligibility gate requires a new card and operator seal.
+  signed_by: OpenAI_Codex
+  signed_at: 2026-08-09T13:46:35+03:00
+
+operator_seal:
+  status: SEALED
+  verdict: PASS_VALIDATION_ONLY
+  allowed_verdicts:
+    - PASS_VALIDATION_ONLY
+    - INSUFFICIENT_CAPACITY
+    - MEASUREMENT_BUILD_REQUIRED
+    - REJECT
+  spec_sha256: bca92778022a93ee70a514542dcc38d44df1c79755693f911730cb2bee3fe3a2
+  card_preseal_sha256: e04106c8de63476d3f1ef33bb5c984a9475a509dd77dfa4029c8f399a15c8b05
+  funding_rule_frozen: rule_A_exclude_FIXED_HORIZON
+  signature: OPERATOR_APPROVED_CONTINUE_20260809
+  signed_at: 2026-08-09T15:54:00+03:00
+
+implementation_lock:
+  harness_change_before_operator_seal: forbidden
+  runtime_config_change: forbidden
+  v4_shadow_capital_binding: forbidden

@@ -1,0 +1,852 @@
+{
+  "contract_sha256": "2d1ddf13a80833dfcc01336a3482dc0f6e09deca102c0799701b6c400bab3ba6",
+  "economic_cure": "OPEN",
+  "groups": [
+    {
+      "complete": 22,
+      "denominator": 22,
+      "net_usdt": "-19.99269568",
+      "outcomes": {
+        "profit_lock": 4,
+        "stop": 17,
+        "tp1": 1
+      },
+      "separate_closed_pullback": 9,
+      "side": "all",
+      "stop_anchor_before_first_cross": 10,
+      "stop_anchor_on_signal": 2
+    },
+    {
+      "complete": 11,
+      "denominator": 11,
+      "net_usdt": "-7.18541645",
+      "outcomes": {
+        "profit_lock": 3,
+        "stop": 7,
+        "tp1": 1
+      },
+      "separate_closed_pullback": 6,
+      "side": "long",
+      "stop_anchor_before_first_cross": 4,
+      "stop_anchor_on_signal": 2
+    },
+    {
+      "complete": 11,
+      "denominator": 11,
+      "net_usdt": "-12.80727923",
+      "outcomes": {
+        "profit_lock": 1,
+        "stop": 10
+      },
+      "separate_closed_pullback": 3,
+      "side": "short",
+      "stop_anchor_before_first_cross": 6,
+      "stop_anchor_on_signal": 0
+    }
+  ],
+  "rows": [
+    {
+      "candidate": "b918bf5d23dc242c32c7b224cf30438effa61619617895a80893612d5e664616",
+      "net": "-5.02856038",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791562499999
+        ],
+        "first_cross": 1791562199999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.04898157129000978014872292273",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791562799999,
+        "since_cross_minutes": 10,
+        "source_regime": {
+          "adx14_1h": 58.879566442288464,
+          "confidence": 0.75,
+          "confidence_components": {
+            "direction_strength": 1.0,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.9177889573831531,
+          "dmi14_4h": 0.7395009373017032,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791562199999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "USUSDT"
+    },
+    {
+      "candidate": "205fe9b8b304e3dafb4e92e0be5f5e12785247a05b542897779137a4de8314ea",
+      "net": "-1.05800649",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791558599999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01058485827054180480803731611",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791558899999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 30.35842386451423,
+          "confidence": 0.8071684772902846,
+          "confidence_components": {
+            "direction_strength": 1.0,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 0.5179211932257115
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.5895431210047762,
+          "dmi14_4h": -0.3681233244687195,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791558299999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "PHAUSDT"
+    },
+    {
+      "candidate": "c487fc58355ad345b5f0ec8725abeffbcc0dce9ec55fefdac90cce9b14de17ba",
+      "net": "-0.71301888",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791558599999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.006402793946449429569266589057",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791558899999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 16.19776972869205,
+          "confidence": 0.08811756067389205,
+          "confidence_components": {
+            "direction_strength": 0.251764459068263,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.0
+          },
+          "direction": "NEUTRAL",
+          "dmi14_1h": -0.1258822295341315,
+          "dmi14_4h": -0.19185105702627162,
+          "state": "RANGING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791558299999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "INJUSDT"
+    },
+    {
+      "candidate": "1757e6f46ac2e061a67c18af6c96457920bd11e8581fb395d70e198dea28776a",
+      "net": "-0.92468735",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791545699999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.008020891624696829882484611080",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791545999999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 24.174367570304437,
+          "confidence": 0.26507276954983905,
+          "confidence_components": {
+            "direction_strength": 0.5188154804107152,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.20871837851522185
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.2594077402053576,
+          "dmi14_4h": 0.5022038680431179,
+          "state": "TRANSITION"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791545399999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "candidate": "4bc4cdc5b70456f7bfbdbe839d887f73e7ee7cd18f2a3dbaa74c0af428c6850f",
+      "net": "-3.75389748",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791519299999,
+          1791519599999,
+          1791520199999
+        ],
+        "first_cross": 1791518999999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.04081632653061222341568206230",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791520499999,
+        "since_cross_minutes": 25,
+        "source_regime": {
+          "adx14_1h": 56.37253578305499,
+          "confidence": 0.8884018531868354,
+          "confidence_components": {
+            "direction_strength": 0.6811481519623866,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.3405740759811933,
+          "dmi14_4h": 0.6506913293091068,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791520199999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "OGNUSDT"
+    },
+    {
+      "candidate": "d059ec784186947d8c4843ce38d3129f5ff0236834a907da3e8c1da1feadf115",
+      "net": "-2.61792730",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791511799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.02336860670194",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791512099999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 14.191728135155891,
+          "confidence": 0.05385814854828411,
+          "confidence_components": {
+            "direction_strength": 0.1538804244236689,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.0
+          },
+          "direction": "NEUTRAL",
+          "dmi14_1h": 0.07694021221183445,
+          "dmi14_4h": -0.024056149273818002,
+          "state": "RANGING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791511499999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "AINUSDT"
+    },
+    {
+      "candidate": "383bdae77be1cca5451e3fd0731ddf5ec55f0828d911221d9a5a88ca400e1532",
+      "net": "-0.88584192",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791512699999
+        ],
+        "first_cross": 1791511799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.008374241986716679179901819232",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791512999999,
+        "since_cross_minutes": 20,
+        "source_regime": {
+          "adx14_1h": 43.826337455003376,
+          "confidence": 0.9632325877930009,
+          "confidence_components": {
+            "direction_strength": 0.8949502508371455,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.44747512541857276,
+          "dmi14_4h": 0.5925034197438438,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791512999999
+        ],
+        "stop_anchor_on_signal": true
+      },
+      "side": "long",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "candidate": "8fd4517121ccd73ff3ca5c1f33d394f2237541a503f2f8ce0a6b60edbe4dde65",
+      "net": "-0.65522116",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791505799999,
+          1791506099999
+        ],
+        "first_cross": 1791505199999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.006709362610551935651113144251",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791506399999,
+        "since_cross_minutes": 20,
+        "source_regime": {
+          "adx14_1h": 44.002239954153715,
+          "confidence": 0.7305296296078887,
+          "confidence_components": {
+            "direction_strength": 0.9443703703082535,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.4721851851541268,
+          "dmi14_4h": 0.5925034197438461,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791506099999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "candidate": "14fd124296c87bb733b9f30abd944765e84d7e1f902b46558ec69f6ee9aafb54",
+      "net": "1.13412817",
+      "outcome": "profit_lock",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791484199999
+        ],
+        "first_cross": 1791483899999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01492764661081484843869002285",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791484499999,
+        "since_cross_minutes": 10,
+        "source_regime": {
+          "adx14_1h": 26.960332622943003,
+          "confidence": 0.4810565915187315,
+          "confidence_components": {
+            "direction_strength": 0.9767141115996327,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.34801663114715015
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.48835705579981636,
+          "dmi14_4h": -0.3524121746510248,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791483899999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "SEIUSDT"
+    },
+    {
+      "candidate": "cea153e33ea1dae187e7f4e0878d11a8256e8a51b5c41ee6c87133612810f3e2",
+      "net": "-1.18661475",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791482699999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01503094606542874005305039788",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791482999999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 24.34035932235777,
+          "confidence": 0.3098670519217999,
+          "confidence_components": {
+            "direction_strength": 0.6373139013561272,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.2170179661178885
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.3186569506780636,
+          "dmi14_4h": 0.29451329487201117,
+          "state": "TRANSITION"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791482399999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "candidate": "6a14aa1bfa79c3b54207aebc3169cd28fa8af3e8d40a1aec87900fca4f2555b5",
+      "net": "-1.25679035",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791359699999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01128186081062253447235247690",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791359999999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 25.69411982012809,
+          "confidence": 0.448033428800712,
+          "confidence_components": {
+            "direction_strength": 0.9547172354232863,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.28470599100640454
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.4773586177116432,
+          "dmi14_4h": -0.29027163073863915,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791359699999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "USELESSUSDT"
+    },
+    {
+      "candidate": "df04e7857e672a847b443f5fa0c23a16bfa553f51ff62624ceb9ba3bc19594ce",
+      "net": "1.45007730",
+      "outcome": "profit_lock",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791355799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01628222523744913161465400271",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791356099999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 60.924547957446634,
+          "confidence": 0.900334185274531,
+          "confidence_components": {
+            "direction_strength": 0.7152405293558031,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.35762026467790153,
+          "dmi14_4h": 0.9350592203473306,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791355499999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "candidate": "321446e1341c9e8ff01ad3fd757bf4b94ddd386cef81daca38fd10e9e6fc1d83",
+      "net": "-0.61756800",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791302699999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.005845402198569199965102076426",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791303299999,
+        "since_cross_minutes": 10,
+        "source_regime": {
+          "adx14_1h": 36.49236403387253,
+          "confidence": 0.6798472806774507,
+          "confidence_components": {
+            "direction_strength": 1.0,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.8246182016936267
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.5465870004930747,
+          "dmi14_4h": 0.31468592749227675,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791302699999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "candidate": "bcfe301b6c8d3ba632c67b581dbd1f21e4166940ca4d707aa5d4598d015833ed",
+      "net": "-0.95709673",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791299999999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01148825065274155352480417755",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791300299999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 28.31579783516163,
+          "confidence": 0.5163159567032326,
+          "confidence_components": {
+            "direction_strength": 1.0,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.41578989175808145
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.66492842062991,
+          "dmi14_4h": 0.3473465994991029,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791299699999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "candidate": "4021227e79f3e4d49c2b313a45d3d161e57e91b49bf397dec3bffcb6cbb8f0ea",
+      "net": "-1.50179087",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791584099999
+        ],
+        "first_cross": 1791583799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.02417695473251031378600823045",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791584399999,
+        "since_cross_minutes": 10,
+        "source_regime": {
+          "adx14_1h": 56.18156137530386,
+          "confidence": 0.75,
+          "confidence_components": {
+            "direction_strength": 1.0,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.8638269902356256,
+          "dmi14_4h": 0.8543816516046433,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791583799999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "candidate": "db5be57e995120a5a80fd8b8725bff4b136b2c95c09c9c39b4bc581b66ab1c86",
+      "net": "-1.25797139",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791581099999
+        ],
+        "first_cross": 1791580799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.009124844462878425549564496060",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791581699999,
+        "since_cross_minutes": 15,
+        "source_regime": {
+          "adx14_1h": 35.27635755324273,
+          "confidence": 0.7072106484203994,
+          "confidence_components": {
+            "direction_strength": 0.43338142101584204,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 0.7638178776621366
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.21669071050792102,
+          "dmi14_4h": 0.5625177370370047,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791581099999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "JCTUSDT"
+    },
+    {
+      "candidate": "39c35044f31d0a01450f4f358b55775186bed1526e6d945ee15a3a3af1bb5eae",
+      "net": "-0.75375319",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791574799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.006927621233371670279229886523",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791575099999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 20.59575887905843,
+          "confidence": 0.36497448965086776,
+          "confidence_components": {
+            "direction_strength": 0.29445517734199755,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 0.029787943952921482
+          },
+          "direction": "NEUTRAL",
+          "dmi14_1h": -0.14722758867099878,
+          "dmi14_4h": -0.23728979597598723,
+          "state": "TRANSITION"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791574499999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "MORPHOUSDT"
+    },
+    {
+      "candidate": "3c7f6c8ad7079f35275abfec721a1cf294c4ac3a0a389ea9f7e13926b2aeb92a",
+      "net": "0.58903857",
+      "outcome": "profit_lock",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791580499999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01169752552344689392628482436",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791581099999,
+        "since_cross_minutes": 10,
+        "source_regime": {
+          "adx14_1h": 35.77049294854214,
+          "confidence": 0.5291088997989722,
+          "confidence_components": {
+            "direction_strength": 0.6105686880803698,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.788524647427107
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.3052843440401849,
+          "dmi14_4h": 0.49404213917080575,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791580499999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "short",
+      "symbol": "QUSDT"
+    },
+    {
+      "candidate": "3b4fc97fc208e6efdd6615cab028ee6063bc96807951e9a05f38805639330353",
+      "net": "0.37878470",
+      "outcome": "profit_lock",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791595199999,
+          1791596099999,
+          1791596399999
+        ],
+        "first_cross": 1791594899999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.007805724197745116218560277537",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791596699999,
+        "since_cross_minutes": 30,
+        "source_regime": {
+          "adx14_1h": 19.53568952478754,
+          "confidence": 0.14422773089729435,
+          "confidence_components": {
+            "direction_strength": 0.41207923113512673,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.0
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.20603961556756337,
+          "dmi14_4h": -0.01245395237831189,
+          "state": "RANGING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791596399999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "candidate": "619d2a835f86fd498a30a0de1b8fb8306df367bcc75b72bbfd0e869aaf4e78da",
+      "net": "1.64676498",
+      "outcome": "tp1",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [
+          1791599399999
+        ],
+        "first_cross": 1791598799999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.008345323741007353381294964029",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": true,
+        "signal": 1791599699999,
+        "since_cross_minutes": 15,
+        "source_regime": {
+          "adx14_1h": 38.831198160700424,
+          "confidence": 0.8508173149037828,
+          "confidence_components": {
+            "direction_strength": 0.640552433399355,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 0.9415599080350212
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.3202762166996775,
+          "dmi14_4h": 0.6468909408658939,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": false,
+        "stop_anchor_close_times": [
+          1791599699999
+        ],
+        "stop_anchor_on_signal": true
+      },
+      "side": "long",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "candidate": "0f2a52809d91af76135cffd5606bc3eb36b1c8c676dc0d9eee0eb59df232ffb0",
+      "net": "-1.03150746",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791601499999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.01771155468091084059600787180",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791601799999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 38.72876985140803,
+          "confidence": 0.8863558098424087,
+          "confidence_components": {
+            "direction_strength": 0.7479440366121373,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 0.9364384925704016
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.37397201830606863,
+          "dmi14_4h": 0.6468909408658939,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791601199999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "candidate": "70c177fbc818efcb1772b9754a37268d131cea30fa6816e137e51710097ebb76",
+      "net": "-0.99123570",
+      "outcome": "stop",
+      "phase": {
+        "distinct_closed_adverse_steps_before_signal": [],
+        "first_cross": 1791671099999,
+        "intrabar_order": "NOT_OBSERVED_FROM_OHLC",
+        "original_risk_fraction": "0.008297166198621543272912943579",
+        "quality": "COMPLETE_ORIGINAL_CAUSAL_PHASE",
+        "separate_closed_pullback_observed": false,
+        "signal": 1791671399999,
+        "since_cross_minutes": 5,
+        "source_regime": {
+          "adx14_1h": 47.257496106587666,
+          "confidence": 0.8721235008548616,
+          "confidence_components": {
+            "direction_strength": 0.634638573871033,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.3173192869355165,
+          "dmi14_4h": 0.6889580783666636,
+          "state": "TRENDING"
+        },
+        "stop_anchor_before_first_cross": true,
+        "stop_anchor_close_times": [
+          1791670799999
+        ],
+        "stop_anchor_on_signal": false
+      },
+      "side": "long",
+      "symbol": "ERAUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "schema": "SuccessorOriginalRetestForensicsV1",
+  "source_hashes": {
+    "successor_holdout_evidence_20261009T231354Z.json": "353c76d7bda21f5e80126c2dfd43875a3dc169027ec170381b6a090d7de8d86c",
+    "successor_new_entry_sources_20261011_v1.json": "a890d11761068e1f02262ce98863075e6cfea79dc3931c522f996c58fec66af3",
+    "successor_new_entry_sources_20261011_v2.json": "f83fcbdcacc3cb69a592fe9ec753617c99068bc19fac402ef87541f7bff6f946",
+    "successor_new_entry_sources_20261011_v3.json": "7879319c963e998de572955bfe522212c53c52d9f7193e353394b631667813af",
+    "successor_phase_windows_20261009T225519Z.json": "18a0a76aeafd3695041ee2f1a6f8031dfb78b042801fe0005eb286913aa61bfc",
+    "successor_remaining_entry_sources_20261010_v1.json": "e382e1b7a632e70ccc220f52baad01f3f7dfbde56911a9a9d70e5a7e6b9850bb"
+  }
+}

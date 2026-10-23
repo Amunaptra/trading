@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "tests": 202,
+  "skips": 0,
+  "baseline": {
+    "execution_layer_v4/profit_lock_mirror_once.py": "99db2bc37dcb5ac34b467ebb1beb4b6e0b8e91935bdd839c7c65dad67db5e0d1",
+    "execution_layer_v4/tests/test_management_position_snapshot.py": "1e075f33dd1d61ad7c2950fad24b178da4cdb22942ffaa4eea47ffc9f29ab2a2"
+  },
+  "hashes": {
+    "execution_layer_v4/profit_lock_mirror_once.py": "353387b05c7564c1773946d62bf7e2840e81444b20c35ea7980bc772403d67cb",
+    "execution_layer_v4/tests/test_management_position_snapshot.py": "51225a67675dbbfd1bb0ed822ecb96a6436634b3f9605980c35aac8dda950999",
+    "execution_layer_v4/tests/test_management_flat_evidence.py": "c01812f0ca783bec93b2fa9fab1f67210b44bd0087b3cd576c02222779de299d"
+  },
+  "modules": [
+    "research_lab.cpc_successor_v1.tests.test_full_universe_core",
+    "research_lab.cpc_successor_v1.tests.test_coverage_worker_v2",
+    "research_lab.cpc_successor_v1.tests.test_coverage_capacity64",
+    "execution_layer_v4.tests.test_successor_full_consumer_v2",
+    "execution_layer_v4.tests.test_successor_full_prefetch_v2",
+    "execution_layer_v4.tests.test_successor_demo_quotes_v2",
+    "tools.test_successor_full_universe_ops",
+    "execution_layer_v4.tests.test_successor_consumer_batch_v2",
+    "execution_layer_v4.tests.test_successor_dispatch_v2",
+    "execution_layer_v4.tests.test_ui_coverage_overview",
+    "tools.test_successor_full_qa_safety",
+    "execution_layer_v4.tests.test_successor_protection_v2",
+    "execution_layer_v4.tests.test_successor_v4_intent_v2",
+    "execution_layer_v4.tests.test_successor_exit_execution_v2",
+    "execution_layer_v4.tests.test_successor_partial_exit_v2",
+    "execution_layer_v4.tests.test_profit_lock_read_preparation",
+    "execution_layer_v4.tests.test_management_position_snapshot",
+    "execution_layer_v4.tests.test_manage_stage_lock_fairness",
+    "execution_layer_v4.tests.test_lifecycle_publication_guard",
+    "execution_layer_v4.tests.test_profit_lock_mirror_tp2_fail_open",
+    "execution_layer_v4.tests.test_management_flat_evidence"
+  ],
+  "exchange_writes": 0,
+  "canonical_code_changed": false
+}

@@ -1,0 +1,4175 @@
+{
+  "schema_version": "successor_demo_income_reconciliation_v1",
+  "window_start_ms": 1791150010031,
+  "window_end_ms": 1791535896127,
+  "query_complete": true,
+  "income_rows": 20,
+  "unique_income_rows": 20,
+  "duplicate_rows": 0,
+  "owners": [
+    {
+      "candidate_id": "3c60bc65cb9a0864bac5eeaf5dffca2d8854bf9c01e2e0a8613393e49794632d",
+      "symbol": "BTCUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791150010031,
+      "end_ms": 1791150014181,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 28618154844,
+      "entry_quantity": "0.0011",
+      "plan_hash": "7fe5597ee85f85713f970ae02d395b37f04be42a3313d7a946e54b68069844dc",
+      "exit_order_ids": [
+        28618154912
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "d72f36bb5561baedc8b874d576625717e47f46ed04f97b2852cf9c9bc28b8528",
+      "symbol": "VELVETUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791163512079,
+      "end_ms": 1791172112083,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 321336722,
+      "entry_quantity": "1419",
+      "plan_hash": "0c21d16ec45d964761c7cd067e5a534a60042733f8bcb27ee1adcca76ea94dfb",
+      "exit_order_ids": [
+        321370861
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "25001aa090a536a993b8857094124666b43eba1c447c27e4d747357fe926b19e",
+      "symbol": "STRKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791164710914,
+      "end_ms": 1791164714120,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 297804613,
+      "entry_quantity": "1705.0",
+      "plan_hash": "c10930678df6c6fcb69b2863586e6312674abde6255876675d5969ad99f13fc8",
+      "exit_order_ids": [
+        297804638
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "116b16dc4965f398a7b86bd17f1f5e75d8ac34cb9930f1f45a741545764482bf",
+      "symbol": "SANDUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791174313590,
+      "end_ms": 1791174317426,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 321921817,
+      "entry_quantity": "1366",
+      "plan_hash": "c8460bd1aba1db2687f59457deb58cc63165a6f3451649cad34101b7d066396a",
+      "exit_order_ids": [
+        321921860
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f0943976f69ab37c55c95bd8ae20ca47aaf258c09ecd7f58d9b63a8d26a5e360",
+      "symbol": "BRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791175811427,
+      "end_ms": 1791179681559,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 312460812,
+      "entry_quantity": "222",
+      "plan_hash": "a2f9a87b8bd2b707e3fbba7149875d4c4542e433b00b47114980ac51f4683691",
+      "exit_order_ids": [
+        312491107
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "1700a1d4d98404fa4d4bd7ffb33234cfdd55f5e615269ebacf8ea458acfa68c9",
+      "symbol": "BRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791180307299,
+      "end_ms": 1791180311195,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 312494310,
+      "entry_quantity": "233",
+      "plan_hash": "1f83c406ce0b62ce94241a14383ee1e62e84839dc543204d0f91cd1a7c686164",
+      "exit_order_ids": [
+        312494333
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "85e35174e7bb237647a9523cd27dd160f318682bcece6ab5894d1ac298e9b6f0",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791181811098,
+      "end_ms": 1791181813229,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16814975466,
+      "entry_quantity": "0.036",
+      "plan_hash": "6b63ca1177e769dfd8abe26c24322614737eb0871d332a8cb06c083b58cb3d7b",
+      "exit_order_ids": [
+        16814975481
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8c7c33d9453f23d8e207d10b9c214ff70f4a9d8d1138c1aaf51b8c65113bfc57",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791204903823,
+      "end_ms": 1791204906963,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815217847,
+      "entry_quantity": "0.036",
+      "plan_hash": "8bfaf671267205d892e20f6cee29220c041326a9d3563dd28016a0d68104a7cf",
+      "exit_order_ids": [
+        16815217893
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "68613a431f412be69320d87eab03a49eaa5bb94ef255c4cab8b7ee86d28b9bb2",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791215406924,
+      "end_ms": 1791215410114,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815354268,
+      "entry_quantity": "0.036",
+      "plan_hash": "dc6c1b348069b0bf82c4517b657b5059cc19391c72c84e03dc433dc4c4261297",
+      "exit_order_ids": [
+        16815354304
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "166168cc207904ac7d6029ae96cd2fb276eae85176ef8e2023e6bc99c785f8ee",
+      "symbol": "SANDUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791216309726,
+      "end_ms": 1791216751063,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 322130835,
+      "entry_quantity": "1478",
+      "plan_hash": "8d0a7955d567576d82503d30d6145c9315ab00f7f31f1d2415dfcb712916ef95",
+      "exit_order_ids": [
+        322133235
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "937bcc8c441caff2b1092de5a9528f5ac489347a7e86197042700d6ccb050abb",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791238808312,
+      "end_ms": 1791238811521,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815518382,
+      "entry_quantity": "0.036",
+      "plan_hash": "3508636b49c6401873186426a670c4a923361a9a7cfd5057207f25dc4cb12d07",
+      "exit_order_ids": [
+        16815518401
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5965d1f55aee991d5b60481e00f94c68f801bb01b4361034981de9f6a287c1cf",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791239112777,
+      "end_ms": 1791239117375,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815520742,
+      "entry_quantity": "0.036",
+      "plan_hash": "97ae9ca44afc607cbd1fbe19b3410f3a8c7e19947f26bd91cd287add641f82bb",
+      "exit_order_ids": [
+        16815520774
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "c85136eaf691cd7cd536714297b7a53315b8eb60aab6556c2c59e8570892a0f6",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791239411463,
+      "end_ms": 1791239413618,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815522679,
+      "entry_quantity": "0.036",
+      "plan_hash": "2c0351a228deb171224e6290907eac5c174e5666c74d52476bfc71ac0c1268c3",
+      "exit_order_ids": [
+        16815522713
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "90a78d424eadd5178e67360ca9de472f845a88efbf3332dabb1cbbe5569a8f14",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791240010255,
+      "end_ms": 1791240148837,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815526869,
+      "entry_quantity": "0.036",
+      "plan_hash": "222facce1207e7261ad4665260647d8036ce8dc976ddfe25b89a3e8bc7dbb600",
+      "exit_order_ids": [
+        16815527709
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "dd30b6173a748c11c6e5209bd72348af4c8d889fb9d8b8b60ee9c2349ddba3db",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791240911646,
+      "end_ms": 1791240967998,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815532895,
+      "entry_quantity": "0.036",
+      "plan_hash": "8849deb56687d8a7f9d42e9a704caa7bc4d7b150b65abeed5f6e8cc9dd15eebf",
+      "exit_order_ids": [
+        16815533247
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "0bcb858d48fea371f5fb963fdc77c244c34447227986b6ff6009feeb2e851daf",
+      "symbol": "FILUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791277810119,
+      "end_ms": 1791278858057,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 338478976,
+      "entry_quantity": "83.8",
+      "plan_hash": "d48a29dc41640efe39844b9e0e992ec1522a4c0318b7dac80a9db7b786a3c9e0",
+      "exit_order_ids": [
+        338484914
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2e7e7c05b51235aa07619da9729c3a21ad24de980e75f5e6c08c1c4de95120fa",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791285605299,
+      "end_ms": 1791285610094,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815889465,
+      "entry_quantity": "0.036",
+      "plan_hash": "1236f4c4ae91e428db841563d2e8f372b5a73e36e237558fd03a9b7d6497edbc",
+      "exit_order_ids": [
+        16815889508
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "0a9d968e4f533eedb960d19b33e4babd49fe552803e9a706e57ebfffa5179c3a",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791286206385,
+      "end_ms": 1791286211933,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815894603,
+      "entry_quantity": "0.036",
+      "plan_hash": "ff129486f23816d98fc0d83b6cc6659200c7b2c566b706b6befd717fd54cdae5",
+      "exit_order_ids": [
+        16815894677
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "bf4ed82a7da404f070e4d73276f9a8ebbaed4fb16d75a583d318336966d65112",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791286503863,
+      "end_ms": 1791286550111,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815897223,
+      "entry_quantity": "0.036",
+      "plan_hash": "bae77e33cd202849916ff744285251f15a4ebb3eb2fe08af1ef8b3b320e4de80",
+      "exit_order_ids": [
+        16815897580
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "03ef343177e292e3e7f159ee7f0d5e5ca8004f76640ab7b32ba9d095450715f4",
+      "symbol": "SANDUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791292506368,
+      "end_ms": 1791295513059,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 322398507,
+      "entry_quantity": "1497",
+      "plan_hash": "37b9c91db2d2ebff22d17a77c99b08191b30ec23ec6ecfb2349977dc1894f920",
+      "exit_order_ids": [
+        322408619
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "0a1c7109fa3e91260e4dd65a575972579338571ee340afa0a9ece0f813e4c9f0",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791295809976,
+      "end_ms": 1791295814475,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815980265,
+      "entry_quantity": "0.036",
+      "plan_hash": "2af87d48194ecb98b0e789605fc570d9b235f080c35eff6b0aabfdf20a2f2eb8",
+      "exit_order_ids": [
+        16815980326
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b4193aa1816041497229a5b840c4f31420f27f3a6ed7038908e378ad2ef464cf",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791296411835,
+      "end_ms": 1791296431699,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16815985717,
+      "entry_quantity": "0.036",
+      "plan_hash": "78648a269a6c687fe7696493ff916cab6b11a13c0b351d7667536550df554d2c",
+      "exit_order_ids": [
+        16815985906
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "11e8d670d4a954e78086f17388b2e3f7152e8f1a2b0196fbafe8ec1825ea1e2d",
+      "symbol": "API3USDT",
+      "state": "CLOSED",
+      "start_ms": 1791297010851,
+      "end_ms": 1791303742107,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 202362913,
+      "entry_quantity": "293.5",
+      "plan_hash": "748182d35f8f96fabf8a0edc471267273e6c5d0557c84ef68b95a4b6ac20dd3f",
+      "exit_order_ids": [
+        202389397
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.49448707",
+      "funding_fee_usdt": "0.49448707",
+      "transactions": [
+        {
+          "tran_id": "1598827627349772160",
+          "symbol": "API3USDT",
+          "time_ms": 1791302400000,
+          "income_usdt": "-0.49448707"
+        }
+      ]
+    },
+    {
+      "candidate_id": "fc2e142e2605c6e913b429fd9ef3e6d458575d53effbb07b267aa3afa8f28354",
+      "symbol": "OGNUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791298205490,
+      "end_ms": 1791302415057,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 253161091,
+      "entry_quantity": "2320",
+      "plan_hash": "9e45b3035fea9ba4477b6583cebee5436c9cde916f7fbeed6c233ac035deabd9",
+      "exit_order_ids": [
+        253188347
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0.33073460",
+      "funding_fee_usdt": "-0.33073460",
+      "transactions": [
+        {
+          "tran_id": "1598827627265887180",
+          "symbol": "OGNUSDT",
+          "time_ms": 1791302400000,
+          "income_usdt": "0.33073460"
+        }
+      ]
+    },
+    {
+      "candidate_id": "bcfe301b6c8d3ba632c67b581dbd1f21e4166940ca4d707aa5d4598d015833ed",
+      "symbol": "ALICEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791300309437,
+      "end_ms": 1791301041067,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 254270147,
+      "entry_quantity": "516.2",
+      "plan_hash": "a8da51bd163146ab00410e185896b713d39191a0965b1bcb632d8bbcc2efa5a5",
+      "exit_order_ids": [
+        254273197
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "816e4eb35f15ef88475b72107cab6d88eb5467ae0ff20baf72e15dfdbb46e8dc",
+      "symbol": "FILUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791300906048,
+      "end_ms": 1791301892066,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 338587137,
+      "entry_quantity": "85.7",
+      "plan_hash": "4880a0a55012fc57270d1be58e8d6785555a0b6710cc82461397b332920c056b",
+      "exit_order_ids": [
+        338592196
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "321446e1341c9e8ff01ad3fd757bf4b94ddd386cef81daca38fd10e9e6fc1d83",
+      "symbol": "AVAXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791303307015,
+      "end_ms": 1791309252075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 539869832,
+      "entry_quantity": "8",
+      "plan_hash": "508930352d15f1bec96478f6cf8c434e14000ae92480713df21e62ef5031187d",
+      "exit_order_ids": [
+        539893696
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a7b764999abffd42338f31632ed6d2a86e8931fa2128ac9967c83fa3dde4cc5b",
+      "symbol": "NMRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791304806388,
+      "end_ms": 1791311665079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 248571201,
+      "entry_quantity": "6.1",
+      "plan_hash": "9b8c96a5e8c04fd3a2c7220d708ec67b45c7aef3cfea3e71027f1304880a1e1b",
+      "exit_order_ids": [
+        248603804
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "447c51a9ac21edc9da8f7ab3a1065ad73abed3fcab5e4695cb969e498e262e71",
+      "symbol": "JUPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791305110767,
+      "end_ms": 1791306742055,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 194468502,
+      "entry_quantity": "280",
+      "plan_hash": "d593e2e42db26c1db8229eb0c2289cb071a90d9942745f949ec1d0288f9db8ed",
+      "exit_order_ids": [
+        194475942
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5710e05924fc5e37a448b0c478091aed2d3463bb698da0c7bca2c2e49d1dac2b",
+      "symbol": "API3USDT",
+      "state": "CLOSED",
+      "start_ms": 1791305408967,
+      "end_ms": 1791310418063,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 202395190,
+      "entry_quantity": "298.8",
+      "plan_hash": "aa8fdfc33831448dbc00275fba09ce318cfaede7af980749cb3b3c7739a2c1f5",
+      "exit_order_ids": [
+        202413279
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "be90391ad2e1b8a4583ca2f5526cf2cadd1a0a567fabaf9dd1287a9f5f607041",
+      "symbol": "UNIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791309907126,
+      "end_ms": 1791314317050,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 478931127,
+      "entry_quantity": "11",
+      "plan_hash": "3f6e8d2a8ef4974066ab82bd3ae14c66c031c5a583c69828d16eb2a8655ea61d",
+      "exit_order_ids": [
+        478950277
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8b564797908deceda76f44f0e0fcfdabc393bf76da660d4ea199cc98b81650af",
+      "symbol": "API3USDT",
+      "state": "CLOSED",
+      "start_ms": 1791310514015,
+      "end_ms": 1791311200123,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 202413798,
+      "entry_quantity": "296.8",
+      "plan_hash": "26b6a9b7399d51ff851b14bdc7b72f58c61ee6a787513c6a3cea55b092b40dcd",
+      "exit_order_ids": [
+        202416750
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "16217a6b8927a17065cf305f5c4f303184f2925b20a16cef003171e417c940d6",
+      "symbol": "AINUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791311105483,
+      "end_ms": 1791316574079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 244648838,
+      "entry_quantity": "2043",
+      "plan_hash": "5cc089a89cd793621e3040862c8e877a890ad37b77897b545adbac122e2f2414",
+      "exit_order_ids": [
+        244672081
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "c6b5710ffda8ee27b73f2cc83a44f3ef4050013d1e42033419599de984751d4a",
+      "symbol": "C98USDT",
+      "state": "CLOSED",
+      "start_ms": 1791312907975,
+      "end_ms": 1791317452079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 286415356,
+      "entry_quantity": "5449",
+      "plan_hash": "7f6115b518145121dadeb8f9fb3bb6b5f5a44128efcf40068ba59d4223b20d6b",
+      "exit_order_ids": [
+        286446728
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ec618864eed94ab14dec461e4d77d40c687b8b18eceb60ea77acae522382eca6",
+      "symbol": "EDUUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791314707707,
+      "end_ms": 1791317397088,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 224356527,
+      "entry_quantity": "1434",
+      "plan_hash": "a945bec3a2a33301071cc464935652c2218f27d54db6d661caa4492f10c2025c",
+      "exit_order_ids": [
+        224368454
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "3d63aabb45e05ab99b61929bf48c18aa72d152746af533a6dc644e21cfc034e7",
+      "symbol": "AXSUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791314712347,
+      "end_ms": 1791334043072,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 322944469,
+      "entry_quantity": "79",
+      "plan_hash": "b98e5bab4aea57e5c51e0bf0734ecb6a790b8f5fc000b78bbca256a4f22d047a",
+      "exit_order_ids": [
+        323041040
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0.00984340",
+      "funding_fee_usdt": "-0.00984340",
+      "transactions": [
+        {
+          "tran_id": "1600035587405086750",
+          "symbol": "AXSUSDT",
+          "time_ms": 1791331200000,
+          "income_usdt": "0.00984340"
+        }
+      ]
+    },
+    {
+      "candidate_id": "5bed3d8d54db82a0a98a3494250679d6215ae3f4e3e01d8bc49c81223c0063fe",
+      "symbol": "BANDUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791315608273,
+      "end_ms": 1791317210052,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 292841533,
+      "entry_quantity": "414.4",
+      "plan_hash": "fab153150a6e3b0d0941a723803de09b0898fb93f8738bf3df1852081cfc5640",
+      "exit_order_ids": [
+        292848199
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8ef809dd1be0c5080de290d4014573f4bcbf580f42471fa34b709192293e307d",
+      "symbol": "MINAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791317106787,
+      "end_ms": 1791320174067,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 205914593,
+      "entry_quantity": "848",
+      "plan_hash": "d2357df122d07513b9476bbd764328974a2a1c42164675a13d4fa1166acadea3",
+      "exit_order_ids": [
+        205929829
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8d3a05f991342e6adc28a0261de2764355b11a88519136d150174c928c787781",
+      "symbol": "TRBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791319208943,
+      "end_ms": 1791320474075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 304661492,
+      "entry_quantity": "4.3",
+      "plan_hash": "529d5f37463c7274f4ded886f2f17c50f5bbfec67aad7de2abbea39a2c5fe52f",
+      "exit_order_ids": [
+        304666833
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "21ce8b369db2845ae606b4a50e015aa7499ccb9be35132decce8cad80c0bf98b",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791319508159,
+      "end_ms": 1791320189083,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 235912826,
+      "entry_quantity": "33.4",
+      "plan_hash": "8f833ed5869414e4aac003dee1df72effd8804e9183d5d98960aa896b2a403bc",
+      "exit_order_ids": [
+        235916142
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2f2cd3edba80a0a73cbea257db9843b4d96daec27ec9bb15a82ce3a4b81c00e5",
+      "symbol": "EDUUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791324307273,
+      "end_ms": 1791327010072,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 224400335,
+      "entry_quantity": "1467",
+      "plan_hash": "028b712227e3ea002bade919094bcaf024251eec0720ef0e7fe8c418ca248683",
+      "exit_order_ids": [
+        224413851
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "bd080c73ad17dbf5012125089c2e0b297e1ba43ac565aa1f477cefc93f92bf62",
+      "symbol": "GRIFFAINUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791324906292,
+      "end_ms": 1791332873136,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 287934812,
+      "entry_quantity": "3859",
+      "plan_hash": "6440d9ce70adf78d58428c383ee591d7c11e38d2ba1fdc9abde44257c2de4721",
+      "exit_order_ids": [
+        287977188
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.14814205",
+      "funding_fee_usdt": "0.14814205",
+      "transactions": [
+        {
+          "tran_id": "1600035588369777500",
+          "symbol": "GRIFFAINUSDT",
+          "time_ms": 1791331200000,
+          "income_usdt": "-0.14814205"
+        }
+      ]
+    },
+    {
+      "candidate_id": "41602df13ac1b5c2d4d14cdcd5398d64fc275de1d8192fb8878fcbb9e069009a",
+      "symbol": "AINUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791329410239,
+      "end_ms": 1791331261071,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 244728834,
+      "entry_quantity": "2063",
+      "plan_hash": "b7eda5bf887bbca3e941f83c67cb34c70d60d6d36381346eea966bccdf4be7e2",
+      "exit_order_ids": [
+        244737712
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0.09396350",
+      "funding_fee_usdt": "-0.09396350",
+      "transactions": [
+        {
+          "tran_id": "1600035588789207570",
+          "symbol": "AINUSDT",
+          "time_ms": 1791331200000,
+          "income_usdt": "0.09396350"
+        }
+      ]
+    },
+    {
+      "candidate_id": "61e423e6f954d4e3a989a069c41793eeb03025d42061bea230e595f0b8585bcb",
+      "symbol": "EDUUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791333310181,
+      "end_ms": 1791336349060,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 224443112,
+      "entry_quantity": "1559",
+      "plan_hash": "71858941a50ab58a2de5630d85c55f85ae9c7ccdf6119d75fc830d38fc435d11",
+      "exit_order_ids": [
+        224457322
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "61276f41a54da6b546a38002a2cb1a1cec7be9df7d50e1c5616e48cc17c0940c",
+      "symbol": "MINAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791335706389,
+      "end_ms": 1791342335066,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 206005216,
+      "entry_quantity": "894",
+      "plan_hash": "ed1fe53a7d5ec8715606056e05cf31606d382853fb4cf0727a88e470c70f1af8",
+      "exit_order_ids": [
+        206033646
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "37494d9cbcd763ebcfc83fd154b71161229d606d7edd4f005b37d01006d64d2f",
+      "symbol": "ZROUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791336611395,
+      "end_ms": 1791338476076,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 262122185,
+      "entry_quantity": "44.1",
+      "plan_hash": "862ac27cfe1e6e00ba6465b711e46fe5c875eda496387c57d649352fab4c50d6",
+      "exit_order_ids": [
+        262129728
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "455180a7187a0b33ea332b6630aa1c590f07fbfcc949a542289c5d3dab02ccfe",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791337213167,
+      "end_ms": 1791338892062,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236004433,
+      "entry_quantity": "32.0",
+      "plan_hash": "192283b869fa60d025a16c2e979d19437c8d4a53b15167a5b405eb153e4fbe36",
+      "exit_order_ids": [
+        236011982
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "14e1f255c1dc281e9372a4c1fe23f4c0114eedca078d16b84ef48310071b6cb0",
+      "symbol": "FLUIDUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791347710550,
+      "end_ms": 1791348104078,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 221766207,
+      "entry_quantity": "53.2",
+      "plan_hash": "5f6c810d2faf831558acaa9cfcbb4b4e67c476ffc6718a80e212d852905bc909",
+      "exit_order_ids": [
+        221768180
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "e0366e22468934793f5b44decb39fbc661c8d47054181566baf94dc85e8f4a0e",
+      "symbol": "NMRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791354614007,
+      "end_ms": 1791356196143,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 248821824,
+      "entry_quantity": "5.9",
+      "plan_hash": "af2412764c761650bc44bd737a1224c9ecac6334011eb989a1558e7a11c6fa30",
+      "exit_order_ids": [
+        248830361
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "3f49f1a7637456b62c49413c148b791941298ba84db616f5a882f1c6bd66896c",
+      "symbol": "ARBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791355213980,
+      "end_ms": 1791363657067,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 343033775,
+      "entry_quantity": "531.8",
+      "plan_hash": "5d3cf794a7d0de831719a10a04d45b1deb1eb7a3a7358701b63c5cfbd7edd38b",
+      "exit_order_ids": [
+        343076672
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0.01072708",
+      "funding_fee_usdt": "-0.01072708",
+      "transactions": [
+        {
+          "tran_id": "1601243547712064860",
+          "symbol": "ARBUSDT",
+          "time_ms": 1791360000000,
+          "income_usdt": "0.01072708"
+        }
+      ]
+    },
+    {
+      "candidate_id": "df04e7857e672a847b443f5fa0c23a16bfa553f51ff62624ceb9ba3bc19594ce",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791356107531,
+      "end_ms": 1791357417075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236087612,
+      "entry_quantity": "33.7",
+      "plan_hash": "f39fa171d292d5b75e3b0221c9cf49a07930a322c01c841c4eeb1f2c41810a8a",
+      "exit_order_ids": [
+        236094298
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4dc14ab69ae33f48a898db8d7b09bd89eb769d5a4ded46bcf23469fe19e4653c",
+      "symbol": "RAYSOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791356709352,
+      "end_ms": 1791357950067,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 276981827,
+      "entry_quantity": "43.8",
+      "plan_hash": "eecba2a564b5cf108a3a3f19aa14f34c22b0195455e0b27d42bff65feb76c33e",
+      "exit_order_ids": [
+        276988347
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f7c3c40195ffa56c5dd5e89314fe6002d3a4938834d9173562109f02f5cf5dfe",
+      "symbol": "SPXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791359111583,
+      "end_ms": 1791365658083,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 199917186,
+      "entry_quantity": "244",
+      "plan_hash": "270c376aa205d2fbd1ef445d9f3253ae0cc7d1a308a258ba3c4e64abeea5e244",
+      "exit_order_ids": [
+        199939640
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.00993324",
+      "funding_fee_usdt": "0.00993324",
+      "transactions": [
+        {
+          "tran_id": "1601243548383150770",
+          "symbol": "SPXUSDT",
+          "time_ms": 1791360000000,
+          "income_usdt": "-0.00993324"
+        }
+      ]
+    },
+    {
+      "candidate_id": "6a14aa1bfa79c3b54207aebc3169cd28fa8af3e8d40a1aec87900fca4f2555b5",
+      "symbol": "USELESSUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791360007775,
+      "end_ms": 1791365733106,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 256008994,
+      "entry_quantity": "463",
+      "plan_hash": "1b50ad086cc7b4d734a45fa3381e65ebd04839c4f11abde88a72c2c99f7c9875",
+      "exit_order_ids": [
+        256032610
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "9c40aa34c8a3c4f8de82f687d16995c0f999e1ad8edee79ea5e1507be24ad7a7",
+      "symbol": "GTCUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791361808735,
+      "end_ms": 1791363444088,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 261092198,
+      "entry_quantity": "486.1",
+      "plan_hash": "bd1106ff762e9f0922d35f089a941aed3f851b241867c0b127c07fc428d83af6",
+      "exit_order_ids": [
+        261102101
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "494d44bdff419019e4022fd8607a6eee32f5e90882766ea748805eb485478da5",
+      "symbol": "LSKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791367813302,
+      "end_ms": 1791368314075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 193586591,
+      "entry_quantity": "409",
+      "plan_hash": "65a173d2e300399f3b0e51a20431cec32c826d8360868ef972a44a9550476d86",
+      "exit_order_ids": [
+        193588846
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f06d8150c156c9d6f9b8fcd420fa15621c09c70d1b0945d3cae12fad6f32f087",
+      "symbol": "AKEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791368411947,
+      "end_ms": 1791371278103,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 328312891,
+      "entry_quantity": "3531",
+      "plan_hash": "212a1e38548192a6af0120417e6cce20fba62420b70de8c458990be4a5199b47",
+      "exit_order_ids": [
+        328325330
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "201cde818771f4eca5b361f6991751b086944779ec8968bddc9f2473d240f930",
+      "symbol": "API3USDT",
+      "state": "CLOSED",
+      "start_ms": 1791369906435,
+      "end_ms": 1791377190107,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 202642069,
+      "entry_quantity": "311.3",
+      "plan_hash": "3b0397d0ed1c3af156293e1b6b2aab62a9d703964276e1f12596b6070fcd2c7d",
+      "exit_order_ids": [
+        202669450
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "252d9c3bf3b8007f5e1b77336b066ee015968c8673aaac5a6a59d1d6f1862840",
+      "symbol": "UNIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791369912120,
+      "end_ms": 1791385265064,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 479159155,
+      "entry_quantity": "12",
+      "plan_hash": "adc30026a3037801c8213e00e75c9fce04fd89d4e2cf3edb79652ed88e48e3fa",
+      "exit_order_ids": [
+        479215783
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ce67e5ef6ba9cddab96095ad509cf2bc5e697af4afc633cdc9d73363441bdca0",
+      "symbol": "RLCUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791380709280,
+      "end_ms": 1791381045091,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 266544850,
+      "entry_quantity": "137.6",
+      "plan_hash": "fc06bdf32801b321181913441b6eba8f18227b0f2ad0edca660d56f94f771f99",
+      "exit_order_ids": [
+        266546256
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "65681266213ed15ecda46900371c1e9584003c2bbc9d46697c304ec10dca1342",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791382206419,
+      "end_ms": 1791393527079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236198527,
+      "entry_quantity": "35.6",
+      "plan_hash": "da2b0784665005027a09b4cfd408f4a45901abf908f643169a4e4a4abc709eec",
+      "exit_order_ids": [
+        236246602
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0.14529768",
+      "funding_fee_usdt": "-0.14529768",
+      "transactions": [
+        {
+          "tran_id": "1602451508354582540",
+          "symbol": "ORCAUSDT",
+          "time_ms": 1791388800000,
+          "income_usdt": "0.14529768"
+        }
+      ]
+    },
+    {
+      "candidate_id": "7237c2ff5bc4acf7303066dfaca1d3772f6bf76e1533bff06855a1262dd0c567",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791391506731,
+      "end_ms": 1791391515247,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16816823979,
+      "entry_quantity": "0.038",
+      "plan_hash": "8e8020f89fe1462e9fe48d70687728d5347d2d0b6b321193730f4d3e093b86e2",
+      "exit_order_ids": [
+        16816824050
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "67d680e518dd53ce2937005db5d137f78fdc801938aed73a0eee255076ec205f",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791391509031,
+      "end_ms": 1791391518604,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4218668600,
+      "entry_quantity": "0.84",
+      "plan_hash": "f202cc9cb5c299fe6aea45d8c92a2bca15f9407e03d181513963a7bafd235cc2",
+      "exit_order_ids": [
+        4218668650
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "49f785846226628d30f966b7d8305cadbeb6be1c4cdc20168281c36bd19da91c",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791392406939,
+      "end_ms": 1791392439459,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16816831339,
+      "entry_quantity": "0.038",
+      "plan_hash": "5b02f2534224b51e0aab783e56e1b64850bc523e84c649c17574cfe1a22285bf",
+      "exit_order_ids": [
+        16816831658
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a4238502a4dc7d06e2d1f5742ee9d59067aaaa84d547f1b07fbf6474db3b5251",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791392411517,
+      "end_ms": 1791392444132,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4218674835,
+      "entry_quantity": "0.84",
+      "plan_hash": "a8dd8ce7bcae9c75f78d857de6dad3880e0eb74bc1c951a01b97642f7f274358",
+      "exit_order_ids": [
+        4218675058
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "762d081678c93aa99b1488ec9879d2584b0f08dc3e0057d871d9269c2a284073",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394505096,
+      "end_ms": 1791394530056,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359149656,
+      "entry_quantity": "1128",
+      "plan_hash": "6fc59542087c8ee9ed24d84dfd50b986063a28a107f042018574e4c332cf3369",
+      "exit_order_ids": [
+        2359149907
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2d24fc9625cf13cbf2d884f8ef16c07ef35c847e4c1635e60b40c0040639182c",
+      "symbol": "LINKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394506151,
+      "end_ms": 1791394533872,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1053908804,
+      "entry_quantity": "7.40",
+      "plan_hash": "c1d51b910963a2f6c2b54b056c824c9c8a06e7919d02f2913971e54d9f190007",
+      "exit_order_ids": [
+        1053908909
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f30121f4e8e57caded9c39e8789105591e3d55471b76e6141fc6088c09e0be95",
+      "symbol": "TRXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394508488,
+      "end_ms": 1791394540475,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1155079109,
+      "entry_quantity": "297",
+      "plan_hash": "4445067ae9bfd5161e65a37b1dce302d4ea203a519901de3e4687fd98411c57d",
+      "exit_order_ids": [
+        1155079282
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4bf2b86aa67237bcd64744260ac9eb660edf7160d8d7c2825b086f17985aa51d",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394509211,
+      "end_ms": 1791394545455,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2589761796,
+      "entry_quantity": "0.328",
+      "plan_hash": "3a62aa75e6bdbff699f22962a28d74586ca14fbb068cddd721ba7c333e404d6c",
+      "exit_order_ids": [
+        2589761967
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b1dfb3f61203dc5426eabbb6a75d6ca6e700f7b5fcae29b7727aaa51bbe10469",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394510044,
+      "end_ms": 1791394517371,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16816848715,
+      "entry_quantity": "0.038",
+      "plan_hash": "a1ab7f01b6e42cc2f30432c9754b325a5b7992b05a12c6b5ba62629195e7ef1a",
+      "exit_order_ids": [
+        16816848747
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "502c8168c9cd67f18612f83eabdb0fc1c54a467b88c28d72ad954321c5692fab",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394511183,
+      "end_ms": 1791394525754,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516569534,
+      "entry_quantity": "70.2",
+      "plan_hash": "66b6cfda57d8708662be1e4e3ac02f44a8833f20d1fdc8d38dbe8d1c2ec59f66",
+      "exit_order_ids": [
+        3516569619
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "31d64873696baace2024a9fcdd8f67b2f61a9c402d0e8ba9bb9109189d34813e",
+      "symbol": "AVAXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394512783,
+      "end_ms": 1791394537160,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 540257761,
+      "entry_quantity": "8",
+      "plan_hash": "e4fc71e67925dea0c7660f429915c761262bca5e8b30487c511335011c1e44e5",
+      "exit_order_ids": [
+        540257883
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5bec30866449c5d14f0c6ae02368be4c2ed453cdbf83bf36df28adae8eaaa257",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791394513471,
+      "end_ms": 1791394521887,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4218685402,
+      "entry_quantity": "0.85",
+      "plan_hash": "c2ffd31dec339338388118433a464049e6ad598d080519c681312765ce148048",
+      "exit_order_ids": [
+        4218685436
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "7e5711b9db1f050d0a6d1c0493285ca62725e080a744df0842dd8a82b08f4604",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791397805527,
+      "end_ms": 1791397839854,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2589780435,
+      "entry_quantity": "0.329",
+      "plan_hash": "db03d3d9592c1b86ba53c280afda14d7e548c5da7fbe6e16e4956a6b6e47a458",
+      "exit_order_ids": [
+        2589780487
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "31d68f4193f2e88f77fb660275ee0a8b957e805a534e580c2300b0d5e6ed33b8",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791397805994,
+      "end_ms": 1791397827087,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2657502849,
+      "entry_quantity": "0.12",
+      "plan_hash": "c32417ea3cff8aca0a3136dd0f2dcea734d0b78cb7997620140d2a992bc9fecb",
+      "exit_order_ids": [
+        2657502997
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "c0e869f39f278d9731755b4cc8ad7117dc1f2756f1d216cb4a0b035bc32ca2b7",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791397806491,
+      "end_ms": 1791397822156,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516593616,
+      "entry_quantity": "70.2",
+      "plan_hash": "7ccdfb119e4c756eb1da2728c2176f0c680572e157e9116e27ec82b0f8a7b3f8",
+      "exit_order_ids": [
+        3516593727
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f6d2b91fa32189c0dbb46aa751c38facf81add0fe1ce5287f071664463576c69",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791397807099,
+      "end_ms": 1791397818599,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16816876567,
+      "entry_quantity": "0.039",
+      "plan_hash": "193cf44e9eb9180c4058db6a1a225b799589bdf9ff2532b113dad061083708f5",
+      "exit_order_ids": [
+        16816876721
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b313c1a0b27942d78bc485c7fce5bbad6ef2f29485e13a73810a13ffef445933",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791397807620,
+      "end_ms": 1791397831991,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359175588,
+      "entry_quantity": "1127",
+      "plan_hash": "92c5a80526bf6543cee4a027bb3189322366aee38172edf653a871000576d35c",
+      "exit_order_ids": [
+        2359175715
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "431ecd6b2bdc0b6c75d05e350cebb2994fd9852870cb775bcf3058f2b2f44345",
+      "symbol": "TRXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791397813636,
+      "end_ms": 1791397835931,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1155095480,
+      "entry_quantity": "297",
+      "plan_hash": "89cca22a8d1146f77f79192217b54ad70a26600eed8ed8c09fbd7c4090b9219e",
+      "exit_order_ids": [
+        1155095587
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "650f3c42a066c96b8dd40a33d10f9316226e6efbd68f01947e4adb9ff4fce0ba",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791415205327,
+      "end_ms": 1791415211395,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817021525,
+      "entry_quantity": "0.038",
+      "plan_hash": "034defdaf92406ea26215d80324f92604bf9eff1408d8404654bc9db40c09459",
+      "exit_order_ids": [
+        16817021634
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "957ba4c4b57f9a1abb0975917414f673f41504306326456d406581d6705afe50",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416103542,
+      "end_ms": 1791416117207,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2657618025,
+      "entry_quantity": "0.12",
+      "plan_hash": "d12c7b5dee210d75522cff9ae322aed671837ca6a2442c31caa191d6d2922dcc",
+      "exit_order_ids": [
+        2657618126
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2944dabaf48385567710a7abd68665ffb7a0a32a848480691aefc30a1ff2ad15",
+      "symbol": "XLMUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416104025,
+      "end_ms": 1791416120760,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 727332652,
+      "entry_quantity": "498",
+      "plan_hash": "b376a3b19c853330e17ddbe27ccac944e700f615c6fb4dfc3686b7bce10f4309",
+      "exit_order_ids": [
+        727332721
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "eb12ca534e1d9732728f920e9262cebe8007b3ff899b49f67d0144fa9602cb4c",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416104471,
+      "end_ms": 1791416149747,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516702536,
+      "entry_quantity": "69.6",
+      "plan_hash": "6527ece7ba240c58e81bd49f6b1994c3197022a50ab21ffebb600687af29b146",
+      "exit_order_ids": [
+        3516702776
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2f4d0aadfa62df7a5e671d45de4a3286f7020f66315af243a218c0d0b6164887",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416105047,
+      "end_ms": 1791416136271,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359290890,
+      "entry_quantity": "1113",
+      "plan_hash": "259a521a5cd02e1640ef805a39e376a233217a4551a7c4d63afa93af4d40c6a1",
+      "exit_order_ids": [
+        2359291047
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "7ae4143a38e9b00d82c3ec1a0290fb29916d235c986cdae86ef852d4de2f8333",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416105575,
+      "end_ms": 1791416131983,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2589875215,
+      "entry_quantity": "0.331",
+      "plan_hash": "5dabd724d88fea20d52ebc097a946427f71492f2f519241df0ce209b45c42001",
+      "exit_order_ids": [
+        2589875374
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "248133e1c2f9651d9f6c4f7ac92b2b740f5047512d351f14b2b6c42e70ffd693",
+      "symbol": "LINKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416106072,
+      "end_ms": 1791416141023,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1054004783,
+      "entry_quantity": "7.40",
+      "plan_hash": "ad29313899efaa9ecbf552635fc8d227c121200c9392e42d4189cc74c0f47103",
+      "exit_order_ids": [
+        1054004945
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ce3372cbda27660ff0eb5aab3ae5b5070cd09339730feb22a96c1e01586260cb",
+      "symbol": "SUIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416106749,
+      "end_ms": 1791416124247,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1082552041,
+      "entry_quantity": "87.8",
+      "plan_hash": "2126f742eebbe2037d87a7519c4f3bd437598bf2de2af9176978520df8ac65e5",
+      "exit_order_ids": [
+        1082552108
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "af59a80d500e4ed00d68746bf425a6128b18678d2aebeb6831ac509f447ca420",
+      "symbol": "LTCUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416107767,
+      "end_ms": 1791416145387,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1593798392,
+      "entry_quantity": "1.510",
+      "plan_hash": "1df1b4a5a885dd3e7b1f90424d161ad42ecd90a4d653eae413403f1a9ec53fc8",
+      "exit_order_ids": [
+        1593798593
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f0f38189f45fa7d9dac84c790cf4515b7d4e5a14c5adb6b07877ed4353bc858d",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791416108339,
+      "end_ms": 1791416112619,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817029562,
+      "entry_quantity": "0.038",
+      "plan_hash": "cbade3ca883f324747770ca303986937c1ecb6fcec9ccd77594698cdb1886f94",
+      "exit_order_ids": [
+        16817029592
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8b7ddff8bf367c3fc94cad14eec0e673fa2daad82ec0b1a887690a6589fc7d5f",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446405961,
+      "end_ms": 1791446460879,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817278740,
+      "entry_quantity": "0.038",
+      "plan_hash": "c797ac2f31b05f317ab9c7a880689e54eaab5f709a5fbd8e98c0e7b52d6628a4",
+      "exit_order_ids": [
+        16817279365
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "c7193e09fc930fca82ea510b8863b3c92ed301c10d0ff23240f5ffa972ee840d",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446406543,
+      "end_ms": 1791446450219,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2657818533,
+      "entry_quantity": "0.12",
+      "plan_hash": "488a2cebd58f6b8c5d038f842943a05779ff105932f2dbf3cab1672d9a5faeb6",
+      "exit_order_ids": [
+        2657818935
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "afbbd197df5ee0f5a97ab7e8f3563dd1f3f9b1fcd36396d88e8e86ffdc9cb4a1",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446407290,
+      "end_ms": 1791446424179,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4219002371,
+      "entry_quantity": "0.86",
+      "plan_hash": "24d0e4c1553d706566d3fb39601ac6defa0fcbbe2f70ed93b8bd56529eb3a33c",
+      "exit_order_ids": [
+        4219002498
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "d4cfb31b4eb225fd55d3c04026c1731fc23e23bbf460aa03c6e1edc9a9801b44",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446409073,
+      "end_ms": 1791446435791,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359523859,
+      "entry_quantity": "1138",
+      "plan_hash": "944b8a2dcadf765d259d278071a0f99f9f25b1fc96dc2c6f4f8971407e043b59",
+      "exit_order_ids": [
+        2359524020
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4a09a06e66fa7f92c44ccb252f86b0325e75ff848b7531adfbd8653b9e9520ad",
+      "symbol": "AAVEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446409638,
+      "end_ms": 1791446439252,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 427785229,
+      "entry_quantity": "0.5",
+      "plan_hash": "f104b263e522e0501d78f2861c83a8b0caee4e7ef08fe504b5dcaf7251f2a219",
+      "exit_order_ids": [
+        427785352
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a8c31656c8784b0b5612d66cea7bdcf7c7ba4b0b2ddeeb788efdfc57487d2837",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446410203,
+      "end_ms": 1791446418603,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2590033169,
+      "entry_quantity": "0.337",
+      "plan_hash": "d9e73c8f1de6d4372e274c8f5f673fe8810aeacbf9da418c3dbb7cea70755cd2",
+      "exit_order_ids": [
+        2590033207
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b69d0d8f4aafc6800a251107124122b50163607f22ffbfcaaa7eb7807a0f8d33",
+      "symbol": "FILUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446410932,
+      "end_ms": 1791446432331,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 339178303,
+      "entry_quantity": "93.8",
+      "plan_hash": "0b2a021b83bbf5f50fd77f456ad0d6adb79584d5db3cfb920375a207c3141bd5",
+      "exit_order_ids": [
+        339178420
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b9537f3d6e6adb16fc230006d9591068c173a8cbc01ba54375f622d04242b535",
+      "symbol": "UNIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446412383,
+      "end_ms": 1791446456788,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 479458153,
+      "entry_quantity": "12",
+      "plan_hash": "a055d8ee59110192498edbe6a4c6abbd564417cc524b65ac7611da844cea8ac6",
+      "exit_order_ids": [
+        479458384
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4a6bb39e97e929930b75ed6dcc9bf2fa1c3db582911533cf342efcb36ca29407",
+      "symbol": "AVAXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446413163,
+      "end_ms": 1791446427944,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 540464284,
+      "entry_quantity": "9",
+      "plan_hash": "e87ed94b5117ccba0d9bbcd1505d5c4dc71a6fb51299be0e2a13d702a49480fd",
+      "exit_order_ids": [
+        540464349
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4e802119237eda1c112a92b1e4e8c7f0b71a924c6d845019395b90ab21dc7853",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791446413683,
+      "end_ms": 1791446444084,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516900678,
+      "entry_quantity": "70.8",
+      "plan_hash": "84db4f14c93de6ffbf5679fcd2915f9d1b815c106b62fd25a2a7e0be99f3b799",
+      "exit_order_ids": [
+        3516900820
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "375d2917f5b73a04b008ea14444111bdf9f7649602555c11b1084253ac1e487d",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448206466,
+      "end_ms": 1791448217851,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817295197,
+      "entry_quantity": "0.038",
+      "plan_hash": "791327262b7521f2c8d8f3396028f610e1b4a3517288935950a90f4714ec381c",
+      "exit_order_ids": [
+        16817295301
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "e0fd38000b6d2a1c9ad194557436eeffefcf2960fb8e4163c33a4da85ca7f6ae",
+      "symbol": "POWERUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448206964,
+      "end_ms": 1791448235892,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 521804475,
+      "entry_quantity": "1166",
+      "plan_hash": "feda5bb15f4664ebe8409d632afd41bff066dc32722cc8f2ffbc960a5f6757c3",
+      "exit_order_ids": [
+        521804653
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "609cc65180f279f6a2199b4c922a41517dba9325d9f88caed0ec8d57e0683d80",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448207417,
+      "end_ms": 1791448242675,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516913959,
+      "entry_quantity": "70.6",
+      "plan_hash": "5cd1bfd5978516c434b42197b1c1a5fdef19e51c609eea8db71b1c580cb9547b",
+      "exit_order_ids": [
+        3516914204
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "711005d2092c460e8755e999bc3d5281fd60a48e4f6911c4d227392257541884",
+      "symbol": "BEATUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448208617,
+      "end_ms": 1791448232518,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 857292938,
+      "entry_quantity": "1113",
+      "plan_hash": "b8a90c137f705e9926afe91cf1389812790761c6da079ef7b8be1596de336ef4",
+      "exit_order_ids": [
+        857293028
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ec61adfbc6e9cae77d8378eee74764484fff1c2eab703d2d4806fd85410b9619",
+      "symbol": "SUNUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448209117,
+      "end_ms": 1791448221974,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 145795131,
+      "entry_quantity": "5827",
+      "plan_hash": "8a72ed5b3f5914afafe53c520b40f42eecdb8d04854af78b9dec25620c41264e",
+      "exit_order_ids": [
+        145795198
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4174a07957ddb70920ed3165292a9f23dae391a489e631ee26a868447427382b",
+      "symbol": "1000PEPEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448210028,
+      "end_ms": 1791448227459,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 890737580,
+      "entry_quantity": "24669",
+      "plan_hash": "63491307fbce6949a88cc99a51b3d9338a8fa1e0efb7a7d013aed8b23636a75a",
+      "exit_order_ids": [
+        890737693
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b8852c781260c969a9c968db40f70fa02648f78ac647b7d2ffa8625fa37d960f",
+      "symbol": "VELVETUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448210811,
+      "end_ms": 1791448239259,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 322355012,
+      "entry_quantity": "1350",
+      "plan_hash": "92101afc795067cce971a20df7d3f442be86ff1f3cdca458992830515e83203b",
+      "exit_order_ids": [
+        322355103
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "fc9324a166368b838849256409cab195c65a38abc11c2ac75348a8d7dd0a4704",
+      "symbol": "SKRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791448211797,
+      "end_ms": 1791448394047,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 401029403,
+      "entry_quantity": "6074",
+      "plan_hash": "d8acb90f8c7d7986a83fa508063acaca2213b21d3325f5a58ae9517e9ca90aeb",
+      "exit_order_ids": [
+        401031475,
+        401031495
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "bea5a08df397d10b11c8a94bd69b8183c61a593076fb4f26c61ab0850642a771",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449404263,
+      "end_ms": 1791449417831,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817308303,
+      "entry_quantity": "0.038",
+      "plan_hash": "c0b13acac3e79c78d93e16cc10494f658eb21707d9521782bb0f6b3de90b4625",
+      "exit_order_ids": [
+        16817308404
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "78ba8b3b03fe6e0b793d3b5a31890ba87edbb4c1887f453d6528aa40ec8614a6",
+      "symbol": "SKRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449404778,
+      "end_ms": 1791449413051,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 401044225,
+      "entry_quantity": "5000",
+      "plan_hash": "49eb444606cad6094208dbc0c0297178d98f2bdacf30fa6b23244ff4b3f4b44a",
+      "exit_order_ids": [
+        401044323
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "75280db86569a45c507467f769dbc85b29778c73acfd225ca893eedf5e8b0c1c",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449706644,
+      "end_ms": 1791449713559,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817310872,
+      "entry_quantity": "0.038",
+      "plan_hash": "2da3b2887a659aa8579ca10e31bb708ce5ac4f42623b23b0d543d24b24c6295a",
+      "exit_order_ids": [
+        16817310974
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5b417bedee053052a3c96df44c7d251cb0767aa7cb8a1a454e6e0806c0e11c4b",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449707107,
+      "end_ms": 1791449718787,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2657839337,
+      "entry_quantity": "0.12",
+      "plan_hash": "0aaa7c0e34a1f652359de11d0e8642bd1fb5cdbb26ef892c69c8214dc0e5ba1f",
+      "exit_order_ids": [
+        2657839441
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f6580c21794b60d09e9cc88be864646e1308a2d1b73e85f4944b3c9850742f13",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449707531,
+      "end_ms": 1791449732699,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359549956,
+      "entry_quantity": "1136",
+      "plan_hash": "2c50efc6f8e175dd729d7bc0425ce83a41e48236f5c6a583fbd95931bff4ef55",
+      "exit_order_ids": [
+        2359550134
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5d92ec0d9e0299729a024004775f8962ac1ec2d684d326cf76ab051b2f59c347",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449707925,
+      "end_ms": 1791449736823,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4219027176,
+      "entry_quantity": "0.86",
+      "plan_hash": "5eb4385c3cd3040c4df867f8f7fcdbf41775e6ec6d6ac7ff2e665e48e2f13a58",
+      "exit_order_ids": [
+        4219027482
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "deb3bb0553e2db19aeeff1123e5c619f871499cf42e6598d43245f468feb3371",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449708377,
+      "end_ms": 1791449727021,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516925023,
+      "entry_quantity": "70.2",
+      "plan_hash": "aa5edee600e739864e5520a63723edf2023afca529a7742d02f03e849060a684",
+      "exit_order_ids": [
+        3516925166
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "de718e4a4110a17f9543f20fdb6fda3f1f7c4f4e5805c6bf2c4cee6c8a448e87",
+      "symbol": "ATOMUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449708805,
+      "end_ms": 1791449741227,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 617149784,
+      "entry_quantity": "55.99",
+      "plan_hash": "5b0fa0ccb208a7e7a376f8ecdfa1832d695f1db1f7ef4bbedcb02d2a28420d1c",
+      "exit_order_ids": [
+        617149990
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "3592f2c4597a930a6f3a17fbfdc893320c5f3574461338f3fd81346b78c96c82",
+      "symbol": "ADAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449709209,
+      "end_ms": 1791449747017,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1320960989,
+      "entry_quantity": "394",
+      "plan_hash": "da04c8c06b20b1e26d5d90e89b1ea793f921bf0ac17c25bed3206aaedc76bcef",
+      "exit_order_ids": [
+        1320961150
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "9dea62e8384c906b1af53a2732582ab47f33fe0c6d91b225eb56fb9183263962",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791449709675,
+      "end_ms": 1791449723081,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2590051289,
+      "entry_quantity": "0.336",
+      "plan_hash": "2c4c0608dae88151aa1e1b334b4a9a73ff409173d0f722d849e2d0731bed62de",
+      "exit_order_ids": [
+        2590051375
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "120311ae36fc7147560a33d15cff2d83e773b1c0799c99f92dec780ed61cc858",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791450906075,
+      "end_ms": 1791450913451,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516932945,
+      "entry_quantity": "70.6",
+      "plan_hash": "a863ff57618cfa69b92eaf410a75e80fae4fa38c00a0bc67096a46a317e67fae",
+      "exit_order_ids": [
+        3516932973
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "c1ff404b2b9521085d31d2201d7d987c6cbce3f620ff640e40bae8b54f587e29",
+      "symbol": "ARBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791450907264,
+      "end_ms": 1791450917198,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 343514797,
+      "entry_quantity": "135.6",
+      "plan_hash": "75dfbc252489f3b19fbfaf32205d018bc706493ab163756f6d8d863188ce3dc1",
+      "exit_order_ids": [
+        343514843
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "45fb37cdec1d938475d0bb42618bedf40e4832b37e7a0f6d06e1c32a41ad8ff7",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454505016,
+      "end_ms": 1791454537263,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4219060413,
+      "entry_quantity": "0.86",
+      "plan_hash": "6f28f933732aa3e9454b9075fc086481397a0e876c8e5ac7b75422331a7405b7",
+      "exit_order_ids": [
+        4219060663
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5a28d83bed92de821f683d5e2cc8d59502af6cf2f6c54432948fd173e7075cf4",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454508810,
+      "end_ms": 1791454532931,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817352102,
+      "entry_quantity": "0.038",
+      "plan_hash": "d47aa19ddc8294f6270e4c0df397e7c30e87c7d89b5bc0274d166c38bd566974",
+      "exit_order_ids": [
+        16817352301
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "9072575dabddaaaef7cd4b3b64ae42657639bc339e5c9b72f34889c64006248d",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454804830,
+      "end_ms": 1791454834567,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2657872389,
+      "entry_quantity": "0.12",
+      "plan_hash": "fb1862fd11a3a045d154b4d8852a81b2f8c5e3471c9a931e74e6f73d94cc72c2",
+      "exit_order_ids": [
+        2657872562
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "6a08d2d8e5cb5d449399191e8809a3268085c97916a625066378c98dd6a1b616",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454805234,
+      "end_ms": 1791454822971,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516957596,
+      "entry_quantity": "70.1",
+      "plan_hash": "5656fe617db585a3b4db80899d55e34c1448895b7acf2c5205abb2b4bceb9755",
+      "exit_order_ids": [
+        3516957662
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ee8647778bf7a30f7191826040f3ebef26fba8120b40816e415768c840142359",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454805663,
+      "end_ms": 1791454844528,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4219062555,
+      "entry_quantity": "0.86",
+      "plan_hash": "ba441ef78e378a60a8d85d023d840c1c3334a1dab017aeed57dfd0869b5dcd29",
+      "exit_order_ids": [
+        4219062778
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "612ba9ae9770770b57df4a0797fd90d6562211c764d2abba098eee2ac0120a33",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454806075,
+      "end_ms": 1791454816927,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817354993,
+      "entry_quantity": "0.038",
+      "plan_hash": "162411662bd2ef923c486b27914f1d67f2bd023d37980481f520eb72f4308d05",
+      "exit_order_ids": [
+        16817355077
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "aaf3f55376b3e4c5ead2bc0f83cbc9d4e96f09fd6560e7ef156805bf4b70f8a2",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454806479,
+      "end_ms": 1791454829415,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359585849,
+      "entry_quantity": "1122",
+      "plan_hash": "d9ed3e4df7458b9b7d123b0e6ba487cebd55b8dbc356fba1de695f3f673efc26",
+      "exit_order_ids": [
+        2359586004
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "e1266b8645b08f1a5f7ad58adbf39da2283f7e02982c66e6d535e525c7976c86",
+      "symbol": "ATOMUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454806927,
+      "end_ms": 1791454854325,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 617183976,
+      "entry_quantity": "55.44",
+      "plan_hash": "90c398b4ca3c8c4d909599073a11f71a5b9236ae3771f615c3bb50ae98985523",
+      "exit_order_ids": [
+        617184176
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "08ad2dec2d6f99c05058bcdef2b2026ab66a76923aded5975e7f7ec2d357be57",
+      "symbol": "ARBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454807399,
+      "end_ms": 1791454849523,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 343537144,
+      "entry_quantity": "530.2",
+      "plan_hash": "354afcdd646f8765e5ea8fa431c7717f5262ad6a55013ebabd31be6f4c7e3961",
+      "exit_order_ids": [
+        343537322
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "1bf48d219003134d0c857b1f304847f30ad705c48ea6f9621b87176829769777",
+      "symbol": "ETCUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454807875,
+      "end_ms": 1791454838683,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 665790636,
+      "entry_quantity": "11.73",
+      "plan_hash": "2c2c2af7bd205b68596672741d4bceaaa749a9bf6103c0c34db8c6213997e682",
+      "exit_order_ids": [
+        665790792
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "186bb236ff158bca8f78f6b84f6df220d1f098c17b9232e66b80dbef07d7d02d",
+      "symbol": "ADAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791454810287,
+      "end_ms": 1791454860439,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1320988442,
+      "entry_quantity": "389",
+      "plan_hash": "888743684167ccbed4a22b54b72bf10fb85d6711182899b8fff2c4c9068e5e66",
+      "exit_order_ids": [
+        1320988749
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "819f5b8f15a225204b6df353ac429c0db44809bd30f7000bcb1c53665990129b",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456303027,
+      "end_ms": 1791456328467,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359598132,
+      "entry_quantity": "1136",
+      "plan_hash": "ddfd475dfa4aed5e0f323a241b63f6b6168465525f5047a4244473c4fa57b8aa",
+      "exit_order_ids": [
+        2359598253
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "0a610d63922b7261becb6bff5351a972e14214c14f7abccfb65994c764d562f0",
+      "symbol": "ATOMUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456303569,
+      "end_ms": 1791456345307,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 617194091,
+      "entry_quantity": "55.44",
+      "plan_hash": "0cb492327a650030167c158fe7d598201c0891614b3c952674db797ff32ea4db",
+      "exit_order_ids": [
+        617194361
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "70b846e7da3194320030b41d598d3a9b5e3f8161ff5ccfed13c2c991cfedaddf",
+      "symbol": "LTCUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456304939,
+      "end_ms": 1791456341255,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1593956060,
+      "entry_quantity": "1.538",
+      "plan_hash": "3549d8b879ffdc224e9d9001333840bddb6e435885c50990ac66b4707f784a62",
+      "exit_order_ids": [
+        1593956253
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2733f9dc2dc34237b1e174681d8fa561fa35fdb3e8117a78efe7ab8986086133",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456305544,
+      "end_ms": 1791456320207,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3516968013,
+      "entry_quantity": "70.5",
+      "plan_hash": "a29b461e82db2f0f10470008f5c7cd20c3eacedf61fb4d1c6ab90404b75d4356",
+      "exit_order_ids": [
+        3516968149
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "36e4f4546cb1b126b344e46fee2c98469249cd8b3cc7d50508fdef1fc053ed58",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456306759,
+      "end_ms": 1791456315971,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2657882818,
+      "entry_quantity": "0.13",
+      "plan_hash": "0d0d5a133a2aef4b421b705fa52f9f68ec9f959685c362784fd521fd20cc5621",
+      "exit_order_ids": [
+        2657882875
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "75927829bd8fd4e7b9fe8ed5b19896acb746a4a4346e915592f0d8bf9ad21335",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456309017,
+      "end_ms": 1791456333327,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817368882,
+      "entry_quantity": "0.038",
+      "plan_hash": "b2aadc2e03ce1763638f7af597492f95cd3cb212d14a93eb7e277040fe0d36cb",
+      "exit_order_ids": [
+        16817369093
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "d032d72b06b54605cf3695d52ee5abcb1a541656677bacb8100dfa0f5cf2478c",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456309512,
+      "end_ms": 1791456349937,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4219074113,
+      "entry_quantity": "0.86",
+      "plan_hash": "d84db4fb48a525177ec69e7c816b7783d7ed79dbdd36efe44278acc16c698bbd",
+      "exit_order_ids": [
+        4219074361
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "517a7a32b837f0e1f8eeaf1053c521a7e29819475cfb45743e5994b38d0fc950",
+      "symbol": "DOTUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456310278,
+      "end_ms": 1791456323521,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 647487370,
+      "entry_quantity": "89.7",
+      "plan_hash": "71423889b78a13f99e81e208ed4454eae3b10277aef704e13932e0ce5a9a8b0f",
+      "exit_order_ids": [
+        647487455
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a2ed0195fe2d0952d125a66eb05c5165fa16456d92c3e0896120726673efadec",
+      "symbol": "TRXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791456310714,
+      "end_ms": 1791456337452,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1155341362,
+      "entry_quantity": "296",
+      "plan_hash": "9af866c579bbefc705769220e5cfec5ae0c265bc24ccd9d23617de062b917586",
+      "exit_order_ids": [
+        1155341517
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "cd73d89b3ee80711bd897fa5e184222f594412fdb0ed00c801a6c5f30734a45e",
+      "symbol": "WIFUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791471910851,
+      "end_ms": 1791472747059,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 332898219,
+      "entry_quantity": "450.8",
+      "plan_hash": "bcf6f7018101659b65a9eb5c92607558606d4f8fdc1603c778aa47f3c27416b6",
+      "exit_order_ids": [
+        332902063
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "cd59ce9dd0443a991e0529282d1a9f467bf93e4fabb719cd46492f3f9287652c",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477007630,
+      "end_ms": 1791477043796,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359783135,
+      "entry_quantity": "1192",
+      "plan_hash": "6c4d42dce9e6a6dddd4f6e655bc6a077fda8ed23549cf25d2de91a646dca85b8",
+      "exit_order_ids": [
+        2359783245
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "7f7a42814e8038e2350b11777b30c09e48dbaccae45e0880a326ff188c29ffb9",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477008959,
+      "end_ms": 1791477017089,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2658041963,
+      "entry_quantity": "0.13",
+      "plan_hash": "709abc34d79ac7ffc0d454d0a7b4ed75546cf70d23ba18e2724a3ca0809c5ddc",
+      "exit_order_ids": [
+        2658042088
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "e9a19883605efca8c4b3c9cd3c61811246e3024f655cad0700c27bdd00dec9e9",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477009339,
+      "end_ms": 1791477040461,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3517125861,
+      "entry_quantity": "73.6",
+      "plan_hash": "69290255713791cda7b93098266ba85b5694588a7cf20ca0125dc3548bbe1c21",
+      "exit_order_ids": [
+        3517126141
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "6857ce7f97cea06526c1d4569e39fdf63822dccafa0ae4d6c3645420dc2cf8f4",
+      "symbol": "AKEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477009791,
+      "end_ms": 1791477024755,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 328739604,
+      "entry_quantity": "3452",
+      "plan_hash": "c7000b96ceca917241ed8943155c2cc9afb7cacd324fb52847d1317d67085097",
+      "exit_order_ids": [
+        328739652
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a5c8fdcad1ccd826a99ab984f5373baa75f8ad7f4e122b12d193b991168ede39",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477010193,
+      "end_ms": 1791477020451,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2590205995,
+      "entry_quantity": "0.348",
+      "plan_hash": "17761d880fb90753584e04c2c27c5a1ebaa399b32ef577964d3af3d3a0488677",
+      "exit_order_ids": [
+        2590206036
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2c69833592c93eb740063163dd5944bd5a41a52b746a00c31fd210366555e7c5",
+      "symbol": "QUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477011000,
+      "end_ms": 1791477028383,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 284341173,
+      "entry_quantity": "4135",
+      "plan_hash": "99806e3cdd4598d4076d0362c4582ce7c168e2f7a7dde4e76ec720cf8607c701",
+      "exit_order_ids": [
+        284341215
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8978e81aec3d4b56bae246ec2b12da993bcfd334f4a85786ef9b600ec1f6688b",
+      "symbol": "PAXGUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477011472,
+      "end_ms": 1791477037138,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 599139198,
+      "entry_quantity": "0.024",
+      "plan_hash": "9755f83d4909f07dcc70aa7f8116d150fab5a8e92957851ae00e2f9dec7d1d65",
+      "exit_order_ids": [
+        599139273
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ca569200a0e78ae62e2a72691c41b099bf669068ccc04d55b15fbcb2b2b74c51",
+      "symbol": "DODOXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791477011881,
+      "end_ms": 1791477033004,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 199818866,
+      "entry_quantity": "5452",
+      "plan_hash": "fa9e8962cffd3ed9855af3099322464d08de93df8c50e716166f2070df212195",
+      "exit_order_ids": [
+        199818965
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "fd37e06e96fa12fed4f6d87d75f0b5dadb2359e2864f19006beb826a82ccb59f",
+      "symbol": "1000BONKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791479106878,
+      "end_ms": 1791480543067,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 340290011,
+      "entry_quantity": "31259",
+      "plan_hash": "478dc6b95c9dae290b456b069d9a352afb15c87164dba0bb4ba72455ece907df",
+      "exit_order_ids": [
+        340300030
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "313837193a736fa84db95b438a6a50f4f2c4f71b4fadb3b2c8ad244a581b995f",
+      "symbol": "DOGEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481203485,
+      "end_ms": 1791481218185,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2359821970,
+      "entry_quantity": "1208",
+      "plan_hash": "71a3edf0b057a4c769dd59f3eae7a11b1782bcd630fa7c384afb9cb96f6c78a7",
+      "exit_order_ids": [
+        2359822050
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b92e7502658108ad601282fa365f9f41de1e029ffe405e4c96fb647c5c2f1a0e",
+      "symbol": "TRXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481204021,
+      "end_ms": 1791481232691,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 1155452605,
+      "entry_quantity": "297",
+      "plan_hash": "265bff8a934eb39ee270589e1e1c3764d16b36d7acf7e0d53d7bd80324f13baf",
+      "exit_order_ids": [
+        1155452744
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "323dc19f4ce54f839d85aee31a2c80ec1abc566ea13a27edebac61f76354a6b1",
+      "symbol": "BCHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481204793,
+      "end_ms": 1791481229112,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2590228521,
+      "entry_quantity": "0.360",
+      "plan_hash": "29f8d07d79f8d9a9959193d2616c6eb6768340d4f6c3c4d145c9268d4c94edea",
+      "exit_order_ids": [
+        2590228605
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4c728feaa935385f9d9131f037594d64f5a9531a799ceba0bdf8e57ef257f7ba",
+      "symbol": "NEARUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481205335,
+      "end_ms": 1791481244614,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 640610006,
+      "entry_quantity": "21",
+      "plan_hash": "38d0a3e85d4ecea95cd5b04209cf258ec21f7484ba80f464422e73dd307f5862",
+      "exit_order_ids": [
+        640610120
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a860c852c7a61f2ca03cbc32c663a7e1639cf2b2ac6ccd5f8ebc0be4b9484c27",
+      "symbol": "BNBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481206019,
+      "end_ms": 1791481225120,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 2658075831,
+      "entry_quantity": "0.13",
+      "plan_hash": "ef2a78de95e5f7f2473f88faa12c54d31c605ff4b11bc83fd6eb60f26631ca4c",
+      "exit_order_ids": [
+        2658075998
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5bd829cc3e15990e2e4cb6e14bec983c43da03f3bd52dd925354974315c2736f",
+      "symbol": "UNIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481206584,
+      "end_ms": 1791481236271,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 479596435,
+      "entry_quantity": "13",
+      "plan_hash": "91316f60e2f3a42e3c6c29fe6733c45ae7f68728c9ce434c8c341d80d1581512",
+      "exit_order_ids": [
+        479596563
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "686d230b64b05731df6d59af7fac9eaf3b090193f2c8ca405b585ddeeb6710d8",
+      "symbol": "XRPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481207475,
+      "end_ms": 1791481213019,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 3517158834,
+      "entry_quantity": "74.9",
+      "plan_hash": "d23f19834946c45c4b3df70696d1b2023a4b57dca2d69481fb644e522dbe75af",
+      "exit_order_ids": [
+        3517158861
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "542f0a4f0c8a0590b99daa5e3db99ccb36cc72a33ccbb774042ae2d3954f27ac",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481207948,
+      "end_ms": 1791481221694,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817607634,
+      "entry_quantity": "0.041",
+      "plan_hash": "d6cc42787f1aa6418829715ee3b2d9f34801741d782f327b4b0b0349bbfbd3da",
+      "exit_order_ids": [
+        16817607807
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "7c44b7076b507f4c43213f5112031f19117d10a2fdc630c938023ab8f97aea9b",
+      "symbol": "ATOMUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481208472,
+      "end_ms": 1791481240547,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 617371857,
+      "entry_quantity": "59.17",
+      "plan_hash": "a40a6161f6a144d21478ba2cb0acf31fc103e345fad4e0bd1155f4986a22c774",
+      "exit_order_ids": [
+        617372017
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "52b46072205d47e41a1e465c339965dd24125beb21dcbaae8cbf5567aaf2fc96",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791481808287,
+      "end_ms": 1791481925860,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817612684,
+      "entry_quantity": "0.040",
+      "plan_hash": "6db54dd3f42f2092dcd23f929e5ebfd03273894e4c8cad9ec4bef4baee058905",
+      "exit_order_ids": [
+        16817613701
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4511b9ca43c7f2f82404b99168238a822526ef2a22263f35260bb4d7f8eaf5bd",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791482107666,
+      "end_ms": 1791482150407,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817614798,
+      "entry_quantity": "0.040",
+      "plan_hash": "4d8e8ff73807c94ba18024b913de6ce90224f5c14029179315550ae2bef68aee",
+      "exit_order_ids": [
+        16817615037
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ffc0f278d6c873a30d1f1576523e1b7d2b2a7d6cc368b4ee58505366cf29b738",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791482406405,
+      "end_ms": 1791482418495,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817617528,
+      "entry_quantity": "0.040",
+      "plan_hash": "7a200fe472bf6cd58cc3b8993a1d9d2e96ae61ea80f07516ad4aea3041fbbf4d",
+      "exit_order_ids": [
+        16817617697
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "cea153e33ea1dae187e7f4e0878d11a8256e8a51b5c41ee6c87133612810f3e2",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791483007343,
+      "end_ms": 1791483666083,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236613229,
+      "entry_quantity": "43.5",
+      "plan_hash": "2c2c116671f095873e0b555557aae16d80f999299365dd2cfbc142d97d6c97d9",
+      "exit_order_ids": [
+        236616126
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4084a1aa26b11684387cadbd859dd8666f241706ac1eaf47bfb7bba3c7ea4213",
+      "symbol": "SPXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791483906485,
+      "end_ms": 1791512553067,
+      "synthetic": false,
+      "external_intervention": true,
+      "entry_order_id": 200377085,
+      "entry_quantity": "278",
+      "plan_hash": "7396129e22ac101160752da241a916e097c83204819a7e8ad82e4fa92610566e",
+      "exit_order_ids": [
+        200485693
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.01019148",
+      "funding_fee_usdt": "0.01019148",
+      "transactions": [
+        {
+          "tran_id": "1607283345639834850",
+          "symbol": "SPXUSDT",
+          "time_ms": 1791504000000,
+          "income_usdt": "-0.01019148"
+        }
+      ]
+    },
+    {
+      "candidate_id": "14fd124296c87bb733b9f30abd944765e84d7e1f902b46558ec69f6ee9aafb54",
+      "symbol": "SEIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791484507544,
+      "end_ms": 1791494800107,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 306997621,
+      "entry_quantity": "1518",
+      "plan_hash": "b8570ff911ccb6eb03b6f7f6a9b0e29742c1337b9d2e5a353ac135fc4968745e",
+      "exit_order_ids": [
+        307054637
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "d40e3560be5cb85d3f05219196513b1b1769ff86e907887537e71df5cd847d8b",
+      "symbol": "LABUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791484513682,
+      "end_ms": 1791488291087,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 1545451943,
+      "entry_quantity": "2124.6",
+      "plan_hash": "b97b8fa56ab90f91dfd737fff550878acb516ba0fd79845fd204e413850e0c18",
+      "exit_order_ids": [
+        1545468382
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "34a726655e58fa9a9e4f60c09fdd4eeb9d7ddcb4708650d994a19860d987c7e9",
+      "symbol": "1000BONKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791486309854,
+      "end_ms": 1791490170063,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 340335751,
+      "entry_quantity": "30923",
+      "plan_hash": "f73862c7d84e5779fa852f04b7e733fbe29c83117f667667d5dff9aa1a18a1cb",
+      "exit_order_ids": [
+        340360684
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "b5e0ce6bc0f54079f35a2030651b5c7401d89ca30d47b0055be038160e760884",
+      "symbol": "LDOUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791487509095,
+      "end_ms": 1791489860079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 422495407,
+      "entry_quantity": "245",
+      "plan_hash": "0e7444f5e9bdd5519595395b459c54e0e7eb02bfd84b42bb9c0b2a2c6dce28b7",
+      "exit_order_ids": [
+        422507689
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "8763d2070ae828f53d3288debae9012923abe54d0b06b5865257e657a7d9f4e6",
+      "symbol": "ONEUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791489307558,
+      "end_ms": 1791492786051,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 304493115,
+      "entry_quantity": "48561",
+      "plan_hash": "6b721a7e5e2bfe145e6071f6c0043b233e721443549c389ae8ded7f17bc78409",
+      "exit_order_ids": [
+        304518646
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "54ad74a2d56b94dad74a71e1d7b79abaaff80807e17aaa0dfc1855c3d58cbd4c",
+      "symbol": "0GUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791489910160,
+      "end_ms": 1791495012099,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 272960850,
+      "entry_quantity": "351",
+      "plan_hash": "38538295fb51a008e992f534ce5068f5e1a9f16664dbde4aacc5336378c60813",
+      "exit_order_ids": [
+        272982574
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a7932dcc8a473a2bb498836a7117c76737fd9c2e4fbd3b0a7e123c0d156e3c53",
+      "symbol": "OPUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791490208023,
+      "end_ms": 1791493513064,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 347788167,
+      "entry_quantity": "840.5",
+      "plan_hash": "0624aff86c1f167040561683eae3b953c3e31fdcc47c63f9243e3932daf555db",
+      "exit_order_ids": [
+        347806108
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "2ed943fd29a4d38851ff0721f99bf95571c23a4e68d56380df4ed3839d857e7c",
+      "symbol": "ENAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791490507311,
+      "end_ms": 1791498324072,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 520212383,
+      "entry_quantity": "484",
+      "plan_hash": "073f8f11119540b9287fa813fee79ca8f8496d2d49d941a2fb3efdaedf2caee4",
+      "exit_order_ids": [
+        520256654
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "7425bf44757b569fc3f5da926e7657e4280a8ec795a06839ffc3b8b45f1c0627",
+      "symbol": "PARTIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791491408227,
+      "end_ms": 1791495583075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 212410455,
+      "entry_quantity": "2826",
+      "plan_hash": "eaf3d332878c76d32cf6fcb03195ecd967e77011ad998ddfb014dceb64b045e6",
+      "exit_order_ids": [
+        212428566
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "63c61b3730ee5fc87c2c6f33e21afbe3e9c37f268a46027e7bfe631c48aec6d2",
+      "symbol": "QNTUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791492006407,
+      "end_ms": 1791494647068,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 214941437,
+      "entry_quantity": "0.4",
+      "plan_hash": "7f4c0ba171d8911e1846302a7493852ca54acd9cfb78a70cd5344398d24cefd3",
+      "exit_order_ids": [
+        214952979
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "66d801c046bad2478354af0e29fe41ca2b6b22ea62ab1373e44534c35dc42ea6",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791492905766,
+      "end_ms": 1791493400101,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236657874,
+      "entry_quantity": "42.7",
+      "plan_hash": "f2e620fbbb3580168c62c071c6565a108b2d061f6ddf57125a64d13ade863d59",
+      "exit_order_ids": [
+        236660086
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "5f9891c7311016925172e71cc46159eae09f2be9a05cda3529c2966e82e46a3f",
+      "symbol": "MINAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791493208963,
+      "end_ms": 1791495247075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 206739731,
+      "entry_quantity": "1259",
+      "plan_hash": "ff9799bab7939f37d91109e0aae9b9e3340e8f440e0ed05151ba4a7b71274654",
+      "exit_order_ids": [
+        206749267
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "aec2f8abe9442cebe3ff5f9ce6caf7503747521881cd10d3044e7970c8354678",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791497107551,
+      "end_ms": 1791498099083,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236673978,
+      "entry_quantity": "42.7",
+      "plan_hash": "cfe47a9ee5857c856b5ee3817192bcf8db7a08d2b2bcdf578b80070731edabf8",
+      "exit_order_ids": [
+        236678557
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ca2762babfac6c4087693ae8977dd0c3b3c5f6e0719f0ece18c42405f79a45c5",
+      "symbol": "INJUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791497406300,
+      "end_ms": 1791503570063,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 313917834,
+      "entry_quantity": "14.6",
+      "plan_hash": "11ceb6ff19e54296e3c71dcedb5b9d1c010eb07ec9785c65621fbc6b91afddda",
+      "exit_order_ids": [
+        313942844
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "ba856f5493533b27e9d828f43cad16a87a0b04fb2d336ff7978a9d00c7484a6a",
+      "symbol": "PARTIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791498905779,
+      "end_ms": 1791506687075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 212445165,
+      "entry_quantity": "2875",
+      "plan_hash": "83caf6f247909d2b979c7dbd3a064bcd758e7d7405b7967c02af900d28646012",
+      "exit_order_ids": [
+        212473676
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0.00991300",
+      "funding_fee_usdt": "-0.00991300",
+      "transactions": [
+        {
+          "tran_id": "1607283345933435780",
+          "symbol": "PARTIUSDT",
+          "time_ms": 1791504000000,
+          "income_usdt": "0.00991300"
+        }
+      ]
+    },
+    {
+      "candidate_id": "64c6f11b4c35f5c14621c162878eb28ae6f9a2997a7ab02273dfdf83c63ca1ef",
+      "symbol": "CTSIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791499805439,
+      "end_ms": 1791504271068,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 396886836,
+      "entry_quantity": "2941",
+      "plan_hash": "c11966206d829472615ef2bde4999f7487a10bcf354faa41dcb06a9f54f50a26",
+      "exit_order_ids": [
+        396915026
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.42948460",
+      "funding_fee_usdt": "0.42948460",
+      "transactions": [
+        {
+          "tran_id": "1607283344717087840",
+          "symbol": "CTSIUSDT",
+          "time_ms": 1791504000000,
+          "income_usdt": "-0.42948460"
+        }
+      ]
+    },
+    {
+      "candidate_id": "1d4a25e2c9688839fd0e0049e6cad49b60ac35f83513d2e54248ab3bb294dd03",
+      "symbol": "SANDUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791500705915,
+      "end_ms": 1791502606051,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 323265797,
+      "entry_quantity": "1478",
+      "plan_hash": "15e8af887258499fd22f6955ee4447cf53941aa17586e4782eaca45c7b3b719d",
+      "exit_order_ids": [
+        323273416
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "74459974854cc73496dfc991656773df7e582f4cbbf04202fbfd33a8f85bfcad",
+      "symbol": "WUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791501610403,
+      "end_ms": 1791502933095,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 297353649,
+      "entry_quantity": "6479.7",
+      "plan_hash": "29bb251f5e13780fb4dd1b4fbc779d55fc18f26327829ddbe1539fe447a80661",
+      "exit_order_ids": [
+        297363033
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "bafb88e970cf101a9a635debde5c2991cc56c14a7e228a44df8e4fbb2d24a1d9",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791502503749,
+      "end_ms": 1791502507959,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16817809412,
+      "entry_quantity": "0.040",
+      "plan_hash": "219055149326c9a040e3043006139f028ccabc911959f8447700bdde0d9d8fd2",
+      "exit_order_ids": [
+        16817809477
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "185479f71119ceacee20e70e267179848a47884bb29a43c148190006d297dbbd",
+      "symbol": "SOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791502504411,
+      "end_ms": 1791502511331,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 4219470158,
+      "entry_quantity": "0.89",
+      "plan_hash": "c905b37a724831e42600cf083cc239a126f479b5d40eb4d5439e2f11eaf8c6cd",
+      "exit_order_ids": [
+        4219470219
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "7a64c85edb654fb6d7e709d93299af784ef80f3eae03ec49d9211d62ed47a63d",
+      "symbol": "GALAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791503110419,
+      "end_ms": 1791508268079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 4746949417,
+      "entry_quantity": "45433",
+      "plan_hash": "5de32e5a402601cc970209185cf372a586641e876fe78f0f9eac4feaf6221e23",
+      "exit_order_ids": [
+        4746979866
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.03326902",
+      "funding_fee_usdt": "0.03326902",
+      "transactions": [
+        {
+          "tran_id": "1607283344717086790",
+          "symbol": "GALAUSDT",
+          "time_ms": 1791504000000,
+          "income_usdt": "-0.03326902"
+        }
+      ]
+    },
+    {
+      "candidate_id": "2d0d405d77b063ada598b124065cb833d509b2e99682bffdcbe216e548eb117c",
+      "symbol": "ZKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791503712339,
+      "end_ms": 1791509223167,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 238902001,
+      "entry_quantity": "8712",
+      "plan_hash": "88f88180a979adf0cb92c07f51bceb35601c107bafe63996a3051c98c9dc55f3",
+      "exit_order_ids": [
+        238939643
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.05869437",
+      "funding_fee_usdt": "0.05869437",
+      "transactions": [
+        {
+          "tran_id": "1607283345472062100",
+          "symbol": "ZKUSDT",
+          "time_ms": 1791504000000,
+          "income_usdt": "-0.05869437"
+        }
+      ]
+    },
+    {
+      "candidate_id": "8fd4517121ccd73ff3ca5c1f33d394f2237541a503f2f8ce0a6b60edbe4dde65",
+      "symbol": "CTSIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791506405480,
+      "end_ms": 1791506524087,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 396929603,
+      "entry_quantity": "3029",
+      "plan_hash": "f5541e849790314fa2defb00d3118d093142975fd6103bfc7f290e974df3df00",
+      "exit_order_ids": [
+        396930483
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "a887b49810ce57af5e448c296730d15fc24c63e67eab6780d471f0edb12783fa",
+      "symbol": "STRKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791507005451,
+      "end_ms": 1791507380124,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 299534919,
+      "entry_quantity": "1747.9",
+      "plan_hash": "5db0728899e861563eabe7edde57cba2bee256e23876f719383c839b6d7d66ed",
+      "exit_order_ids": [
+        299537469
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "73a16190b3c20109af1edfa7bedb6c3e4772421c4786d1499112ba6411681665",
+      "symbol": "RAYSOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791509104896,
+      "end_ms": 1791515177079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 277666512,
+      "entry_quantity": "41.6",
+      "plan_hash": "c1e76ccb084dd15f6957aeffff8bd1e3a4abda56d7026decfb5375859f175d4c",
+      "exit_order_ids": [
+        277692054
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "d059ec784186947d8c4843ce38d3129f5ff0236834a907da3e8c1da1feadf115",
+      "symbol": "AINUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791512108327,
+      "end_ms": 1791520354097,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 245520142,
+      "entry_quantity": "2191",
+      "plan_hash": "ecbc9ccc8524f20125625c4b914563c61ec0940b905bfe08853c6e4c4f1192c4",
+      "exit_order_ids": [
+        245552950
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.00495449",
+      "funding_fee_usdt": "0.00495449",
+      "transactions": [
+        {
+          "tran_id": "1607887320340726430",
+          "symbol": "AINUSDT",
+          "time_ms": 1791518400000,
+          "income_usdt": "-0.00495449"
+        }
+      ]
+    },
+    {
+      "candidate_id": "383bdae77be1cca5451e3fd0731ddf5ec55f0828d911221d9a5a88ca400e1532",
+      "symbol": "CTSIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791513004965,
+      "end_ms": 1791513200099,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 396975929,
+      "entry_quantity": "2880",
+      "plan_hash": "315cd179eaa04e9f405958c043489722fb89447cc26f2af58fa800f3243d31bb",
+      "exit_order_ids": [
+        396977312
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "37a37ebc141961e421dece73d55ad24ec24512f0a03dc98f9ab3633dd585e77c",
+      "symbol": "SPXUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791513009080,
+      "end_ms": 1791513992083,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 200488197,
+      "entry_quantity": "272",
+      "plan_hash": "51f97ba466f6005e2318cac6539c0c464b85f6240c702485c37b136a674ab326",
+      "exit_order_ids": [
+        200492814
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "58c17e0164708da1a7f8c0b27119b5a5a602d36e184e9822ae7e254c226112fb",
+      "symbol": "USELESSUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791513906024,
+      "end_ms": 1791515073091,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 256722043,
+      "entry_quantity": "519",
+      "plan_hash": "f8ea9c6bb72e01770dbcfe14dc4b14daf3f32f0a536f07fd0bd13b821f86378b",
+      "exit_order_ids": [
+        256727725
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "91772d307d8c38352e8b8f768dcf6340a5b8ecf063334b47ee9107d6d2339b41",
+      "symbol": "ARBUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791514505431,
+      "end_ms": 1791521195115,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 343864535,
+      "entry_quantity": "569.4",
+      "plan_hash": "7823503c61958f3012ec8dd9c43d81bab5b164db625ef5254e54315b4224242b",
+      "exit_order_ids": [
+        343901814
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "6541c461f3d3b023176d07947b429b45f1e35cb5de2842c4e5671ecae1a26450",
+      "symbol": "DASHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791516007951,
+      "end_ms": 1791521451064,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 1315135901,
+      "entry_quantity": "1.943",
+      "plan_hash": "2f09741dda50ef5432345461bcef76bdba867ad1833afa8071a931a3ada4cc07",
+      "exit_order_ids": [
+        1315161332
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "962fe3e27890f40353697071af4e77156c22118b586ab25613678f9468ce0e06",
+      "symbol": "ORCAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791519006315,
+      "end_ms": 1791525588107,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 236764805,
+      "entry_quantity": "40.2",
+      "plan_hash": "7ca309ab9aec2ed696977ab0dcafedc6b9a67ae2efbaf8e5f73a1820d4137e64",
+      "exit_order_ids": [
+        236790331
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "08e4e03652e76e3609045460f4599e76a704a3610d1d0e1b175d9520ee819e6f",
+      "symbol": "EDUUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791519007206,
+      "end_ms": 1791522661071,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 225326604,
+      "entry_quantity": "1404",
+      "plan_hash": "36c5e8fb06391f4dbf664c19ac2edb303851f21d7cf204ede398723e7b27dec0",
+      "exit_order_ids": [
+        225344046
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "4bc4cdc5b70456f7bfbdbe839d887f73e7ee7cd18f2a3dbaa74c0af428c6850f",
+      "symbol": "OGNUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791520507207,
+      "end_ms": 1791521720079,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 254800262,
+      "entry_quantity": "2125",
+      "plan_hash": "98ee4479807fc032880306c3b035ec7fead1450d30f23f559d5a0fc8a785d5f6",
+      "exit_order_ids": [
+        254810322
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "9c3322e5e614be85e566ce386db02051d967079acbc84967bc253ad4e06e21b0",
+      "symbol": "1000BONKUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791522307063,
+      "end_ms": 1791525532091,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 340547236,
+      "entry_quantity": "29821",
+      "plan_hash": "5108a55839a6c6b861078adb643c691ce5cf339e009215e3b7bb4fcb17279dce",
+      "exit_order_ids": [
+        340566425
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "1910dc312fc565c463dbe2a825302c695e50939d963196fb5bbf85fb03c87ef0",
+      "symbol": "UNIUSDT",
+      "state": "FILLED",
+      "start_ms": 1791523205015,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 479764101,
+      "entry_quantity": "13",
+      "plan_hash": "89b499f4e4c294f81421b520c21d86376c2142d871a2a133fe3c690768807b3b",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "-0.00966426",
+      "funding_fee_usdt": "0.00966426",
+      "transactions": [
+        {
+          "tran_id": "1608491303639941890",
+          "symbol": "UNIUSDT",
+          "time_ms": 1791532800000,
+          "income_usdt": "-0.00966426"
+        }
+      ]
+    },
+    {
+      "candidate_id": "6ff99fe70121a8a697f79c8aa1b00d2119b29b9846acb97916e781f6158b1e7c",
+      "symbol": "TAOUSDT",
+      "state": "FILLED",
+      "start_ms": 1791523210423,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 679910246,
+      "entry_quantity": "0.362",
+      "plan_hash": "f2fdd96839243ba2cc89d1057ce1e8b2f8ccf14de62e4aa30a55e889546f7a45",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "-0.01000531",
+      "funding_fee_usdt": "0.01000531",
+      "transactions": [
+        {
+          "tran_id": "1608491304562688250",
+          "symbol": "TAOUSDT",
+          "time_ms": 1791532800000,
+          "income_usdt": "-0.01000531"
+        }
+      ]
+    },
+    {
+      "candidate_id": "5ea09e03335b87143dc9496b4a7508c3a3dcd8749fd62060bf0410af6fec41ad",
+      "symbol": "SEIUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791523210911,
+      "end_ms": 1791533119075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 307205294,
+      "entry_quantity": "1483",
+      "plan_hash": "c50f48020e56b2dfa0c1f71837577ff7491a236ffdf7387e7deb56919e4e3e26",
+      "exit_order_ids": [
+        307253537
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "-0.00998059",
+      "funding_fee_usdt": "0.00998059",
+      "transactions": [
+        {
+          "tran_id": "1608491304101317790",
+          "symbol": "SEIUSDT",
+          "time_ms": 1791532800000,
+          "income_usdt": "-0.00998059"
+        }
+      ]
+    },
+    {
+      "candidate_id": "92c07a80f5017e5a13ed0605fdae1d8d620cfef7888ff2ad3c64962d38ae19a4",
+      "symbol": "MANAUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791525306225,
+      "end_ms": 1791526035075,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 225493645,
+      "entry_quantity": "1053",
+      "plan_hash": "baeb4e608f61aa00c2cfcf66986917e1d2dcccc5630e5f9b6d41549cc0f5ed3a",
+      "exit_order_ids": [
+        225496616
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "3815b3fcc7eddbe2c634f24462c785dfc7619ac8e744b047651c23ac5de6bbd6",
+      "symbol": "币安人生USDT",
+      "state": "CLOSED",
+      "start_ms": 1791529807299,
+      "end_ms": 1791529812391,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 890708298,
+      "entry_quantity": "186",
+      "plan_hash": "f205856ce2bf2ab7ae8b9f2227fea10a6d1c4ad42d91a75a15c4bb83ccec1548",
+      "exit_order_ids": [
+        890708326
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "dbfb108c32649729d9a949469e181da5465a5dbaaa57f818c5fbccc4e15811a6",
+      "symbol": "JUPUSDT",
+      "state": "FILLED",
+      "start_ms": 1791530705297,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 195407567,
+      "entry_quantity": "274",
+      "plan_hash": "780db976bac33098f14da64f035745937e906ed07621f0b026a2b99e62982fc7",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "0.03701134",
+      "funding_fee_usdt": "-0.03701134",
+      "transactions": [
+        {
+          "tran_id": "1608491304436861060",
+          "symbol": "JUPUSDT",
+          "time_ms": 1791532800000,
+          "income_usdt": "0.03701134"
+        }
+      ]
+    },
+    {
+      "candidate_id": "af0c5653801fd58696ef3529b99d9ce966684cb64ada6098f07955750bc0ce72",
+      "symbol": "ARBUSDT",
+      "state": "FILLED",
+      "start_ms": 1791530712644,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 343955334,
+      "entry_quantity": "556.6",
+      "plan_hash": "1dff6d93326d6c6dcb3739961e282f2b96a5fe266690359bfd36dab30f9d3a93",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "0.00589338",
+      "funding_fee_usdt": "-0.00589338",
+      "transactions": [
+        {
+          "tran_id": "1608491304017430690",
+          "symbol": "ARBUSDT",
+          "time_ms": 1791532800000,
+          "income_usdt": "0.00589338"
+        }
+      ]
+    },
+    {
+      "candidate_id": "a1657332a41fc28cf0a0626eed80525516ed3fed2cd8b0ffc7531d5ffa10ed8c",
+      "symbol": "AINUSDT",
+      "state": "FILLED",
+      "start_ms": 1791531905659,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 245610162,
+      "entry_quantity": "2162",
+      "plan_hash": "981afc3aa235be974b1d368373402deb25bcd57c68acf4e9b28b2fbf0c06edf9",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "0.02263535",
+      "funding_fee_usdt": "-0.02263535",
+      "transactions": [
+        {
+          "tran_id": "1608491305275721250",
+          "symbol": "AINUSDT",
+          "time_ms": 1791532800000,
+          "income_usdt": "0.02263535"
+        }
+      ]
+    },
+    {
+      "candidate_id": "1518c72a53f768c527ad58699901e94c9f77783ef9bc8d05e99876e58f77b725",
+      "symbol": "INJUSDT",
+      "state": "FILLED",
+      "start_ms": 1791532807075,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 314058206,
+      "entry_quantity": "13.8",
+      "plan_hash": "ce6e44721d1ca7c36c15cf06fa9ebbc7dfed2f04e6ae683867630687d6c767fb",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "e7a6e7a126a1545e47e90cb5a2ee1327cfd78bb683cf6f9465c428d8330028d2",
+      "symbol": "RAYSOLUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791533106611,
+      "end_ms": 1791535793084,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 277765981,
+      "entry_quantity": "40.3",
+      "plan_hash": "17e7249bb3fdf319f64d605709ac63f2b3d78668c1c3870d8e35a06e67eec13c",
+      "exit_order_ids": [
+        277780648
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f63a097ace92f0661948e43d71804f93539239d9eb2ed35fe10005c5169025fc",
+      "symbol": "BRUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791533113877,
+      "end_ms": 1791534756106,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 314190189,
+      "entry_quantity": "195",
+      "plan_hash": "e5a6a2afa25296ce0c4b58de264c22a9d930fba2cb5b8791c8f653437f02a9ca",
+      "exit_order_ids": [
+        314200618
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "eb277ef041b09ccd0a12ef8d3c73faa4bbdd06e6a6a5c173b0df6f64d22ddd1e",
+      "symbol": "ENJUSDT",
+      "state": "FILLED",
+      "start_ms": 1791533711283,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 305904556,
+      "entry_quantity": "3221",
+      "plan_hash": "0ca1b6809ffdf8d00e5a664ffe52f4516f41be4d906d283daf92986ba123ab5b",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "44ec8b5cc7bae8d3e4d988c6d108ff5ae7371721f9acee18669e847c562cc06a",
+      "symbol": "币安人生USDT",
+      "state": "FILLED",
+      "start_ms": 1791534607863,
+      "end_ms": 1791535896127,
+      "synthetic": false,
+      "external_intervention": false,
+      "entry_order_id": 890735709,
+      "entry_quantity": "183",
+      "plan_hash": "a4594bc4bfaeab85de5b7ece04d565a1c3d748a63d3782c43b2b6a9e83314021",
+      "exit_order_ids": [],
+      "status": "OPEN_ACCRUAL_ONLY",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    },
+    {
+      "candidate_id": "f184bf4e16402a7292a93292ed35e175fa2b358911b8b429c34b79ba0cf2e948",
+      "symbol": "ETHUSDT",
+      "state": "CLOSED",
+      "start_ms": 1791535203547,
+      "end_ms": 1791535207819,
+      "synthetic": true,
+      "external_intervention": false,
+      "entry_order_id": 16818137996,
+      "entry_quantity": "0.039",
+      "plan_hash": "705c18004b09fc679156155b7a9449506c1d59b860c923058e56d8cc4f086b8a",
+      "exit_order_ids": [
+        16818138097
+      ],
+      "status": "CLOSED_RECONCILED",
+      "funding_cash_flow_usdt": "0",
+      "funding_fee_usdt": "0",
+      "transactions": []
+    }
+  ],
+  "unallocated_income": [],
+  "exchange_writes": 0,
+  "ledger_writes": 0,
+  "closed_pnl_changed": false,
+  "economic_validation": false,
+  "invalid_owners": [],
+  "invalid_owner_count": 0,
+  "collected_at_utc": "2026-10-09T08:51:37.881322+00:00",
+  "environment": "binance_futures_demo",
+  "income_response_sha256": "7a7837067b1b6fd923d4f5916729b7fae30430fa3a80948aadfac38f0991db9e",
+  "source_code_sha256": "199e921b5100662208ed2f22a6b4260025b655bea3d7c5d5004ed6544bbbf918"
+}

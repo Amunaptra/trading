@@ -1,0 +1,37 @@
+{
+  "schema_version": "ProductionPublicFinalityLedgerSealFailureV2_2_1",
+  "status": "FAILED_BEFORE_LEDGER_READ",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "failed_seal": {
+    "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityLedgerImplementationSealV2_2_1.json",
+    "sha256": "24912ceb3d66f0164a083dbaf40924bedc2d37c3c62dc253ec5d10031191f13e"
+  },
+  "error": {
+    "type": "NameError",
+    "message": "name 'amendment' is not defined",
+    "stage": "verify_ledger_implementation_seal",
+    "market_data_read_started": false,
+    "finality_ledger_created": false,
+    "finality_summary_created": false,
+    "signed_report_created": false
+  },
+  "root_cause": "The amendment/review load statements were inserted in verify_implementation_seal instead of verify_ledger_implementation_seal.",
+  "repair": {
+    "action": "Move the three immutable governance loads to the ledger verifier and issue a new immutable V2.2.2 ledger implementation seal.",
+    "fetch_repeat": false,
+    "classification_change": false,
+    "data_reader_change": false,
+    "scope_expansion": false
+  },
+  "fetch_evidence_unchanged": {
+    "fetch_report_sha256": "c7775591f1c083ec52fba23d6ac3ec8f60d3a48d24c1803a70906250252fd839",
+    "day_markers": 29747,
+    "http_markers": 29751
+  },
+  "restore_point": {
+    "path": "/mnt/usbbackup/trading_restore_points/20260728T143000Z_v2_2_1_failed_ledger_seal",
+    "tar_sha256": "12eaa5bdce33bfcd52b23d879816b200a5ddfbf4eeca1fa5ea2ff21f598ead6d",
+    "verified": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "SuccessorV4DemoActivationV2",
+  "environment": "binance_futures_demo",
+  "execution_authority": "V4_DEMO_SUCCESSOR_V2",
+  "orders_enabled": true,
+  "mode": "ACTIVE_DEMO",
+  "approval_ref": "operator_20261005_YAPALIM_after_10_positions_100_notional_5_20x",
+  "operator_limits_sha256": "7b50a2f45921a4778ddb42ffd305e72fcb8a833e909c93b84cc09515c2cf7e4a",
+  "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+  "membership_path": "research_lab/config/cpc_successor_coverage_membership_full_universe.json",
+  "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+  "entry_type": "LIMIT_IOC",
+  "stop_target_owner": "ORIGINAL_SIGNAL_PLAN",
+  "selected_notional_usdt": "100",
+  "per_trade_risk_ceiling_usdt": "2.0",
+  "liquidation_buffer_r": "1",
+  "round_trip_slippage_allowance_bp": "6",
+  "max_quote_age_ms": 2000,
+  "max_entry_adverse_band_bp": "3",
+  "max_demo_spread_bp": "20",
+  "max_public_demo_basis_r": "0.25",
+  "notes": "Separate V4 Demo wrapper. Source authority stays NONE. 100 USDT is an explicit selected notional CEILING, rounded quantity may be lower; leverage never multiplies it. Variable initial-stop risk, 5-20x selected from authenticated Demo brackets. 1 original-stop R liquidation headroom is an explicit conservative engineering allowance, NOT a promoted research fixture or strategy gate. Fees are measured per symbol; 6bp round-trip slippage allowance derives from 3bp IOC transport bound. Transport caps retain declared engineering bounds without reactivating retired CPC V7. Activate only after real synthetic Demo roundtrip and recovery tests. Mainnet forbidden."
+}

@@ -1,0 +1,49 @@
+{
+  "baseline_count": 204,
+  "baseline_net": "-48.09773806",
+  "current_exchange_protection_verified": false,
+  "economic_cure": "OPEN",
+  "implementation_sha256": "177d4df71f95fc000e5eca01c845d0a4f57801d0d56ca47a4c9828b5faf88761",
+  "input_pins": {
+    "successor_current_loss_delta_20261011T2010_v2.json": "99f4203902d2d96dca9b4a7e2cc6650c8dfbce7646f0cf2d458ae0e4e5531d9f",
+    "successor_same_asof_risk_204_20261011_v2.json": "c7eabd5b50ffce495e73a909827ca35e4d47ad87bd7983e0e242843c9db78654"
+  },
+  "native_sha256": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224",
+  "new_count": 2,
+  "new_net": "1.51474912",
+  "new_rows": [
+    {
+      "candidate": "bd4c85cb010f6368048bda7c1c10980d122688623704be266c989b6a0c861eee",
+      "closed_at": "2026-10-11T18:44:06.064000+00:00",
+      "commission": "0.09859927",
+      "gross": "0.92115000",
+      "initial_risk": "0.89010000",
+      "net": "0.82255073",
+      "net_r": "0.9241104707336254353443433322",
+      "opened_at": "2026-10-11T17:05:07.049000+00:00",
+      "outcome": "profit_lock",
+      "policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+      "side": "short",
+      "source_evidence_id": "7de49f0228109453010007631b361c7f985ea96e4c03219b18df6498826204fc",
+      "symbol": "AEROUSDT"
+    },
+    {
+      "candidate": "cbd1dea4f2df6e1e7a3b04754c9dafab85762c6730bdaccc0ce7a2a8b4f34050",
+      "closed_at": "2026-10-11T19:47:35.047000+00:00",
+      "commission": "0.08009161",
+      "gross": "0.77229000",
+      "initial_risk": "0.8237760",
+      "net": "0.69219839",
+      "net_r": "0.8402750140814978829196286369",
+      "opened_at": "2026-10-11T19:20:06.749000+00:00",
+      "outcome": "profit_lock",
+      "policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+      "side": "long",
+      "source_evidence_id": "48eb34f4db39a5a22016d5b140cc427da8e5948fff13f804c4b412b9c672da9b",
+      "symbol": "RVNUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "total_count": 206,
+  "total_net": "-46.58298894"
+}

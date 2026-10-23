@@ -1,0 +1,13 @@
+[Unit]
+Description=Prefer the physical 192.168.8.0/24 LAN over an accepted Tailscale subnet route
+After=tailscaled.service network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/bin/sh -c '/usr/sbin/ip rule del priority 5260 2>/dev/null || true; /usr/sbin/ip rule add priority 5260 to 192.168.8.0/24 lookup main'
+ExecStop=/bin/sh -c '/usr/sbin/ip rule del priority 5260 2>/dev/null || true'
+
+[Install]
+WantedBy=multi-user.target

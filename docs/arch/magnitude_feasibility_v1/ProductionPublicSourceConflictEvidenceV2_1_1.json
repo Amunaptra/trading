@@ -1,0 +1,150 @@
+{
+  "schema_version": "ProductionPublicSourceConflictEvidenceV2_1_1",
+  "status": "FROZEN_FAILURE_EVIDENCE",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "capital_connection": "FORBIDDEN",
+  "observed_at_utc": "2026-07-28T07:06:04Z",
+  "sealed_outcome": "SOURCE_CONFLICT",
+  "run2_authority": "FORBIDDEN_UNDER_V2_V2_1_V2_1_1",
+  "lineage": {
+    "implementation_seal_sha256": "4c08217644d4353c89ef9c0e854cb5632410ad755c2549f39f7e23de4fbc1e5a",
+    "input_snapshot_manifest_sha256": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "source_lineage_audit_sha256": "89d73e159b004b986ed0fd1c70953f90448602ccefbee1e611d806b6880a6aaf",
+    "kline_carry_manifest_sha256": "96fd9939b9a0a92e80dcda6ac1ab994e4cc6a391640e3af4dc09d6087c0d57a3",
+    "funding_fetch_report_sha256": "5fc6266a863c4757b0a87d3d6a2d2718dcfeb7cafd50457134005c7821e642b5",
+    "merge_implementation_sha256": "a325dfa83843aabe5299c2bda531401e1d858e1c84053723ab2939c382f12bac",
+    "snapshot_writer_sha256": "a992bbdf2ff37f28a0fe3514127b094b149d96d9561fb7e600f5dab757eab0b7"
+  },
+  "completed_fetch_evidence": {
+    "selection_units": 18706,
+    "source_counts": {
+      "rest": 18608,
+      "vision": 92,
+      "path_gap": 6
+    },
+    "fresh_funding_symbols": 464,
+    "fresh_aergo_funding_rows": 994,
+    "observed_empty_funding_symbols": [
+      "FISUSDT",
+      "FXSUSDT",
+      "PORT3USDT",
+      "QUICKUSDT",
+      "SLERFUSDT"
+    ],
+    "funding_conflicts": 0,
+    "old_v2_funding_reuse": "FORBIDDEN_AND_NOT_OBSERVED"
+  },
+  "merge_failure": {
+    "overlapping_kline_rows": 37953,
+    "conflicting_kline_rows": 994,
+    "conflicting_fields": 1953,
+    "conflict_fields": {
+      "open": 0,
+      "high": 470,
+      "low": 509,
+      "close": 974,
+      "close_time": 0
+    },
+    "symbol_timeframe_groups": 817,
+    "timeframe_rows": {
+      "15m": 419,
+      "1h": 575
+    },
+    "first_conflict_open_time_utc": "2026-05-13T12:00:00Z",
+    "last_conflict_open_time_utc": "2026-07-26T16:15:00Z",
+    "largest_daily_clusters": {
+      "2026-07-17": 289,
+      "2026-07-03": 98
+    },
+    "merged_snapshot_written": false,
+    "run2_started": false
+  },
+  "provisional_to_final_invariants": {
+    "rows_tested": 994,
+    "same_open": 994,
+    "same_close_time": 994,
+    "fetched_high_greater_or_equal": 994,
+    "fetched_low_less_or_equal": 994,
+    "old_close_inside_fetched_envelope": 994,
+    "fetched_envelope_contains_old_envelope": 994,
+    "fetched_volume_strictly_greater": 994,
+    "fetched_quote_volume_strictly_greater": 994,
+    "fetched_trade_count_strictly_greater": 994,
+    "fetched_taker_buy_quote_strictly_greater": 994,
+    "non_monotonic_rows": 0
+  },
+  "root_cause": {
+    "verdict": "PROVISIONAL_KLINE_PERSISTED_AS_RESEARCH_HISTORY",
+    "writer": "data_lake/scripts/update_recent_klines_api.py",
+    "mechanism": [
+      "request endTime is current wall-clock time",
+      "the returned current open kline is not filtered by close_time before persistence",
+      "monthly parquet keeps the latest fetched duplicate only when that symbol is fetched again",
+      "a symbol leaving the dynamic research symbol list can retain the provisional row permanently"
+    ],
+    "collector_hot_path_writer": "NOT_THE_WRITER_OF_THE_FROZEN_INPUT_SNAPSHOT",
+    "current_ws_collector_closed_only_jsonl_writer": true,
+    "alternative_hypotheses_rejected_by_evidence": [
+      "random Binance historical revision",
+      "cross-venue price divergence",
+      "timeframe or timezone key mismatch",
+      "decimal rounding",
+      "fetched row being more provisional than the snapshot row"
+    ]
+  },
+  "run1_exposure_scope": {
+    "included_attempts": 469460,
+    "unique_required_path_bar_keys": 1877840,
+    "required_keys_already_refetched": 34756,
+    "required_keys_not_refetched": 1843084,
+    "known_conflict_keys_in_included_paths": 189,
+    "included_attempts_touching_known_conflict": {
+      "15m_to_1h": 175,
+      "1h_to_4h": 14,
+      "total": 189
+    },
+    "included_attempts_fully_covered_by_current_fetch": {
+      "15m_to_1h": 6895,
+      "1h_to_4h": 1794,
+      "total": 8689
+    },
+    "population_wide_required_day_units": 30690,
+    "population_wide_day_units_already_fetched": 1217,
+    "additional_day_units_needed": {
+      "15m": 15815,
+      "1h": 13658,
+      "total": 29473
+    },
+    "additional_rows_upper_bound": 1846032,
+    "run1_reliability": "NOT_TRUSTED_PENDING_POPULATION_WIDE_FINALITY_AUDIT"
+  },
+  "adjudication": {
+    "codex": "SOURCE_CONFLICT_STOP",
+    "claude": "SOURCE_CONFLICT_STOP",
+    "claude_session": "6153f999-06bc-49d1-89fd-27583ea2d357",
+    "current_contract_action": "STOP_BEFORE_RUN2",
+    "next_contract_precondition": [
+      "pre-register a population-wide finality audit before corrected outcomes are observed",
+      "verify every closed path bar consumed by included run1 attempts",
+      "log every replacement candidate per key with old and final values and provenance",
+      "keep any row outside the exact monotonic provisional-to-final invariant fatal",
+      "if included outcomes are materially exposed, re-derive run1 instead of merely unblocking run2",
+      "obtain a new operator seal before any additional fetch, replacement, merge or replay"
+    ]
+  },
+  "restore_point": {
+    "path": "/mnt/usbbackup/trading_restore_points/20260728T070604Z_v2_1_1_source_conflict_pre_evidence",
+    "archive_sha256_check": "PASS",
+    "archive_scope": "docs_code_manifests_ledgers_without_immutable_raw_bodies",
+    "immutable_raw_bodies": "PRESERVE_IN_PLACE"
+  },
+  "signature": {
+    "signers": [
+      "OpenAI Codex",
+      "Claude"
+    ],
+    "method": "sha256-canonical-json-without-signature",
+    "value": "dd629288c8ed0806b11708a0ed93b8207ec2d4602d630d84b04a0e3386f51052"
+  }
+}

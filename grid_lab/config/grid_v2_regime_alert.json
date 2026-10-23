@@ -1,0 +1,24 @@
+{
+  "schema_version": "grid_v2_regime_alert_config_v1",
+  "tracking_stale_seconds": 120,
+  "band_watch_low": 0.2,
+  "band_watch_high": 0.8,
+  "band_clear_low": 0.3,
+  "band_clear_high": 0.7,
+  "pressure_consecutive_samples": 2,
+  "repeat_alert_seconds": 3600,
+  "confirmed_reason_prefixes": [
+    "chronos_strong_direction_long",
+    "chronos_strong_direction_short",
+    "strong_4h_trend",
+    "directional_15m_momentum",
+    "directional_1h_momentum",
+    "signal_breakout_active",
+    "collector_price_breakout",
+    "live_admission_live_mark_outside_grid_band"
+  ],
+  "watch_reason_prefixes": [
+    "near_15m_range_edge",
+    "near_1h_range_edge"
+  ]
+}

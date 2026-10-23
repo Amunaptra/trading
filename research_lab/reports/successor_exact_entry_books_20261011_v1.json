@@ -1,0 +1,2009 @@
+{
+  "rows": [
+    {
+      "join_evidence_id": "5a740da65d754a7b9b2609684f0a7365ddd041bb51fe2c83f7bbe17f3e4f9839",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791648301604,
+          "source_ref": "demo-account-commission:OGNUSDT:1791648301604",
+          "symbol": "OGNUSDT",
+          "taker_rate": "0.000400"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.0348500",
+              "12782"
+            ],
+            [
+              "0.0348600",
+              "22619"
+            ],
+            [
+              "0.0348700",
+              "37960"
+            ],
+            [
+              "0.0348800",
+              "57532"
+            ],
+            [
+              "0.0348900",
+              "80891"
+            ],
+            [
+              "0.0349000",
+              "158084"
+            ],
+            [
+              "0.0349100",
+              "72031"
+            ],
+            [
+              "0.0349200",
+              "23541"
+            ],
+            [
+              "0.0349300",
+              "78161"
+            ],
+            [
+              "0.0349400",
+              "164093"
+            ],
+            [
+              "0.0349500",
+              "42207"
+            ],
+            [
+              "0.0349600",
+              "51299"
+            ],
+            [
+              "0.0349700",
+              "52192"
+            ],
+            [
+              "0.0349800",
+              "189020"
+            ],
+            [
+              "0.0349900",
+              "84632"
+            ],
+            [
+              "0.0350000",
+              "82709"
+            ],
+            [
+              "0.0350100",
+              "84651"
+            ],
+            [
+              "0.0350200",
+              "80957"
+            ],
+            [
+              "0.0350300",
+              "43271"
+            ],
+            [
+              "0.0350400",
+              "73329"
+            ]
+          ],
+          "bids": [
+            [
+              "0.0348400",
+              "252"
+            ],
+            [
+              "0.0348300",
+              "6652"
+            ],
+            [
+              "0.0348200",
+              "15305"
+            ],
+            [
+              "0.0348100",
+              "31573"
+            ],
+            [
+              "0.0348000",
+              "30967"
+            ],
+            [
+              "0.0347900",
+              "49821"
+            ],
+            [
+              "0.0347800",
+              "64161"
+            ],
+            [
+              "0.0347700",
+              "57857"
+            ],
+            [
+              "0.0347600",
+              "61904"
+            ],
+            [
+              "0.0347500",
+              "43618"
+            ],
+            [
+              "0.0347400",
+              "77422"
+            ],
+            [
+              "0.0347300",
+              "11271"
+            ],
+            [
+              "0.0347200",
+              "67139"
+            ],
+            [
+              "0.0347100",
+              "51984"
+            ],
+            [
+              "0.0347000",
+              "44469"
+            ],
+            [
+              "0.0346900",
+              "55525"
+            ],
+            [
+              "0.0346800",
+              "35841"
+            ],
+            [
+              "0.0346700",
+              "17651"
+            ],
+            [
+              "0.0346600",
+              "50506"
+            ],
+            [
+              "0.0346500",
+              "46731"
+            ]
+          ],
+          "exchange_last_update_id": 11783137948971,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791648300946,
+          "source_ref": "entry-v2-public-depth:OGNUSDT:1791648300433:1791648300946",
+          "symbol": "OGNUSDT"
+        },
+        "quote": {
+          "best_ask": "0.0348500",
+          "best_bid": "0.0348400",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791648300946,
+          "source_ref": "entry-v2-public-depth:OGNUSDT:1791648300433:1791648300946",
+          "symbol": "OGNUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 65,
+          "demo_received_at_ms": 1791648301604,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 5
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 31,
+            "depth_age_ms": 689,
+            "quote_age_ms": 689
+          },
+          "as_of_ms": 1791648301635,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 2.8698522026104527,
+          "cost_adjusted_target_r": 1.8353818769230816,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 0.0,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.03485,
+          "estimated_cost_r": 0.07231043076922954,
+          "estimated_total_cost_usdt": 0.1348688091822067,
+          "evidence_id": "eb6d8806e80502de7fdd4980e5b36cca5ff269b0088869930ab1afc53cd20109",
+          "executable_depth_10bps_usdt": 1872.4450699999998,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 2.6181917336403298,
+          "exit_vwap_same_book_estimate": 0.03483087822,
+          "gross_target_r": 1.9076923076923111,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.0548688091822067,
+          "roundtrip_fee_usdt": 0.08,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "long",
+          "signal_reference": 0.03485,
+          "source_refs": {
+            "commission": "demo-account-commission:OGNUSDT:1791648301604",
+            "depth": "entry-v2-public-depth:OGNUSDT:1791648300433:1791648300946",
+            "quote": "entry-v2-public-depth:OGNUSDT:1791648300433:1791648300946"
+          },
+          "stop_risk_usdt": 1.8651362984218014,
+          "symbol": "OGNUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1636,
+          "entry_extension_r": 0.24615384615384764,
+          "entry_vwap": 0.03485,
+          "gross_target_r": 1.9076923076923111,
+          "remaining_target_space_r": 4.353846153846168,
+          "risk_distance": 0.0006499999999999978,
+          "stop_price": 0.0342,
+          "target_price": 0.03609
+        },
+        "evidence_id": "5a740da65d754a7b9b2609684f0a7365ddd041bb51fe2c83f7bbe17f3e4f9839",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791648301910,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "-0.2931668710789158087246936528",
+        "directional_10bps_imbalance": "-0.4182041934098430157474435729",
+        "directional_microprice_position": "-0.480665950590762620837809",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "1872.4450700",
+        "ask_10bps_notional": "4564.3324000",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "2aad4274c467feaec81d512c6d17a3a4411abdbc158b0749de2ecb2d0ff936ff",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "actual_outcome": "profit_lock",
+      "actual_net_usdt": "1.14814628"
+    },
+    {
+      "join_evidence_id": "3554eceb956ca1fdbaa1e44f2350556c7a01734c3d00605cff34491533edfb56",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791649201630,
+          "source_ref": "demo-account-commission:MINAUSDT:1791649201630",
+          "symbol": "MINAUSDT",
+          "taker_rate": "0.000400"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.0846100",
+              "1724"
+            ],
+            [
+              "0.0846200",
+              "8624"
+            ],
+            [
+              "0.0846300",
+              "11492"
+            ],
+            [
+              "0.0846400",
+              "21286"
+            ],
+            [
+              "0.0846500",
+              "10916"
+            ],
+            [
+              "0.0846600",
+              "26050"
+            ],
+            [
+              "0.0846700",
+              "12539"
+            ],
+            [
+              "0.0846800",
+              "31008"
+            ],
+            [
+              "0.0846900",
+              "22571"
+            ],
+            [
+              "0.0847000",
+              "88618"
+            ],
+            [
+              "0.0847100",
+              "23534"
+            ],
+            [
+              "0.0847200",
+              "32573"
+            ],
+            [
+              "0.0847300",
+              "20209"
+            ],
+            [
+              "0.0847400",
+              "49771"
+            ],
+            [
+              "0.0847500",
+              "18662"
+            ],
+            [
+              "0.0847600",
+              "32251"
+            ],
+            [
+              "0.0847700",
+              "24412"
+            ],
+            [
+              "0.0847800",
+              "68674"
+            ],
+            [
+              "0.0847900",
+              "21400"
+            ],
+            [
+              "0.0848000",
+              "18448"
+            ]
+          ],
+          "bids": [
+            [
+              "0.0845900",
+              "81"
+            ],
+            [
+              "0.0845800",
+              "1190"
+            ],
+            [
+              "0.0845700",
+              "7676"
+            ],
+            [
+              "0.0845600",
+              "12205"
+            ],
+            [
+              "0.0845500",
+              "15354"
+            ],
+            [
+              "0.0845400",
+              "12598"
+            ],
+            [
+              "0.0845300",
+              "35863"
+            ],
+            [
+              "0.0845200",
+              "14556"
+            ],
+            [
+              "0.0845100",
+              "29881"
+            ],
+            [
+              "0.0845000",
+              "40239"
+            ],
+            [
+              "0.0844900",
+              "32807"
+            ],
+            [
+              "0.0844800",
+              "37281"
+            ],
+            [
+              "0.0844700",
+              "54260"
+            ],
+            [
+              "0.0844600",
+              "17930"
+            ],
+            [
+              "0.0844500",
+              "41395"
+            ],
+            [
+              "0.0844400",
+              "75287"
+            ],
+            [
+              "0.0844300",
+              "81175"
+            ],
+            [
+              "0.0844200",
+              "32448"
+            ],
+            [
+              "0.0844100",
+              "56593"
+            ],
+            [
+              "0.0844000",
+              "57549"
+            ]
+          ],
+          "exchange_last_update_id": 11783204731279,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791649201393,
+          "source_ref": "entry-v2-public-depth:MINAUSDT:1791649200650:1791649201393",
+          "symbol": "MINAUSDT"
+        },
+        "quote": {
+          "best_ask": "0.0846100",
+          "best_bid": "0.0845900",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791649201393,
+          "source_ref": "entry-v2-public-depth:MINAUSDT:1791649200650:1791649201393",
+          "symbol": "MINAUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 60,
+          "demo_received_at_ms": 1791649201630,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 7
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 1,
+            "depth_age_ms": 238,
+            "quote_age_ms": 238
+          },
+          "as_of_ms": 1791649201631,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 2.3640661938541516,
+          "cost_adjusted_target_r": 1.950763569099936,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 1.1011817532403454,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.08458068510354934,
+          "estimated_cost_r": 0.1367226954047915,
+          "estimated_total_cost_usdt": 0.11465909080161381,
+          "evidence_id": "9aa39662a3bdec6c191d376bbf89090316f7bf43a53a0d078064a6fe0af15d7d",
+          "executable_depth_10bps_usdt": 10938.94755,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 0.0,
+          "exit_vwap_same_book_estimate": 0.08461,
+          "gross_target_r": 2.0874862645047276,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.03465909080161381,
+          "roundtrip_fee_usdt": 0.08,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "short",
+          "signal_reference": 0.08458068510354934,
+          "source_refs": {
+            "commission": "demo-account-commission:MINAUSDT:1791649201630",
+            "depth": "entry-v2-public-depth:MINAUSDT:1791649200650:1791649201393",
+            "quote": "entry-v2-public-depth:MINAUSDT:1791649200650:1791649201393"
+          },
+          "stop_risk_usdt": 0.838625148971394,
+          "symbol": "MINAUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1632,
+          "entry_extension_r": 0.3796831249396827,
+          "entry_vwap": 0.08458068510354934,
+          "gross_target_r": 2.0874862645047276,
+          "remaining_target_space_r": 2.482233366815794,
+          "risk_distance": 0.0007093148964506663,
+          "stop_price": 0.08529,
+          "target_price": 0.08309999999999998
+        },
+        "evidence_id": "3554eceb956ca1fdbaa1e44f2350556c7a01734c3d00605cff34491533edfb56",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791649201852,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "-0.09139908427843848202510190468",
+        "directional_10bps_imbalance": "0.06172709637531006550361231375",
+        "directional_microprice_position": "0.455124653739612188365651",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "10938.9475500",
+        "ask_10bps_notional": "12378.2504800",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "d2098f2f347abc07b67950a5148099dd9fe54e9f745ea9b4046c0a138f5dc1c5",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "actual_outcome": "profit_lock",
+      "actual_net_usdt": "0.62425409"
+    },
+    {
+      "join_evidence_id": "76ecdf299cfd0cdd399d97bbffab863698caafb513c0558adaeed43cd7b38a64",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791656101730,
+          "source_ref": "demo-account-commission:ZKUSDT:1791656101730",
+          "symbol": "ZKUSDT",
+          "taker_rate": "0.000500"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.0145270",
+              "3881"
+            ],
+            [
+              "0.0145280",
+              "3321"
+            ],
+            [
+              "0.0145290",
+              "23520"
+            ],
+            [
+              "0.0145300",
+              "68196"
+            ],
+            [
+              "0.0145310",
+              "711"
+            ],
+            [
+              "0.0145320",
+              "24243"
+            ],
+            [
+              "0.0145330",
+              "16697"
+            ],
+            [
+              "0.0145340",
+              "7760"
+            ],
+            [
+              "0.0145350",
+              "73024"
+            ],
+            [
+              "0.0145360",
+              "8363"
+            ],
+            [
+              "0.0145370",
+              "51036"
+            ],
+            [
+              "0.0145380",
+              "25921"
+            ],
+            [
+              "0.0145390",
+              "46044"
+            ],
+            [
+              "0.0145400",
+              "71475"
+            ],
+            [
+              "0.0145410",
+              "16882"
+            ],
+            [
+              "0.0145420",
+              "25534"
+            ],
+            [
+              "0.0145430",
+              "60412"
+            ],
+            [
+              "0.0145440",
+              "36552"
+            ],
+            [
+              "0.0145450",
+              "12482"
+            ],
+            [
+              "0.0145460",
+              "32439"
+            ]
+          ],
+          "bids": [
+            [
+              "0.0145220",
+              "486"
+            ],
+            [
+              "0.0145210",
+              "12619"
+            ],
+            [
+              "0.0145200",
+              "16433"
+            ],
+            [
+              "0.0145190",
+              "16433"
+            ],
+            [
+              "0.0145180",
+              "517"
+            ],
+            [
+              "0.0145170",
+              "9734"
+            ],
+            [
+              "0.0145160",
+              "9406"
+            ],
+            [
+              "0.0145150",
+              "4554"
+            ],
+            [
+              "0.0145140",
+              "40932"
+            ],
+            [
+              "0.0145130",
+              "43402"
+            ],
+            [
+              "0.0145120",
+              "29212"
+            ],
+            [
+              "0.0145110",
+              "45063"
+            ],
+            [
+              "0.0145100",
+              "15926"
+            ],
+            [
+              "0.0145090",
+              "59998"
+            ],
+            [
+              "0.0145080",
+              "37152"
+            ],
+            [
+              "0.0145070",
+              "16509"
+            ],
+            [
+              "0.0145060",
+              "20624"
+            ],
+            [
+              "0.0145050",
+              "15983"
+            ],
+            [
+              "0.0145040",
+              "12526"
+            ],
+            [
+              "0.0145030",
+              "36524"
+            ]
+          ],
+          "exchange_last_update_id": 11783666296306,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791656101513,
+          "source_ref": "entry-v2-public-depth:ZKUSDT:1791656100761:1791656101513",
+          "symbol": "ZKUSDT"
+        },
+        "quote": {
+          "best_ask": "0.0145270",
+          "best_bid": "0.0145220",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791656101513,
+          "source_ref": "entry-v2-public-depth:ZKUSDT:1791656100761:1791656101513",
+          "symbol": "ZKUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 50,
+          "demo_received_at_ms": 1791656101730,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 11
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 0,
+            "depth_age_ms": 217,
+            "quote_age_ms": 217
+          },
+          "as_of_ms": 1791656101730,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 3.442459292918721,
+          "cost_adjusted_target_r": 1.8693093197063628,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 0.6400134947106213,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.014521070572402981,
+          "estimated_cost_r": 0.07058079890908336,
+          "estimated_total_cost_usdt": 0.14383881213414496,
+          "evidence_id": "05140a14d14f6b6eef94c7b89a226387fa8baa121cca66d5af9eaceb19073252",
+          "executable_depth_10bps_usdt": 4961.361637,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 0.3004317829447171,
+          "exit_vwap_same_book_estimate": 0.014527436437251084,
+          "gross_target_r": 1.9398901186154462,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.04383881213414496,
+          "roundtrip_fee_usdt": 0.1,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "short",
+          "signal_reference": 0.014521070572402981,
+          "source_refs": {
+            "commission": "demo-account-commission:ZKUSDT:1791656101730",
+            "depth": "entry-v2-public-depth:ZKUSDT:1791656100761:1791656101513",
+            "quote": "entry-v2-public-depth:ZKUSDT:1791656100761:1791656101513"
+          },
+          "stop_risk_usdt": 2.0379311988155138,
+          "symbol": "ZKUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1731,
+          "entry_extension_r": 0.13830806868168044,
+          "entry_vwap": 0.014521070572402981,
+          "gross_target_r": 1.9398901186154462,
+          "remaining_target_space_r": 2.8624073627327022,
+          "risk_distance": 0.0002959294275970189,
+          "stop_price": 0.014817,
+          "target_price": 0.013947
+        },
+        "evidence_id": "76ecdf299cfd0cdd399d97bbffab863698caafb513c0558adaeed43cd7b38a64",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791656101929,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "0.1571583981629411793476401021",
+        "directional_10bps_imbalance": "0.1274847640491555938486340617",
+        "directional_microprice_position": "0.388710785436226242271582",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "4961.3616370",
+        "ask_10bps_notional": "6411.1885090",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "0485bb8a5d1bea9334c0a061d0990f608a2d01bde45cacb01409146cf6a2d101",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "actual_outcome": "stop",
+      "actual_net_usdt": "-1.98866034"
+    },
+    {
+      "join_evidence_id": "0211ae9b80a149f2b08d39f9c9862ac5f813b88d2ee220e6f364acf2616d8f19",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791656101600,
+          "source_ref": "demo-account-commission:WUSDT:1791656101600",
+          "symbol": "WUSDT",
+          "taker_rate": "0.000500"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.0174930",
+              "5859.2"
+            ],
+            [
+              "0.0174950",
+              "1230.8"
+            ],
+            [
+              "0.0174960",
+              "601.9"
+            ],
+            [
+              "0.0174970",
+              "12165.0"
+            ],
+            [
+              "0.0174980",
+              "2152.9"
+            ],
+            [
+              "0.0174990",
+              "13354.9"
+            ],
+            [
+              "0.0175000",
+              "1209.3"
+            ],
+            [
+              "0.0175010",
+              "12131.3"
+            ],
+            [
+              "0.0175020",
+              "7002.5"
+            ],
+            [
+              "0.0175030",
+              "12778.4"
+            ],
+            [
+              "0.0175040",
+              "45633.9"
+            ],
+            [
+              "0.0175050",
+              "18973.2"
+            ],
+            [
+              "0.0175060",
+              "57355.4"
+            ],
+            [
+              "0.0175070",
+              "22150.8"
+            ],
+            [
+              "0.0175080",
+              "13284.3"
+            ],
+            [
+              "0.0175090",
+              "58225.3"
+            ],
+            [
+              "0.0175100",
+              "48484.4"
+            ],
+            [
+              "0.0175110",
+              "74205.9"
+            ],
+            [
+              "0.0175120",
+              "1987.4"
+            ],
+            [
+              "0.0175130",
+              "25778.0"
+            ]
+          ],
+          "bids": [
+            [
+              "0.0174920",
+              "6471.2"
+            ],
+            [
+              "0.0174900",
+              "1230.7"
+            ],
+            [
+              "0.0174890",
+              "287.5"
+            ],
+            [
+              "0.0174880",
+              "1545.3"
+            ],
+            [
+              "0.0174870",
+              "8377.8"
+            ],
+            [
+              "0.0174860",
+              "12881.1"
+            ],
+            [
+              "0.0174850",
+              "13473.6"
+            ],
+            [
+              "0.0174840",
+              "1545.8"
+            ],
+            [
+              "0.0174830",
+              "586.3"
+            ],
+            [
+              "0.0174820",
+              "12732.4"
+            ],
+            [
+              "0.0174810",
+              "859.6"
+            ],
+            [
+              "0.0174800",
+              "45013.6"
+            ],
+            [
+              "0.0174790",
+              "64380.4"
+            ],
+            [
+              "0.0174780",
+              "12385.1"
+            ],
+            [
+              "0.0174770",
+              "6797.1"
+            ],
+            [
+              "0.0174760",
+              "17055.0"
+            ],
+            [
+              "0.0174750",
+              "37706.7"
+            ],
+            [
+              "0.0174740",
+              "3547.5"
+            ],
+            [
+              "0.0174730",
+              "11876.6"
+            ],
+            [
+              "0.0174720",
+              "3305.8"
+            ]
+          ],
+          "exchange_last_update_id": 11783666308421,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791656101260,
+          "source_ref": "entry-v2-public-depth:WUSDT:1791656100685:1791656101260",
+          "symbol": "WUSDT"
+        },
+        "quote": {
+          "best_ask": "0.0174930",
+          "best_bid": "0.0174920",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791656101260,
+          "source_ref": "entry-v2-public-depth:WUSDT:1791656100685:1791656101260",
+          "symbol": "WUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 30,
+          "demo_received_at_ms": 1791656101600,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 15
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 0,
+            "depth_age_ms": 340,
+            "quote_age_ms": 340
+          },
+          "as_of_ms": 1791656101600,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 0.5716735743895955,
+          "cost_adjusted_target_r": 1.866543689320389,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 0.0,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.017492,
+          "estimated_cost_r": 0.08976699029126795,
+          "estimated_total_cost_usdt": 0.10571689915390464,
+          "evidence_id": "7991c7ffff03c9f0952c5d332519252ff7967b392d5a71d719ade6c12be41306",
+          "executable_depth_10bps_usdt": 4253.3705976,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 0.0,
+          "exit_vwap_same_book_estimate": 0.017493,
+          "gross_target_r": 1.956310679611657,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.005716899153904643,
+          "roundtrip_fee_usdt": 0.1,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "short",
+          "signal_reference": 0.017492,
+          "source_refs": {
+            "commission": "demo-account-commission:WUSDT:1791656101600",
+            "depth": "entry-v2-public-depth:WUSDT:1791656100685:1791656101260",
+            "quote": "entry-v2-public-depth:WUSDT:1791656100685:1791656101260"
+          },
+          "stop_risk_usdt": 1.1776812257031661,
+          "symbol": "WUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1601,
+          "entry_extension_r": 0.04368932038834314,
+          "entry_vwap": 0.017492,
+          "gross_target_r": 1.956310679611657,
+          "remaining_target_space_r": 2.6747572815534233,
+          "risk_distance": 0.00020599999999999785,
+          "stop_price": 0.017698,
+          "target_price": 0.017089000000000003
+        },
+        "evidence_id": "0211ae9b80a149f2b08d39f9c9862ac5f813b88d2ee220e6f364acf2616d8f19",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791656101682,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "0.2483702573348637922533529337",
+        "directional_10bps_imbalance": "0.1557095037719565468728331663",
+        "directional_microprice_position": "-0.02481671316421202880685",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "4253.37059760",
+        "ask_10bps_notional": "5822.23872550",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "d7426322d2c0a77e2b6a7267341a5e972d36e231ef7a8b413de06feeb2c0f7f2",
+      "symbol": "WUSDT",
+      "side": "short",
+      "actual_outcome": "stop",
+      "actual_net_usdt": "-1.05985501"
+    },
+    {
+      "join_evidence_id": "ba0e2ddddd370d09366c790e1ee3cc29c73ffc5182300d1fb7adeea26f4ba01c",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791654601835,
+          "source_ref": "demo-account-commission:AEROUSDT:1791654601835",
+          "symbol": "AEROUSDT",
+          "taker_rate": "0.000500"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.8974000",
+              "245.2"
+            ],
+            [
+              "0.8975000",
+              "622.7"
+            ],
+            [
+              "0.8976000",
+              "1540.2"
+            ],
+            [
+              "0.8977000",
+              "615.7"
+            ],
+            [
+              "0.8978000",
+              "1158.2"
+            ],
+            [
+              "0.8979000",
+              "1478.1"
+            ],
+            [
+              "0.8980000",
+              "1215.4"
+            ],
+            [
+              "0.8981000",
+              "1930.5"
+            ],
+            [
+              "0.8982000",
+              "2306.6"
+            ],
+            [
+              "0.8983000",
+              "2380.2"
+            ],
+            [
+              "0.8984000",
+              "3083.1"
+            ],
+            [
+              "0.8985000",
+              "4765.7"
+            ],
+            [
+              "0.8986000",
+              "8846.8"
+            ],
+            [
+              "0.8987000",
+              "6666.9"
+            ],
+            [
+              "0.8988000",
+              "2922.8"
+            ],
+            [
+              "0.8989000",
+              "2094.3"
+            ],
+            [
+              "0.8990000",
+              "4035.5"
+            ],
+            [
+              "0.8991000",
+              "9704.5"
+            ],
+            [
+              "0.8992000",
+              "9399.7"
+            ],
+            [
+              "0.8993000",
+              "2083.0"
+            ]
+          ],
+          "bids": [
+            [
+              "0.8972000",
+              "288.8"
+            ],
+            [
+              "0.8971000",
+              "18.4"
+            ],
+            [
+              "0.8970000",
+              "548.6"
+            ],
+            [
+              "0.8969000",
+              "368.9"
+            ],
+            [
+              "0.8968000",
+              "211.5"
+            ],
+            [
+              "0.8967000",
+              "1892.4"
+            ],
+            [
+              "0.8966000",
+              "942.5"
+            ],
+            [
+              "0.8965000",
+              "710.2"
+            ],
+            [
+              "0.8964000",
+              "1089.9"
+            ],
+            [
+              "0.8963000",
+              "1313.7"
+            ],
+            [
+              "0.8962000",
+              "1686.1"
+            ],
+            [
+              "0.8961000",
+              "1416.2"
+            ],
+            [
+              "0.8960000",
+              "825.8"
+            ],
+            [
+              "0.8959000",
+              "1725.0"
+            ],
+            [
+              "0.8958000",
+              "3856.8"
+            ],
+            [
+              "0.8957000",
+              "1329.6"
+            ],
+            [
+              "0.8956000",
+              "1054.7"
+            ],
+            [
+              "0.8955000",
+              "1832.2"
+            ],
+            [
+              "0.8954000",
+              "1842.9"
+            ],
+            [
+              "0.8953000",
+              "4013.5"
+            ]
+          ],
+          "exchange_last_update_id": 11783572885878,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791654601505,
+          "source_ref": "entry-v2-public-depth:AEROUSDT:1791654600504:1791654601505",
+          "symbol": "AEROUSDT"
+        },
+        "quote": {
+          "best_ask": "0.8974000",
+          "best_bid": "0.8972000",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791654601505,
+          "source_ref": "entry-v2-public-depth:AEROUSDT:1791654600504:1791654601505",
+          "symbol": "AEROUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 50,
+          "demo_received_at_ms": 1791654601835,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 23
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 0,
+            "depth_age_ms": 330,
+            "quote_age_ms": 330
+          },
+          "as_of_ms": 1791654601835,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 2.228908949069185,
+          "cost_adjusted_target_r": 2.0099805825242614,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 0.0,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.8972,
+          "estimated_cost_r": 0.10652427184465832,
+          "estimated_total_cost_usdt": 0.12229157378510677,
+          "evidence_id": "31dd2fd0e207fec20cf0bd92d0d2ddfc70f36d0463127e297daa97b97845069a",
+          "executable_depth_10bps_usdt": 5443.893050000001,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 0.0,
+          "exit_vwap_same_book_estimate": 0.8974,
+          "gross_target_r": 2.1165048543689196,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.022291573785106773,
+          "roundtrip_fee_usdt": 0.1,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "short",
+          "signal_reference": 0.8972,
+          "source_refs": {
+            "commission": "demo-account-commission:AEROUSDT:1791654601835",
+            "depth": "entry-v2-public-depth:AEROUSDT:1791654600504:1791654601505",
+            "quote": "entry-v2-public-depth:AEROUSDT:1791654600504:1791654601505"
+          },
+          "stop_risk_usdt": 1.1480160499331225,
+          "symbol": "AEROUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1836,
+          "entry_extension_r": 0.3106796116504843,
+          "entry_vwap": 0.8972,
+          "gross_target_r": 2.1165048543689196,
+          "remaining_target_space_r": 2.601941747572826,
+          "risk_distance": 0.010299999999999976,
+          "stop_price": 0.9075,
+          "target_price": 0.8754000000000002
+        },
+        "evidence_id": "ba0e2ddddd370d09366c790e1ee3cc29c73ffc5182300d1fb7adeea26f4ba01c",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791654601938,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "0.4278546411528092722008311924",
+        "directional_10bps_imbalance": "0.2940105367534872860532943125",
+        "directional_microprice_position": "-0.0408239700374531835205995",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "5443.89305000",
+        "ask_10bps_notional": "9978.13046000",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "568d6faa6999e2127e6d1307fc1af5cc615227478fc71edfd35c45983b286bee",
+      "symbol": "AEROUSDT",
+      "side": "short",
+      "actual_outcome": "stop",
+      "actual_net_usdt": "-1.01328883"
+    },
+    {
+      "join_evidence_id": "c6028b5d031550e325aeaedbc3f9d2883b7c121dc97a8fccf72c4bc2bbdd7e9b",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791654601588,
+          "source_ref": "demo-account-commission:KAIAUSDT:1791654601588",
+          "symbol": "KAIAUSDT",
+          "taker_rate": "0.000500"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.0565400",
+              "7526"
+            ],
+            [
+              "0.0565500",
+              "17336"
+            ],
+            [
+              "0.0565600",
+              "26651"
+            ],
+            [
+              "0.0565700",
+              "28273"
+            ],
+            [
+              "0.0565800",
+              "53030"
+            ],
+            [
+              "0.0565900",
+              "71693"
+            ],
+            [
+              "0.0566000",
+              "62964"
+            ],
+            [
+              "0.0566100",
+              "28035"
+            ],
+            [
+              "0.0566200",
+              "43765"
+            ],
+            [
+              "0.0566300",
+              "33902"
+            ],
+            [
+              "0.0566400",
+              "63628"
+            ],
+            [
+              "0.0566500",
+              "44254"
+            ],
+            [
+              "0.0566600",
+              "27474"
+            ],
+            [
+              "0.0566700",
+              "56794"
+            ],
+            [
+              "0.0566800",
+              "82524"
+            ],
+            [
+              "0.0566900",
+              "93008"
+            ],
+            [
+              "0.0567000",
+              "377368"
+            ],
+            [
+              "0.0567100",
+              "33065"
+            ],
+            [
+              "0.0567200",
+              "84330"
+            ],
+            [
+              "0.0567300",
+              "10117"
+            ]
+          ],
+          "bids": [
+            [
+              "0.0565300",
+              "1346"
+            ],
+            [
+              "0.0565200",
+              "11250"
+            ],
+            [
+              "0.0565100",
+              "18575"
+            ],
+            [
+              "0.0565000",
+              "26632"
+            ],
+            [
+              "0.0564900",
+              "52063"
+            ],
+            [
+              "0.0564800",
+              "22352"
+            ],
+            [
+              "0.0564700",
+              "38432"
+            ],
+            [
+              "0.0564600",
+              "37175"
+            ],
+            [
+              "0.0564500",
+              "50518"
+            ],
+            [
+              "0.0564400",
+              "45508"
+            ],
+            [
+              "0.0564300",
+              "40332"
+            ],
+            [
+              "0.0564200",
+              "49115"
+            ],
+            [
+              "0.0564100",
+              "80804"
+            ],
+            [
+              "0.0564000",
+              "20790"
+            ],
+            [
+              "0.0563900",
+              "58972"
+            ],
+            [
+              "0.0563800",
+              "21037"
+            ],
+            [
+              "0.0563700",
+              "69518"
+            ],
+            [
+              "0.0563600",
+              "22721"
+            ],
+            [
+              "0.0563500",
+              "44273"
+            ],
+            [
+              "0.0563400",
+              "34854"
+            ]
+          ],
+          "exchange_last_update_id": 11783572854802,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791654601074,
+          "source_ref": "entry-v2-public-depth:KAIAUSDT:1791654600647:1791654601074",
+          "symbol": "KAIAUSDT"
+        },
+        "quote": {
+          "best_ask": "0.0565400",
+          "best_bid": "0.0565300",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791654601074,
+          "source_ref": "entry-v2-public-depth:KAIAUSDT:1791654600647:1791654601074",
+          "symbol": "KAIAUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 70,
+          "demo_received_at_ms": 1791654601588,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 21
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 1,
+            "depth_age_ms": 515,
+            "quote_age_ms": 515
+          },
+          "as_of_ms": 1791654601589,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 1.76881577783728,
+          "cost_adjusted_target_r": 1.8723523777777702,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 0.0,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.05654,
+          "estimated_cost_r": 0.1276476222222297,
+          "estimated_total_cost_usdt": 0.12191318712416675,
+          "evidence_id": "f612881fe3cac09b8aec09df45bceb1f18f9fd9732bed5f4648035529bd10b17",
+          "executable_depth_10bps_usdt": 7469.80046,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 0.4227341234744063,
+          "exit_vwap_same_book_estimate": 0.056527610283999996,
+          "gross_target_r": 2.0,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.02191318712416675,
+          "roundtrip_fee_usdt": 0.1,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "long",
+          "signal_reference": 0.05654,
+          "source_refs": {
+            "commission": "demo-account-commission:KAIAUSDT:1791654601588",
+            "depth": "entry-v2-public-depth:KAIAUSDT:1791654600647:1791654601074",
+            "quote": "entry-v2-public-depth:KAIAUSDT:1791654600647:1791654601074"
+          },
+          "stop_risk_usdt": 0.9550760523523149,
+          "symbol": "KAIAUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1590,
+          "entry_extension_r": 0.44444444444444015,
+          "entry_vwap": 0.05654,
+          "gross_target_r": 2.0,
+          "remaining_target_space_r": 5.537037037037049,
+          "risk_distance": 0.0005399999999999988,
+          "stop_price": 0.056,
+          "target_price": 0.05762
+        },
+        "evidence_id": "c6028b5d031550e325aeaedbc3f9d2883b7c121dc97a8fccf72c4bc2bbdd7e9b",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791654601725,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "-0.2527098908246290258537300694",
+        "directional_10bps_imbalance": "-0.2153570838231534555682719773",
+        "directional_microprice_position": "-0.348286744815148782687106",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "7469.8004600",
+        "ask_10bps_notional": "11570.1992800",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "80a03a419558c1d8569eddefa2b85678a0099bbd3a19d33a5ddb066d5c93f941",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "actual_outcome": "stop",
+      "actual_net_usdt": "-0.98140140"
+    },
+    {
+      "join_evidence_id": "5fe77e4ed4bba28b601b5fa75cfe43162c084d4d10ed8a2129f8aeabbee9c581",
+      "raw_market": {
+        "commission": {
+          "execution_environment": "binance_futures_demo",
+          "observed_at_ms": 1791668101620,
+          "source_ref": "demo-account-commission:LUMIAUSDT:1791668101620",
+          "symbol": "LUMIAUSDT",
+          "taker_rate": "0.000500"
+        },
+        "depth": {
+          "asks": [
+            [
+              "0.1061900",
+              "5464.4"
+            ],
+            [
+              "0.1062000",
+              "1158.7"
+            ],
+            [
+              "0.1062100",
+              "90.9"
+            ],
+            [
+              "0.1062200",
+              "1305.8"
+            ],
+            [
+              "0.1062300",
+              "1242.2"
+            ],
+            [
+              "0.1062400",
+              "450.1"
+            ],
+            [
+              "0.1062500",
+              "9532.8"
+            ],
+            [
+              "0.1062600",
+              "476.1"
+            ],
+            [
+              "0.1062700",
+              "47.6"
+            ],
+            [
+              "0.1062800",
+              "182.1"
+            ],
+            [
+              "0.1062900",
+              "2044.8"
+            ],
+            [
+              "0.1063000",
+              "2736.4"
+            ],
+            [
+              "0.1063100",
+              "2432.3"
+            ],
+            [
+              "0.1063200",
+              "4228.8"
+            ],
+            [
+              "0.1063300",
+              "7335.0"
+            ],
+            [
+              "0.1063400",
+              "7573.8"
+            ],
+            [
+              "0.1063500",
+              "7235.5"
+            ],
+            [
+              "0.1063600",
+              "8970.9"
+            ],
+            [
+              "0.1063700",
+              "12297.3"
+            ],
+            [
+              "0.1063800",
+              "31472.3"
+            ]
+          ],
+          "bids": [
+            [
+              "0.1061700",
+              "576.3"
+            ],
+            [
+              "0.1061600",
+              "628.2"
+            ],
+            [
+              "0.1061500",
+              "597.2"
+            ],
+            [
+              "0.1061400",
+              "1341.0"
+            ],
+            [
+              "0.1061300",
+              "53.6"
+            ],
+            [
+              "0.1061200",
+              "2792.1"
+            ],
+            [
+              "0.1061100",
+              "1242.5"
+            ],
+            [
+              "0.1061000",
+              "742.7"
+            ],
+            [
+              "0.1060900",
+              "1354.3"
+            ],
+            [
+              "0.1060800",
+              "7997.6"
+            ],
+            [
+              "0.1060700",
+              "2894.2"
+            ],
+            [
+              "0.1060600",
+              "8523.7"
+            ],
+            [
+              "0.1060500",
+              "3252.6"
+            ],
+            [
+              "0.1060400",
+              "6142.5"
+            ],
+            [
+              "0.1060300",
+              "1129.2"
+            ],
+            [
+              "0.1060200",
+              "8407.9"
+            ],
+            [
+              "0.1060100",
+              "11823.3"
+            ],
+            [
+              "0.1060000",
+              "22097.2"
+            ],
+            [
+              "0.1059900",
+              "6558.8"
+            ],
+            [
+              "0.1059800",
+              "3049.9"
+            ]
+          ],
+          "exchange_last_update_id": 11784417097606,
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791668101092,
+          "source_ref": "entry-v2-public-depth:LUMIAUSDT:1791668100679:1791668101092",
+          "symbol": "LUMIAUSDT"
+        },
+        "quote": {
+          "best_ask": "0.1061900",
+          "best_bid": "0.1061700",
+          "market_environment": "binance_usdm_public",
+          "observed_at_ms": 1791668101092,
+          "source_ref": "entry-v2-public-depth:LUMIAUSDT:1791668100679:1791668101092",
+          "symbol": "LUMIAUSDT"
+        },
+        "request_counts": {
+          "demo_commission_get_attempts": 1,
+          "demo_host_weight_used": 155,
+          "demo_received_at_ms": 1791668101620,
+          "public_depth_get_attempts": 1,
+          "public_host_weight_used": 4
+        }
+      },
+      "joined": {
+        "cost": {
+          "ages_ms": {
+            "commission_age_ms": 0,
+            "depth_age_ms": 528,
+            "quote_age_ms": 528
+          },
+          "as_of_ms": 1791668101620,
+          "bbo_depth_divergence_bps": 0.0,
+          "bbo_spread_bps": 1.8835938971563502,
+          "cost_adjusted_target_r": 1.928006999784158,
+          "cost_label": "ESTIMATED_FROM_FROZEN_BOOK_NOT_REALIZED",
+          "eligible_for_execution": false,
+          "entry_impact_bps": 0.0,
+          "entry_notional_usdt": 100.0,
+          "entry_vwap": 0.10619,
+          "estimated_cost_r": 0.09357573402878296,
+          "estimated_total_cost_usdt": 0.1224882477634509,
+          "evidence_id": "76a40eba0fecf8c0c0fd45fd07023248a16ccd775e36e6a1ab2c32cd5155c4dc",
+          "executable_depth_10bps_usdt": 2145.281257,
+          "execution_authority": "NONE",
+          "exit_impact_bps": 0.36547709334109213,
+          "exit_vwap_same_book_estimate": 0.1061661197297,
+          "gross_target_r": 2.021582733812941,
+          "liquidity_cost_version": "CPCSuccessorLiquidityCostV1.0.0",
+          "market_environment": "binance_usdm_public",
+          "roundtrip_book_cost_usdt": 0.02248824776345089,
+          "roundtrip_fee_usdt": 0.1,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorLiquidityCostEvidenceV1",
+          "side": "long",
+          "signal_reference": 0.10619,
+          "source_refs": {
+            "commission": "demo-account-commission:LUMIAUSDT:1791668101620",
+            "depth": "entry-v2-public-depth:LUMIAUSDT:1791668100679:1791668101092",
+            "quote": "entry-v2-public-depth:LUMIAUSDT:1791668100679:1791668101092"
+          },
+          "stop_risk_usdt": 1.308974479706189,
+          "symbol": "LUMIAUSDT"
+        },
+        "current_geometry": {
+          "close_to_join_ms": 1621,
+          "entry_extension_r": 0.05755395683453991,
+          "entry_vwap": 0.10619,
+          "gross_target_r": 2.021582733812941,
+          "remaining_target_space_r": 13.719424460431634,
+          "risk_distance": 0.0013900000000000023,
+          "stop_price": 0.1048,
+          "target_price": 0.109
+        },
+        "evidence_id": "5fe77e4ed4bba28b601b5fa75cfe43162c084d4d10ed8a2129f8aeabbee9c581",
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED"
+      },
+      "job_completed_at_ms": 1791668102054,
+      "matched_duplicate_records": 1,
+      "features": {
+        "directional_visible_level_imbalance": "-0.07772231486499383457321841213",
+        "directional_10bps_imbalance": "-0.04269930234775712141209009893",
+        "directional_microprice_position": "-0.40459714933699736785472",
+        "bid_levels": 20,
+        "ask_levels": 20,
+        "bid_10bps_notional": "2145.28125700",
+        "ask_10bps_notional": "2336.65688900",
+        "observation_contract": "SINGLE_BOOK_STOCK_NOT_TRADE_FLOW_OR_PERSISTENCE_PROOF"
+      },
+      "attribution_contract": "EXACT_ARCHIVED_JOIN_ID_COST_HASH_REFS_GEOMETRY_NOT_FULL_JOIN_DIGEST_REPLAY",
+      "candidate": "b9c8f571dd431a5809b389d0a54f77060a21228c105bfd4b051bed739c358524",
+      "symbol": "LUMIAUSDT",
+      "side": "long",
+      "actual_outcome": "profit_lock",
+      "actual_net_usdt": "0.03736679"
+    }
+  ],
+  "unknown": [],
+  "denominator": 7,
+  "proof": {
+    "captured_head": {
+      "head": {
+        "daily_bytes": 907643246,
+        "day": "2026-10-10",
+        "last_batch_sha256": "6e9ebd514cea73df0b0a0d3f00964f62c914a9f05136cb2349937d264440a89b",
+        "previous_record_sha256": "6a211bb8de04836d3844b87a1fd082bb033ed9ab064dc5d88042daf8379e641e",
+        "rows": 1528281,
+        "schema_version": "CPCSuccessorSegmentHeadV2",
+        "segment": 14,
+        "segment_bytes": 35289406
+      },
+      "head_sha256": "fc46eea559f6076f0e23fb936e49800008598682d828f35b0c8785fc26addb0a"
+    },
+    "segments": [
+      {
+        "path": "date=2026-10-10/segment=000001.jsonl",
+        "committed_bytes": 67108075,
+        "sha256": "33850596cc0b0d55bf60daa6d1874a3fa64e5abdeae5a6cf7879cd8ed6ae71df"
+      },
+      {
+        "path": "date=2026-10-10/segment=000002.jsonl",
+        "committed_bytes": 67102648,
+        "sha256": "4f1e3a5cd7915aa6285086603a9123df0691f67f7a7f7b70daf44dfd1c6e4096"
+      },
+      {
+        "path": "date=2026-10-10/segment=000003.jsonl",
+        "committed_bytes": 67108613,
+        "sha256": "c684f6c46070bccb4c955093e90a7121ec792233bef12b89708db1707d70d9b3"
+      },
+      {
+        "path": "date=2026-10-10/segment=000004.jsonl",
+        "committed_bytes": 67107561,
+        "sha256": "ce59b8b08e52c868a70a2109149b9193872eb19a55929d907951b47b86d395a2"
+      },
+      {
+        "path": "date=2026-10-10/segment=000005.jsonl",
+        "committed_bytes": 67108306,
+        "sha256": "7c5638c720648bfa05829b63ca38eb6f3527f2b722fa5047c69f0e57c3727416"
+      },
+      {
+        "path": "date=2026-10-10/segment=000006.jsonl",
+        "committed_bytes": 67106243,
+        "sha256": "06faf4ddb8580df4ead00c5053d0c56a44eb747a57a7195b79fe03de0841aadc"
+      },
+      {
+        "path": "date=2026-10-10/segment=000007.jsonl",
+        "committed_bytes": 67106118,
+        "sha256": "13075d6c8a75ea5ed4955c648e0e916abd4f083e5c54aa2a4cbdc44a20c68793"
+      },
+      {
+        "path": "date=2026-10-10/segment=000008.jsonl",
+        "committed_bytes": 67106524,
+        "sha256": "54227eb084b8824cf3a12cd02954a3517bf74d503aba0f0a04ec4cccb94e4e3e"
+      },
+      {
+        "path": "date=2026-10-10/segment=000009.jsonl",
+        "committed_bytes": 67106323,
+        "sha256": "f9625fe481200910509b917238d4161ad70e9c2fa63f2f96e5fd7bc605047941"
+      },
+      {
+        "path": "date=2026-10-10/segment=000010.jsonl",
+        "committed_bytes": 67089976,
+        "sha256": "cb0bad09e055267d4622259805315b2e9799601a77432f65dedfd2dfad549730"
+      },
+      {
+        "path": "date=2026-10-10/segment=000011.jsonl",
+        "committed_bytes": 67089361,
+        "sha256": "3ef0876a12a8ed409217617115999de21a8cda8413778f40721f3e993008b7c7"
+      },
+      {
+        "path": "date=2026-10-10/segment=000012.jsonl",
+        "committed_bytes": 67107382,
+        "sha256": "582b284ff86f4d303a4c640c0ffaa0ebd0cd89410370d053437f92a804a18152"
+      },
+      {
+        "path": "date=2026-10-10/segment=000013.jsonl",
+        "committed_bytes": 67106710,
+        "sha256": "3ce189ca7fab7005a6130cef500d932433e1a70b14a255b6ed4fc330c79963cb"
+      },
+      {
+        "path": "date=2026-10-10/segment=000014.jsonl",
+        "committed_bytes": 35289406,
+        "sha256": "74b4f61ece9a4937c749e044414af02189dc102c9968cc5df626c8d60408f080"
+      }
+    ],
+    "scanned_bytes": 907643246,
+    "scanned_rows": 293701,
+    "first_partition_predecessor": "b92ea63a4b786ace769003ad3353b66576a23e5d66ac09f932c6c82cda1ea8f8",
+    "genesis_verified": false,
+    "terminal_head_verified": true
+  },
+  "cohort_sha256": "85e1875792417e9a7966e58eec733f26786ec35216615386053cb18a5c982f0d",
+  "sources_sha256": "a890d11761068e1f02262ce98863075e6cfea79dc3931c522f996c58fec66af3",
+  "implementation_sha256": "8629d0812a8ad491382fdc2c0673ea11d6bf852131538f98f29aa45562e636b0",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "threshold_search": false,
+  "economic_validation": false
+}

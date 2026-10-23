@@ -1,0 +1,2057 @@
+{
+  "authority": "READ_ONLY_NOT_EXECUTION_INPUT",
+  "comparison_source": "https://fapi.binance.com",
+  "config": {
+    "max_single_5m_volume_fraction": 0.75,
+    "min_directional_5m_bars": 2,
+    "min_volume_ratio": 1.5,
+    "signal_lookback_bars": 20
+  },
+  "cutoff": "2026-07-30T21:00:00+00:00",
+  "demo_source": "strategy_event_embedded_demo_ohlcv_evidence",
+  "events": [
+    {
+      "demo_volume_ratio": 2.3005172186471174,
+      "event_time": "2026-07-31T23:14:59.999000+00:00",
+      "event_time_ms": 1785539699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.6857429525265706,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 174580.396643,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.7902773737722046,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "1000BONKUSDT"
+    },
+    {
+      "demo_volume_ratio": 9.852392989364375,
+      "event_time": "2026-07-31T16:59:59.999000+00:00",
+      "event_time_ms": 1785517199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.43397750427049764,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 3331505.9933833,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.4043781900325962,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "demo_volume_ratio": 11.726623356179235,
+      "event_time": "2026-08-01T04:29:59.999000+00:00",
+      "event_time_ms": 1785558599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.35709104976174816,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1207464.9318053,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.614225687742975,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "demo_volume_ratio": 16.070638611792468,
+      "event_time": "2026-07-31T16:29:59.999000+00:00",
+      "event_time_ms": 1785515399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.5073447162872698,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 754359.699369,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.7095109847207928,
+      "reasons": [],
+      "side": "long",
+      "symbol": "1000SHIBUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.6538021330430697,
+      "event_time": "2026-08-01T01:44:59.999000+00:00",
+      "event_time_ms": 1785548699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.506263377793393,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 2829742.044,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 9.652521297629907,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "1000SHIBUSDT"
+    },
+    {
+      "demo_volume_ratio": 593.0060585504849,
+      "event_time": "2026-08-01T04:29:59.999000+00:00",
+      "event_time_ms": 1785558599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4616508325066299,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 433249.365169,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.3679025287449798,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "1000XECUSDT"
+    },
+    {
+      "demo_volume_ratio": 3.0859490270493652,
+      "event_time": "2026-08-01T05:44:59.999000+00:00",
+      "event_time_ms": 1785563099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4174127679822187,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 303871.812135,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.961329805382348,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "1000XECUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.6279704453319328,
+      "event_time": "2026-07-31T17:29:59.999000+00:00",
+      "event_time_ms": 1785518999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4410652945794285,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 61590.028078,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0680343672817074,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "4USDT"
+    },
+    {
+      "demo_volume_ratio": 168.45171117140274,
+      "event_time": "2026-08-01T05:44:59.999000+00:00",
+      "event_time_ms": 1785563099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.43038623503753803,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 1815057.911,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.7662727276761743,
+      "reasons": [],
+      "side": "short",
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "demo_volume_ratio": 4.790178301944192,
+      "event_time": "2026-07-31T17:29:59.999000+00:00",
+      "event_time_ms": 1785518999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.5066640728764714,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 513754.643764,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 4.022513306722823,
+      "reasons": [],
+      "side": "long",
+      "symbol": "ACHUSDT"
+    },
+    {
+      "demo_volume_ratio": 1398.0138231690512,
+      "event_time": "2026-08-01T03:44:59.999000+00:00",
+      "event_time_ms": 1785555899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.45767744180577635,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 4651733.14278,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.2406129108293,
+      "reasons": [],
+      "side": "long",
+      "symbol": "BANKUSDT"
+    },
+    {
+      "demo_volume_ratio": 8551.343241926694,
+      "event_time": "2026-08-01T02:29:59.999000+00:00",
+      "event_time_ms": 1785551399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.37202036858425896,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 509904.8603,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.565127797490499,
+      "reasons": [],
+      "side": "long",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "demo_volume_ratio": 8.58705513847246,
+      "event_time": "2026-08-01T07:14:59.999000+00:00",
+      "event_time_ms": 1785568499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4217776100506428,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 724007.7499,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.237707374213408,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.5200242623012699,
+      "event_time": "2026-08-01T08:14:59.999000+00:00",
+      "event_time_ms": 1785572099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.6746612618699095,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 2316077.5555,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 6.271737245087594,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.9426202036776015,
+      "event_time": "2026-07-31T13:14:59.999000+00:00",
+      "event_time_ms": 1785503699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.3928611649103701,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 9611775.1241,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 4.014128149368915,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "demo_volume_ratio": 1898.1198110716693,
+      "event_time": "2026-08-01T03:44:59.999000+00:00",
+      "event_time_ms": 1785555899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.39915609825090753,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1251000.2188,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.015923040632611,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "demo_volume_ratio": 3.919082052664718,
+      "event_time": "2026-08-01T08:29:59.999000+00:00",
+      "event_time_ms": 1785572999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.8143973274037484,
+        "passed": false
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 8240198.7377,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 6.9372206747137115,
+      "reasons": [
+        "public_5m_continuity_failed"
+      ],
+      "side": "short",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "demo_volume_ratio": 10548.991770150566,
+      "event_time": "2026-08-01T02:44:59.999000+00:00",
+      "event_time_ms": 1785552299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5189205214373885,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 173769.41905,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.3904277915908583,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "CFXUSDT"
+    },
+    {
+      "demo_volume_ratio": 4.6254876869071575,
+      "event_time": "2026-08-01T06:59:59.999000+00:00",
+      "event_time_ms": 1785567599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4058422477451099,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 182346.97035,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.1103400145264772,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "DASHUSDT"
+    },
+    {
+      "demo_volume_ratio": 5.40890105899035,
+      "event_time": "2026-08-01T07:14:59.999000+00:00",
+      "event_time_ms": 1785568499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.45369025831510357,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 659167.47826,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 3.952159308318494,
+      "reasons": [],
+      "side": "long",
+      "symbol": "DASHUSDT"
+    },
+    {
+      "demo_volume_ratio": 85.37989523610368,
+      "event_time": "2026-07-31T14:59:59.999000+00:00",
+      "event_time_ms": 1785509999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5286778096591431,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1285875.4411,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.577824085670874,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "demo_volume_ratio": 152.5686770543445,
+      "event_time": "2026-07-31T15:29:59.999000+00:00",
+      "event_time_ms": 1785511799999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.3885703556193712,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 2217244.03948,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.4017958682724987,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "demo_volume_ratio": 36.962187946326345,
+      "event_time": "2026-07-31T14:59:59.999000+00:00",
+      "event_time_ms": 1785509999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4601914603939512,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 263060.0247,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.0852642330061846,
+      "reasons": [],
+      "side": "long",
+      "symbol": "DIAUSDT"
+    },
+    {
+      "demo_volume_ratio": 15.464014627971496,
+      "event_time": "2026-07-31T16:29:59.999000+00:00",
+      "event_time_ms": 1785515399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.370487784274754,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 313498.0462,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.6722905811903848,
+      "reasons": [],
+      "side": "long",
+      "symbol": "DIAUSDT"
+    },
+    {
+      "demo_volume_ratio": 1121094.4533333334,
+      "event_time": "2026-08-01T03:29:59.999000+00:00",
+      "event_time_ms": 1785554999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.600517553240649,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 176812.7838,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.5283797854565706,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "DIAUSDT"
+    },
+    {
+      "demo_volume_ratio": 75899.6468590832,
+      "event_time": "2026-08-01T04:14:59.999000+00:00",
+      "event_time_ms": 1785557699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.35730806685090144,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 109354.3154,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.9215091066782307,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "DIAUSDT"
+    },
+    {
+      "demo_volume_ratio": 480.96163791938346,
+      "event_time": "2026-08-01T04:44:59.999000+00:00",
+      "event_time_ms": 1785559499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.6046348760897401,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 121545.3561,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.8842932923288878,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "demo_volume_ratio": 1257.9946185764925,
+      "event_time": "2026-07-31T15:14:59.999000+00:00",
+      "event_time_ms": 1785510899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.42731777459869713,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1749952.02356,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.4247698943627305,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "ENAUSDT"
+    },
+    {
+      "demo_volume_ratio": 187.31578594456573,
+      "event_time": "2026-08-01T03:14:59.999000+00:00",
+      "event_time_ms": 1785554099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.49640697315080023,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 241619.50924,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.9084091989125531,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "ENAUSDT"
+    },
+    {
+      "demo_volume_ratio": 4.2869633426894,
+      "event_time": "2026-07-31T17:44:59.999000+00:00",
+      "event_time_ms": 1785519899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4988226732685208,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 466436.43004,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.83547142714455,
+      "reasons": [],
+      "side": "long",
+      "symbol": "EULUSDT"
+    },
+    {
+      "demo_volume_ratio": 26.52144188261694,
+      "event_time": "2026-08-01T04:14:59.999000+00:00",
+      "event_time_ms": 1785557699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.6200557978653682,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 654412.85216,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.018266284249283,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "EULUSDT"
+    },
+    {
+      "demo_volume_ratio": 4.627758758728258,
+      "event_time": "2026-08-01T08:29:59.999000+00:00",
+      "event_time_ms": 1785572999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4613702159347036,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 319392.63497,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.190099994710024,
+      "reasons": [],
+      "side": "long",
+      "symbol": "FARTCOINUSDT"
+    },
+    {
+      "demo_volume_ratio": 93.72608743351584,
+      "event_time": "2026-08-01T04:44:59.999000+00:00",
+      "event_time_ms": 1785559499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5124636607823847,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 392688.62037,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.759739683977464,
+      "reasons": [],
+      "side": "long",
+      "symbol": "FILUSDT"
+    },
+    {
+      "demo_volume_ratio": 7.0522898189087995,
+      "event_time": "2026-07-31T14:59:59.999000+00:00",
+      "event_time_ms": 1785509999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5068108480431552,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 42210.333401,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.7174913664661572,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "HEMIUSDT"
+    },
+    {
+      "demo_volume_ratio": 205630.14145269906,
+      "event_time": "2026-08-01T02:59:59.999000+00:00",
+      "event_time_ms": 1785553199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.35852661543165615,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 63664.612664,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.539264319898023,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "HEMIUSDT"
+    },
+    {
+      "demo_volume_ratio": 25.262699467109076,
+      "event_time": "2026-08-01T02:14:59.999000+00:00",
+      "event_time_ms": 1785550499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.38152328514118816,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 59007.19773,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.9892602716439935,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "HOMEUSDT"
+    },
+    {
+      "demo_volume_ratio": 114.96117373089898,
+      "event_time": "2026-07-31T16:44:59.999000+00:00",
+      "event_time_ms": 1785516299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4871924307475101,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 18924540.50933,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 4.257977125866926,
+      "reasons": [],
+      "side": "short",
+      "symbol": "HYPEUSDT"
+    },
+    {
+      "demo_volume_ratio": 26.878577224438377,
+      "event_time": "2026-07-31T14:59:59.999000+00:00",
+      "event_time_ms": 1785509999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.6099753459470667,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 55100.5078,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0170998703416425,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "ICNTUSDT"
+    },
+    {
+      "demo_volume_ratio": 11.123861671633112,
+      "event_time": "2026-07-31T15:29:59.999000+00:00",
+      "event_time_ms": 1785511799999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4826352409916137,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 48634.8009,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0167419001951308,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "ICNTUSDT"
+    },
+    {
+      "demo_volume_ratio": 8646.235305217473,
+      "event_time": "2026-07-31T14:29:59.999000+00:00",
+      "event_time_ms": 1785508199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4645051565195477,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 47062.36444,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.14985216089520254,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "IDOLUSDT"
+    },
+    {
+      "demo_volume_ratio": 19288.537151593937,
+      "event_time": "2026-08-01T03:44:59.999000+00:00",
+      "event_time_ms": 1785555899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.3662912964375475,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1749099.29301,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 101.13588887788276,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "IDOLUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.94789103260771,
+      "event_time": "2026-07-31T20:14:59.999000+00:00",
+      "event_time_ms": 1785528899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.6446048804181638,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 545627.88454,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.324013020004169,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.8752951503983928,
+      "event_time": "2026-07-31T20:44:59.999000+00:00",
+      "event_time_ms": 1785530699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.634371778053889,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 768741.25409,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.998031320095682,
+      "reasons": [],
+      "side": "short",
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "demo_volume_ratio": 141.73434706332114,
+      "event_time": "2026-07-31T14:14:59.999000+00:00",
+      "event_time_ms": 1785507299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.38912109396548566,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 5728004.647853,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.7155937133127801,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "KOMAUSDT"
+    },
+    {
+      "demo_volume_ratio": 1794.266768373638,
+      "event_time": "2026-07-31T16:29:59.999000+00:00",
+      "event_time_ms": 1785515399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.40219024045475016,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 261143.99067,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.6073393929641346,
+      "reasons": [],
+      "side": "long",
+      "symbol": "LAUSDT"
+    },
+    {
+      "demo_volume_ratio": 16.673950332552113,
+      "event_time": "2026-08-01T02:44:59.999000+00:00",
+      "event_time_ms": 1785552299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4097874804194031,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 128794.100565,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0501440692847832,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "LAUSDT"
+    },
+    {
+      "demo_volume_ratio": 162.00847320037175,
+      "event_time": "2026-07-31T14:14:59.999000+00:00",
+      "event_time_ms": 1785507299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.47232325844556006,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1047170.7424,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 9.833735773228138,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "LDOUSDT"
+    },
+    {
+      "demo_volume_ratio": 3031.8159509202455,
+      "event_time": "2026-08-01T01:44:59.999000+00:00",
+      "event_time_ms": 1785548699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.789847898687811,
+        "passed": false
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 437647.9651,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 5.614996438932027,
+      "reasons": [
+        "public_price_structure_not_same_event",
+        "public_5m_continuity_failed"
+      ],
+      "side": "short",
+      "symbol": "LDOUSDT"
+    },
+    {
+      "demo_volume_ratio": 207.764112362667,
+      "event_time": "2026-07-31T13:59:59.999000+00:00",
+      "event_time_ms": 1785506399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.6679033125583014,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 6039121.12502,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 11.438575192145741,
+      "reasons": [],
+      "side": "short",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "demo_volume_ratio": 5.132201850485327,
+      "event_time": "2026-08-01T02:29:59.999000+00:00",
+      "event_time_ms": 1785551399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5119620447048161,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 487994.32928,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.4783462255962831,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "demo_volume_ratio": 5.1462777465316725,
+      "event_time": "2026-08-01T06:14:59.999000+00:00",
+      "event_time_ms": 1785564899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.49522843743260575,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 1439750.92025,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 3.1746497727419842,
+      "reasons": [],
+      "side": "short",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.244785601919223,
+      "event_time": "2026-08-01T07:29:59.999000+00:00",
+      "event_time_ms": 1785569399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.38871753990956937,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 616124.48024,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.3793096443226012,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "demo_volume_ratio": 123.88360280863473,
+      "event_time": "2026-07-31T15:14:59.999000+00:00",
+      "event_time_ms": 1785510899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4330516432430019,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 149129.87996,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.5678928162617205,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "MUBARAKUSDT"
+    },
+    {
+      "demo_volume_ratio": 109.1245208988586,
+      "event_time": "2026-07-31T15:59:59.999000+00:00",
+      "event_time_ms": 1785513599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4131648548662183,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 706409.93843,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 7.093975905308191,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "MUBARAKUSDT"
+    },
+    {
+      "demo_volume_ratio": 96.78190619435931,
+      "event_time": "2026-07-31T23:14:59.999000+00:00",
+      "event_time_ms": 1785539699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4934591599972716,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 388843.42820834,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 4.943307578406775,
+      "reasons": [],
+      "side": "long",
+      "symbol": "NEIROUSDT"
+    },
+    {
+      "demo_volume_ratio": 42.58379218467212,
+      "event_time": "2026-07-31T23:44:59.999000+00:00",
+      "event_time_ms": 1785541499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4507340607529265,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 304813.05239425,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.4200080322671154,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "NEIROUSDT"
+    },
+    {
+      "demo_volume_ratio": 50380.510362107736,
+      "event_time": "2026-08-01T02:29:59.999000+00:00",
+      "event_time_ms": 1785551399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5464545092488543,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 78492.872284,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.708097699385626,
+      "reasons": [],
+      "side": "long",
+      "symbol": "NILUSDT"
+    },
+    {
+      "demo_volume_ratio": 333.60921143250687,
+      "event_time": "2026-08-01T05:44:59.999000+00:00",
+      "event_time_ms": 1785563099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5931193345180593,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 1096186.44147,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 3.1235819858421685,
+      "reasons": [],
+      "side": "short",
+      "symbol": "ONDOUSDT"
+    },
+    {
+      "demo_volume_ratio": 19167.80336252637,
+      "event_time": "2026-08-01T03:59:59.999000+00:00",
+      "event_time_ms": 1785556799999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.3570570517283144,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 612307.43522,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.259284222473163,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "ONUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.6637621975165104,
+      "event_time": "2026-08-01T05:59:59.999000+00:00",
+      "event_time_ms": 1785563999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.7001377363026483,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 712350.39184,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.6749138166129405,
+      "reasons": [],
+      "side": "short",
+      "symbol": "ONUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.9027366950974498,
+      "event_time": "2026-07-31T17:29:59.999000+00:00",
+      "event_time_ms": 1785518999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.46177255749937995,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 532236.7671,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.1603339512271431,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "ORDIUSDT"
+    },
+    {
+      "demo_volume_ratio": 37.5886274551469,
+      "event_time": "2026-08-01T02:29:59.999000+00:00",
+      "event_time_ms": 1785551399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.53978813152234,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1642504.1428,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.0849322350955424,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "ORDIUSDT"
+    },
+    {
+      "demo_volume_ratio": 1273.2595311398993,
+      "event_time": "2026-08-01T04:14:59.999000+00:00",
+      "event_time_ms": 1785557699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.46457858136151964,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 643679.499141,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 3.5546858877012473,
+      "reasons": [],
+      "side": "long",
+      "symbol": "PENGUUSDT"
+    },
+    {
+      "demo_volume_ratio": 29.388832215045728,
+      "event_time": "2026-08-01T04:14:59.999000+00:00",
+      "event_time_ms": 1785557699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.3958352500483709,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 209728.5082,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 7.5274196406166665,
+      "reasons": [],
+      "side": "long",
+      "symbol": "PIPPINUSDT"
+    },
+    {
+      "demo_volume_ratio": 5.761284848552128,
+      "event_time": "2026-07-31T17:29:59.999000+00:00",
+      "event_time_ms": 1785518999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.46536165185077394,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 777529.42498,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.939385625919907,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "demo_volume_ratio": 2072.6888530792407,
+      "event_time": "2026-08-01T00:59:59.999000+00:00",
+      "event_time_ms": 1785545999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.7053935482819259,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 669555.77779,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 6.027062511969426,
+      "reasons": [],
+      "side": "short",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "demo_volume_ratio": 1766.300341344286,
+      "event_time": "2026-08-01T03:14:59.999000+00:00",
+      "event_time_ms": 1785554099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4388254236769966,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 221634.25104,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.4805078522471322,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.22516016345049,
+      "event_time": "2026-08-01T07:29:59.999000+00:00",
+      "event_time_ms": 1785569399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.41446054476692307,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 182267.17558,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.5169268611050273,
+      "reasons": [],
+      "side": "long",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "demo_volume_ratio": 1678.2251305297925,
+      "event_time": "2026-08-01T04:29:59.999000+00:00",
+      "event_time_ms": 1785558599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.44367305372995763,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 149237.86467,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 5.218973321664338,
+      "reasons": [],
+      "side": "short",
+      "symbol": "RLCUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.2274457027440886,
+      "event_time": "2026-08-01T06:59:59.999000+00:00",
+      "event_time_ms": 1785567599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.49833847935328435,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 125546.02871,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 3.212852631973366,
+      "reasons": [],
+      "side": "short",
+      "symbol": "RLCUSDT"
+    },
+    {
+      "demo_volume_ratio": 587.3878714750172,
+      "event_time": "2026-07-31T15:14:59.999000+00:00",
+      "event_time_ms": 1785510899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.5657778145343273,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 196324.6496,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.3896936945542961,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "SOONUSDT"
+    },
+    {
+      "demo_volume_ratio": 108.39544701075468,
+      "event_time": "2026-08-01T03:14:59.999000+00:00",
+      "event_time_ms": 1785554099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.48462866933879306,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 398854.7092,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.29750031537044,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "SOONUSDT"
+    },
+    {
+      "demo_volume_ratio": 31.78183559214849,
+      "event_time": "2026-08-01T03:59:59.999000+00:00",
+      "event_time_ms": 1785556799999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.47356472677001243,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 188537.7085,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.1582789073898714,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "SOONUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.7707165311450577,
+      "event_time": "2026-08-01T06:14:59.999000+00:00",
+      "event_time_ms": 1785564899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.3732608091226998,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 165986.082,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 0.9729071749918246,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "SOONUSDT"
+    },
+    {
+      "demo_volume_ratio": 164.12178574405272,
+      "event_time": "2026-08-01T04:59:59.999000+00:00",
+      "event_time_ms": 1785560399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.41495006802800793,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 622635.61373,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.9108388726378687,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "demo_volume_ratio": 11.58966951958367,
+      "event_time": "2026-07-31T16:59:59.999000+00:00",
+      "event_time_ms": 1785517199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4118063699932724,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 569854.5158,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 3.8416992723144188,
+      "reasons": [],
+      "side": "long",
+      "symbol": "SYNUSDT"
+    },
+    {
+      "demo_volume_ratio": 5.5612102048812275,
+      "event_time": "2026-07-31T17:29:59.999000+00:00",
+      "event_time_ms": 1785518999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5016946327280654,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 1833127.3898,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 4.000046588383935,
+      "reasons": [],
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "demo_volume_ratio": 3277.088322903919,
+      "event_time": "2026-08-01T04:44:59.999000+00:00",
+      "event_time_ms": 1785559499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.45638359303040227,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 856161.39003,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.205334994422499,
+      "reasons": [],
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "demo_volume_ratio": 16.924419415980257,
+      "event_time": "2026-07-31T14:44:59.999000+00:00",
+      "event_time_ms": 1785509099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5944322517008599,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 877561.73386,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 2.444990266559462,
+      "reasons": [],
+      "side": "short",
+      "symbol": "TRXUSDT"
+    },
+    {
+      "demo_volume_ratio": 2862.1010164623053,
+      "event_time": "2026-07-31T15:59:59.999000+00:00",
+      "event_time_ms": 1785513599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.6829437917427703,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 202521.192905,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.3640397045372055,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "TSTUSDT"
+    },
+    {
+      "demo_volume_ratio": 46.5436201233162,
+      "event_time": "2026-08-01T02:29:59.999000+00:00",
+      "event_time_ms": 1785551399999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.39695913139524347,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 99038.123706,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.958706590627442,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "TSTUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.7869380956390057,
+      "event_time": "2026-08-01T06:29:59.999000+00:00",
+      "event_time_ms": 1785565799999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5183544226611302,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 220335.929208,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.564439121249858,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "TSTUSDT"
+    },
+    {
+      "demo_volume_ratio": 25.395598909137394,
+      "event_time": "2026-08-01T03:29:59.999000+00:00",
+      "event_time_ms": 1785554999999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4326779882777181,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 121239.6686,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.6416574350466857,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "UBUSDT"
+    },
+    {
+      "demo_volume_ratio": 335.4700101974599,
+      "event_time": "2026-08-01T04:14:59.999000+00:00",
+      "event_time_ms": 1785557699999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.3903352858008483,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 847069.64,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.4020878393446918,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "demo_volume_ratio": 15.628735569444066,
+      "event_time": "2026-08-01T05:14:59.999000+00:00",
+      "event_time_ms": 1785561299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5583244766171782,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1939026.592,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.395009224340404,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "demo_volume_ratio": 24.350674677984046,
+      "event_time": "2026-08-01T05:29:59.999000+00:00",
+      "event_time_ms": 1785562199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.5279932646699851,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 4634300.959,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 8.219472619638584,
+      "reasons": [],
+      "side": "short",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "demo_volume_ratio": 7.100262320109092,
+      "event_time": "2026-08-01T05:44:59.999000+00:00",
+      "event_time_ms": 1785563099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.4931338735245519,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 3693827.554,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 6.524750270988369,
+      "reasons": [],
+      "side": "short",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "demo_volume_ratio": 30.825356348829462,
+      "event_time": "2026-07-31T14:14:59.999000+00:00",
+      "event_time_ms": 1785507299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.48611810499742475,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 280942.608388,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.5073040306300403,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "VANRYUSDT"
+    },
+    {
+      "demo_volume_ratio": 15.443961320656271,
+      "event_time": "2026-07-31T14:29:59.999000+00:00",
+      "event_time_ms": 1785508199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.39479562883395675,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 210498.022208,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.725419924115295,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "VANRYUSDT"
+    },
+    {
+      "demo_volume_ratio": 32.75779826540702,
+      "event_time": "2026-08-01T04:44:59.999000+00:00",
+      "event_time_ms": 1785559499999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.553464507604882,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 556243.6844,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0334327141582569,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "demo_volume_ratio": 404.98351538772744,
+      "event_time": "2026-08-01T05:44:59.999000+00:00",
+      "event_time_ms": 1785563099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.5674605200773186,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 164758.93302,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0204203153667804,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "XLMUSDT"
+    },
+    {
+      "demo_volume_ratio": 1218.5718349928875,
+      "event_time": "2026-08-01T00:14:59.999000+00:00",
+      "event_time_ms": 1785543299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.37781917720982666,
+        "passed": true
+      },
+      "public_confirmed": true,
+      "public_event_quote_volume": 279580.25156,
+      "public_same_event": true,
+      "public_same_side": true,
+      "public_volume_ratio": 1.514712231475035,
+      "reasons": [],
+      "side": "long",
+      "symbol": "XMRUSDT"
+    },
+    {
+      "demo_volume_ratio": 1298.183088987385,
+      "event_time": "2026-08-01T01:14:59.999000+00:00",
+      "event_time_ms": 1785546899999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.41289899623073284,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 263461.88029,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.214316935713063,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "XMRUSDT"
+    },
+    {
+      "demo_volume_ratio": 20428.79748506485,
+      "event_time": "2026-08-01T02:44:59.999000+00:00",
+      "event_time_ms": 1785552299999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.4647943499372515,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 96446.757159,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.792051602833951,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "XNYUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.205063780049737,
+      "event_time": "2026-08-01T05:44:59.999000+00:00",
+      "event_time_ms": 1785563099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.3724496624029182,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 1320938.13507,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.0590773563578926,
+      "reasons": [
+        "public_volume_below_threshold",
+        "public_price_structure_not_same_event"
+      ],
+      "side": "short",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "demo_volume_ratio": 2.7739927992553315,
+      "event_time": "2026-07-31T12:14:59.999000+00:00",
+      "event_time_ms": 1785500099999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 1,
+        "max_single_bar_volume_fraction": 0.6788218279993631,
+        "passed": false
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 769804.1576,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 3.882207002654054,
+      "reasons": [
+        "public_price_structure_not_same_event",
+        "public_5m_continuity_failed"
+      ],
+      "side": "short",
+      "symbol": "ZAMAUSDT"
+    },
+    {
+      "demo_volume_ratio": 1.9053324494154777,
+      "event_time": "2026-08-01T06:59:59.999000+00:00",
+      "event_time_ms": 1785567599999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 3,
+        "max_single_bar_volume_fraction": 0.7923325533865162,
+        "passed": false
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 652849.08975,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 2.442208102545802,
+      "reasons": [
+        "public_price_structure_not_same_event",
+        "public_5m_continuity_failed"
+      ],
+      "side": "long",
+      "symbol": "ZAMAUSDT"
+    },
+    {
+      "demo_volume_ratio": 10.945081795623551,
+      "event_time": "2026-08-01T02:59:59.999000+00:00",
+      "event_time_ms": 1785553199999,
+      "public_5m_continuity": {
+        "bar_count": 3,
+        "directional_bar_count": 2,
+        "max_single_bar_volume_fraction": 0.5701948059621763,
+        "passed": true
+      },
+      "public_confirmed": false,
+      "public_event_quote_volume": 86868.135736,
+      "public_same_event": false,
+      "public_same_side": false,
+      "public_volume_ratio": 1.675858384477927,
+      "reasons": [
+        "public_price_structure_not_same_event"
+      ],
+      "side": "long",
+      "symbol": "ZILUSDT"
+    }
+  ],
+  "generated_at": "2026-08-01T08:38:19.760017+00:00",
+  "schema_version": "impulse_market_data_source_audit_v1",
+  "summary": {
+    "demo_volume_ratio_median": 31.303595970488978,
+    "event_count": 98,
+    "fetch_errors": [],
+    "public_5m_continuity_pass_count": 94,
+    "public_confirmed_count": 33,
+    "public_confirmed_rate": 0.336734693877551,
+    "public_same_event_side_count": 34,
+    "public_volume_pass_count": 69,
+    "public_volume_ratio_median": 1.9980515528220266,
+    "reason_counts": {
+      "public_5m_continuity_failed": 4,
+      "public_price_structure_not_same_event": 64,
+      "public_volume_below_threshold": 29
+    },
+    "symbol_count": 56
+  }
+}

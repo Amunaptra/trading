@@ -1,0 +1,17 @@
+[Unit]
+Description=Push CPC EXPLOSION V2 experiment matrix read models a few minutes after each evaluator cycle
+
+[Timer]
+# The evaluator (cpc-explosion-v2-experiment-matrix.timer) fires at *:00/5:45,
+# i.e. 45 seconds into each 5-minute window. This timer fires at *:03/5:00,
+# i.e. 180 seconds into the same window -- a few minutes after the evaluator,
+# giving its fast local read/write cycle ample time to finish and write all
+# four bounded files before this unit reads and pushes them.
+OnCalendar=*-*-* *:03/5:00
+AccuracySec=1s
+Persistent=true
+RandomizedDelaySec=0
+Unit=cpc-explosion-v2-experiments-host-sync.service
+
+[Install]
+WantedBy=timers.target

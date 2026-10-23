@@ -1,0 +1,112 @@
+{
+  "schema_version": "ProductionPublicFinalityAuditSealV2_2",
+  "status": "OPERATOR_SEALED_FOR_ONE_OFFLINE_FINALITY_AUDIT",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "sealed_at_utc": "2026-07-28T11:29:29Z",
+  "operator_instruction": {
+    "text": "devam edelim",
+    "interpretation": "Authorize the countersigned V2.2 population-wide production-public finality audit through implementation, pre-fetch implementation seal, exact sealed fetch and finality reporting only.",
+    "received_at": "2026-07-28"
+  },
+  "scope": {
+    "purpose": "Measure finalized production-public equality for every frozen run1 path and funding-mark key without correcting data or calculating an economic outcome.",
+    "included_attempts": 469460,
+    "unique_path_keys": 1877840,
+    "funding_mark_uses": 76180,
+    "unique_funding_mark_keys": 36037,
+    "funding_mark_keys_outside_path": 621,
+    "total_unique_audit_keys": 1878461,
+    "total_utc_day_units": 31027,
+    "verified_reuse_units": 1280,
+    "additional_units": 29747,
+    "additional_15m_units": 15815,
+    "additional_1h_units": 13932,
+    "maximum_additional_rows": 1852608
+  },
+  "sealed_artifacts": {
+    "plan": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditPlanV2_2.md",
+      "sha256": "3612cb7d4ba260965925ba7583b082def390bc37fa13d91f0ddc6cbf887529b2"
+    },
+    "contract": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditContractV2_2.yaml",
+      "sha256": "863085a7273f3cfea39a9359bbb19b6fbb2c16b0844016ffb756eea4e81b9366"
+    },
+    "card_preseal": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditCardV2_2.yaml",
+      "sha256": "5fb1eb754359dcd2f1d59608e300c6e61228156a1720a2a17b9aaaec4840a19e"
+    },
+    "path_key_manifest": {
+      "path": "docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/path_key_plan.json",
+      "file_sha256": "b5e342a4c08a688b8d4e9c4be05d74661fa16ea88f977f84b0e0249bed1bcb5e",
+      "payload_sha256": "8a7399e9a905716514b5862825c95e5b319111737d8fbea72a67275e9a2e48f4"
+    },
+    "path_key_parquet": {
+      "path": "docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/path_key_plan.parquet",
+      "file_sha256": "abdb896603e1793b9ec019b2dad117445cd216669b172e53e54378e260766b2c",
+      "ordered_content_sha256": "0e47d3f24e7b13cbded79c94b1d94432f1c90f8c262670bc5392561aeef1d6af"
+    },
+    "utc_day_plan": {
+      "path": "docs/arch/magnitude_feasibility_v1/finality_audit_v2_2/utc_day_fetch_plan.json",
+      "file_sha256": "e1870ceb95240f6f4c8209cc9e5cd539684d93e1d9c26db226f180bb4f889958",
+      "payload_sha256": "a2d13d26554f12a4bec7de1df9afe83761ee2e3e0cdd13b719396c730e4cbd3d"
+    }
+  },
+  "authorization": {
+    "allowed": [
+      "isolated V2.2 finality-audit harness implementation",
+      "unit, golden, leakage and resume tests",
+      "pre-fetch implementation seal",
+      "exact 29747-unit additional production-public fetch",
+      "revalidation and reuse of exactly 1280 V2.1.1 units",
+      "finality ledger and included-attempt exposure reporting",
+      "independent recomputation and Claude conformance review"
+    ],
+    "forbidden": [
+      "corrected snapshot creation",
+      "economic outcome calculation",
+      "run1 or run2 replay",
+      "V4 connection or mutation",
+      "Shadow connection or mutation",
+      "collector or Chronos change",
+      "service, timer or runtime-config change",
+      "authenticated exchange endpoint",
+      "account, order or position endpoint",
+      "capital connection"
+    ],
+    "fetch_gate": "Implementation tests, independent plan verification, Claude pre-fetch conformance and a signed implementation seal must all pass before the first additional request."
+  },
+  "countersigns": {
+    "codex": {
+      "verdict": "PASS_PRE_SEAL",
+      "signature": "OpenAI Codex"
+    },
+    "claude": {
+      "verdict": "PASS_PRE_SEAL",
+      "session_id": "6153f999-06bc-49d1-89fd-27583ea2d357",
+      "adversarial_rounds": 2,
+      "findings": {
+        "blocker": 0,
+        "high": 0,
+        "medium": 0
+      }
+    },
+    "operator": {
+      "verdict": "SEALED",
+      "instruction": "devam edelim"
+    }
+  },
+  "restore_point": {
+    "path": "/mnt/usbbackup/trading_restore_points/20260728T112929Z_v2_2_operator_seal_preimplementation",
+    "restore_tar_sha256": "dc8154293c6ee3404c1180db88e46dec7d45d9c47301099f2c3d4cd1edb7580c",
+    "restore_tar_sha256_verified": true,
+    "included_files": 73,
+    "size": "15M"
+  },
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "signer": "Operator via OpenAI Codex",
+    "seal_payload_sha256": "7d8ba8cd615aabbda39ff91ce4026e355c1af648803dc25fe3c61d8c39382c03"
+  }
+}

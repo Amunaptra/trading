@@ -1,0 +1,37 @@
+{
+  "version": "execution_layer_v3_settings_v1",
+  "mode": "demo_submit",
+  "allow_order_submit": true,
+  "environment": "binance_futures_demo",
+  "base_url": "https://demo-fapi.binance.com",
+  "public_base_url": "https://fapi.binance.com",
+  "signal_tradeable_plans_path": "/srv/ai-server/trading/signal_layer/runtime/tradeable_plans.json",
+  "env_file": "/srv/ai-server/trading/execution_layer_v3/secrets/binance_futures_trade.env",
+  "credential_scope": "v3_local_secret_file",
+  "recv_window": 5000,
+  "private_read_enabled": true,
+  "max_plan_age_seconds": 300,
+  "max_plan_age_seconds_by_timeframe": {
+    "15m": 180,
+    "4h": 1800
+  },
+  "entry_window_seconds_by_timeframe": {
+    "15m": 180,
+    "4h": 1800
+  },
+  "max_entry_adverse_drift_pct_by_timeframe": {
+    "15m": 0.35,
+    "4h": 0.75
+  },
+  "max_plans_per_cycle": 3,
+  "single_symbol_per_cycle": true,
+  "one_way_mode_only": true,
+  "default_order_type": "MARKET",
+  "time_in_force": "GTC",
+  "working_type": "MARK_PRICE",
+  "runtime_dir": "/srv/ai-server/trading/execution_layer_v3/runtime",
+  "exchange_info_cache_seconds": 7200,
+  "exchange_info_cache_path": "/srv/ai-server/trading/execution_layer_v3/runtime/exchange_info.json",
+  "arm_file": "/srv/ai-server/trading/execution_layer_v3/runtime/ARM_ORDER_SUBMIT.json",
+  "notes": "V3 consumes signal_layer tradeable_plans only. Demo submit is enabled for auto_execute_once; max one open position is enforced by risk_policy and exchange snapshot."
+}

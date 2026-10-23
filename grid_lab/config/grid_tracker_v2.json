@@ -1,0 +1,41 @@
+{
+  "schema_version": "grid_tracker_v2_config",
+  "mode": "paper_public_market_data_no_orders",
+  "allowed_modes": ["neutral"],
+  "require_symbol_rules": true,
+  "top_n": 5,
+  "candidate_max_age_seconds": 1200,
+  "max_track_days": 7.0,
+  "maker_fee_rate": 0.0002,
+  "taker_fee_rate": 0.0005,
+  "forced_exit_slippage_bps": 2.0,
+  "trade_volume_participation_rate": 0.05,
+  "valuation_event_interval_seconds": 15,
+  "candidate_sync_seconds": 15,
+  "mark_poll_seconds": 2,
+  "snapshot_write_seconds": 2,
+  "blocked_candidate_epochs_to_exit": 2,
+  "hard_exit_reason_prefixes": [
+    "candidate_absent",
+    "trend_engine_active",
+    "chronos_strong_direction",
+    "atr_explosive",
+    "funding_block",
+    "insufficient_liquidity",
+    "live_admission_"
+  ],
+  "closed_keep": 500,
+  "event_fsync": true,
+  "require_live_admission": true,
+  "live_admission_spread_max_bps": 8.0,
+  "live_admission_funding_abs_max": 0.001,
+  "live_admission_forced_exit_slippage_max_bps": 5.0,
+  "live_admission_depth_limit": 20,
+  "notes": {
+    "maker_fee_rate": "Paper assumption; verify against account fee tier before any order-manager design.",
+    "trade_volume_participation_rate": "Explicit conservative proxy applied to raw trade volume. It does not claim queue-position certainty.",
+    "mark_poll_seconds": "Mark price WebSocket was silent during 2026-07-13 migration validation; premiumIndex REST is the explicit primary mark source until revalidated.",
+    "forced_exit_slippage_bps": "Paper forced-exit assumption; runtime reports it separately from grid profit.",
+    "live_admission": "Candidate V2 must pass Binance live mark, spread, funding, depth and full-plan forced-exit slippage checks before paper tracking."
+  }
+}

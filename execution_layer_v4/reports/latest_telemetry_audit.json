@@ -1,0 +1,96 @@
+{
+  "updated_at": "2026-10-01T16:27:37.973425+00:00",
+  "version": "execution_v4_telemetry_audit_v1",
+  "mode": "demo_live_orders",
+  "environment": "binance_futures_demo",
+  "write_safety": {
+    "order_submit_enabled": true,
+    "apply_stop_update_enabled": true,
+    "private_read_enabled": true
+  },
+  "sources": {
+    "raw_signal_source": {},
+    "signal_health_audit_path": "/srv/ai-server/trading/signal_layer/runtime/signal_layer_health_audit.json",
+    "signal_sync_audit_path": "/srv/ai-server/trading/signal_layer/runtime/signal_layer_sync_audit.json",
+    "signal_performance_report_path": "/srv/ai-server/trading/signal_layer/runtime/performance_report.json",
+    "research_ui_overlay_path": "/srv/ai-server/trading/research_lab/reports/research_ui_overlay.json"
+  },
+  "signal_layer_telemetry": {
+    "health": {},
+    "sync": {},
+    "performance": {}
+  },
+  "research_telemetry": {
+    "v4_runtime_overlay": null,
+    "research_ui": {}
+  },
+  "decision_telemetry": {
+    "policy": null,
+    "sanitizer": null,
+    "pro_scalp_sanitizer": null,
+    "decision": null,
+    "candidate_count": 0,
+    "rejected_count": 0
+  },
+  "execution_telemetry": {
+    "submit": {},
+    "lifecycle": {
+      "updated_at": "2026-10-01T16:27:36.828576+00:00",
+      "exchange_status": {
+        "position_risk": {
+          "ok": true,
+          "http_status": 200,
+          "error": null
+        },
+        "account_positions_fallback": null,
+        "open_orders": {
+          "ok": true,
+          "http_status": 200,
+          "error": null,
+          "retry_recovered": null,
+          "retry_attempt": null
+        },
+        "open_algo_orders": {
+          "ok": true,
+          "http_status": 200,
+          "error": null,
+          "retry_recovered": null,
+          "retry_attempt": null
+        },
+        "private_read_retry": {
+          "attempts": 3,
+          "delay_seconds": 0.35
+        }
+      },
+      "plan_count": 0,
+      "open_position_count": 0,
+      "tracked_count": 0
+    },
+    "protected_count": 0,
+    "unprotected_count": 0,
+    "stale_read_guard_count": 0,
+    "profit_lock": {
+      "updated_at": "2026-10-01T16:27:37.817842+00:00",
+      "input_count": 0,
+      "mirrored_count": 0,
+      "recommended_count": 0
+    },
+    "protection": {
+      "updated_at": "2026-10-01T16:27:37.364311+00:00",
+      "status": "prepared_blocked",
+      "submitted": false,
+      "reasons": [
+        "no_unprotected_open_position"
+      ]
+    }
+  },
+  "gaps": [
+    "no_raw_ready_signals_seen",
+    "signal_health_audit_missing_or_unreadable",
+    "signal_sync_audit_missing_or_unreadable",
+    "research_ui_overlay_missing_or_unreadable",
+    "order_submit_enabled_true",
+    "apply_stop_update_enabled_true"
+  ],
+  "complete_enough_for_demo_readiness": false
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "Coverage V2.1 approved DOSUSDT DOTUSDT replacement 32 contexts HEALTHY_SOURCE 96 actual closes",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 3,
+  "index_size": 2357,
+  "matches": [
+    {
+      "score": 0.6364927291870117,
+      "source_path": "docs/arch/cpc_successor_v1/COVERAGE_MEMBER_REVISION_V2_1_20261003.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T21:23:36.356938+00:00",
+      "text": "# Coverage V2.1 — onaylı DOSUSDT → DOTUSDT değişimi\n\n## Kapsam ve değişmeyen sözleşme\n\nKullanıcı DOS'un yeterli geçmişli bir coinle değiştirilmesini açıkça onay"
+    },
+    {
+      "score": 0.5757045745849609,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T21:23:37.351630+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-03 local — Approved DOS->DOT V2.1 live membership revision\n\nUser explicitly approved replacing insufficient-histor"
+    },
+    {
+      "score": 0.5700519680976868,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 1,
+      "updated_at": "2026-10-02T21:23:37.351630+00:00",
+      "text": "pendency hashes/6 protected starts same.\nProof research_lab/reports/cpc_successor_coverage_member_v2_1_live_20261003T2120.json;\nacceptance cpc_successor_coverag"
+    }
+  ]
+}

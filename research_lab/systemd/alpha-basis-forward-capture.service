@@ -1,0 +1,21 @@
+[Unit]
+Description=Alpha Program forward spot/perpetual BBO and depth evidence capture
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/ai-server/trading
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/srv/ai-server/trading/research_lab/forward_basis_venv/bin/python -m research_lab.alpha_program_v1.basis_forward_capture
+Restart=always
+RestartSec=5
+TimeoutStopSec=15
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=/srv/ai-server/trading/data_lake/research /srv/ai-server/trading/research_lab/runtime
+
+[Install]
+WantedBy=default.target

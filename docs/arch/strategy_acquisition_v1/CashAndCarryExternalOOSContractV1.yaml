@@ -1,0 +1,106 @@
+schema_version: CashAndCarryExternalOOSContractV1
+status: DRAFT_FOR_COUNTERSIGN
+authority: VALIDATION_ONLY
+promotion_eligible: false
+execution_enabled: false
+
+source:
+  repository: https://github.com/kieran-mackle/cryptobots
+  first_cash_and_carry_commit: f901076a3a0e46120fbf5189d9763e5a5bd41218
+  first_published_at: 2024-03-12T07:54:25Z
+  reviewed_head: 1d006c1554d7def8294b55bdf6721842a66bdd78
+  strategy_file: src/cryptobots/strategies/cc.py
+  config_file: src/cryptobots/config/cc.yaml
+  source_mechanism: long spot and short equal base quantity of the same perpetual
+  source_exit_threshold_funding_fraction: 0.001
+  source_limit_slippage_fraction: 0.00025
+  source_backtest_ready: false
+
+adaptation_disclosure:
+  reason: source opening is operator-selected and current predicted funding is not archived
+  deterministic_entry: after a settled funding event at or above 0.001, rank eligible symbols by that settled rate and select the highest
+  deterministic_exit: after the first later settled funding event below 0.001
+  fill_timing: next available completed 1h bar open strictly after the decision event
+  classification: source-derived external OOS benchmark, not a reproduction
+
+dataset:
+  venue: Binance
+  spot_market: spot USDT
+  hedge_market: USD-M perpetual USDT
+  source: checksum-verified data.binance.vision monthly archives
+  window_start_inclusive: 2024-03-14T00:00:00Z
+  window_end_exclusive: 2026-08-02T00:00:00Z
+  validation_end_exclusive: 2026-01-01T00:00:00Z
+  audit_start_inclusive: 2026-01-01T00:00:00Z
+  bars: 1h spot and USD-M contract klines
+  funding: per-symbol USD-M fundingRate events
+  universe:
+    point_in_time_rule: both spot and perpetual archives exist at decision time
+    liquidity_rule: top 20 by prior 30 completed UTC days of USD-M quote volume
+    minimum_history_bars: 720
+    delisted_symbols_retained: true
+  hygiene:
+    completed_bars_only: true
+    duplicate_key: [venue, market_type, symbol, open_time]
+    duplicate_action: fail
+    missing_required_bar_action: exclude cohort and report
+    checksum_failure_action: fail
+
+portfolio:
+  maximum_concurrent_pairs: 1
+  pair_base_quantity: equal on spot and perpetual after exchange precision rounding
+  perp_side: short
+  spot_side: long
+  perp_leverage_for_locked_capital: 1
+  no_rebalance_between_entry_and_exit: true
+  incomplete_leg_action: exclude from edge result and report as legging_failure
+
+cost_model:
+  spot_taker_fee_per_fill_fraction: 0.001
+  perp_taker_fee_per_fill_fraction: 0.0005
+  spot_spread_slippage_per_fill_fraction: 0.0005
+  perp_spread_slippage_per_fill_fraction: 0.0005
+  fills_per_round_trip: 4
+  funding_cashflow: short_perp_qty * mark_proxy_at_event * funding_rate
+  mark_proxy: last completed USD-M 1h close with close_time <= funding_time
+  pnl: spot_price_pnl + perp_price_pnl + funding_cashflow - all_execution_costs
+  locked_capital: spot_entry_notional + perp_entry_notional
+  stress_multiplier: 1.5
+
+metrics:
+  - pair_count
+  - independent_funding_episode_count
+  - hold_time_hours
+  - gross_funding_usdt
+  - basis_pnl_usdt
+  - execution_cost_usdt
+  - net_pnl_usdt
+  - net_return_on_locked_capital
+  - profit_factor
+  - maximum_drawdown_on_locked_capital
+  - funding_sign_flip_rate
+  - legging_failure_count
+  - excluded_coverage_count
+
+gates:
+  minimum_independent_pairs_validation: 20
+  minimum_independent_pairs_audit: 10
+  validation_net_expectancy_positive: true
+  audit_net_expectancy_positive: true
+  validation_profit_factor_minimum: 1.15
+  audit_profit_factor_minimum: 1.05
+  stress_net_expectancy_nonnegative: true
+  maximum_drawdown_on_locked_capital: 0.10
+  result_authority_even_if_all_pass: NOT_PROMOTION_ELIGIBLE
+
+outputs:
+  all_outputs_stamp: NOT_PROMOTION_ELIGIBLE
+  required:
+    - dataset_manifest.json
+    - source_adaptation_manifest.json
+    - pair_events.jsonl
+    - excluded_events.jsonl
+    - costed_results.jsonl
+    - signed_report.json
+    - signed_report.md
+

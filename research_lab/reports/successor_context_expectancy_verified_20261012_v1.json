@@ -1,0 +1,78 @@
+{
+  "arms": 143220,
+  "decisions": {
+    "long:NOT_PROPOSED": 57674,
+    "long:PROPOSED": 400,
+    "long:UNAVAILABLE": 726,
+    "short:NOT_PROPOSED": 57312,
+    "short:PROPOSED": 567,
+    "short:UNAVAILABLE": 921
+  },
+  "economic_validation": false,
+  "forecast_outside_payoff_support_count": 0,
+  "models": [
+    {
+      "cutoff": 1748736000000,
+      "max_label": 1748732399999,
+      "max_signal": 1748649599999,
+      "month": "2025-06",
+      "n": 23905
+    },
+    {
+      "cutoff": 1751328000000,
+      "max_label": 1751266199999,
+      "max_signal": 1751241599999,
+      "month": "2025-07",
+      "n": 37708
+    },
+    {
+      "cutoff": 1754006400000,
+      "max_label": 1753922459999,
+      "max_signal": 1753919999999,
+      "month": "2025-08",
+      "n": 51756
+    },
+    {
+      "cutoff": 1756684800000,
+      "max_label": 1756601339999,
+      "max_signal": 1756598399999,
+      "month": "2025-09",
+      "n": 65809
+    },
+    {
+      "cutoff": 1759276800000,
+      "max_label": 1759193399999,
+      "max_signal": 1759190399999,
+      "month": "2025-10",
+      "n": 79370
+    },
+    {
+      "cutoff": 1761955200000,
+      "max_label": 1761907439999,
+      "max_signal": 1761868799999,
+      "month": "2025-11",
+      "n": 93612
+    },
+    {
+      "cutoff": 1764547200000,
+      "max_label": 1764475079999,
+      "max_signal": 1764460799999,
+      "month": "2025-12",
+      "n": 107381
+    },
+    {
+      "cutoff": 1767225600000,
+      "max_label": 1767193199999,
+      "max_signal": 1767139199999,
+      "month": "2026-01",
+      "n": 121544
+    }
+  ],
+  "predictions": 117600,
+  "raw_feature_or_path_independent_replay": false,
+  "result_sha256": "49e160dea4b2e5a0e361e399b20668a897ee9f29219932ab09a89115be4fc817",
+  "runtime_authority": "NONE",
+  "source_manifest_sha256": "a55f23fd2b588e5ddd40dbdcaa5190e72c031e89385946c2de151448e48fa098",
+  "verification": "PASS",
+  "verifier_sha256": "486f9cd09e1c7d1f15016079395650b05544e2481b8a5dee78a792ba2af600e9"
+}

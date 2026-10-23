@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Execution V4 Decision Lab</title>
+  <link rel="stylesheet" href="/static/styles.css?v=20260707-restore">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Decision Lab</h1>
+      <div class="sub" id="subtitle">Karar zinciri, BTC/ETH context ve Shadow-V4 ayrışma raporu.</div>
+    </div>
+    <div class="top-actions">
+      <a class="pill link-pill" href="/">V4 UI</a>
+      <a class="pill link-pill" href="/admin">Admin Console</a>
+      <span class="pill" id="refreshPill">-</span>
+    </div>
+  </header>
+
+  <main class="wrap decision-wrap">
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Son Karar Özeti</h2>
+          <div class="mini">Son intent dosyası üzerinden hesaplanır; emir göndermez.</div>
+        </div>
+        <button type="button" onclick="loadDecisionLab()">Yenile</button>
+      </div>
+      <div class="metrics compact-metrics" id="intentCards"></div>
+      <div class="split">
+        <div class="kv" id="fingerprintKv"></div>
+        <div class="kv" id="contextKv"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Risk Karar Zinciri</h2>
+          <div class="mini">Final leverage bu çarpanlar ve max-loss cap sonrası oluşur.</div>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="decision-table">
+          <thead>
+            <tr><th>Katman</th><th>Enabled</th><th>Reason</th><th>Multiplier</th><th>Scope/Key</th><th>Context</th></tr>
+          </thead>
+          <tbody id="riskStackRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>BTC / ETH / Anchor Policy Etkisi</h2>
+          <div class="mini">Research/Data Lake tarafından üretilen context fingerprintleri.</div>
+        </div>
+        <span class="mini" id="contextSummary">-</span>
+      </div>
+      <div class="split">
+        <div>
+          <h3 class="lab-title">Pozitif Contextler</h3>
+          <div class="table-wrap lab-table-scroll">
+            <table>
+              <thead><tr><th>Scope</th><th>Key</th><th>Closed</th><th>WR</th><th>Net</th><th>Score</th></tr></thead>
+              <tbody id="positiveContextRows"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3 class="lab-title">Negatif Contextler</h3>
+          <div class="table-wrap lab-table-scroll">
+            <table>
+              <thead><tr><th>Scope</th><th>Key</th><th>Closed</th><th>WR</th><th>Net</th><th>Score</th></tr></thead>
+              <tbody id="negativeContextRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="split lab-gap">
+        <div>
+          <h3 class="lab-title">Risk Reduce Üretenler</h3>
+          <div class="table-wrap lab-table-scroll">
+            <table>
+              <thead><tr><th>Scope</th><th>Key</th><th>Closed</th><th>WR</th><th>Net</th><th>Risk</th></tr></thead>
+              <tbody id="reduceRows"></tbody>
+            </table>
+          </div>
+        </div>
+        <div>
+          <h3 class="lab-title">Allow Normal Üretenler</h3>
+          <div class="table-wrap lab-table-scroll">
+            <table>
+              <thead><tr><th>Scope</th><th>Key</th><th>Closed</th><th>WR</th><th>Net</th><th>Risk</th></tr></thead>
+              <tbody id="allowRows"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Shadow - V4 Ayrışma</h2>
+          <div class="mini">Shadow plan sonucu ile gerçek V4 execution sonucu arasındaki fark.</div>
+        </div>
+        <span class="mini" id="shadowUpdated">-</span>
+      </div>
+      <div class="metrics compact-metrics" id="shadowCards"></div>
+      <div class="table-wrap lab-table-scroll tall">
+        <table>
+          <thead>
+            <tr><th>Symbol</th><th>Engine</th><th>TF</th><th>Side</th><th>Shadow</th><th>V4</th><th>Entry</th><th>Telemetry</th><th>Reason</th></tr>
+          </thead>
+          <tbody id="shadowRows"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    const esc = value => String(value ?? "-").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[ch]));
+    const num = value => { const n = Number(value); return Number.isFinite(n) ? n : null; };
+    const fmt = (value, digits=3) => { const n = num(value); return n === null ? esc(value) : n.toFixed(digits).replace(/\.?0+$/, ""); };
+    const money = value => { const n = num(value); if (n === null) return "-"; return `${n > 0 ? "+" : ""}${fmt(n, 4)} USDT`; };
+    const clsNum = value => { const n = num(value); if (n === null || n === 0) return "muted"; return n > 0 ? "ok" : "bad"; };
+    const card = (label, value, klass="") => `<div class="card"><div class="label">${esc(label)}</div><div class="value ${klass}">${esc(value)}</div></div>`;
+    const kv = rows => rows.map(([k,v,klass=""]) => `<div>${esc(k)}</div><div class="${klass}">${esc(v)}</div>`).join("");
+    const rowClass = value => clsNum(value);
+
+    async function loadDecisionLab() {
+      const res = await fetch(`/api/decision-lab?_=${Date.now()}`, {cache:"no-store"});
+      if (!res.ok) throw new Error(`decision lab ${res.status}`);
+      const d = await res.json();
+      renderIntent(d);
+      renderRiskStack(d);
+      renderContext(d);
+      renderShadow(d);
+      $("refreshPill").textContent = `refresh ${new Date().toLocaleTimeString()}`;
+    }
+
+    function renderIntent(d) {
+      const i = d.intent || {};
+      const f = d.fingerprint || {};
+      $("intentCards").innerHTML = [
+        card("Symbol", `${i.symbol || "-"} / ${i.side || "-"}`, "blue"),
+        card("Engine", `${i.engine || "-"} / ${i.timeframe || "-"}`, "blue"),
+        card("Risk Mult", fmt(i.risk_multiplier, 4), num(i.risk_multiplier) > 1 ? "ok" : num(i.risk_multiplier) < 1 ? "warn" : "muted"),
+        card("Leverage", `${fmt(i.effective_leverage, 2)}x / base ${fmt(i.base_leverage, 2)}x`, "blue"),
+        card("Margin", `${fmt(i.effective_margin_usdt, 3)} / base ${fmt(i.base_margin_usdt, 3)}`, "blue"),
+        card("Boost", i.positive_fingerprint_boost ? "YES" : "NO", i.positive_fingerprint_boost ? "ok" : "muted"),
+      ].join("");
+      $("fingerprintKv").innerHTML = kv([
+        ["Fingerprint", f.key || "-"],
+        ["Policy", f.policy_key || "-"],
+        ["Flow", f.flow || "-"],
+        ["Entry Bucket", f.entry_bucket || "-"],
+        ["Slip Bucket", f.slippage_bucket || "-"],
+        ["Latency Bucket", f.latency_bucket || "-"],
+      ]);
+      $("contextKv").innerHTML = kv([
+        ["Primary Anchor", f.primary_market_anchor || "-"],
+        ["BTC Context", f.btc_context || "-"],
+        ["ETH Context", f.eth_context || "-"],
+        ["Anchor Context", f.anchor_context || "-"],
+        ["BTC x Engine", f.btc_context_x_engine_key || "-"],
+        ["ETH x Engine", f.eth_context_x_engine_key || "-"],
+      ]);
+    }
+
+    function renderRiskStack(d) {
+      const rows = d.risk_stack || [];
+      $("riskStackRows").innerHTML = rows.length ? rows.map(r => `
+        <tr>
+          <td><b>${esc(r.name)}</b></td>
+          <td>${esc(r.enabled)}</td>
+          <td>${esc(r.reason)}</td>
+          <td>${esc(r.multiplier ?? "-")}</td>
+          <td><span class="mono-cell">${esc([r.scope, r.key].filter(Boolean).join(" / ") || "-")}</span></td>
+          <td>${esc([r.primary_market_anchor, r.btc_context, r.eth_context, r.anchor_context, r.market_bias].filter(Boolean).join(" / ") || "-")}</td>
+        </tr>`).join("") : `<tr><td colspan="6">Karar zinciri yok.</td></tr>`;
+    }
+
+    function contextRow(r, risk=false) {
+      return `<tr>
+        <td>${esc(r.scope)}</td>
+        <td><span class="mono-cell">${esc(r.key)}</span></td>
+        <td>${esc(r.closed)}</td>
+        <td>${fmt(r.winrate_pct, 2)}%</td>
+        <td class="${rowClass(r.net_pnl_usdt)}">${money(r.net_pnl_usdt)}</td>
+        <td>${esc(risk ? (fmt(r.risk_multiplier, 2) + "x") : fmt(r.score, 4))}</td>
+      </tr>`;
+    }
+
+    function renderContext(d) {
+      const c = d.context_scopes || {};
+      const s = d.effectiveness_summary || {};
+      $("contextSummary").textContent = `${s.anchor_rows ?? 0} context row | +${s.anchor_positive_rows ?? 0} / -${s.anchor_negative_rows ?? 0}`;
+      $("positiveContextRows").innerHTML = (c.top_positive_anchor || []).slice(0, 18).map(r => contextRow(r)).join("") || `<tr><td colspan="6">Pozitif context yok.</td></tr>`;
+      $("negativeContextRows").innerHTML = (c.top_negative_anchor || []).slice(0, 18).map(r => contextRow(r)).join("") || `<tr><td colspan="6">Negatif context yok.</td></tr>`;
+      $("reduceRows").innerHTML = (c.risk_reductions || []).map(r => contextRow(r, true)).join("") || `<tr><td colspan="6">Context kaynaklı risk reduce yok.</td></tr>`;
+      $("allowRows").innerHTML = (c.allow_normal || []).map(r => contextRow(r, true)).join("") || `<tr><td colspan="6">Context kaynaklı allow normal yok.</td></tr>`;
+    }
+
+    function renderShadow(d) {
+      const sv = d.shadow_vs_v4 || {};
+      const counts = sv.counts || {};
+      $("shadowUpdated").textContent = sv.updated_at || "-";
+      $("shadowCards").innerHTML = [
+        card("Both Win", counts.both_win ?? 0, "ok"),
+        card("Both Loss", counts.both_loss ?? 0, "bad"),
+        card("Shadow Win / V4 Loss", counts.shadow_win_v4_loss ?? 0, "bad"),
+        card("Shadow Loss / V4 Win", counts.shadow_loss_v4_win ?? 0, "ok"),
+        card("Not Seen V4", counts.not_seen_in_v4 ?? 0, "warn"),
+        card("V4 Intent Only", counts.v4_intent_only ?? 0, "blue"),
+      ].join("");
+      const rows = sv.recent_rows || [];
+      $("shadowRows").innerHTML = rows.map(r => {
+        const tel = r.shadow_telemetry || {};
+        const v4 = r.v4 || r.v4_closed || {};
+        const reason = r.reason || r.classification || r.match_class || r.outcome_class || "-";
+        return `<tr>
+          <td>${esc(r.symbol)}</td>
+          <td>${esc(r.engine)}</td>
+          <td>${esc(r.timeframe)}</td>
+          <td>${esc(r.side)}</td>
+          <td>${esc([r.shadow_status, r.shadow_outcome].filter(Boolean).join(" / "))}</td>
+          <td>${esc([r.v4_status, r.v4_outcome, v4.outcome].filter(Boolean).join(" / ") || "-")}</td>
+          <td>${esc(r.shadow_entry ?? "-")}</td>
+          <td>${esc([tel.continuation_behavior_label, tel.latency_quality, tel.max_favorable_R == null ? null : "maxF " + fmt(tel.max_favorable_R, 2) + "R"].filter(Boolean).join(" / "))}</td>
+          <td>${esc(reason)}</td>
+        </tr>`;
+      }).join("") || `<tr><td colspan="9">Shadow-V4 ayrışma satırı yok.</td></tr>`;
+    }
+
+    loadDecisionLab().catch(err => {
+      $("subtitle").textContent = err.message;
+      $("subtitle").className = "sub bad";
+    });
+    setInterval(() => loadDecisionLab().catch(() => {}), 30000);
+  </script>
+</body>
+</html>

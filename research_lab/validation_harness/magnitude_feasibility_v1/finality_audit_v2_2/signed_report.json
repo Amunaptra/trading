@@ -1,0 +1,15 @@
+{
+  "authority": "VALIDATION_ONLY",
+  "created_at_utc": "2026-07-28T14:43:58.802687Z",
+  "promotion_eligible": false,
+  "schema_version": "ProductionPublicFinalitySignedReportV2_2",
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "signer": "OpenAI Codex",
+    "value": "45e4713d2c814676403f1084dac418eef2c529a107941158909ae09fd2eacb0e"
+  },
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "summary_path": "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/finality_summary.json",
+  "summary_sha256": "5a54bb9a7e7b90ef2d0626f60a1380095c8760a89336c756510edc9fb336c284",
+  "verdict": "PASS_FINALITY_MEASURED"
+}

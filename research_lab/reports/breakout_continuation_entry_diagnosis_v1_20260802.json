@@ -1,0 +1,1779 @@
+{
+  "axes": {
+    "acceptance_volume_bin": {
+      "0.75-1.0": {
+        "audit": {
+          "gross_expectancy_usdt": -0.4802589641364316,
+          "gross_usdt": -8.164402390319337,
+          "initial_stop_rate": 0.6470588235294118,
+          "losses": 13,
+          "median_mae_r": -1.1491108071137452,
+          "median_mfe_r": 0.8670309653916284,
+          "mfe_ge_1r_rate": 0.4117647058823529,
+          "n": 17,
+          "net_expectancy_usdt": -0.9303719334105494,
+          "net_usdt": -15.81632286797934,
+          "profit_factor": 0.06610940069819181,
+          "wins": 4
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.45913233635144435,
+          "gross_usdt": 14.69223476324622,
+          "initial_stop_rate": 0.375,
+          "losses": 15,
+          "median_mae_r": -0.5653610193487609,
+          "median_mfe_r": 1.2370208900999224,
+          "mfe_ge_1r_rate": 0.65625,
+          "n": 32,
+          "net_expectancy_usdt": 0.028614997367620576,
+          "net_usdt": 0.9156799157638584,
+          "profit_factor": 1.0509446845456352,
+          "wins": 17
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.3660650531609671,
+          "gross_usdt": -10.615886541668047,
+          "initial_stop_rate": 0.6206896551724138,
+          "losses": 18,
+          "median_mae_r": -1.1606217616579917,
+          "median_mfe_r": 0.5283018867924543,
+          "mfe_ge_1r_rate": 0.41379310344827586,
+          "n": 29,
+          "net_expectancy_usdt": -0.7835462902983609,
+          "net_usdt": -22.722842418652466,
+          "profit_factor": 0.2552971558516449,
+          "wins": 11
+        }
+      },
+      "1.0-1.5": {
+        "audit": {
+          "gross_expectancy_usdt": -0.39652777667262223,
+          "gross_usdt": -12.292361076851288,
+          "initial_stop_rate": 0.7096774193548387,
+          "losses": 25,
+          "median_mae_r": -1.0877603557219693,
+          "median_mfe_r": 0.6595004742333191,
+          "mfe_ge_1r_rate": 0.2903225806451613,
+          "n": 31,
+          "net_expectancy_usdt": -0.8181064310112709,
+          "net_usdt": -25.361299361349396,
+          "profit_factor": 0.28939523944115597,
+          "wins": 6
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.2839425778448234,
+          "gross_usdt": -17.0365546706894,
+          "initial_stop_rate": 0.6333333333333333,
+          "losses": 41,
+          "median_mae_r": -1.0601471044035886,
+          "median_mfe_r": 0.6752249947099496,
+          "mfe_ge_1r_rate": 0.36666666666666664,
+          "n": 60,
+          "net_expectancy_usdt": -0.7196466803982295,
+          "net_usdt": -43.17880082389377,
+          "profit_factor": 0.3215191902671803,
+          "wins": 19
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.15167057627185873,
+          "gross_usdt": -8.645222847495948,
+          "initial_stop_rate": 0.543859649122807,
+          "losses": 36,
+          "median_mae_r": -1.0113519091846912,
+          "median_mfe_r": 0.7008760951188981,
+          "mfe_ge_1r_rate": 0.45614035087719296,
+          "n": 57,
+          "net_expectancy_usdt": -0.5799479929414022,
+          "net_usdt": -33.05703559765992,
+          "profit_factor": 0.4134019768477218,
+          "wins": 21
+        }
+      },
+      "1.5+": {
+        "audit": {
+          "gross_expectancy_usdt": -0.20855065875879195,
+          "gross_usdt": -20.43796455836161,
+          "initial_stop_rate": 0.5612244897959183,
+          "losses": 58,
+          "median_mae_r": -1.0332982388974017,
+          "median_mfe_r": 0.6804227886862513,
+          "mfe_ge_1r_rate": 0.4387755102040816,
+          "n": 98,
+          "net_expectancy_usdt": -0.5620769572144874,
+          "net_usdt": -55.08354180701977,
+          "profit_factor": 0.4110603291697426,
+          "wins": 40
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.1540652455847603,
+          "gross_usdt": 28.96426616993494,
+          "initial_stop_rate": 0.5159574468085106,
+          "losses": 101,
+          "median_mae_r": -1.0130844029560504,
+          "median_mfe_r": 0.9560463121783762,
+          "mfe_ge_1r_rate": 0.48404255319148937,
+          "n": 188,
+          "net_expectancy_usdt": -0.17311156059893495,
+          "net_usdt": -32.544973392599765,
+          "profit_factor": 0.80802611646456,
+          "wins": 87
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.4294151786209323,
+          "gross_usdt": -68.27701340072824,
+          "initial_stop_rate": 0.6352201257861635,
+          "losses": 105,
+          "median_mae_r": -1.0670901151250523,
+          "median_mfe_r": 0.5589836660617045,
+          "mfe_ge_1r_rate": 0.3710691823899371,
+          "n": 159,
+          "net_expectancy_usdt": -0.7429032917332531,
+          "net_usdt": -118.12162338558726,
+          "profit_factor": 0.32525589200694777,
+          "wins": 54
+        }
+      },
+      "<0.75": {
+        "audit": {
+          "gross_expectancy_usdt": -0.24312752590152453,
+          "gross_usdt": -4.376295466227442,
+          "initial_stop_rate": 0.5,
+          "losses": 14,
+          "median_mae_r": -0.9228977127795218,
+          "median_mfe_r": 1.040155038759685,
+          "mfe_ge_1r_rate": 0.5,
+          "n": 18,
+          "net_expectancy_usdt": -0.7144501885408818,
+          "net_usdt": -12.86010339373587,
+          "profit_factor": 0.1690006263304586,
+          "wins": 4
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.3216049122897261,
+          "gross_usdt": 11.57777684243014,
+          "initial_stop_rate": 0.4444444444444444,
+          "losses": 21,
+          "median_mae_r": -0.9283974540121237,
+          "median_mfe_r": 1.0850723625252723,
+          "mfe_ge_1r_rate": 0.5833333333333334,
+          "n": 36,
+          "net_expectancy_usdt": -0.14960205115905095,
+          "net_usdt": -5.385673841725833,
+          "profit_factor": 0.8073041708392926,
+          "wins": 15
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.34230387307460786,
+          "gross_usdt": -6.846077461492157,
+          "initial_stop_rate": 0.6,
+          "losses": 14,
+          "median_mae_r": -1.1070447003415125,
+          "median_mfe_r": 0.6249132439011904,
+          "mfe_ge_1r_rate": 0.4,
+          "n": 20,
+          "net_expectancy_usdt": -0.737672563103456,
+          "net_usdt": -14.753451262069122,
+          "profit_factor": 0.2744463339276835,
+          "wins": 6
+        }
+      }
+    },
+    "breakout_body_bin": {
+      "0.7-1.0": {
+        "audit": {
+          "gross_expectancy_usdt": -0.5935565723734166,
+          "gross_usdt": -21.961593177816415,
+          "initial_stop_rate": 0.6756756756756757,
+          "losses": 29,
+          "median_mae_r": -1.1602209944751765,
+          "median_mfe_r": 0.7109439285294454,
+          "mfe_ge_1r_rate": 0.35135135135135137,
+          "n": 37,
+          "net_expectancy_usdt": -1.03132886208437,
+          "net_usdt": -38.15916789712169,
+          "profit_factor": 0.12865301474636087,
+          "wins": 8
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.06527424685717549,
+          "gross_usdt": -3.590083577144652,
+          "initial_stop_rate": 0.5454545454545454,
+          "losses": 33,
+          "median_mae_r": -1.0052539404553475,
+          "median_mfe_r": 0.819512195121944,
+          "mfe_ge_1r_rate": 0.45454545454545453,
+          "n": 55,
+          "net_expectancy_usdt": -0.44485192300036475,
+          "net_usdt": -24.466855765020057,
+          "profit_factor": 0.5187567195537712,
+          "wins": 22
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.3943944739733425,
+          "gross_usdt": -22.48048501648052,
+          "initial_stop_rate": 0.5964912280701754,
+          "losses": 40,
+          "median_mae_r": -1.0692124105012146,
+          "median_mfe_r": 0.4759206798867006,
+          "mfe_ge_1r_rate": 0.40350877192982454,
+          "n": 57,
+          "net_expectancy_usdt": -0.7940509855888362,
+          "net_usdt": -45.26090617856366,
+          "profit_factor": 0.23481746370727838,
+          "wins": 17
+        }
+      },
+      "1.0-1.5": {
+        "audit": {
+          "gross_expectancy_usdt": -0.05419685549677302,
+          "gross_usdt": -3.0892207633160607,
+          "initial_stop_rate": 0.543859649122807,
+          "losses": 35,
+          "median_mae_r": -1.0315789473684165,
+          "median_mfe_r": 0.8670309653916284,
+          "mfe_ge_1r_rate": 0.45614035087719296,
+          "n": 57,
+          "net_expectancy_usdt": -0.45182001301024566,
+          "net_usdt": -25.753740741584004,
+          "profit_factor": 0.4766869801302095,
+          "wins": 22
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.10454896306202138,
+          "gross_usdt": 11.395836973760332,
+          "initial_stop_rate": 0.5045871559633027,
+          "losses": 59,
+          "median_mae_r": -1.0118577075098933,
+          "median_mfe_r": 1.0154946364719968,
+          "mfe_ge_1r_rate": 0.5137614678899083,
+          "n": 109,
+          "net_expectancy_usdt": -0.28783809443442093,
+          "net_usdt": -31.37435229335188,
+          "profit_factor": 0.6523690400874802,
+          "wins": 50
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.3400252584618825,
+          "gross_usdt": -31.96237429541695,
+          "initial_stop_rate": 0.6382978723404256,
+          "losses": 62,
+          "median_mae_r": -1.0903294992926462,
+          "median_mfe_r": 0.5077398716871886,
+          "mfe_ge_1r_rate": 0.3829787234042553,
+          "n": 94,
+          "net_expectancy_usdt": -0.7010374238065625,
+          "net_usdt": -65.89751783781688,
+          "profit_factor": 0.37226317033210227,
+          "wins": 32
+        }
+      },
+      "1.5+": {
+        "audit": {
+          "gross_expectancy_usdt": -0.28886013643753145,
+          "gross_usdt": -20.2202095506272,
+          "initial_stop_rate": 0.5857142857142857,
+          "losses": 46,
+          "median_mae_r": -1.0445129649720708,
+          "median_mfe_r": 0.656872674369802,
+          "mfe_ge_1r_rate": 0.4142857142857143,
+          "n": 70,
+          "net_expectancy_usdt": -0.6458336970196954,
+          "net_usdt": -45.20835879137868,
+          "profit_factor": 0.3412260157049318,
+          "wins": 24
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.19994716913359353,
+          "gross_usdt": 30.391969708306217,
+          "initial_stop_rate": 0.5131578947368421,
+          "losses": 86,
+          "median_mae_r": -1.0188664697578802,
+          "median_mfe_r": 0.9515769300206904,
+          "mfe_ge_1r_rate": 0.4868421052631579,
+          "n": 152,
+          "net_expectancy_usdt": -0.16021421107949718,
+          "net_usdt": -24.352560084083578,
+          "profit_factor": 0.8235306636209443,
+          "wins": 66
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.3503626398200608,
+          "gross_usdt": -39.94134093948692,
+          "initial_stop_rate": 0.5964912280701754,
+          "losses": 71,
+          "median_mae_r": -1.0344919786096265,
+          "median_mfe_r": 0.6499236094809022,
+          "mfe_ge_1r_rate": 0.40350877192982454,
+          "n": 114,
+          "net_expectancy_usdt": -0.6797941109437563,
+          "net_usdt": -77.49652864758822,
+          "profit_factor": 0.34400055425446524,
+          "wins": 43
+        }
+      }
+    },
+    "breakout_volume_bin": {
+      "1.0-1.5": {
+        "audit": {
+          "gross_expectancy_usdt": -0.1782865750641609,
+          "gross_usdt": -0.8914328753208044,
+          "initial_stop_rate": 0.4,
+          "losses": 2,
+          "median_mae_r": -0.9918819188191595,
+          "median_mfe_r": 1.5174825174825068,
+          "mfe_ge_1r_rate": 0.6,
+          "n": 5,
+          "net_expectancy_usdt": -0.5906287895746869,
+          "net_usdt": -2.9531439478734343,
+          "profit_factor": 0.2162674209181337,
+          "wins": 3
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.3217689597144542,
+          "gross_usdt": -4.826534395716813,
+          "initial_stop_rate": 0.6,
+          "losses": 9,
+          "median_mae_r": -1.037037037037044,
+          "median_mfe_r": 0.35275590551180946,
+          "mfe_ge_1r_rate": 0.4,
+          "n": 15,
+          "net_expectancy_usdt": -0.6843620997775157,
+          "net_usdt": -10.265431496662735,
+          "profit_factor": 0.264714876955101,
+          "wins": 6
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.41657933289562926,
+          "gross_usdt": -7.081848659225697,
+          "initial_stop_rate": 0.5882352941176471,
+          "losses": 11,
+          "median_mae_r": -1.2803483941208382,
+          "median_mfe_r": 0.46766881412550204,
+          "mfe_ge_1r_rate": 0.47058823529411764,
+          "n": 17,
+          "net_expectancy_usdt": -0.7960286382548876,
+          "net_usdt": -13.532486850333088,
+          "profit_factor": 0.19761997974866338,
+          "wins": 6
+        }
+      },
+      "1.5-2.0": {
+        "audit": {
+          "gross_expectancy_usdt": -0.16061627854132426,
+          "gross_usdt": -3.694174406450458,
+          "initial_stop_rate": 0.5652173913043478,
+          "losses": 16,
+          "median_mae_r": -1.0230769230769121,
+          "median_mfe_r": 0.7109439285294454,
+          "mfe_ge_1r_rate": 0.43478260869565216,
+          "n": 23,
+          "net_expectancy_usdt": -0.5857729112500533,
+          "net_usdt": -13.472776958751222,
+          "profit_factor": 0.2897348001859862,
+          "wins": 7
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.4886570356328855,
+          "gross_usdt": 12.705082926455024,
+          "initial_stop_rate": 0.5,
+          "losses": 16,
+          "median_mae_r": -0.9341679841175115,
+          "median_mfe_r": 1.0026968131854925,
+          "mfe_ge_1r_rate": 0.5,
+          "n": 26,
+          "net_expectancy_usdt": 0.09277709806105894,
+          "net_usdt": 2.4122045495875333,
+          "profit_factor": 1.1154397152167717,
+          "wins": 10
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.15017432938252745,
+          "gross_usdt": -4.805578540240879,
+          "initial_stop_rate": 0.53125,
+          "losses": 22,
+          "median_mae_r": -1.0366665636897876,
+          "median_mfe_r": 0.980616545593503,
+          "mfe_ge_1r_rate": 0.5,
+          "n": 32,
+          "net_expectancy_usdt": -0.5540177070857305,
+          "net_usdt": -17.728566626743373,
+          "profit_factor": 0.3688934308557919,
+          "wins": 10
+        }
+      },
+      "2.0+": {
+        "audit": {
+          "gross_expectancy_usdt": -0.2902623422962105,
+          "gross_usdt": -39.18541620998841,
+          "initial_stop_rate": 0.6,
+          "losses": 91,
+          "median_mae_r": -1.049531459170014,
+          "median_mfe_r": 0.7319034852546977,
+          "mfe_ge_1r_rate": 0.4074074074074074,
+          "n": 135,
+          "net_expectancy_usdt": -0.6717535727152827,
+          "net_usdt": -90.68673231656317,
+          "profit_factor": 0.33750108701089365,
+          "wins": 44
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.11457490327558664,
+          "gross_usdt": 31.27894859423516,
+          "initial_stop_rate": 0.5128205128205128,
+          "losses": 152,
+          "median_mae_r": -1.0152104704633869,
+          "median_mfe_r": 0.9790209790209727,
+          "mfe_ge_1r_rate": 0.4945054945054945,
+          "n": 273,
+          "net_expectancy_usdt": -0.25978371181057497,
+          "net_usdt": -70.92095332428696,
+          "profit_factor": 0.7076034729357644,
+          "wins": 121
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.38192950486998994,
+          "gross_usdt": -82.49677305191781,
+          "initial_stop_rate": 0.625,
+          "losses": 140,
+          "median_mae_r": -1.0513115553388594,
+          "median_mfe_r": 0.5553229608675303,
+          "mfe_ge_1r_rate": 0.375,
+          "n": 216,
+          "net_expectancy_usdt": -0.7286754591985755,
+          "net_usdt": -157.3938991868923,
+          "profit_factor": 0.33674481381937793,
+          "wins": 76
+        }
+      },
+      "<1.0": {
+        "audit": {
+          "gross_expectancy_usdt": -1.5,
+          "gross_usdt": -1.5,
+          "initial_stop_rate": 1.0,
+          "losses": 1,
+          "median_mae_r": -1.0427586206896597,
+          "median_mfe_r": 0.6565517241379345,
+          "mfe_ge_1r_rate": 0.0,
+          "n": 1,
+          "net_expectancy_usdt": -2.008614206896552,
+          "net_usdt": -2.008614206896552,
+          "profit_factor": 0.0,
+          "wins": 0
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.4798870100257368,
+          "gross_usdt": -0.9597740200514736,
+          "initial_stop_rate": 0.5,
+          "losses": 1,
+          "median_mae_r": -1.1531231054895175,
+          "median_mfe_r": 0.9798644681087432,
+          "mfe_ge_1r_rate": 0.5,
+          "n": 2,
+          "net_expectancy_usdt": -0.7097939355466777,
+          "net_usdt": -1.4195878710933554,
+          "profit_factor": 0.15705914170711568,
+          "wins": 1
+        },
+        "validation": {
+          "gross_expectancy_usdt": null,
+          "n": 0,
+          "net_expectancy_usdt": null,
+          "profit_factor": null
+        }
+      }
+    },
+    "btc_alignment": {
+      "aligned": {
+        "audit": {
+          "gross_expectancy_usdt": -0.11990267539761354,
+          "gross_usdt": -9.592214031809082,
+          "initial_stop_rate": 0.55,
+          "losses": 50,
+          "median_mae_r": -1.0191167146680002,
+          "median_mfe_r": 0.8324267625243396,
+          "mfe_ge_1r_rate": 0.4625,
+          "n": 80,
+          "net_expectancy_usdt": -0.514265663832553,
+          "net_usdt": -41.14125310660424,
+          "profit_factor": 0.42816585013931613,
+          "wins": 30
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.1391676082610417,
+          "gross_usdt": -14.612598867409377,
+          "initial_stop_rate": 0.5523809523809524,
+          "losses": 65,
+          "median_mae_r": -1.044776119402993,
+          "median_mfe_r": 0.8468292682926856,
+          "mfe_ge_1r_rate": 0.4666666666666667,
+          "n": 105,
+          "net_expectancy_usdt": -0.533377636248254,
+          "net_usdt": -56.004651806066676,
+          "profit_factor": 0.4178860444169081,
+          "wins": 40
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.5722065955269308,
+          "gross_usdt": -78.96451018271645,
+          "initial_stop_rate": 0.6811594202898551,
+          "losses": 98,
+          "median_mae_r": -1.1261994629937429,
+          "median_mfe_r": 0.47949388626924566,
+          "mfe_ge_1r_rate": 0.3333333333333333,
+          "n": 138,
+          "net_expectancy_usdt": -0.9488539786168267,
+          "net_usdt": -130.94184904912208,
+          "profit_factor": 0.2148830568813738,
+          "wins": 40
+        }
+      },
+      "counter": {
+        "audit": {
+          "gross_expectancy_usdt": -0.770403663278224,
+          "gross_usdt": -23.112109898346723,
+          "initial_stop_rate": 0.7666666666666667,
+          "losses": 23,
+          "median_mae_r": -1.0888292047377206,
+          "median_mfe_r": 0.57594936708862,
+          "mfe_ge_1r_rate": 0.23333333333333334,
+          "n": 30,
+          "net_expectancy_usdt": -1.177662145569852,
+          "net_usdt": -35.32986436709555,
+          "profit_factor": 0.08367649480659058,
+          "wins": 7
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.6229814608549078,
+          "gross_usdt": 30.526091581890487,
+          "initial_stop_rate": 0.46938775510204084,
+          "losses": 26,
+          "median_mae_r": -0.9099350046425929,
+          "median_mfe_r": 1.0955120828538663,
+          "mfe_ge_1r_rate": 0.5306122448979592,
+          "n": 49,
+          "net_expectancy_usdt": 0.29416166033072577,
+          "net_usdt": 14.413921356205556,
+          "profit_factor": 1.3586005924619808,
+          "wins": 23
+        },
+        "validation": {
+          "gross_expectancy_usdt": 0.40230708308150104,
+          "gross_usdt": 8.04614166163002,
+          "initial_stop_rate": 0.5,
+          "losses": 10,
+          "median_mae_r": -0.9002777010041885,
+          "median_mfe_r": 0.985483014670743,
+          "mfe_ge_1r_rate": 0.5,
+          "n": 20,
+          "net_expectancy_usdt": 0.029401850509580284,
+          "net_usdt": 0.5880370101916058,
+          "profit_factor": 1.032589294841244,
+          "wins": 10
+        }
+      },
+      "neutral": {
+        "audit": {
+          "gross_expectancy_usdt": -0.23271665854821985,
+          "gross_usdt": -12.566699561603869,
+          "initial_stop_rate": 0.5555555555555556,
+          "losses": 37,
+          "median_mae_r": -1.0410342877203935,
+          "median_mfe_r": 0.846282051282051,
+          "mfe_ge_1r_rate": 0.4444444444444444,
+          "n": 54,
+          "net_expectancy_usdt": -0.6046324065997145,
+          "net_usdt": -32.65014995638458,
+          "profit_factor": 0.36141556957818693,
+          "wins": 17
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.13755697771877032,
+          "gross_usdt": 22.284230390440786,
+          "initial_stop_rate": 0.5061728395061729,
+          "losses": 87,
+          "median_mae_r": -1.0083861325313215,
+          "median_mfe_r": 0.9860489713892759,
+          "mfe_ge_1r_rate": 0.49382716049382713,
+          "n": 162,
+          "net_expectancy_usdt": -0.2382903561271259,
+          "net_usdt": -38.6030376925944,
+          "profit_factor": 0.72945772885437,
+          "wins": 75
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.21930683860091557,
+          "gross_usdt": -23.465831730297968,
+          "initial_stop_rate": 0.5420560747663551,
+          "losses": 65,
+          "median_mae_r": -1.0098360655737708,
+          "median_mfe_r": 0.7418361059765811,
+          "mfe_ge_1r_rate": 0.45794392523364486,
+          "n": 107,
+          "net_expectancy_usdt": -0.5448704731311989,
+          "net_usdt": -58.30114062503828,
+          "profit_factor": 0.4016587200141603,
+          "wins": 42
+        }
+      }
+    },
+    "entry_extension_bin": {
+      "0-0.5": {
+        "audit": {
+          "gross_expectancy_usdt": -0.5710241360877746,
+          "gross_usdt": -29.693255076564284,
+          "initial_stop_rate": 0.6730769230769231,
+          "losses": 37,
+          "median_mae_r": -1.0833006031089374,
+          "median_mfe_r": 0.6253263622487462,
+          "mfe_ge_1r_rate": 0.3269230769230769,
+          "n": 52,
+          "net_expectancy_usdt": -0.9652063750431831,
+          "net_usdt": -50.19073150224551,
+          "profit_factor": 0.17752163650135955,
+          "wins": 15
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.2234119492048478,
+          "gross_usdt": -18.990015682412068,
+          "initial_stop_rate": 0.6,
+          "losses": 53,
+          "median_mae_r": -1.0322466021142416,
+          "median_mfe_r": 0.6865549652636049,
+          "mfe_ge_1r_rate": 0.4,
+          "n": 85,
+          "net_expectancy_usdt": -0.5910919188474766,
+          "net_usdt": -50.24281310203551,
+          "profit_factor": 0.45099674786573085,
+          "wins": 32
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.507858464294563,
+          "gross_usdt": -34.534375572030285,
+          "initial_stop_rate": 0.6764705882352942,
+          "losses": 49,
+          "median_mae_r": -1.0653145501644432,
+          "median_mfe_r": 0.4630231972435512,
+          "mfe_ge_1r_rate": 0.3235294117647059,
+          "n": 68,
+          "net_expectancy_usdt": -0.8290797457905728,
+          "net_usdt": -56.377422713758946,
+          "profit_factor": 0.3098933600975862,
+          "wins": 19
+        }
+      },
+      "0.5-1.0": {
+        "audit": {
+          "gross_expectancy_usdt": -0.5240733311551165,
+          "gross_usdt": -11.005539954257447,
+          "initial_stop_rate": 0.6190476190476191,
+          "losses": 13,
+          "median_mae_r": -1.037500000000003,
+          "median_mfe_r": 0.7803583278035974,
+          "mfe_ge_1r_rate": 0.38095238095238093,
+          "n": 21,
+          "net_expectancy_usdt": -0.8181655951330914,
+          "net_usdt": -17.18147749779492,
+          "profit_factor": 0.2493690938353672,
+          "wins": 8
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.85174862457463,
+          "gross_usdt": -30.662950484686682,
+          "initial_stop_rate": 0.6944444444444444,
+          "losses": 25,
+          "median_mae_r": -1.057158351484492,
+          "median_mfe_r": 0.5231716936773213,
+          "mfe_ge_1r_rate": 0.3055555555555556,
+          "n": 36,
+          "net_expectancy_usdt": -1.135998827004538,
+          "net_usdt": -40.89595777216337,
+          "profit_factor": 0.08298520147145148,
+          "wins": 11
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.6758715292398102,
+          "gross_usdt": -18.248531289474876,
+          "initial_stop_rate": 0.6296296296296297,
+          "losses": 19,
+          "median_mae_r": -1.0290440830905183,
+          "median_mfe_r": 0.4848484848484852,
+          "mfe_ge_1r_rate": 0.37037037037037035,
+          "n": 27,
+          "net_expectancy_usdt": -0.8998181159017479,
+          "net_usdt": -24.295089129347197,
+          "profit_factor": 0.17900472540196707,
+          "wins": 8
+        }
+      },
+      "1.0+": {
+        "audit": {
+          "gross_expectancy_usdt": 0.2883738730217015,
+          "gross_usdt": 2.883738730217015,
+          "initial_stop_rate": 0.3,
+          "losses": 3,
+          "median_mae_r": -0.436444915016758,
+          "median_mfe_r": 1.4647759153907645,
+          "mfe_ge_1r_rate": 0.7,
+          "n": 10,
+          "net_expectancy_usdt": 0.07412959314297589,
+          "net_usdt": 0.7412959314297588,
+          "profit_factor": 1.149058714977047,
+          "wins": 7
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.7934065479105307,
+          "gross_usdt": 24.59560298522645,
+          "initial_stop_rate": 0.22580645161290322,
+          "losses": 7,
+          "median_mae_r": -0.5451040863531249,
+          "median_mfe_r": 1.5985130111524155,
+          "mfe_ge_1r_rate": 0.7741935483870968,
+          "n": 31,
+          "net_expectancy_usdt": 0.5777198208090256,
+          "net_usdt": 17.909314445079797,
+          "profit_factor": 2.4819541295655765,
+          "wins": 24
+        },
+        "validation": {
+          "gross_expectancy_usdt": 0.02016380295444301,
+          "gross_usdt": 0.2822932413622026,
+          "initial_stop_rate": 0.35714285714285715,
+          "losses": 5,
+          "median_mae_r": -0.9435744934779753,
+          "median_mfe_r": 1.109362063324213,
+          "mfe_ge_1r_rate": 0.6428571428571429,
+          "n": 14,
+          "net_expectancy_usdt": -0.16805360835548175,
+          "net_usdt": -2.3527505169767444,
+          "profit_factor": 0.7190808982287605,
+          "wins": 9
+        }
+      },
+      "pullback": {
+        "audit": {
+          "gross_expectancy_usdt": -0.09204897766857974,
+          "gross_usdt": -7.455967191154958,
+          "initial_stop_rate": 0.5679012345679012,
+          "losses": 57,
+          "median_mae_r": -1.0734824281150201,
+          "median_mfe_r": 0.7401382675884769,
+          "mfe_ge_1r_rate": 0.4444444444444444,
+          "n": 81,
+          "net_expectancy_usdt": -0.5245722760675766,
+          "net_usdt": -42.4903543614737,
+          "profit_factor": 0.41589876617024835,
+          "wins": 24
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.38570174565118415,
+          "gross_usdt": 63.255086286794196,
+          "initial_stop_rate": 0.4878048780487805,
+          "losses": 93,
+          "median_mae_r": -0.9876819708846751,
+          "median_mfe_r": 1.028055878155894,
+          "mfe_ge_1r_rate": 0.524390243902439,
+          "n": 164,
+          "net_expectancy_usdt": -0.042465315325222124,
+          "net_usdt": -6.964311713336432,
+          "profit_factor": 0.9467940412090157,
+          "wins": 71
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.2684845296874451,
+          "gross_usdt": -41.883586631241435,
+          "initial_stop_rate": 0.6025641025641025,
+          "losses": 100,
+          "median_mae_r": -1.0877502425258152,
+          "median_mfe_r": 0.5819496395108397,
+          "mfe_ge_1r_rate": 0.41025641025641024,
+          "n": 156,
+          "net_expectancy_usdt": -0.6771133993838837,
+          "net_usdt": -105.62969030388588,
+          "profit_factor": 0.35037351927230453,
+          "wins": 56
+        }
+      }
+    },
+    "liquidity_bin": {
+      "10-50m": {
+        "audit": {
+          "gross_expectancy_usdt": -0.18246517690338232,
+          "gross_usdt": -7.116141899231914,
+          "initial_stop_rate": 0.5128205128205128,
+          "losses": 25,
+          "median_mae_r": -1.0290964777948006,
+          "median_mfe_r": 0.9809725158562296,
+          "mfe_ge_1r_rate": 0.48717948717948717,
+          "n": 39,
+          "net_expectancy_usdt": -0.5580200294840814,
+          "net_usdt": -21.762781149879174,
+          "profit_factor": 0.35925956809238063,
+          "wins": 14
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.18226927305680476,
+          "gross_usdt": -11.118425656465089,
+          "initial_stop_rate": 0.6229508196721312,
+          "losses": 41,
+          "median_mae_r": -1.038386467143775,
+          "median_mfe_r": 0.6718266253869908,
+          "mfe_ge_1r_rate": 0.39344262295081966,
+          "n": 61,
+          "net_expectancy_usdt": -0.5578728487816913,
+          "net_usdt": -34.03024377568317,
+          "profit_factor": 0.472781071171552,
+          "wins": 20
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.47582810512185475,
+          "gross_usdt": -25.218889571458302,
+          "initial_stop_rate": 0.6415094339622641,
+          "losses": 37,
+          "median_mae_r": -1.0511945392491486,
+          "median_mfe_r": 0.5490196078431288,
+          "mfe_ge_1r_rate": 0.37735849056603776,
+          "n": 53,
+          "net_expectancy_usdt": -0.832826909898059,
+          "net_usdt": -44.139826224597115,
+          "profit_factor": 0.2218404979067443,
+          "wins": 16
+        }
+      },
+      "200m+": {
+        "audit": {
+          "gross_expectancy_usdt": -0.6039474773722233,
+          "gross_usdt": -15.098686934305585,
+          "initial_stop_rate": 0.72,
+          "losses": 22,
+          "median_mae_r": -1.0436005625878628,
+          "median_mfe_r": 0.6194690265486472,
+          "mfe_ge_1r_rate": 0.28,
+          "n": 25,
+          "net_expectancy_usdt": -1.0286540547586314,
+          "net_usdt": -25.716351368965782,
+          "profit_factor": 0.06897213137974326,
+          "wins": 3
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.21112946872076402,
+          "gross_usdt": 12.034379717083551,
+          "initial_stop_rate": 0.47368421052631576,
+          "losses": 31,
+          "median_mae_r": -0.9609292502639972,
+          "median_mfe_r": 1.121495327102783,
+          "mfe_ge_1r_rate": 0.543859649122807,
+          "n": 57,
+          "net_expectancy_usdt": -0.1979405118104977,
+          "net_usdt": -11.282609173198367,
+          "profit_factor": 0.753595740036599,
+          "wins": 26
+        },
+        "validation": {
+          "gross_expectancy_usdt": 0.070901504297395,
+          "gross_usdt": 4.608597779330675,
+          "initial_stop_rate": 0.5076923076923077,
+          "losses": 37,
+          "median_mae_r": -1.0019169329073325,
+          "median_mfe_r": 0.9180327868852393,
+          "mfe_ge_1r_rate": 0.49230769230769234,
+          "n": 65,
+          "net_expectancy_usdt": -0.30762103085380504,
+          "net_usdt": -19.995367005497332,
+          "profit_factor": 0.6680914111684013,
+          "wins": 28
+        }
+      },
+      "50-200m": {
+        "audit": {
+          "gross_expectancy_usdt": -0.28782316572210787,
+          "gross_usdt": -12.952042457494857,
+          "initial_stop_rate": 0.6222222222222222,
+          "losses": 30,
+          "median_mae_r": -1.086567164179082,
+          "median_mfe_r": 0.5384615384615541,
+          "mfe_ge_1r_rate": 0.37777777777777777,
+          "n": 45,
+          "net_expectancy_usdt": -0.6878889339610674,
+          "net_usdt": -30.955002028248035,
+          "profit_factor": 0.33466341492598883,
+          "wins": 15
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.11401264785437912,
+          "gross_usdt": 10.03311301118536,
+          "initial_stop_rate": 0.5681818181818182,
+          "losses": 55,
+          "median_mae_r": -1.0340263673281336,
+          "median_mfe_r": 0.8204330112402523,
+          "mfe_ge_1r_rate": 0.4318181818181818,
+          "n": 88,
+          "net_expectancy_usdt": -0.2577028531314485,
+          "net_usdt": -22.677851075567467,
+          "profit_factor": 0.7350567136563713,
+          "wins": 33
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.7011660990643627,
+          "gross_usdt": -36.46063715134685,
+          "initial_stop_rate": 0.7115384615384616,
+          "losses": 37,
+          "median_mae_r": -1.1188313265622567,
+          "median_mfe_r": 0.541378666168519,
+          "mfe_ge_1r_rate": 0.28846153846153844,
+          "n": 52,
+          "net_expectancy_usdt": -1.0805393238790733,
+          "net_usdt": -56.188044841711815,
+          "profit_factor": 0.12154692294623844,
+          "wins": 15
+        }
+      },
+      "<10m": {
+        "audit": {
+          "gross_expectancy_usdt": -0.18371185819504218,
+          "gross_usdt": -10.104152200727322,
+          "initial_stop_rate": 0.5636363636363636,
+          "losses": 33,
+          "median_mae_r": -1.018388318009733,
+          "median_mfe_r": 0.8095238095238457,
+          "mfe_ge_1r_rate": 0.45454545454545453,
+          "n": 55,
+          "net_expectancy_usdt": -0.5579478705998433,
+          "net_usdt": -30.68713288299138,
+          "profit_factor": 0.42661600896139856,
+          "wins": 22
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.24771505484652795,
+          "gross_usdt": 27.248656033118074,
+          "initial_stop_rate": 0.43636363636363634,
+          "losses": 51,
+          "median_mae_r": -0.8897903253871455,
+          "median_mfe_r": 1.105525892381099,
+          "mfe_ge_1r_rate": 0.5636363636363636,
+          "n": 110,
+          "net_expectancy_usdt": -0.11093694652733196,
+          "net_usdt": -12.203064118006516,
+          "profit_factor": 0.8532594288962413,
+          "wins": 59
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.3927712769253675,
+          "gross_usdt": -37.313271307909915,
+          "initial_stop_rate": 0.6105263157894737,
+          "losses": 62,
+          "median_mae_r": -1.0545094152626329,
+          "median_mfe_r": 0.5561904761904768,
+          "mfe_ge_1r_rate": 0.4,
+          "n": 95,
+          "net_expectancy_usdt": -0.7192812062332893,
+          "net_usdt": -68.3317145921625,
+          "profit_factor": 0.3256677609571573,
+          "wins": 33
+        }
+      }
+    },
+    "outside_bin": {
+      "0.60-0.75": {
+        "audit": {
+          "gross_expectancy_usdt": -0.2864652737155405,
+          "gross_usdt": -20.33903443380337,
+          "initial_stop_rate": 0.5633802816901409,
+          "losses": 47,
+          "median_mae_r": -1.0290964777948006,
+          "median_mfe_r": 0.774590163934412,
+          "mfe_ge_1r_rate": 0.43661971830985913,
+          "n": 71,
+          "net_expectancy_usdt": -0.6907297156168812,
+          "net_usdt": -49.041809808798575,
+          "profit_factor": 0.24339901051072854,
+          "wins": 24
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.0509439603258235,
+          "gross_usdt": -6.673658802682881,
+          "initial_stop_rate": 0.48854961832061067,
+          "losses": 70,
+          "median_mae_r": -0.9609292502639972,
+          "median_mfe_r": 1.0099596231493713,
+          "mfe_ge_1r_rate": 0.5114503816793893,
+          "n": 131,
+          "net_expectancy_usdt": -0.444939020669666,
+          "net_usdt": -58.28701170772625,
+          "profit_factor": 0.45875938046179077,
+          "wins": 61
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.3301520945466468,
+          "gross_usdt": -34.99612202194456,
+          "initial_stop_rate": 0.5754716981132075,
+          "losses": 67,
+          "median_mae_r": -1.0711749260516612,
+          "median_mfe_r": 0.6411622722376332,
+          "mfe_ge_1r_rate": 0.44339622641509435,
+          "n": 106,
+          "net_expectancy_usdt": -0.6879349023647345,
+          "net_usdt": -72.92109965066184,
+          "profit_factor": 0.29724259034287953,
+          "wins": 39
+        }
+      },
+      "0.75-0.90": {
+        "audit": {
+          "gross_expectancy_usdt": -0.26445142641564284,
+          "gross_usdt": -17.718245569848076,
+          "initial_stop_rate": 0.5970149253731343,
+          "losses": 44,
+          "median_mae_r": -1.0427586206896597,
+          "median_mfe_r": 0.7109439285294454,
+          "mfe_ge_1r_rate": 0.40298507462686567,
+          "n": 67,
+          "net_expectancy_usdt": -0.6446522949215362,
+          "net_usdt": -43.19170375974293,
+          "profit_factor": 0.38281297056805624,
+          "wins": 23
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.003750002886196095,
+          "gross_usdt": 0.42750032902635077,
+          "initial_stop_rate": 0.543859649122807,
+          "losses": 66,
+          "median_mae_r": -1.0252841271868018,
+          "median_mfe_r": 0.928847283264638,
+          "mfe_ge_1r_rate": 0.4649122807017544,
+          "n": 114,
+          "net_expectancy_usdt": -0.367508114633968,
+          "net_usdt": -41.89592506827234,
+          "profit_factor": 0.6041499441304957,
+          "wins": 48
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.424469712128135,
+          "gross_usdt": -47.116138046222986,
+          "initial_stop_rate": 0.6576576576576577,
+          "losses": 77,
+          "median_mae_r": -1.0633349826818412,
+          "median_mfe_r": 0.45147012330066255,
+          "mfe_ge_1r_rate": 0.34234234234234234,
+          "n": 111,
+          "net_expectancy_usdt": -0.7733206695914692,
+          "net_usdt": -85.8385943246531,
+          "profit_factor": 0.3465173432612244,
+          "wins": 34
+        }
+      },
+      "0.90+": {
+        "audit": {
+          "gross_expectancy_usdt": -0.2774516726195474,
+          "gross_usdt": -7.213743488108232,
+          "initial_stop_rate": 0.6538461538461539,
+          "losses": 19,
+          "median_mae_r": -1.0870136140384186,
+          "median_mfe_r": 0.8031222970820089,
+          "mfe_ge_1r_rate": 0.38461538461538464,
+          "n": 26,
+          "net_expectancy_usdt": -0.6495289946747259,
+          "net_usdt": -16.887753861542873,
+          "profit_factor": 0.3705889511548413,
+          "wins": 7
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.6259701630785693,
+          "gross_usdt": 44.44388157857843,
+          "initial_stop_rate": 0.5211267605633803,
+          "losses": 42,
+          "median_mae_r": -1.0243902439024497,
+          "median_mfe_r": 0.9774482545566924,
+          "mfe_ge_1r_rate": 0.49295774647887325,
+          "n": 71,
+          "net_expectancy_usdt": 0.28153758638793064,
+          "net_usdt": 19.989168633543073,
+          "profit_factor": 1.3048882418119674,
+          "wins": 29
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.25566542048368435,
+          "gross_usdt": -12.271940183216849,
+          "initial_stop_rate": 0.5833333333333334,
+          "losses": 29,
+          "median_mae_r": -1.0379983808945907,
+          "median_mfe_r": 0.6747802616915006,
+          "mfe_ge_1r_rate": 0.4166666666666667,
+          "n": 48,
+          "net_expectancy_usdt": -0.6228178893469546,
+          "net_usdt": -29.89525868865382,
+          "profit_factor": 0.36584700733311876,
+          "wins": 19
+        }
+      }
+    },
+    "risk_bin": {
+      "1-2": {
+        "audit": {
+          "gross_expectancy_usdt": 0.15366924243025637,
+          "gross_usdt": 5.224754242628717,
+          "initial_stop_rate": 0.4411764705882353,
+          "losses": 15,
+          "median_mae_r": -0.6860572012257418,
+          "median_mfe_r": 1.2073844456100349,
+          "mfe_ge_1r_rate": 0.5588235294117647,
+          "n": 34,
+          "net_expectancy_usdt": -0.12547287032201168,
+          "net_usdt": -4.266077590948395,
+          "profit_factor": 0.8390185608001415,
+          "wins": 19
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.14024946187016762,
+          "gross_usdt": -15.287191343848269,
+          "initial_stop_rate": 0.5779816513761468,
+          "losses": 64,
+          "median_mae_r": -1.0358061325420256,
+          "median_mfe_r": 0.8221752407798937,
+          "mfe_ge_1r_rate": 0.42201834862385323,
+          "n": 109,
+          "net_expectancy_usdt": -0.4355794370193688,
+          "net_usdt": -47.4781586351112,
+          "profit_factor": 0.5808588452050758,
+          "wins": 45
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.45044998051260243,
+          "gross_usdt": -40.54049824613422,
+          "initial_stop_rate": 0.6333333333333333,
+          "losses": 57,
+          "median_mae_r": -1.0457440648523555,
+          "median_mfe_r": 0.5529189493683679,
+          "mfe_ge_1r_rate": 0.36666666666666664,
+          "n": 90,
+          "net_expectancy_usdt": -0.7458178596668493,
+          "net_usdt": -67.12360737001646,
+          "profit_factor": 0.34245443192794467,
+          "wins": 33
+        }
+      },
+      "2-3.5": {
+        "audit": {
+          "gross_expectancy_usdt": -0.607227030546807,
+          "gross_usdt": -18.216810916404214,
+          "initial_stop_rate": 0.6333333333333333,
+          "losses": 19,
+          "median_mae_r": -1.0548055320506822,
+          "median_mfe_r": 0.6918269563407908,
+          "mfe_ge_1r_rate": 0.36666666666666664,
+          "n": 30,
+          "net_expectancy_usdt": -0.7600464815117093,
+          "net_usdt": -22.801394445351278,
+          "profit_factor": 0.2745632761336366,
+          "wins": 11
+        },
+        "train": {
+          "gross_expectancy_usdt": 1.0496337836652858,
+          "gross_usdt": 54.580956750594865,
+          "initial_stop_rate": 0.38461538461538464,
+          "losses": 20,
+          "median_mae_r": -0.7578916391675553,
+          "median_mfe_r": 1.1726386903988568,
+          "mfe_ge_1r_rate": 0.6153846153846154,
+          "n": 52,
+          "net_expectancy_usdt": 0.8947218754935236,
+          "net_usdt": 46.525537525663225,
+          "profit_factor": 2.4043344082628053,
+          "wins": 32
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.41324520001630793,
+          "gross_usdt": -23.14173120091325,
+          "initial_stop_rate": 0.625,
+          "losses": 36,
+          "median_mae_r": -1.0507676447954934,
+          "median_mfe_r": 0.5640653357531793,
+          "mfe_ge_1r_rate": 0.375,
+          "n": 56,
+          "net_expectancy_usdt": -0.5719646096278301,
+          "net_usdt": -32.030018139158486,
+          "profit_factor": 0.4493441293570587,
+          "wins": 20
+        }
+      },
+      "<1": {
+        "audit": {
+          "gross_expectancy_usdt": -0.32278966817984184,
+          "gross_usdt": -32.278966817984184,
+          "initial_stop_rate": 0.63,
+          "losses": 76,
+          "median_mae_r": -1.0864934586327424,
+          "median_mfe_r": 0.6616091954023062,
+          "mfe_ge_1r_rate": 0.38,
+          "n": 100,
+          "net_expectancy_usdt": -0.8205379539378472,
+          "net_usdt": -82.0537953937847,
+          "profit_factor": 0.208734767570152,
+          "wins": 24
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.0070712406569335435,
+          "gross_usdt": -1.0960423018247003,
+          "initial_stop_rate": 0.5161290322580645,
+          "losses": 94,
+          "median_mae_r": -1.0118577075098933,
+          "median_mfe_r": 0.9898989898989883,
+          "mfe_ge_1r_rate": 0.4967741935483871,
+          "n": 155,
+          "net_expectancy_usdt": -0.511233206664565,
+          "net_usdt": -79.24114703300755,
+          "profit_factor": 0.40279563799724094,
+          "wins": 61
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.25799975465829356,
+          "gross_usdt": -30.701970804336927,
+          "initial_stop_rate": 0.5882352941176471,
+          "losses": 80,
+          "median_mae_r": -1.0888631474433088,
+          "median_mfe_r": 0.5957446808511089,
+          "mfe_ge_1r_rate": 0.42857142857142855,
+          "n": 119,
+          "net_expectancy_usdt": -0.7521119928974271,
+          "net_usdt": -89.50132715479381,
+          "profit_factor": 0.2664593537542132,
+          "wins": 39
+        }
+      }
+    },
+    "side": {
+      "long": {
+        "audit": {
+          "gross_expectancy_usdt": -0.12419218374654885,
+          "gross_usdt": -11.798257455922142,
+          "initial_stop_rate": 0.5368421052631579,
+          "losses": 55,
+          "median_mae_r": -1.0198451113262677,
+          "median_mfe_r": 0.7920489296635972,
+          "mfe_ge_1r_rate": 0.47368421052631576,
+          "n": 95,
+          "net_expectancy_usdt": -0.4838976718541519,
+          "net_usdt": -45.97027882614443,
+          "profit_factor": 0.45460454111686033,
+          "wins": 40
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.3664542165416091,
+          "gross_usdt": 60.464945729365496,
+          "initial_stop_rate": 0.4666666666666667,
+          "losses": 90,
+          "median_mae_r": -0.8867235079171554,
+          "median_mfe_r": 1.0969072164947786,
+          "mfe_ge_1r_rate": 0.5393939393939394,
+          "n": 165,
+          "net_expectancy_usdt": 0.00764416495952583,
+          "net_usdt": 1.2612872183217643,
+          "profit_factor": 1.0095623160858074,
+          "wins": 75
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.12209935424976608,
+          "gross_usdt": -10.134246402730584,
+          "initial_stop_rate": 0.5180722891566265,
+          "losses": 50,
+          "median_mae_r": -1.0290440830905183,
+          "median_mfe_r": 0.9048178613395997,
+          "mfe_ge_1r_rate": 0.4939759036144578,
+          "n": 83,
+          "net_expectancy_usdt": -0.44174160500207776,
+          "net_usdt": -36.664553215172454,
+          "profit_factor": 0.5037760520918239,
+          "wins": 33
+        }
+      },
+      "short": {
+        "audit": {
+          "gross_expectancy_usdt": -0.4851125512440223,
+          "gross_usdt": -33.47276603583754,
+          "initial_stop_rate": 0.6666666666666666,
+          "losses": 55,
+          "median_mae_r": -1.0874600638977552,
+          "median_mfe_r": 0.7109439285294454,
+          "mfe_ge_1r_rate": 0.3333333333333333,
+          "n": 69,
+          "net_expectancy_usdt": -0.9152317188976803,
+          "net_usdt": -63.15098860393994,
+          "profit_factor": 0.18349661578460352,
+          "wins": 14
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.14746505049300396,
+          "gross_usdt": -22.267222624443598,
+          "initial_stop_rate": 0.5695364238410596,
+          "losses": 88,
+          "median_mae_r": -1.0243902439024266,
+          "median_mfe_r": 0.7713498622589824,
+          "mfe_ge_1r_rate": 0.4370860927152318,
+          "n": 151,
+          "net_expectancy_usdt": -0.5394374527203795,
+          "net_usdt": -81.45505536077728,
+          "profit_factor": 0.4465984619889391,
+          "wins": 63
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.46291183433326266,
+          "gross_usdt": -84.2499538486538,
+          "initial_stop_rate": 0.6538461538461539,
+          "losses": 123,
+          "median_mae_r": -1.0699680473558675,
+          "median_mfe_r": 0.5186963979416848,
+          "mfe_ge_1r_rate": 0.3516483516483517,
+          "n": 182,
+          "net_expectancy_usdt": -0.8351120848834961,
+          "net_usdt": -151.9903994487963,
+          "profit_factor": 0.2705911120804751,
+          "wins": 59
+        }
+      }
+    },
+    "utc_session": {
+      "asia": {
+        "audit": {
+          "gross_expectancy_usdt": -0.1341189996704128,
+          "gross_usdt": -6.16947398483899,
+          "initial_stop_rate": 0.5,
+          "losses": 29,
+          "median_mae_r": -0.9358881547405139,
+          "median_mfe_r": 1.0466945046337033,
+          "mfe_ge_1r_rate": 0.5217391304347826,
+          "n": 46,
+          "net_expectancy_usdt": -0.49254838507867305,
+          "net_usdt": -22.657225713618963,
+          "profit_factor": 0.4452009881559748,
+          "wins": 17
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.01200858319332302,
+          "gross_usdt": 1.1408154033656843,
+          "initial_stop_rate": 0.5052631578947369,
+          "losses": 51,
+          "median_mae_r": -1.0115183246072954,
+          "median_mfe_r": 1.0280777537796895,
+          "mfe_ge_1r_rate": 0.5052631578947369,
+          "n": 95,
+          "net_expectancy_usdt": -0.3552969907934949,
+          "net_usdt": -33.753214125382016,
+          "profit_factor": 0.5818584481228614,
+          "wins": 44
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.545719671703968,
+          "gross_usdt": -58.937724544028534,
+          "initial_stop_rate": 0.6851851851851852,
+          "losses": 77,
+          "median_mae_r": -1.1496294301303789,
+          "median_mfe_r": 0.4059005981897569,
+          "mfe_ge_1r_rate": 0.3148148148148148,
+          "n": 108,
+          "net_expectancy_usdt": -0.9134155447798302,
+          "net_usdt": -98.64887883622166,
+          "profit_factor": 0.2456388607408055,
+          "wins": 31
+        }
+      },
+      "europe": {
+        "audit": {
+          "gross_expectancy_usdt": -0.3184383102182593,
+          "gross_usdt": -22.927558335714675,
+          "initial_stop_rate": 0.625,
+          "losses": 47,
+          "median_mae_r": -1.0708253209085608,
+          "median_mfe_r": 0.6774011299435223,
+          "mfe_ge_1r_rate": 0.375,
+          "n": 72,
+          "net_expectancy_usdt": -0.7073855002953142,
+          "net_usdt": -50.93175602126262,
+          "profit_factor": 0.32177194579809665,
+          "wins": 25
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.08637500924963493,
+          "gross_usdt": -10.96962617470364,
+          "initial_stop_rate": 0.5196850393700787,
+          "losses": 75,
+          "median_mae_r": -1.019157088122598,
+          "median_mfe_r": 0.9545454545454474,
+          "mfe_ge_1r_rate": 0.4881889763779528,
+          "n": 127,
+          "net_expectancy_usdt": -0.46607710776104794,
+          "net_usdt": -59.1917926856531,
+          "profit_factor": 0.4937002770460552,
+          "wins": 52
+        },
+        "validation": {
+          "gross_expectancy_usdt": 0.10976131621191759,
+          "gross_usdt": 8.122337399681903,
+          "initial_stop_rate": 0.44594594594594594,
+          "losses": 38,
+          "median_mae_r": -0.9478466970828381,
+          "median_mfe_r": 1.1296060957192948,
+          "mfe_ge_1r_rate": 0.581081081081081,
+          "n": 74,
+          "net_expectancy_usdt": -0.2456072780985999,
+          "net_usdt": -18.17493857929639,
+          "profit_factor": 0.6836201967732002,
+          "wins": 36
+        }
+      },
+      "us": {
+        "audit": {
+          "gross_expectancy_usdt": -0.3516085037218698,
+          "gross_usdt": -16.173991171206012,
+          "initial_stop_rate": 0.6304347826086957,
+          "losses": 34,
+          "median_mae_r": -1.088376987454574,
+          "median_mfe_r": 0.6288228323626561,
+          "mfe_ge_1r_rate": 0.3695652173913043,
+          "n": 46,
+          "net_expectancy_usdt": -0.7724409933739737,
+          "net_usdt": -35.53228569520279,
+          "profit_factor": 0.2224412461113404,
+          "wins": 12
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.5109205731517006,
+          "gross_usdt": 48.026533876259855,
+          "initial_stop_rate": 0.5212765957446809,
+          "losses": 52,
+          "median_mae_r": -1.010232205459367,
+          "median_mfe_r": 0.9782346167888325,
+          "mfe_ge_1r_rate": 0.4787234042553192,
+          "n": 94,
+          "net_expectancy_usdt": 0.13565147519765527,
+          "net_usdt": 12.751238668579596,
+          "profit_factor": 1.1565355005859275,
+          "wins": 42
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.5249254591209368,
+          "gross_usdt": -43.56881310703776,
+          "initial_stop_rate": 0.6626506024096386,
+          "losses": 58,
+          "median_mae_r": -1.0501067181624166,
+          "median_mfe_r": 0.506388834283462,
+          "mfe_ge_1r_rate": 0.3373493975903614,
+          "n": 83,
+          "net_expectancy_usdt": -0.865435364439165,
+          "net_usdt": -71.8311352484507,
+          "profit_factor": 0.2361953856033924,
+          "wins": 25
+        }
+      }
+    }
+  },
+  "capacity": {
+    "event_count": 745,
+    "matched_plan_count": 745,
+    "missing_plan_count": 0
+  },
+  "contract": {
+    "candidate_pass": "validation and audit each n>=30 and gross/net expectancy >0",
+    "feature_policy": "fixed economic/market-structure bins; no outcome-trained threshold search",
+    "splits": {
+      "audit": "[2026-07-01,2026-07-25)",
+      "train": "[2026-05-04,2026-06-01)",
+      "validation": "[2026-06-01,2026-07-01)"
+    }
+  },
+  "limitations": [
+    "Current frozen universe membership is survivorship-biased.",
+    "Historical spread, depth and Demo/public basis remain unavailable.",
+    "Mechanism checks are retrospective diagnostics, not promotion tests.",
+    "A positive diagnostic would require a new frozen prospective contract and replay."
+  ],
+  "lineage": {
+    "events_sha256": "9ff15f20e71163535d86ce3c56aa6bf33e604670de8cf7640a3f3354167a583e",
+    "registry_sha256": "45c765166a89a71bacc63b6b2b70de92928538a2a3e5a6d151ca9194b8007b74",
+    "settings_sha256": "8eb3e48a7a522db09ddae524c175373fed0b49aa11846622544991dfbd519b9c",
+    "universe_sha256": "2648d260d59600ed5148f16532ad0bfc021ecc84642bd4dfd23421d528664bd9"
+  },
+  "mechanisms": {
+    "btc_aligned": {
+      "splits": {
+        "audit": {
+          "gross_expectancy_usdt": -0.11990267539761354,
+          "gross_usdt": -9.592214031809082,
+          "initial_stop_rate": 0.55,
+          "losses": 50,
+          "median_mae_r": -1.0191167146680002,
+          "median_mfe_r": 0.8324267625243396,
+          "mfe_ge_1r_rate": 0.4625,
+          "n": 80,
+          "net_expectancy_usdt": -0.514265663832553,
+          "net_usdt": -41.14125310660424,
+          "profit_factor": 0.42816585013931613,
+          "wins": 30
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.1391676082610417,
+          "gross_usdt": -14.612598867409377,
+          "initial_stop_rate": 0.5523809523809524,
+          "losses": 65,
+          "median_mae_r": -1.044776119402993,
+          "median_mfe_r": 0.8468292682926856,
+          "mfe_ge_1r_rate": 0.4666666666666667,
+          "n": 105,
+          "net_expectancy_usdt": -0.533377636248254,
+          "net_usdt": -56.004651806066676,
+          "profit_factor": 0.4178860444169081,
+          "wins": 40
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.5722065955269308,
+          "gross_usdt": -78.96451018271645,
+          "initial_stop_rate": 0.6811594202898551,
+          "losses": 98,
+          "median_mae_r": -1.1261994629937429,
+          "median_mfe_r": 0.47949388626924566,
+          "mfe_ge_1r_rate": 0.3333333333333333,
+          "n": 138,
+          "net_expectancy_usdt": -0.9488539786168267,
+          "net_usdt": -130.94184904912208,
+          "profit_factor": 0.2148830568813738,
+          "wins": 40
+        }
+      },
+      "verdict": "FAIL_NO_STABLE_POSITIVE_EDGE"
+    },
+    "compact_high_participation": {
+      "splits": {
+        "audit": {
+          "gross_expectancy_usdt": -0.2581158572075935,
+          "gross_usdt": -33.29694557977957,
+          "initial_stop_rate": 0.6046511627906976,
+          "losses": 91,
+          "median_mae_r": -1.0799873537780642,
+          "median_mfe_r": 0.6666666666666781,
+          "mfe_ge_1r_rate": 0.40310077519379844,
+          "n": 129,
+          "net_expectancy_usdt": -0.6753738004648583,
+          "net_usdt": -87.12322025996671,
+          "profit_factor": 0.3193070464250668,
+          "wins": 38
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.22025350437258856,
+          "gross_usdt": 52.20008053630349,
+          "initial_stop_rate": 0.5147679324894515,
+          "losses": 137,
+          "median_mae_r": -1.0137420718816028,
+          "median_mfe_r": 0.9821989528795635,
+          "mfe_ge_1r_rate": 0.4936708860759494,
+          "n": 237,
+          "net_expectancy_usdt": -0.18785399090305052,
+          "net_usdt": -44.52139584402297,
+          "profit_factor": 0.7866027794623996,
+          "wins": 100
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.340558238192529,
+          "gross_usdt": -70.83611354404603,
+          "initial_stop_rate": 0.6298076923076923,
+          "losses": 139,
+          "median_mae_r": -1.0700355811304783,
+          "median_mfe_r": 0.561801225494619,
+          "mfe_ge_1r_rate": 0.375,
+          "n": 208,
+          "net_expectancy_usdt": -0.72215851017479,
+          "net_usdt": -150.2089701163563,
+          "profit_factor": 0.3445331834456018,
+          "wins": 69
+        }
+      },
+      "verdict": "FAIL_NO_STABLE_POSITIVE_EDGE"
+    },
+    "liquid_compact_breakout": {
+      "splits": {
+        "audit": {
+          "gross_expectancy_usdt": -0.3753205852576198,
+          "gross_usdt": -21.39327335968433,
+          "initial_stop_rate": 0.6666666666666666,
+          "losses": 44,
+          "median_mae_r": -1.0890346766635335,
+          "median_mfe_r": 0.5474860335195553,
+          "mfe_ge_1r_rate": 0.3333333333333333,
+          "n": 57,
+          "net_expectancy_usdt": -0.8096083499366213,
+          "net_usdt": -46.14767594638741,
+          "profit_factor": 0.23496404253844555,
+          "wins": 13
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.2743471387241677,
+          "gross_usdt": 30.726879537106775,
+          "initial_stop_rate": 0.5357142857142857,
+          "losses": 69,
+          "median_mae_r": -1.0273074966174969,
+          "median_mfe_r": 0.9035154282644501,
+          "mfe_ge_1r_rate": 0.4732142857142857,
+          "n": 112,
+          "net_expectancy_usdt": -0.15154831526804108,
+          "net_usdt": -16.973411310020605,
+          "profit_factor": 0.8326033557396141,
+          "wins": 43
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.31119290592819066,
+          "gross_usdt": -30.808097686890875,
+          "initial_stop_rate": 0.6363636363636364,
+          "losses": 67,
+          "median_mae_r": -1.0781990521327056,
+          "median_mfe_r": 0.5302593659942482,
+          "mfe_ge_1r_rate": 0.36363636363636365,
+          "n": 99,
+          "net_expectancy_usdt": -0.7197701330154017,
+          "net_usdt": -71.25724316852475,
+          "profit_factor": 0.3647636676524915,
+          "wins": 32
+        }
+      },
+      "verdict": "FAIL_NO_STABLE_POSITIVE_EDGE"
+    },
+    "low_risk_strong_breakout": {
+      "splits": {
+        "audit": {
+          "gross_expectancy_usdt": -0.09592619397539048,
+          "gross_usdt": -9.592619397539048,
+          "initial_stop_rate": 0.56,
+          "losses": 65,
+          "median_mae_r": -1.0384972353870654,
+          "median_mfe_r": 0.7573642157614444,
+          "mfe_ge_1r_rate": 0.44,
+          "n": 100,
+          "net_expectancy_usdt": -0.530921840831774,
+          "net_usdt": -53.09218408317739,
+          "profit_factor": 0.41872894977977243,
+          "wins": 35
+        },
+        "train": {
+          "gross_expectancy_usdt": -0.09285572772192155,
+          "gross_usdt": -20.42826009882274,
+          "initial_stop_rate": 0.5454545454545454,
+          "losses": 132,
+          "median_mae_r": -1.0243902439024382,
+          "median_mfe_r": 0.8844497393894311,
+          "mfe_ge_1r_rate": 0.4636363636363636,
+          "n": 220,
+          "net_expectancy_usdt": -0.5073137824833135,
+          "net_usdt": -111.60903214632893,
+          "profit_factor": 0.4601338605399888,
+          "wins": 88
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.2971305216728074,
+          "gross_usdt": -46.35236138095795,
+          "initial_stop_rate": 0.6025641025641025,
+          "losses": 98,
+          "median_mae_r": -1.0528519772558909,
+          "median_mfe_r": 0.6323229583367509,
+          "mfe_ge_1r_rate": 0.41025641025641024,
+          "n": 156,
+          "net_expectancy_usdt": -0.7025718698032944,
+          "net_usdt": -109.60121168931393,
+          "profit_factor": 0.3421689384491592,
+          "wins": 58
+        }
+      },
+      "verdict": "FAIL_NO_STABLE_POSITIVE_EDGE"
+    },
+    "strong_compact_breakout": {
+      "splits": {
+        "audit": {
+          "gross_expectancy_usdt": -0.1386448769690825,
+          "gross_usdt": -7.486823356330459,
+          "initial_stop_rate": 0.5925925925925926,
+          "losses": 36,
+          "median_mae_r": -1.0850740155637402,
+          "median_mfe_r": 0.6623655913978554,
+          "mfe_ge_1r_rate": 0.4074074074074074,
+          "n": 54,
+          "net_expectancy_usdt": -0.5281703784289199,
+          "net_usdt": -28.52120043516167,
+          "profit_factor": 0.46710238452176767,
+          "wins": 18
+        },
+        "train": {
+          "gross_expectancy_usdt": 0.43155499343377723,
+          "gross_usdt": 54.807484166089715,
+          "initial_stop_rate": 0.5196850393700787,
+          "losses": 73,
+          "median_mae_r": -1.022987229317058,
+          "median_mfe_r": 0.9898989898989883,
+          "mfe_ge_1r_rate": 0.49606299212598426,
+          "n": 127,
+          "net_expectancy_usdt": 0.05113923510753232,
+          "net_usdt": 6.494682858656606,
+          "profit_factor": 1.0566605061496444,
+          "wins": 54
+        },
+        "validation": {
+          "gross_expectancy_usdt": -0.41317915654559073,
+          "gross_usdt": -43.38381143728703,
+          "initial_stop_rate": 0.6666666666666666,
+          "losses": 72,
+          "median_mae_r": -1.0769230769230749,
+          "median_mfe_r": 0.5090909090909151,
+          "mfe_ge_1r_rate": 0.3333333333333333,
+          "n": 105,
+          "net_expectancy_usdt": -0.7817008965336648,
+          "net_usdt": -82.07859413603482,
+          "profit_factor": 0.3468619936145667,
+          "wins": 33
+        }
+      },
+      "verdict": "FAIL_NO_STABLE_POSITIVE_EDGE"
+    }
+  },
+  "overall": {
+    "audit": {
+      "gross_expectancy_usdt": -0.27604282616926634,
+      "gross_usdt": -45.27102349175968,
+      "initial_stop_rate": 0.5914634146341463,
+      "losses": 110,
+      "median_mae_r": -1.046265113098211,
+      "median_mfe_r": 0.7360208764215873,
+      "mfe_ge_1r_rate": 0.4146341463414634,
+      "n": 164,
+      "net_expectancy_usdt": -0.6653735818907583,
+      "net_usdt": -109.12126743008437,
+      "profit_factor": 0.3248748946684665,
+      "wins": 54
+    },
+    "train": {
+      "gross_expectancy_usdt": 0.12087887058519588,
+      "gross_usdt": 38.1977231049219,
+      "initial_stop_rate": 0.5158227848101266,
+      "losses": 178,
+      "median_mae_r": -1.0135377026074703,
+      "median_mfe_r": 0.9782346167888325,
+      "mfe_ge_1r_rate": 0.49050632911392406,
+      "n": 316,
+      "net_expectancy_usdt": -0.2537777472862517,
+      "net_usdt": -80.19376814245551,
+      "profit_factor": 0.7126615205351648,
+      "wins": 138
+    },
+    "validation": {
+      "gross_expectancy_usdt": -0.35616679340145063,
+      "gross_usdt": -94.3842002513844,
+      "initial_stop_rate": 0.6113207547169811,
+      "losses": 173,
+      "median_mae_r": -1.0545094152626329,
+      "median_mfe_r": 0.5755785327424878,
+      "mfe_ge_1r_rate": 0.39622641509433965,
+      "n": 265,
+      "net_expectancy_usdt": -0.7119054817508255,
+      "net_usdt": -188.65495266396877,
+      "profit_factor": 0.3316314554004487,
+      "wins": 92
+    }
+  },
+  "report_payload_sha256": "f6870b64586b2c6e7cc773b7a5dc2946b5f65d9a64dbc80cc0d2b1842cc4d540",
+  "schema_version": "breakout_continuation_entry_diagnosis_v1",
+  "stamp": "EXPLORATORY_NOT_EXECUTION_AUTHORITY",
+  "verdict": "NO_STABLE_POSITIVE_ENTRY_MECHANISM_FOUND"
+}

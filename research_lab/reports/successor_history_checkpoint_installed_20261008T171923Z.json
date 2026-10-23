@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "tests": 54,
+  "skips": 0,
+  "original_hashes": {
+    "research_lab/cpc_successor_v1/entry_admission_v2.py": "ddc99e6b2b88fb9520a1d36bb8edbb05d61a50a29083bdc1058e1352e9442dba",
+    "research_lab/cpc_successor_v1/run_coverage_feed_v2.py": "d5d185ba32adfbf247b471fe15ca5611430e092005e885421bbaf640eeda9298"
+  },
+  "installed_hashes": {
+    "research_lab/cpc_successor_v1/entry_admission_v2.py": "dc9c2aed721e8632c8c43c9b819ac9a011698a61d5d68fff832b0ae8e0c3ef62",
+    "research_lab/cpc_successor_v1/run_coverage_feed_v2.py": "f45dc69fab1a34d4ec03ddf55e19992da13aef3488cd79a6adad7bd63196ae08",
+    "research_lab/cpc_successor_v1/history_checkpoint_v2.py": "f0a5570f9cbc1b615c84de9d26173c6b3c1c65dfd3d7607197e4afc32f720107",
+    "research_lab/cpc_successor_v1/tests/test_history_checkpoint_v2.py": "834578f25692be03b4161e27eb18275468ad79cf86a56b00650f6c8fd02c956e",
+    "research_lab/cpc_successor_v1/tests/test_history_checkpoint_worker_v2.py": "0d5964785d91b328589169cb4d6c044d3dd1cb74a5b381d6825d5eeee6da085a"
+  },
+  "boundary_hashes": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/successor_demo_consumer_v2.py": "ec7e28353f0e5da8bc8b5a13d075337f0e5348de6f9abb819d4a0551828136e4",
+    "execution_layer_v4/successor_demo_gateway_v2.py": "a7c292385d0c0fe3c7f9c49a3e4ee2a716b7a0ca329323a0e546d85c232944c5",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "66ae9cb5230d917090b1bbf8e1b0035579c412cb1d41529c953c6a45bed70aed",
+    "research_lab/config/cpc_successor_entry_window_v2.json": "5567657975b32079730088fe1fa197fbf97dc74dbddfcf65c546d59c75a8362c",
+    "research_lab/config/cpc_successor_coverage_feed_v2.json": "bf7aa21a0e204156ef862dfe6108674f11430376ed0deb3c098ca73722dba549",
+    "research_lab/config/cpc_successor_coverage_resources_full_universe.json": "48e4919cf4a970465145db5f930c44fb341055e19de8c09bd506d7407f3c144e",
+    "research_lab/config/cpc_successor_coverage_membership_full_universe.json": "225298be2cabe3a7d39717a33625c1a82501857e522864ac740915b12c61fd30"
+  },
+  "exchange_writes": 0,
+  "full_universe_retained": true,
+  "entry_ttl_unchanged_ms": 15000,
+  "history_truth_unchanged": true,
+  "financial_sources_unchanged": true,
+  "no_cached_close_admission": true,
+  "no_extra_binance_requests": true
+}

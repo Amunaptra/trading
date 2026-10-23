@@ -1,0 +1,87 @@
+{
+  "adapted_records": {
+    "OK_EVENT_DURING_REQUEST": 1,
+    "OK_LEGACY_PINNED_PRODUCER": 4549
+  },
+  "body_bytes_read": 3610588,
+  "captured_at": "2026-10-16T11:09:48.787191+00:00",
+  "coverage_readiness_sha256": "e2b29bc39569e37c3d46000ee844b0ab114cc578da217c31122677194e3ebc8f",
+  "database_bytes": 9220096,
+  "database_sha256": "89c451d4c21c41a4b1faa893bc999ae0a3c60dc6092fe375a2d261dfd7843d8a",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "full_oi_scan_repeated": false,
+  "global_oi_chain_audited": false,
+  "implementation_sha256": "c6fff069615bd78ae36628e7e84fd6eb297b4228b186e943949b2cb2c8bc9a08",
+  "invalid_target_records": {},
+  "joint_liquidation_eligibility_evaluated": false,
+  "legacy_producer_sha256": "8d4bf368245c7f4d8014c1130e9c20854446f94cf128208f9acd55e6421fb618",
+  "original_database_sha256": "945f752de3037234c88130569cf7b70701812e8d71227d0c2cea50edf8dac413",
+  "original_raw_or_read_model_modified": false,
+  "original_summary_sha256": "79749d4ab530117475e092b7b5dd1f6dac84bff145b304ea7933de8a80139b38",
+  "price_or_outcome_read": false,
+  "profiles": {
+    "BTCUSDT": {
+      "all_calendar": {
+        "age_le_10m": 3760,
+        "age_le_30m": 3794,
+        "age_le_5m": 3206,
+        "decisions": 3840,
+        "exact_1h_pair_known": 3834,
+        "exact_1h_positive_pair_age_le30m": 3788,
+        "known_observation": 3840
+      },
+      "first30_calendar_days": {
+        "age_le_10m": 2843,
+        "age_le_30m": 2875,
+        "age_le_5m": 2403,
+        "decisions": 2880,
+        "exact_1h_pair_known": 2874,
+        "exact_1h_positive_pair_age_le30m": 2869,
+        "known_observation": 2880
+      },
+      "records": 12262,
+      "subsequent_calendar_days": {
+        "age_le_10m": 917,
+        "age_le_30m": 919,
+        "age_le_5m": 803,
+        "decisions": 960,
+        "exact_1h_pair_known": 960,
+        "exact_1h_positive_pair_age_le30m": 919,
+        "known_observation": 960
+      }
+    },
+    "ETHUSDT": {
+      "all_calendar": {
+        "age_le_10m": 3765,
+        "age_le_30m": 3793,
+        "age_le_5m": 3245,
+        "decisions": 3840,
+        "exact_1h_pair_known": 3834,
+        "exact_1h_positive_pair_age_le30m": 3787,
+        "known_observation": 3840
+      },
+      "first30_calendar_days": {
+        "age_le_10m": 2848,
+        "age_le_30m": 2874,
+        "age_le_5m": 2435,
+        "decisions": 2880,
+        "exact_1h_pair_known": 2874,
+        "exact_1h_positive_pair_age_le30m": 2868,
+        "known_observation": 2880
+      },
+      "records": 12261,
+      "subsequent_calendar_days": {
+        "age_le_10m": 917,
+        "age_le_30m": 919,
+        "age_le_5m": 810,
+        "decisions": 960,
+        "exact_1h_pair_known": 960,
+        "exact_1h_positive_pair_age_le30m": 919,
+        "known_observation": 960
+      }
+    }
+  },
+  "runtime_authority": "NONE",
+  "runtime_changes": 0
+}

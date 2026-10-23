@@ -1,0 +1,43 @@
+{
+  "schema_version": "ProductionPublicCorrectionDeltaReviewV2_3",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "reviewer": {
+    "role": "independent Codex adversarial subagent",
+    "agent_id": "019fa93a-9885-7e30-a6b3-a3ffa39bc0ad"
+  },
+  "reviewed_artifacts": {
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionContractV2_3.yaml": "81d8c99fc125695265bb6941c489126d21e7fb0cb27c47f766ac6a8b1bbc12b5",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionCardV2_3.yaml": "d3281bb99ec61866276eb63ffb6d31c6a0221b922677a8d5f6fa4c50a55c2a64",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionClaudeReviewV2_3.json": "b2eb652d727f40091d990464ddab30dc1ddd19aba4b0aeaa5435d41bf910dce0"
+  },
+  "closed_findings": [
+    {
+      "source": "Claude LOW-1",
+      "finding": "old included exclusion_reason and market_regime compute-input ambiguity",
+      "closure": "compute_input_use FORBIDDEN and fresh-compute-before-comparison sequencing"
+    },
+    {
+      "source": "Claude LOW-2 and independent delta HIGH",
+      "finding": "incomplete direct and transitive frozen compute hash floor",
+      "closure": "nine frozen source hashes plus direct function reuse and formula-duplication prohibition"
+    },
+    {
+      "source": "independent delta LOW",
+      "finding": "Claude review lineage was not recorded",
+      "closure": "exact pre-amendment reviewed hashes and limited-scope Claude PASS statement recorded separately"
+    }
+  ],
+  "hash_revalidation": {
+    "frozen_source_files_checked": 9,
+    "all_match": true
+  },
+  "findings": {
+    "blocker": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "verdict": "PASS_PRE_SEAL_DELTA",
+  "created_at_utc": "2026-07-28T17:34:00Z"
+}

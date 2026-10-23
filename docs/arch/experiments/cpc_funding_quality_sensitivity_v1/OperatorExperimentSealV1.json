@@ -1,0 +1,21 @@
+{
+  "schema_version": "CPCFundingQualitySensitivityOperatorExperimentSealV1",
+  "experiment_id": "cpc_funding_quality_sensitivity_v1",
+  "sealed_at_utc": "2026-09-20T00:00:00Z",
+  "approval_basis": "Operator explicitly approved the retrospective test and delegated implementation review in the current project conversation.",
+  "authority": "RESEARCH_ONLY",
+  "runtime_authority": "NONE",
+  "demo_execution_authority": "NONE",
+  "capital_authority": "NONE",
+  "absolute_funding_authority": "TELEMETRY_ONLY",
+  "sealed_files_sha256": {
+    "docs/arch/experiments/cpc_funding_quality_sensitivity_v1/ExperimentSpecV1.yaml": "f65a0ad3cba79e256340e6414e94e05bbdadca30038eb91704835e00354d0aaa",
+    "docs/arch/experiments/cpc_funding_quality_sensitivity_v1/FalsifiabilityCardV1.yaml": "73390f22ba030970f66513fe3669c5931d8e3439bf90df6399d249ae64522e4e",
+    "docs/arch/experiments/cpc_funding_quality_sensitivity_v1/DatasetSnapshotSealV1.json": "cf7f65c4a10fe14a36e3341c37861ed53e48cfcfcd87ab846ab73f2f524a8e6f",
+    "research_lab/validation_harness/cpc_funding_quality_sensitivity_v1/funding_quality.py": "96a7085ec0a099fae5e305f14358e408d196e194e9ef6bdc009e1d665bd1ae3a",
+    "research_lab/validation_harness/cpc_funding_quality_sensitivity_v1/paired_panel.py": "c0be939db13dda89b1d4f2ffa81b444afa82622da76d2c28399792cc27272b4a",
+    "research_lab/validation_harness/cpc_funding_quality_sensitivity_v1/run_paired_replay.py": "4616b83f6cf2bc9245b8e30a5ce0436e973ad250a4f6bc620f6c48c649f61f05"
+  },
+  "result_boundary": "RETROSPECTIVE_SENSITIVITY_ONLY",
+  "sealed_v1_verdict_mutation": "FORBIDDEN"
+}

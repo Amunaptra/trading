@@ -1,0 +1,56 @@
+{
+  "schema_version": "candidate_prebuild_spec_v1",
+  "candidate_id": "HYP-FACTOR-NEUTRAL-RESIDUAL-0006-V0",
+  "status": "FROZEN_PRE_OUTCOME_READY_FOR_DEVELOPMENT",
+  "runtime_authority": "NONE",
+  "economic_mechanism": "A temporary idiosyncratic altcoin return dislocation may converge after removing its rolling BTC market beta.",
+  "novelty_boundary": "Trades a hedged residual, not absolute-price mean reversion, directional ranking, trend or lead-lag.",
+  "data": {
+    "source": "sealed core-10 Binance USD-M official monthly 1h klines and funding",
+    "readable_partition": "DEVELOPMENT_ONLY_[2025-02-01,2025-12-26)",
+    "validation_read": false,
+    "holdout_read": false,
+    "btc_symbol": "BTCUSDT",
+    "alt_symbols": ["ADAUSDT", "AVAXUSDT", "BNBUSDT", "DOGEUSDT", "ETHUSDT", "LINKUSDT", "SOLUSDT", "SUIUSDT", "XRPUSDT"]
+  },
+  "model": {
+    "return": "close_to_close_log_return_1h",
+    "ols": "r_alt=alpha+beta*r_BTC+residual",
+    "lookback_hours": 1440,
+    "update_frequency": "daily at 00:00 UTC using only timestamps strictly before the update",
+    "beta_rule": "finite beta > 0; no clipping or optimization",
+    "residual_measure": "sum of the last 6 completed hourly residuals",
+    "z_distribution": "trailing 1440 hourly causal 6h residual sums, shifted one hour, ddof=0",
+    "entry_threshold": 2.0,
+    "trial_count": 1
+  },
+  "signal_and_position": {
+    "z_gte_positive_2": "short alt, long beta-weight BTC",
+    "z_lte_negative_2": "long alt, short beta-weight BTC",
+    "weights": "alt absolute notional=1.0; BTC signed notional=-alt_side*beta; PnL and costs reported per 1.0 alt notional",
+    "decision": "after closed 1h bar",
+    "entry": "next 1h open for both legs",
+    "exit": "first next-open after causal z crosses zero, otherwise next-open after 12 completed holding hours",
+    "overlap": "no overlapping episode for the same alt",
+    "forbidden": ["threshold grid", "beta-window grid", "sign flip", "outcome-based alt removal", "TP/SL sibling"]
+  },
+  "cost_model": {
+    "contract": "CostModelV2",
+    "base_per_leg_roundtrip_bps": {"commission": 10.0, "spread": 6.0, "slippage": 10.0, "quality": "ESTIMATED"},
+    "stress_per_leg_roundtrip_bps": {"commission": 10.0, "spread": 9.0, "slippage": 20.0, "quality": "ESTIMATED"},
+    "funding": "exact signed PIT cashflow per leg and holding timestamp",
+    "normalization": "total pair cost per 1.0 alt notional = alt_leg_cost + abs(beta)*btc_leg_cost"
+  },
+  "minimum_sample": {"total_nonoverlapping_events": 200, "alts_required": 6, "events_per_required_alt": 20},
+  "development_gate": {
+    "gross_clears_deterministic_multileg_fee_floor": true,
+    "baseline_net_expectancy_bps": ">0",
+    "stress_net_expectancy_bps": ">0",
+    "whole_7_calendar_day_block_bootstrap_net_lcb95_bps": ">0",
+    "same_economic_sign_alts_min": 6,
+    "max_alt_positive_pnl_share": 0.35
+  },
+  "failure_status": "FALSIFIED_LOCAL_RELATIVE_VALUE",
+  "reopen_condition": "PIT universe becomes available or at least 12 new months; threshold/window retuning is forbidden.",
+  "promotion_boundary": "A Development pass freezes signal, execution observation and costs before a single Validation read. Two-leg V4 authority remains separately blocked."
+}

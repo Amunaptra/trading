@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "tests": 59,
+  "skips": 0,
+  "original_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "4af93e13e07e13ea9efdf27696ab8c0ca2a5ee682daec4c1377f9f23a60a51c0"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "b953d54f6e6717379d6b42382b3beadfb8a58f9f6924c446954ba00396a0a791",
+    "execution_layer_v4/tests/test_closed_parallel_reads.py": "7166512877952d87acfabf7bdc1398833a71360725d7c49c5574847f264c1a98"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "restarts": 0,
+  "history_rewritten": false,
+  "legacy_interval_seconds_default": 900,
+  "bounded_get_workers": 4,
+  "single_financial_writer": true,
+  "full_attribution_bounds_preserved": true,
+  "no_speculative_algo_reads": true,
+  "bounded_transport_get_retry": 1,
+  "financial_history_untouched": true,
+  "entry_and_protection_source_untouched": true,
+  "actual_read_only_proof": "/srv/ai-server/trading/backups/closed_parallel_actual_20261007T180836Z/proof.json",
+  "actual_closed_rows": 8,
+  "actual_projection_parity": true
+}

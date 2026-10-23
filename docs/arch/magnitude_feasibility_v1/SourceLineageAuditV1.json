@@ -1,0 +1,112 @@
+{
+  "schema_version": "SourceLineageAuditV1",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "created_at": "2026-07-27T15:16:00Z",
+  "question": "What market-data source produced the frozen MagnitudeFeasibilityV1 input snapshot, and is a source-compatible coverage repair measurable?",
+  "verdict": "HOMOGENEOUS_PRODUCTION_EVIDENCE",
+  "scope": {
+    "snapshot_manifest_sha256": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "window": "[2026-02-11T00:00:00Z,2026-07-27T00:00:00Z)",
+    "symbols": 464,
+    "planes": [
+      "klines",
+      "funding",
+      "open_interest"
+    ]
+  },
+  "writer_evidence": {
+    "research_pipeline": "trading-research-daily-pipeline.timer",
+    "collector_is_separate_hot_path": true,
+    "collector_writes_research_parquet": false,
+    "writers": [
+      {
+        "path": "data_lake/scripts/update_recent_klines_api.py",
+        "sha256": "a992bbdf2ff37f28a0fe3514127b094b149d96d9561fb7e600f5dab757eab0b7",
+        "source": "https://fapi.binance.com/fapi/v1/klines"
+      },
+      {
+        "path": "data_lake/scripts/download_binance_klines.py",
+        "sha256": "ad87c87e25cfa91a35f0457c1e245eb631e6090125ae7a3800d4a3dcb2e5abb0",
+        "source": "https://data.binance.vision/data/futures/um"
+      },
+      {
+        "path": "data_lake/scripts/update_market_flow_api.py",
+        "sha256": "0afcc3ea00d88ed881b591fb7e4ab73425e2426d08d922e8e4d7c186cf2aa4e6",
+        "source": "https://fapi.binance.com"
+      },
+      {
+        "path": "data_lake/scripts/update_open_interest_recent.py",
+        "sha256": "3cd4b78f0675a187da6024d753366cf3473e31895f07b7e14681a9f5791434d3",
+        "source": "https://fapi.binance.com"
+      }
+    ]
+  },
+  "value_reconciliation": {
+    "cross_date_core_sample": {
+      "bars": 20,
+      "symbols": [
+        "BTCUSDT",
+        "ETHUSDT"
+      ],
+      "timeframes": [
+        "15m",
+        "1h"
+      ],
+      "production_exact": 20,
+      "demo_exact": 0,
+      "fields": "OHLC, volume, close_time, quote_volume, trade_count, taker_buy_base, taker_buy_quote"
+    },
+    "deterministic_breadth_sample": {
+      "symbols": 120,
+      "timeframe": "1h",
+      "production_exact": 120,
+      "mismatches": 0,
+      "transient_url_errors_retried": 22,
+      "transient_retry_exact": 22
+    }
+  },
+  "source_capacity": {
+    "production_exchange_info_for_frozen_symbols": {
+      "TRADING": 443,
+      "SETTLING": 20,
+      "ABSENT": 1
+    },
+    "demo_non_trading_or_absent_symbols_probed": 30,
+    "production_kline_available": 29,
+    "production_funding_available": 30,
+    "only_current_production_kline_absent": "AERGOUSDT",
+    "aergo_binance_vision_2026_06_15m_http": 200,
+    "aergo_binance_vision_2026_06_1h_http": 200,
+    "aergo_only_path_gap_lower_bounds": {
+      "15m_to_1h": 0.002255217769465864,
+      "1h_to_4h": 0.002255241028884962
+    },
+    "frozen_path_gap_gate": 0.01,
+    "capacity_conclusion": "A separately sealed production-public plus Binance Vision repair is technically measurable; the demo-only source-capacity failure does not apply."
+  },
+  "corrections": [
+    "DataCoverageRepairV1 remains a valid falsification of the demo-only repair source.",
+    "DataCoverageRepairV1 must not be interpreted as evidence that the frozen research snapshot is demo data.",
+    "MagnitudeFeasibilityV1 run1 is a production-public market-data base-rate measurement.",
+    "A production-source repair requires a new contract, countersign and operator seal; the failed demo contract cannot be silently relaxed."
+  ],
+  "caveats": [
+    "Parquet rows do not carry a per-row source field.",
+    "The production conclusion combines writer-chain proof with deterministic reconciliation sampling; it is not an exhaustive census of every row.",
+    "Two production sub-sources exist: fapi REST and Binance Vision archives. Any overlap conflict must fail closed.",
+    "No execution, account, order, V4, Shadow, collector or capital path was exercised."
+  ],
+  "independent_review": {
+    "reviewer": "Claude",
+    "round_1_withdrawn": "LINEAGE_MIXED",
+    "round_2_verdict": "HOMOGENEOUS_PRODUCTION_EVIDENCE",
+    "notes": "Claude confirmed the demo ws_collector hot path and the production research data-lake writers are separate stores."
+  },
+  "restore_point": "/mnt/usbbackup/trading_restore_points/20260727T151600Z_production_lineage_repair_v2_prechange",
+  "signature": {
+    "signer": "OpenAI Codex",
+    "method": "sha256-canonical-json-without-signature",
+    "value": "bcc0f17657df966bab562a93b3a5a49a197f4bab00af2f6b5b1c39d141f63af5"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "archive_categories": {
+    "futures_um_monthly": [
+      "data/futures/um/monthly/aggTrades/",
+      "data/futures/um/monthly/bookTicker/",
+      "data/futures/um/monthly/fundingRate/",
+      "data/futures/um/monthly/indexPriceKlines/",
+      "data/futures/um/monthly/klines/",
+      "data/futures/um/monthly/markPriceKlines/",
+      "data/futures/um/monthly/premiumIndexKlines/",
+      "data/futures/um/monthly/trades/"
+    ],
+    "spot_monthly": [
+      "data/spot/monthly/aggTrades/",
+      "data/spot/monthly/klines/",
+      "data/spot/monthly/trades/"
+    ]
+  },
+  "candidate_id": "HYP-PERP-BASIS-CONVERGENCE-0005-V0",
+  "candidate_spec_sha256": "b53c4be25e5593408391c2692406209d9e01f0e98fa95417b5dab00c360bbe48",
+  "components": {
+    "funding_schedule": {
+      "available_archives": 110,
+      "available_bytes": 98824,
+      "complete": true,
+      "expected_archives": 110,
+      "latest_available_key_sample": [
+        "data/futures/um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-05.zip",
+        "data/futures/um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-06.zip",
+        "data/futures/um/monthly/fundingRate/XRPUSDT/XRPUSDT-fundingRate-2026-07.zip"
+      ],
+      "missing_sample": []
+    },
+    "index_price": {
+      "available_archives": 110,
+      "available_bytes": 22959002,
+      "complete": true,
+      "expected_archives": 110,
+      "latest_available_key_sample": [
+        "data/futures/um/monthly/indexPriceKlines/XRPUSDT/5m/XRPUSDT-5m-2026-05.zip",
+        "data/futures/um/monthly/indexPriceKlines/XRPUSDT/5m/XRPUSDT-5m-2026-06.zip",
+        "data/futures/um/monthly/indexPriceKlines/XRPUSDT/5m/XRPUSDT-5m-2026-07.zip"
+      ],
+      "missing_sample": []
+    },
+    "perpetual_book_ticker": {
+      "available_archives": 0,
+      "available_bytes": 0,
+      "complete": false,
+      "expected_archives": 110,
+      "latest_available_key_sample": [
+        "data/futures/um/monthly/bookTicker/XRPUSDT/XRPUSDT-bookTicker-2024-02.zip",
+        "data/futures/um/monthly/bookTicker/XRPUSDT/XRPUSDT-bookTicker-2024-03.zip",
+        "data/futures/um/monthly/bookTicker/XRPUSDT/XRPUSDT-bookTicker-2024-04.zip"
+      ],
+      "missing_sample": [
+        "data/futures/um/monthly/bookTicker/ADAUSDT/ADAUSDT-bookTicker-2025-02.zip",
+        "data/futures/um/monthly/bookTicker/ADAUSDT/ADAUSDT-bookTicker-2025-03.zip",
+        "data/futures/um/monthly/bookTicker/ADAUSDT/ADAUSDT-bookTicker-2025-04.zip",
+        "data/futures/um/monthly/bookTicker/ADAUSDT/ADAUSDT-bookTicker-2025-05.zip",
+        "data/futures/um/monthly/bookTicker/ADAUSDT/ADAUSDT-bookTicker-2025-06.zip"
+      ]
+    },
+    "perpetual_mark": {
+      "available_archives": 110,
+      "available_bytes": 21277332,
+      "complete": true,
+      "expected_archives": 110,
+      "latest_available_key_sample": [
+        "data/futures/um/monthly/markPriceKlines/XRPUSDT/5m/XRPUSDT-5m-2026-05.zip",
+        "data/futures/um/monthly/markPriceKlines/XRPUSDT/5m/XRPUSDT-5m-2026-06.zip",
+        "data/futures/um/monthly/markPriceKlines/XRPUSDT/5m/XRPUSDT-5m-2026-07.zip"
+      ],
+      "missing_sample": []
+    },
+    "premium_index": {
+      "available_archives": 110,
+      "available_bytes": 19774482,
+      "complete": true,
+      "expected_archives": 110,
+      "latest_available_key_sample": [
+        "data/futures/um/monthly/premiumIndexKlines/XRPUSDT/5m/XRPUSDT-5m-2026-05.zip",
+        "data/futures/um/monthly/premiumIndexKlines/XRPUSDT/5m/XRPUSDT-5m-2026-06.zip",
+        "data/futures/um/monthly/premiumIndexKlines/XRPUSDT/5m/XRPUSDT-5m-2026-07.zip"
+      ],
+      "missing_sample": []
+    },
+    "spot_price": {
+      "available_archives": 110,
+      "available_bytes": 43459475,
+      "complete": true,
+      "expected_archives": 110,
+      "latest_available_key_sample": [
+        "data/spot/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2026-05.zip",
+        "data/spot/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2026-06.zip",
+        "data/spot/monthly/klines/XRPUSDT/5m/XRPUSDT-5m-2026-07.zip"
+      ],
+      "missing_sample": []
+    }
+  },
+  "decision": {
+    "download_authorized": false,
+    "no_substitution": "OHLC, mark, index, premium, trades or aggregate trades are not executable BBO/depth evidence.",
+    "reason": "Required executable bid/ask and both-leg depth evidence is absent for the frozen Development window."
+  },
+  "generated_at": "2026-08-17T06:40:46.663332+00:00",
+  "manifest_payload_sha256": "f2d9b917881360c8f88ac245b378a5e3f0bb5c033440195c01c96d5f6e33d7a5",
+  "partition": "DEVELOPMENT_ONLY_NOT_READ",
+  "readiness": {
+    "candle_and_funding_inputs_complete": true,
+    "classification": "BLOCKED_DATA_NOT_READY",
+    "development_authorized": false,
+    "executable_inputs": {
+      "perpetual_depth": false,
+      "perpetual_executable_bid_ask": false,
+      "spot_depth": false,
+      "spot_executable_bid_ask": false
+    },
+    "hard_blockers": [
+      "perpetual_executable_bid_ask",
+      "spot_executable_bid_ask",
+      "perpetual_depth",
+      "spot_depth"
+    ],
+    "outcome_runs": 0
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "BasisDataReadinessAuditV1",
+  "scope": {
+    "months": [
+      "2025-02",
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12"
+    ],
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ],
+    "timeframe": "5m"
+  },
+  "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision"
+}

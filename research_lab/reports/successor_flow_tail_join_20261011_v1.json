@@ -1,0 +1,5745 @@
+{
+  "groups": [
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 9,
+      "common_known": 9,
+      "capped_states": {
+        "TARGET_FIRST": 3,
+        "STOP_FIRST": 6
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 2,
+        "STOP_FIRST": 7
+      },
+      "capped": {
+        "ideal_sum_r": "5.2033629266395E-14",
+        "gross_fraction_sum": "0.01284910712361125845970429772",
+        "mean_gross_basis_points": "14.27678569290139828856033080",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 3
+      },
+      "uncapped": {
+        "ideal_sum_r": "18.86987630366238176085374727",
+        "gross_fraction_sum": "0.1296204495282616627855564518",
+        "mean_gross_basis_points": "144.0227216980685142061738353",
+        "gross_fraction_without_top10": "1E-28",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 50,
+      "common_known": 50,
+      "capped_states": {
+        "STOP_FIRST": 34,
+        "TARGET_FIRST": 16
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 44,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-1.999999999999771597502983041",
+        "gross_fraction_sum": "-0.003074051548126427853388461770",
+        "mean_gross_basis_points": "-0.6148103096252855706776923540",
+        "gross_fraction_without_top10": "-0.1644339808480292044156671626",
+        "positive_count": 16
+      },
+      "uncapped": {
+        "ideal_sum_r": "2.01297203601156685193472154",
+        "gross_fraction_sum": "0.03260811564278143838860863048",
+        "mean_gross_basis_points": "6.521623128556287677721726096",
+        "gross_fraction_without_top10": "-0.2667614223190175074479277450",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 22,
+      "common_known": 22,
+      "capped_states": {
+        "STOP_FIRST": 13,
+        "TARGET_FIRST": 9
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 20,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "5.000000000000075500958413771",
+        "gross_fraction_sum": "0.07931891942974496795512020394",
+        "mean_gross_basis_points": "36.05405428624771270687281997",
+        "gross_fraction_without_top10": "-0.03488103744628978571423297656",
+        "positive_count": 9
+      },
+      "uncapped": {
+        "ideal_sum_r": "2.37103809246874091305612096",
+        "gross_fraction_sum": "0.1310666811201323065931697792",
+        "mean_gross_basis_points": "59.57576414551468481507717236",
+        "gross_fraction_without_top10": "-0.0609943605251756009996881059",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 108,
+      "common_known": 108,
+      "capped_states": {
+        "STOP_FIRST": 73,
+        "TARGET_FIRST": 35
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 87,
+        "HORIZON_MARK": 21
+      },
+      "capped": {
+        "ideal_sum_r": "-3.000000000001126980322457823",
+        "gross_fraction_sum": "-0.01577274996453158112793022863",
+        "mean_gross_basis_points": "-1.460439811530701956289835984",
+        "gross_fraction_without_top10": "-0.2123451915734224774118467243",
+        "positive_count": 35
+      },
+      "uncapped": {
+        "ideal_sum_r": "118.0026968083654566358275718",
+        "gross_fraction_sum": "0.6849564369258172929436653906",
+        "mean_gross_basis_points": "63.42189230794604564293198061",
+        "gross_fraction_without_top10": "-0.1762189441146343354386714304",
+        "positive_count": 21
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 9,
+      "common_known": 9,
+      "capped_states": {
+        "TARGET_FIRST": 3,
+        "STOP_FIRST": 6
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 2,
+        "STOP_FIRST": 7
+      },
+      "capped": {
+        "ideal_sum_r": "5.2033629266395E-14",
+        "gross_fraction_sum": "0.01284910712361125845970429772",
+        "mean_gross_basis_points": "14.27678569290139828856033080",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 3
+      },
+      "uncapped": {
+        "ideal_sum_r": "18.86987630366238176085374727",
+        "gross_fraction_sum": "0.1296204495282616627855564518",
+        "mean_gross_basis_points": "144.0227216980685142061738353",
+        "gross_fraction_without_top10": "1E-28",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 50,
+      "common_known": 50,
+      "capped_states": {
+        "STOP_FIRST": 34,
+        "TARGET_FIRST": 16
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 44,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-1.999999999999771597502983041",
+        "gross_fraction_sum": "-0.003074051548126427853388461770",
+        "mean_gross_basis_points": "-0.6148103096252855706776923540",
+        "gross_fraction_without_top10": "-0.1644339808480292044156671626",
+        "positive_count": 16
+      },
+      "uncapped": {
+        "ideal_sum_r": "2.01297203601156685193472154",
+        "gross_fraction_sum": "0.03260811564278143838860863048",
+        "mean_gross_basis_points": "6.521623128556287677721726096",
+        "gross_fraction_without_top10": "-0.2667614223190175074479277450",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 22,
+      "common_known": 22,
+      "capped_states": {
+        "STOP_FIRST": 13,
+        "TARGET_FIRST": 9
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 20,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "5.000000000000075500958413771",
+        "gross_fraction_sum": "0.07931891942974496795512020394",
+        "mean_gross_basis_points": "36.05405428624771270687281997",
+        "gross_fraction_without_top10": "-0.03488103744628978571423297656",
+        "positive_count": 9
+      },
+      "uncapped": {
+        "ideal_sum_r": "2.37103809246874091305612096",
+        "gross_fraction_sum": "0.1310666811201323065931697792",
+        "mean_gross_basis_points": "59.57576414551468481507717236",
+        "gross_fraction_without_top10": "-0.0609943605251756009996881059",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 108,
+      "common_known": 108,
+      "capped_states": {
+        "STOP_FIRST": 73,
+        "TARGET_FIRST": 35
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 87,
+        "HORIZON_MARK": 21
+      },
+      "capped": {
+        "ideal_sum_r": "-3.000000000001126980322457823",
+        "gross_fraction_sum": "-0.01577274996453158112793022863",
+        "mean_gross_basis_points": "-1.460439811530701956289835984",
+        "gross_fraction_without_top10": "-0.2123451915734224774118467243",
+        "positive_count": 35
+      },
+      "uncapped": {
+        "ideal_sum_r": "118.0026968083654566358275718",
+        "gross_fraction_sum": "0.6849564369258172929436653906",
+        "mean_gross_basis_points": "63.42189230794604564293198061",
+        "gross_fraction_without_top10": "-0.1762189441146343354386714304",
+        "positive_count": 21
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 8,
+      "common_known": 8,
+      "capped_states": {
+        "STOP_FIRST": 8
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 8
+      },
+      "capped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.03598494695618418404126221992",
+        "mean_gross_basis_points": "-44.98118369523023005157777490",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 0
+      },
+      "uncapped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.03598494695618418404126221992",
+        "mean_gross_basis_points": "-44.98118369523023005157777490",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 31,
+      "common_known": 31,
+      "capped_states": {
+        "STOP_FIRST": 20,
+        "TARGET_FIRST": 11
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 29,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "1.999999999999756736801110740",
+        "gross_fraction_sum": "0.05359470908963957067870018930",
+        "mean_gross_basis_points": "17.28861583536760344474199655",
+        "gross_fraction_without_top10": "-0.1303153297767804492567451575",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "-10.17360277996111363918421379",
+        "gross_fraction_sum": "-0.1105062255627027509625875989",
+        "mean_gross_basis_points": "-35.64716953635572611696374158",
+        "gross_fraction_without_top10": "-0.1806140366070081121202705176",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 22,
+      "common_known": 22,
+      "capped_states": {
+        "TARGET_FIRST": 11,
+        "STOP_FIRST": 11
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 21,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "10.99999999999962095674757143",
+        "gross_fraction_sum": "0.02268500383372133138165690073",
+        "mean_gross_basis_points": "10.31136537896424153711677306",
+        "gross_fraction_without_top10": "-0.03753700312641995728473509462",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16.47058823529411764705882353",
+        "gross_fraction_sum": "-0.04916150125764817542240809189",
+        "mean_gross_basis_points": "-22.34613693529462519200367813",
+        "gross_fraction_without_top10": "-0.05339781704868412783526909198",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 106,
+      "common_known": 106,
+      "capped_states": {
+        "STOP_FIRST": 77,
+        "TARGET_FIRST": 28,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 99,
+        "HORIZON_MARK": 7
+      },
+      "capped": {
+        "ideal_sum_r": "-20.29761904761900208452898093",
+        "gross_fraction_sum": "-0.2341238557916821790785382774",
+        "mean_gross_basis_points": "-22.08715620676246972439040353",
+        "gross_fraction_without_top10": "-0.4124148183026185450452500900",
+        "positive_count": 29
+      },
+      "uncapped": {
+        "ideal_sum_r": "-58.71199354282207154429764069",
+        "gross_fraction_sum": "-0.3431439414522326348887772785",
+        "mean_gross_basis_points": "-32.37206994832383348007332816",
+        "gross_fraction_without_top10": "-0.6048169473222291685293248726",
+        "positive_count": 7
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 8,
+      "common_known": 8,
+      "capped_states": {
+        "STOP_FIRST": 8
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 8
+      },
+      "capped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.03598494695618418404126221992",
+        "mean_gross_basis_points": "-44.98118369523023005157777490",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 0
+      },
+      "uncapped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.03598494695618418404126221992",
+        "mean_gross_basis_points": "-44.98118369523023005157777490",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 31,
+      "common_known": 31,
+      "capped_states": {
+        "STOP_FIRST": 20,
+        "TARGET_FIRST": 11
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 29,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "1.999999999999756736801110740",
+        "gross_fraction_sum": "0.05359470908963957067870018930",
+        "mean_gross_basis_points": "17.28861583536760344474199655",
+        "gross_fraction_without_top10": "-0.1303153297767804492567451575",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "-10.17360277996111363918421379",
+        "gross_fraction_sum": "-0.1105062255627027509625875989",
+        "mean_gross_basis_points": "-35.64716953635572611696374158",
+        "gross_fraction_without_top10": "-0.1806140366070081121202705176",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 22,
+      "common_known": 22,
+      "capped_states": {
+        "TARGET_FIRST": 11,
+        "STOP_FIRST": 11
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 21,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "10.99999999999962095674757143",
+        "gross_fraction_sum": "0.02268500383372133138165690073",
+        "mean_gross_basis_points": "10.31136537896424153711677306",
+        "gross_fraction_without_top10": "-0.03753700312641995728473509462",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16.47058823529411764705882353",
+        "gross_fraction_sum": "-0.04916150125764817542240809189",
+        "mean_gross_basis_points": "-22.34613693529462519200367813",
+        "gross_fraction_without_top10": "-0.05339781704868412783526909198",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-04",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 106,
+      "common_known": 106,
+      "capped_states": {
+        "STOP_FIRST": 77,
+        "TARGET_FIRST": 28,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 99,
+        "HORIZON_MARK": 7
+      },
+      "capped": {
+        "ideal_sum_r": "-20.29761904761900208452898093",
+        "gross_fraction_sum": "-0.2341238557916821790785382774",
+        "mean_gross_basis_points": "-22.08715620676246972439040353",
+        "gross_fraction_without_top10": "-0.4124148183026185450452500900",
+        "positive_count": 29
+      },
+      "uncapped": {
+        "ideal_sum_r": "-58.71199354282207154429764069",
+        "gross_fraction_sum": "-0.3431439414522326348887772785",
+        "mean_gross_basis_points": "-32.37206994832383348007332816",
+        "gross_fraction_without_top10": "-0.6048169473222291685293248726",
+        "positive_count": 7
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 24,
+      "common_known": 24,
+      "capped_states": {
+        "TARGET_FIRST": 7,
+        "STOP_FIRST": 17
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 22,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-2.999999999999876070600495761",
+        "gross_fraction_sum": "-0.007589765313293435918956825934",
+        "mean_gross_basis_points": "-3.162402213872264966232010806",
+        "gross_fraction_without_top10": "-0.07235132112489109620456303005",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "-0.83537442280666532824733989",
+        "gross_fraction_sum": "0.07188487133257496658235007422",
+        "mean_gross_basis_points": "29.95202972190623607597919759",
+        "gross_fraction_without_top10": "-0.07597223781238023487578895918",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 90,
+      "common_known": 90,
+      "capped_states": {
+        "TARGET_FIRST": 31,
+        "STOP_FIRST": 59
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 79,
+        "HORIZON_MARK": 11
+      },
+      "capped": {
+        "ideal_sum_r": "3.000000000000349459838955066",
+        "gross_fraction_sum": "-0.06504543602287800673358498266",
+        "mean_gross_basis_points": "-7.227270669208667414842775851",
+        "gross_fraction_without_top10": "-0.2048694748867943546182686130",
+        "positive_count": 31
+      },
+      "uncapped": {
+        "ideal_sum_r": "6.18235607697778116461841245",
+        "gross_fraction_sum": "0.06969604773730474997739507188",
+        "mean_gross_basis_points": "7.744005304144972219710563542",
+        "gross_fraction_without_top10": "-0.3547055310118818163797178722",
+        "positive_count": 11
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 53,
+      "common_known": 52,
+      "capped_states": {
+        "TARGET_FIRST": 15,
+        "STOP_FIRST": 37,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 52,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-7.000000000000129487553845592",
+        "gross_fraction_sum": "-0.03861475181867708058885704349",
+        "mean_gross_basis_points": "-7.425913811284053959395585287",
+        "gross_fraction_without_top10": "-0.1224005647013814255945807255",
+        "positive_count": 15
+      },
+      "uncapped": {
+        "ideal_sum_r": "-18.68055555555555555555555556",
+        "gross_fraction_sum": "-0.04088892362522637047551560553",
+        "mean_gross_basis_points": "-7.863254543312763552983770294",
+        "gross_fraction_without_top10": "-0.1681687194626380260120272471",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 128,
+      "common_known": 128,
+      "capped_states": {
+        "STOP_FIRST": 78,
+        "TARGET_FIRST": 50
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 118,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "22.00000000000030469013559382",
+        "gross_fraction_sum": "0.07068073764804490006810720640",
+        "mean_gross_basis_points": "5.521932628753507817820875500",
+        "gross_fraction_without_top10": "-0.1222910073438224604578346337",
+        "positive_count": 50
+      },
+      "uncapped": {
+        "ideal_sum_r": "-31.31376445934474109228609840",
+        "gross_fraction_sum": "-0.07228775190893290702403238769",
+        "mean_gross_basis_points": "-5.647480617885383361252530288",
+        "gross_fraction_without_top10": "-0.5373051906414652521256122706",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 23,
+      "common_known": 23,
+      "capped_states": {
+        "TARGET_FIRST": 7,
+        "STOP_FIRST": 16
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 21,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-1.999999999999876070600495761",
+        "gross_fraction_sum": "-0.004782541950491240418893977654",
+        "mean_gross_basis_points": "-2.079366065430974095171294632",
+        "gross_fraction_without_top10": "-0.06954409776208890070450018177",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "0.16462557719333467175266011",
+        "gross_fraction_sum": "0.07469209469537716208241292250",
+        "mean_gross_basis_points": "32.47482378059876612278822717",
+        "gross_fraction_without_top10": "-0.07281381639765761307329974790",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 90,
+      "common_known": 90,
+      "capped_states": {
+        "TARGET_FIRST": 31,
+        "STOP_FIRST": 59
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 79,
+        "HORIZON_MARK": 11
+      },
+      "capped": {
+        "ideal_sum_r": "3.000000000000349459838955066",
+        "gross_fraction_sum": "-0.06504543602287800673358498266",
+        "mean_gross_basis_points": "-7.227270669208667414842775851",
+        "gross_fraction_without_top10": "-0.2048694748867943546182686130",
+        "positive_count": 31
+      },
+      "uncapped": {
+        "ideal_sum_r": "6.18235607697778116461841245",
+        "gross_fraction_sum": "0.06969604773730474997739507188",
+        "mean_gross_basis_points": "7.744005304144972219710563542",
+        "gross_fraction_without_top10": "-0.3547055310118818163797178722",
+        "positive_count": 11
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 54,
+      "common_known": 53,
+      "capped_states": {
+        "TARGET_FIRST": 15,
+        "STOP_FIRST": 38,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 53,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-8.000000000000129487553845592",
+        "gross_fraction_sum": "-0.04142197518147927608891989177",
+        "mean_gross_basis_points": "-7.815467015373448318664130523",
+        "gross_fraction_without_top10": "-0.1252077880641836210946435738",
+        "positive_count": 15
+      },
+      "uncapped": {
+        "ideal_sum_r": "-19.68055555555555555555555556",
+        "gross_fraction_sum": "-0.04369614698802856597557845381",
+        "mean_gross_basis_points": "-8.244556035477087919920462983",
+        "gross_fraction_without_top10": "-0.1709759428254402215120900954",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 128,
+      "common_known": 128,
+      "capped_states": {
+        "STOP_FIRST": 78,
+        "TARGET_FIRST": 50
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 118,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "22.00000000000030469013559382",
+        "gross_fraction_sum": "0.07068073764804490006810720640",
+        "mean_gross_basis_points": "5.521932628753507817820875500",
+        "gross_fraction_without_top10": "-0.1222910073438224604578346337",
+        "positive_count": 50
+      },
+      "uncapped": {
+        "ideal_sum_r": "-31.31376445934474109228609840",
+        "gross_fraction_sum": "-0.07228775190893290702403238769",
+        "mean_gross_basis_points": "-5.647480617885383361252530288",
+        "gross_fraction_without_top10": "-0.5373051906414652521256122706",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 8,
+      "common_known": 8,
+      "capped_states": {
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 8
+      },
+      "capped": {
+        "ideal_sum_r": "-5",
+        "gross_fraction_sum": "-0.02368335391286287322976317197",
+        "mean_gross_basis_points": "-29.60419239107859153720396496",
+        "gross_fraction_without_top10": "0E-29",
+        "positive_count": 1
+      },
+      "uncapped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.03138928836813302380549390713",
+        "mean_gross_basis_points": "-39.23661046016627975686738391",
+        "gross_fraction_without_top10": "2E-29",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 50,
+      "common_known": 50,
+      "capped_states": {
+        "STOP_FIRST": 39,
+        "TARGET_FIRST": 10,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 46,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "-18.45717131474091081956534319",
+        "gross_fraction_sum": "-0.09290327682585875669911986803",
+        "mean_gross_basis_points": "-18.58065536517175133982397361",
+        "gross_fraction_without_top10": "-0.1821679656548886645304013207",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "-25.33712100719305154539998198",
+        "gross_fraction_sum": "-0.1044239192913055395707931113",
+        "mean_gross_basis_points": "-20.88478385826110791415862226",
+        "gross_fraction_without_top10": "-0.2020670676412027079117869241",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 35,
+      "common_known": 34,
+      "capped_states": {
+        "STOP_FIRST": 27,
+        "TARGET_FIRST": 7,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 34,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-13.00000000000009541062801932",
+        "gross_fraction_sum": "-0.08485575441229298080487111479",
+        "mean_gross_basis_points": "-24.95757482714499435437385729",
+        "gross_fraction_without_top10": "-0.1079871433819162665311308685",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "-27.10869565217391304347826087",
+        "gross_fraction_sum": "-0.1071521641154584641319174006",
+        "mean_gross_basis_points": "-31.51534238689954827409335312",
+        "gross_fraction_without_top10": "-0.1105442212613765890492150224",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 195,
+      "common_known": 194,
+      "capped_states": {
+        "TARGET_FIRST": 65,
+        "STOP_FIRST": 129,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 170,
+        "HORIZON_MARK": 25
+      },
+      "capped": {
+        "ideal_sum_r": "0.999999999999869024175623557",
+        "gross_fraction_sum": "-0.04995947621366040659980690371",
+        "mean_gross_basis_points": "-2.575230732662907556691077511",
+        "gross_fraction_without_top10": "-0.3191778446685576834352919557",
+        "positive_count": 65
+      },
+      "uncapped": {
+        "ideal_sum_r": "-7.818223184587636797735281151",
+        "gross_fraction_sum": "-0.08571587335805546841916010988",
+        "mean_gross_basis_points": "-4.418343987528632392740211849",
+        "gross_fraction_without_top10": "-0.6951121859045242957333274965",
+        "positive_count": 25
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 8,
+      "common_known": 8,
+      "capped_states": {
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 8
+      },
+      "capped": {
+        "ideal_sum_r": "-5",
+        "gross_fraction_sum": "-0.02368335391286287322976317197",
+        "mean_gross_basis_points": "-29.60419239107859153720396496",
+        "gross_fraction_without_top10": "0E-29",
+        "positive_count": 1
+      },
+      "uncapped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.03138928836813302380549390713",
+        "mean_gross_basis_points": "-39.23661046016627975686738391",
+        "gross_fraction_without_top10": "2E-29",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 50,
+      "common_known": 50,
+      "capped_states": {
+        "STOP_FIRST": 39,
+        "TARGET_FIRST": 10,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 46,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "-18.45717131474091081956534319",
+        "gross_fraction_sum": "-0.09290327682585875669911986803",
+        "mean_gross_basis_points": "-18.58065536517175133982397361",
+        "gross_fraction_without_top10": "-0.1821679656548886645304013207",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "-25.33712100719305154539998198",
+        "gross_fraction_sum": "-0.1044239192913055395707931113",
+        "mean_gross_basis_points": "-20.88478385826110791415862226",
+        "gross_fraction_without_top10": "-0.2020670676412027079117869241",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 35,
+      "common_known": 34,
+      "capped_states": {
+        "STOP_FIRST": 27,
+        "TARGET_FIRST": 7,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 34,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-13.00000000000009541062801932",
+        "gross_fraction_sum": "-0.08485575441229298080487111479",
+        "mean_gross_basis_points": "-24.95757482714499435437385729",
+        "gross_fraction_without_top10": "-0.1079871433819162665311308685",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "-27.10869565217391304347826087",
+        "gross_fraction_sum": "-0.1071521641154584641319174006",
+        "mean_gross_basis_points": "-31.51534238689954827409335312",
+        "gross_fraction_without_top10": "-0.1105442212613765890492150224",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-05",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 195,
+      "common_known": 194,
+      "capped_states": {
+        "TARGET_FIRST": 65,
+        "STOP_FIRST": 129,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 170,
+        "HORIZON_MARK": 25
+      },
+      "capped": {
+        "ideal_sum_r": "0.999999999999869024175623557",
+        "gross_fraction_sum": "-0.04995947621366040659980690371",
+        "mean_gross_basis_points": "-2.575230732662907556691077511",
+        "gross_fraction_without_top10": "-0.3191778446685576834352919557",
+        "positive_count": 65
+      },
+      "uncapped": {
+        "ideal_sum_r": "-7.818223184587636797735281151",
+        "gross_fraction_sum": "-0.08571587335805546841916010988",
+        "mean_gross_basis_points": "-4.418343987528632392740211849",
+        "gross_fraction_without_top10": "-0.6951121859045242957333274965",
+        "positive_count": 25
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 25,
+      "common_known": 25,
+      "capped_states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 15
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 22,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "4.999999999999856759416555358",
+        "gross_fraction_sum": "0.02969774018774579135944397692",
+        "mean_gross_basis_points": "11.87909607509831654377759077",
+        "gross_fraction_without_top10": "-0.07253106164714780528731551338",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "-0.661051302498670919723551304",
+        "gross_fraction_sum": "0.05127017611224298459588430916",
+        "mean_gross_basis_points": "20.50807044489719383835372366",
+        "gross_fraction_without_top10": "-0.09178994168255487878404377534",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 129,
+      "common_known": 129,
+      "capped_states": {
+        "STOP_FIRST": 77,
+        "TARGET_FIRST": 52
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 103,
+        "HORIZON_MARK": 26
+      },
+      "capped": {
+        "ideal_sum_r": "26.99999999999948930342082616",
+        "gross_fraction_sum": "0.2359387681592951082199191513",
+        "mean_gross_basis_points": "18.28982698909264404805574816",
+        "gross_fraction_without_top10": "-0.0555991195656971000999586938",
+        "positive_count": 52
+      },
+      "uncapped": {
+        "ideal_sum_r": "83.13947582689229258208530019",
+        "gross_fraction_sum": "0.8041835064306527342035299868",
+        "mean_gross_basis_points": "62.33980670005059955066123929",
+        "gross_fraction_without_top10": "-0.0512953391880371920069950453",
+        "positive_count": 26
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 41,
+      "common_known": 41,
+      "capped_states": {
+        "TARGET_FIRST": 19,
+        "STOP_FIRST": 22
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 3,
+        "STOP_FIRST": 38
+      },
+      "capped": {
+        "ideal_sum_r": "15.99999999999909836908430449",
+        "gross_fraction_sum": "0.02107785150566698610159846331",
+        "mean_gross_basis_points": "5.140939391626094171121576417",
+        "gross_fraction_without_top10": "-0.06023280354731056606715817538",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "99.5604667124227865477007550",
+        "gross_fraction_sum": "-0.01153689121969058120385018425",
+        "mean_gross_basis_points": "-2.813875907241605171670776646",
+        "gross_fraction_without_top10": "-0.1210345244686432198121030004",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 211,
+      "common_known": 211,
+      "capped_states": {
+        "STOP_FIRST": 135,
+        "TARGET_FIRST": 75,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 179,
+        "HORIZON_MARK": 32
+      },
+      "capped": {
+        "ideal_sum_r": "15.40576496674086740280565514",
+        "gross_fraction_sum": "0.06394207912933669819851121755",
+        "mean_gross_basis_points": "3.030430290489890909882048225",
+        "gross_fraction_without_top10": "-0.1304923574552942642971083872",
+        "positive_count": 76
+      },
+      "uncapped": {
+        "ideal_sum_r": "93.49185800597871104816091004",
+        "gross_fraction_sum": "0.4363383406950038118053344148",
+        "mean_gross_basis_points": "20.67954221303335600973148885",
+        "gross_fraction_without_top10": "-0.2117087198377237845820435519",
+        "positive_count": 32
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 24,
+      "common_known": 24,
+      "capped_states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 14
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 21,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "5.999999999999856759416555358",
+        "gross_fraction_sum": "0.04942259971109397969503785408",
+        "mean_gross_basis_points": "20.59274987962249153959910587",
+        "gross_fraction_without_top10": "-0.05280620212379961695172163622",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "0.338948697501329080276448696",
+        "gross_fraction_sum": "0.07099503563559117293147818632",
+        "mean_gross_basis_points": "29.58126484816298872144924430",
+        "gross_fraction_without_top10": "-0.07206508215920669044844989818",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 129,
+      "common_known": 129,
+      "capped_states": {
+        "STOP_FIRST": 77,
+        "TARGET_FIRST": 52
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 103,
+        "HORIZON_MARK": 26
+      },
+      "capped": {
+        "ideal_sum_r": "26.99999999999948930342082616",
+        "gross_fraction_sum": "0.2359387681592951082199191513",
+        "mean_gross_basis_points": "18.28982698909264404805574816",
+        "gross_fraction_without_top10": "-0.0555991195656971000999586938",
+        "positive_count": 52
+      },
+      "uncapped": {
+        "ideal_sum_r": "83.13947582689229258208530019",
+        "gross_fraction_sum": "0.8041835064306527342035299868",
+        "mean_gross_basis_points": "62.33980670005059955066123929",
+        "gross_fraction_without_top10": "-0.0512953391880371920069950453",
+        "positive_count": 26
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 42,
+      "common_known": 42,
+      "capped_states": {
+        "TARGET_FIRST": 19,
+        "STOP_FIRST": 23
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 3,
+        "STOP_FIRST": 39
+      },
+      "capped": {
+        "ideal_sum_r": "14.99999999999909836908430449",
+        "gross_fraction_sum": "0.001352991982318797766004586141",
+        "mean_gross_basis_points": "0.3221409481711423252391871764",
+        "gross_fraction_without_top10": "-0.07995766307065875440275205255",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "98.5604667124227865477007550",
+        "gross_fraction_sum": "-0.03126175074303876953944406141",
+        "mean_gross_basis_points": "-7.443273986437802271296205098",
+        "gross_fraction_without_top10": "-0.1407593839919914081476968776",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 211,
+      "common_known": 211,
+      "capped_states": {
+        "STOP_FIRST": 135,
+        "TARGET_FIRST": 75,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 179,
+        "HORIZON_MARK": 32
+      },
+      "capped": {
+        "ideal_sum_r": "15.40576496674086740280565514",
+        "gross_fraction_sum": "0.06394207912933669819851121755",
+        "mean_gross_basis_points": "3.030430290489890909882048225",
+        "gross_fraction_without_top10": "-0.1304923574552942642971083872",
+        "positive_count": 76
+      },
+      "uncapped": {
+        "ideal_sum_r": "93.49185800597871104816091004",
+        "gross_fraction_sum": "0.4363383406950038118053344148",
+        "mean_gross_basis_points": "20.67954221303335600973148885",
+        "gross_fraction_without_top10": "-0.2117087198377237845820435519",
+        "positive_count": 32
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 13,
+      "common_known": 13,
+      "capped_states": {
+        "STOP_FIRST": 6,
+        "TARGET_FIRST": 7
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 12,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "8.000000000000014198669947755",
+        "gross_fraction_sum": "0.04234618311096709056137905393",
+        "mean_gross_basis_points": "32.57398700843622350875311841",
+        "gross_fraction_without_top10": "-0.01159636656848109811923167866",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "-10.67164179104477611940298508",
+        "gross_fraction_sum": "-0.03543268785158001648466516792",
+        "mean_gross_basis_points": "-27.25591373198462806512705225",
+        "gross_fraction_without_top10": "-0.01717061288197429558054034797",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "STOP_FIRST": 33,
+        "TARGET_FIRST": 12
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 42,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-8.999999999999843230681787353",
+        "gross_fraction_sum": "0.001116088234189465750028137377",
+        "mean_gross_basis_points": "0.2480196075976590555618083060",
+        "gross_fraction_without_top10": "-0.1231555476702913141948332329",
+        "positive_count": 12
+      },
+      "uncapped": {
+        "ideal_sum_r": "-22.58506796180131028960308343",
+        "gross_fraction_sum": "-0.03970755256099606954127796177",
+        "mean_gross_basis_points": "-8.823900569110237675839547060",
+        "gross_fraction_without_top10": "-0.1699082743029503342277211056",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 32,
+      "capped_states": {
+        "STOP_FIRST": 24,
+        "TARGET_FIRST": 8
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 31,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-8.000000000000028293735984166",
+        "gross_fraction_sum": "-0.01759222765135661050997712640",
+        "mean_gross_basis_points": "-5.497571141048940784367852000",
+        "gross_fraction_without_top10": "-0.07224605975197727748928980112",
+        "positive_count": 8
+      },
+      "uncapped": {
+        "ideal_sum_r": "-29.85365853658536585365853658",
+        "gross_fraction_sum": "-0.08843390269723101846595140882",
+        "mean_gross_basis_points": "-27.63559459288469327060981526",
+        "gross_fraction_without_top10": "-0.08370467530962413087190405080",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 171,
+      "common_known": 171,
+      "capped_states": {
+        "TARGET_FIRST": 52,
+        "STOP_FIRST": 119
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 157,
+        "HORIZON_MARK": 14
+      },
+      "capped": {
+        "ideal_sum_r": "-15.00000000000071493183571364",
+        "gross_fraction_sum": "-0.09390958064414101818006582405",
+        "mean_gross_basis_points": "-5.491788341762632642109112518",
+        "gross_fraction_without_top10": "-0.2514618873663873389587905610",
+        "positive_count": 52
+      },
+      "uncapped": {
+        "ideal_sum_r": "-29.17022633042799679288062016",
+        "gross_fraction_sum": "-0.03936686536770877589571438752",
+        "mean_gross_basis_points": "-2.302155869456653561152888159",
+        "gross_fraction_without_top10": "-0.5990667912539762200380187255",
+        "positive_count": 14
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 13,
+      "common_known": 13,
+      "capped_states": {
+        "STOP_FIRST": 6,
+        "TARGET_FIRST": 7
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 12,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "8.000000000000014198669947755",
+        "gross_fraction_sum": "0.04234618311096709056137905393",
+        "mean_gross_basis_points": "32.57398700843622350875311841",
+        "gross_fraction_without_top10": "-0.01159636656848109811923167866",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "-10.67164179104477611940298508",
+        "gross_fraction_sum": "-0.03543268785158001648466516792",
+        "mean_gross_basis_points": "-27.25591373198462806512705225",
+        "gross_fraction_without_top10": "-0.01717061288197429558054034797",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "STOP_FIRST": 33,
+        "TARGET_FIRST": 12
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 42,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-8.999999999999843230681787353",
+        "gross_fraction_sum": "0.001116088234189465750028137377",
+        "mean_gross_basis_points": "0.2480196075976590555618083060",
+        "gross_fraction_without_top10": "-0.1231555476702913141948332329",
+        "positive_count": 12
+      },
+      "uncapped": {
+        "ideal_sum_r": "-22.58506796180131028960308343",
+        "gross_fraction_sum": "-0.03970755256099606954127796177",
+        "mean_gross_basis_points": "-8.823900569110237675839547060",
+        "gross_fraction_without_top10": "-0.1699082743029503342277211056",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 32,
+      "capped_states": {
+        "STOP_FIRST": 24,
+        "TARGET_FIRST": 8
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 31,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-8.000000000000028293735984166",
+        "gross_fraction_sum": "-0.01759222765135661050997712640",
+        "mean_gross_basis_points": "-5.497571141048940784367852000",
+        "gross_fraction_without_top10": "-0.07224605975197727748928980112",
+        "positive_count": 8
+      },
+      "uncapped": {
+        "ideal_sum_r": "-29.85365853658536585365853658",
+        "gross_fraction_sum": "-0.08843390269723101846595140882",
+        "mean_gross_basis_points": "-27.63559459288469327060981526",
+        "gross_fraction_without_top10": "-0.08370467530962413087190405080",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-06",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 171,
+      "common_known": 171,
+      "capped_states": {
+        "TARGET_FIRST": 52,
+        "STOP_FIRST": 119
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 157,
+        "HORIZON_MARK": 14
+      },
+      "capped": {
+        "ideal_sum_r": "-15.00000000000071493183571364",
+        "gross_fraction_sum": "-0.09390958064414101818006582405",
+        "mean_gross_basis_points": "-5.491788341762632642109112518",
+        "gross_fraction_without_top10": "-0.2514618873663873389587905610",
+        "positive_count": 52
+      },
+      "uncapped": {
+        "ideal_sum_r": "-29.17022633042799679288062016",
+        "gross_fraction_sum": "-0.03936686536770877589571438752",
+        "mean_gross_basis_points": "-2.302155869456653561152888159",
+        "gross_fraction_without_top10": "-0.5990667912539762200380187255",
+        "positive_count": 14
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 36,
+      "common_known": 36,
+      "capped_states": {
+        "STOP_FIRST": 25,
+        "TARGET_FIRST": 11
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 33,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-3.000000000000195711487044617",
+        "gross_fraction_sum": "-0.01803325484333714625211450002",
+        "mean_gross_basis_points": "-5.009237456482540625587361117",
+        "gross_fraction_without_top10": "-0.1001908092170534808302860078",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "44.51439027960767091201873810",
+        "gross_fraction_sum": "0.1393801914021543101016088728",
+        "mean_gross_basis_points": "38.71671983393175280600246467",
+        "gross_fraction_without_top10": "-0.1238759275776719741676305668",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 120,
+      "common_known": 120,
+      "capped_states": {
+        "TARGET_FIRST": 29,
+        "STOP_FIRST": 91
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 110,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "-33.00000000000003396740016084",
+        "gross_fraction_sum": "-0.2296458914873435835212627228",
+        "mean_gross_basis_points": "-19.13715762394529862677189357",
+        "gross_fraction_without_top10": "-0.3972687104040839744600118009",
+        "positive_count": 29
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16.33807017441392431725837146",
+        "gross_fraction_sum": "-0.1144502816198740375298407032",
+        "mean_gross_basis_points": "-9.537523468322836460820058600",
+        "gross_fraction_without_top10": "-0.5976033153256749940053193176",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 44,
+      "common_known": 41,
+      "capped_states": {
+        "TARGET_FIRST": 17,
+        "SAME_BAR_BOTH_AMBIGUOUS": 3,
+        "STOP_FIRST": 24
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 42,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "9.99999999999956324707696516",
+        "gross_fraction_sum": "0.02479121997337829953806117610",
+        "mean_gross_basis_points": "6.046639017897146228795408805",
+        "gross_fraction_without_top10": "-0.06666842597497952410174533120",
+        "positive_count": 17
+      },
+      "uncapped": {
+        "ideal_sum_r": "9.80526315789473684210526316",
+        "gross_fraction_sum": "0.05354382789773638051224388368",
+        "mean_gross_basis_points": "13.05947021896009280786436187",
+        "gross_fraction_without_top10": "-0.1277172592421775626844484026",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 194,
+      "common_known": 194,
+      "capped_states": {
+        "STOP_FIRST": 134,
+        "TARGET_FIRST": 60
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 171,
+        "HORIZON_MARK": 23
+      },
+      "capped": {
+        "ideal_sum_r": "-13.99999999999915703830407276",
+        "gross_fraction_sum": "0.01498807537863854950169123747",
+        "mean_gross_basis_points": "0.7725812050844613145201668799",
+        "gross_fraction_without_top10": "-0.2189538696438170912960322665",
+        "positive_count": 60
+      },
+      "uncapped": {
+        "ideal_sum_r": "125.6184509630652465906142614",
+        "gross_fraction_sum": "0.4354674425729788851382090906",
+        "mean_gross_basis_points": "22.44677539035973634733036549",
+        "gross_fraction_without_top10": "-0.3504030103219641366220623093",
+        "positive_count": 23
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 36,
+      "common_known": 36,
+      "capped_states": {
+        "STOP_FIRST": 25,
+        "TARGET_FIRST": 11
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 33,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-3.000000000000195711487044617",
+        "gross_fraction_sum": "-0.01803325484333714625211450002",
+        "mean_gross_basis_points": "-5.009237456482540625587361117",
+        "gross_fraction_without_top10": "-0.1001908092170534808302860078",
+        "positive_count": 11
+      },
+      "uncapped": {
+        "ideal_sum_r": "44.51439027960767091201873810",
+        "gross_fraction_sum": "0.1393801914021543101016088728",
+        "mean_gross_basis_points": "38.71671983393175280600246467",
+        "gross_fraction_without_top10": "-0.1238759275776719741676305668",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 120,
+      "common_known": 120,
+      "capped_states": {
+        "TARGET_FIRST": 29,
+        "STOP_FIRST": 91
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 110,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "-33.00000000000003396740016084",
+        "gross_fraction_sum": "-0.2296458914873435835212627228",
+        "mean_gross_basis_points": "-19.13715762394529862677189357",
+        "gross_fraction_without_top10": "-0.3972687104040839744600118009",
+        "positive_count": 29
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16.33807017441392431725837146",
+        "gross_fraction_sum": "-0.1144502816198740375298407032",
+        "mean_gross_basis_points": "-9.537523468322836460820058600",
+        "gross_fraction_without_top10": "-0.5976033153256749940053193176",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 43,
+      "common_known": 40,
+      "capped_states": {
+        "TARGET_FIRST": 17,
+        "SAME_BAR_BOTH_AMBIGUOUS": 3,
+        "STOP_FIRST": 23
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 41,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "10.99999999999956324707696516",
+        "gross_fraction_sum": "0.03052187899916626515410702137",
+        "mean_gross_basis_points": "7.630469749791566288526755342",
+        "gross_fraction_without_top10": "-0.06093776694919155848569948593",
+        "positive_count": 17
+      },
+      "uncapped": {
+        "ideal_sum_r": "10.80526315789473684210526316",
+        "gross_fraction_sum": "0.05927448692352434612828972895",
+        "mean_gross_basis_points": "14.81862173088108653207243224",
+        "gross_fraction_without_top10": "-0.1219866002163895970684025574",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 195,
+      "common_known": 195,
+      "capped_states": {
+        "STOP_FIRST": 135,
+        "TARGET_FIRST": 60
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 172,
+        "HORIZON_MARK": 23
+      },
+      "capped": {
+        "ideal_sum_r": "-14.99999999999915703830407277",
+        "gross_fraction_sum": "0.009257416352850583885645392212",
+        "mean_gross_basis_points": "0.4747393001461837890074560109",
+        "gross_fraction_without_top10": "-0.2246845286696050569120781118",
+        "positive_count": 60
+      },
+      "uncapped": {
+        "ideal_sum_r": "124.6184509630652465906142614",
+        "gross_fraction_sum": "0.4297367835471909195221632454",
+        "mean_gross_basis_points": "22.03778377165081638575196130",
+        "gross_fraction_without_top10": "-0.3561336693477521022381081545",
+        "positive_count": 23
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 11,
+      "common_known": 11,
+      "capped_states": {
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 4
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 10,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "0.999999999999752028397565923",
+        "gross_fraction_sum": "-0.006713468569790372734328842136",
+        "mean_gross_basis_points": "-6.103153245263975213026220124",
+        "gross_fraction_without_top10": "-0.01122427769694450218249844108",
+        "positive_count": 4
+      },
+      "uncapped": {
+        "ideal_sum_r": "-1.433823529411764705882352941",
+        "gross_fraction_sum": "0.000012508380522055843051064827",
+        "mean_gross_basis_points": "0.01137125502005076641005893364",
+        "gross_fraction_without_top10": "-0.01122427769694450218249844107",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 73,
+      "common_known": 73,
+      "capped_states": {
+        "STOP_FIRST": 56,
+        "TARGET_FIRST": 17
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 67,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-21.99999999999984481108389932",
+        "gross_fraction_sum": "-0.09102264977447215528243903000",
+        "mean_gross_basis_points": "-12.46885613348933634006014110",
+        "gross_fraction_without_top10": "-0.2604760575109192117090569258",
+        "positive_count": 17
+      },
+      "uncapped": {
+        "ideal_sum_r": "-11.69126952913136851371639014",
+        "gross_fraction_sum": "-0.1361197869030678994394234928",
+        "mean_gross_basis_points": "-18.64654615110519170403061545",
+        "gross_fraction_without_top10": "-0.3913837353032269551197204445",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "STOP_FIRST": 26,
+        "TARGET_FIRST": 19
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 41,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "12.00000000000009316524575623",
+        "gross_fraction_sum": "0.07072923749806084858935976333",
+        "mean_gross_basis_points": "15.71760833290241079763550296",
+        "gross_fraction_without_top10": "-0.06308703247210627817078941907",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "-19.70177079833636479488397419",
+        "gross_fraction_sum": "-0.04536167283973355898638629318",
+        "mean_gross_basis_points": "-10.08037174216301310808584293",
+        "gross_fraction_without_top10": "-0.1561400756739667136469251341",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 293,
+      "common_known": 292,
+      "capped_states": {
+        "STOP_FIRST": 220,
+        "TARGET_FIRST": 71,
+        "HORIZON_MARK": 1,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 264,
+        "HORIZON_MARK": 29
+      },
+      "capped": {
+        "ideal_sum_r": "-78.03311258278114293899535136",
+        "gross_fraction_sum": "-0.4796857485467698801591745733",
+        "mean_gross_basis_points": "-16.42759412831403699175255388",
+        "gross_fraction_without_top10": "-0.8265649653802835013983027796",
+        "positive_count": 71
+      },
+      "uncapped": {
+        "ideal_sum_r": "-90.10411626452874834747863395",
+        "gross_fraction_sum": "-0.7235576855285909954140814653",
+        "mean_gross_basis_points": "-24.77937279207503408952333785",
+        "gross_fraction_without_top10": "-1.221076190569035066017353281",
+        "positive_count": 28
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 11,
+      "common_known": 11,
+      "capped_states": {
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 4
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 10,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "0.999999999999752028397565923",
+        "gross_fraction_sum": "-0.006713468569790372734328842136",
+        "mean_gross_basis_points": "-6.103153245263975213026220124",
+        "gross_fraction_without_top10": "-0.01122427769694450218249844108",
+        "positive_count": 4
+      },
+      "uncapped": {
+        "ideal_sum_r": "-1.433823529411764705882352941",
+        "gross_fraction_sum": "0.000012508380522055843051064827",
+        "mean_gross_basis_points": "0.01137125502005076641005893364",
+        "gross_fraction_without_top10": "-0.01122427769694450218249844107",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 74,
+      "common_known": 74,
+      "capped_states": {
+        "STOP_FIRST": 56,
+        "TARGET_FIRST": 18
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 67,
+        "HORIZON_MARK": 7
+      },
+      "capped": {
+        "ideal_sum_r": "-19.99999999999984481108389932",
+        "gross_fraction_sum": "-0.06935056037003022573087586692",
+        "mean_gross_basis_points": "-9.371697347301381855523765800",
+        "gross_fraction_without_top10": "-0.2493030179775428021173524540",
+        "positive_count": 18
+      },
+      "uncapped": {
+        "ideal_sum_r": "-9.26046012965356172520464079",
+        "gross_fraction_sum": "-0.1097794275877474863682677420",
+        "mean_gross_basis_points": "-14.83505778212803869841455973",
+        "gross_fraction_without_top10": "-0.3925427219498328223940980089",
+        "positive_count": 7
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "STOP_FIRST": 26,
+        "TARGET_FIRST": 19
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 41,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "12.00000000000009316524575623",
+        "gross_fraction_sum": "0.07072923749806084858935976333",
+        "mean_gross_basis_points": "15.71760833290241079763550296",
+        "gross_fraction_without_top10": "-0.06308703247210627817078941907",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "-19.70177079833636479488397419",
+        "gross_fraction_sum": "-0.04536167283973355898638629318",
+        "mean_gross_basis_points": "-10.08037174216301310808584293",
+        "gross_fraction_without_top10": "-0.1561400756739667136469251341",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-07",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 292,
+      "common_known": 291,
+      "capped_states": {
+        "STOP_FIRST": 220,
+        "TARGET_FIRST": 70,
+        "HORIZON_MARK": 1,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 264,
+        "HORIZON_MARK": 28
+      },
+      "capped": {
+        "ideal_sum_r": "-80.03311258278114293899535136",
+        "gross_fraction_sum": "-0.5013578379512118097107377363",
+        "mean_gross_basis_points": "-17.22879168217222713782603905",
+        "gross_fraction_without_top10": "-0.8482370547847254309498659426",
+        "positive_count": 70
+      },
+      "uncapped": {
+        "ideal_sum_r": "-92.53492566400655513599038329",
+        "gross_fraction_sum": "-0.7498980448439114084852372157",
+        "mean_gross_basis_points": "-25.76969226267736798918340947",
+        "gross_fraction_without_top10": "-1.247416549884355479088509031",
+        "positive_count": 27
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 17,
+      "common_known": 16,
+      "capped_states": {
+        "STOP_FIRST": 12,
+        "TARGET_FIRST": 4,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 17
+      },
+      "capped": {
+        "ideal_sum_r": "-3.999999999999914792887424701",
+        "gross_fraction_sum": "-0.007680846154502507086419220894",
+        "mean_gross_basis_points": "-4.800528846564066929012013059",
+        "gross_fraction_without_top10": "-0.02155095328766766986577483144",
+        "positive_count": 4
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16",
+        "gross_fraction_sum": "-0.04403855831725365278738825916",
+        "mean_gross_basis_points": "-27.52409894828353299211766198",
+        "gross_fraction_without_top10": "-0.02434228785662591098622385152",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 54,
+      "common_known": 54,
+      "capped_states": {
+        "TARGET_FIRST": 14,
+        "STOP_FIRST": 40
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 51,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-12.00000000000019960265841727",
+        "gross_fraction_sum": "-0.04145432161689060486215507116",
+        "mean_gross_basis_points": "-7.676726225350112011510198363",
+        "gross_fraction_without_top10": "-0.1336410886006557229738593999",
+        "positive_count": 14
+      },
+      "uncapped": {
+        "ideal_sum_r": "-36.55162176533144275079758951",
+        "gross_fraction_sum": "-0.1223075679580658096730633355",
+        "mean_gross_basis_points": "-22.64954962186403882834506213",
+        "gross_fraction_without_top10": "-0.1849244086585429694489107208",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 31,
+      "common_known": 30,
+      "capped_states": {
+        "STOP_FIRST": 22,
+        "TARGET_FIRST": 8,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 29,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-6.000000000000258724081701807",
+        "gross_fraction_sum": "-0.04276459419714361883842936603",
+        "mean_gross_basis_points": "-14.25486473238120627947645534",
+        "gross_fraction_without_top10": "-0.06575502435868130182108622543",
+        "positive_count": 8
+      },
+      "uncapped": {
+        "ideal_sum_r": "-5.27667057444314185228604924",
+        "gross_fraction_sum": "-0.06316590393957839030868088813",
+        "mean_gross_basis_points": "-21.05530131319279676956029604",
+        "gross_fraction_without_top10": "-0.06963821334460181638925546902",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 134,
+      "common_known": 133,
+      "capped_states": {
+        "STOP_FIRST": 93,
+        "TARGET_FIRST": 40,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 124,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "-12.99999999999911738269953742",
+        "gross_fraction_sum": "-0.1332971520160421660338074388",
+        "mean_gross_basis_points": "-10.02234225684527564163965705",
+        "gross_fraction_without_top10": "-0.2688806361934439499209483785",
+        "positive_count": 40
+      },
+      "uncapped": {
+        "ideal_sum_r": "109.2002688186872676485447963",
+        "gross_fraction_sum": "0.08142208757051141994527315184",
+        "mean_gross_basis_points": "6.121961471467024056035575326",
+        "gross_fraction_without_top10": "-0.5497161006704665165614519374",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 17,
+      "common_known": 16,
+      "capped_states": {
+        "STOP_FIRST": 12,
+        "TARGET_FIRST": 4,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 17
+      },
+      "capped": {
+        "ideal_sum_r": "-3.999999999999914792887424701",
+        "gross_fraction_sum": "-0.007680846154502507086419220894",
+        "mean_gross_basis_points": "-4.800528846564066929012013059",
+        "gross_fraction_without_top10": "-0.02155095328766766986577483144",
+        "positive_count": 4
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16",
+        "gross_fraction_sum": "-0.04403855831725365278738825916",
+        "mean_gross_basis_points": "-27.52409894828353299211766198",
+        "gross_fraction_without_top10": "-0.02434228785662591098622385152",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 54,
+      "common_known": 54,
+      "capped_states": {
+        "TARGET_FIRST": 14,
+        "STOP_FIRST": 40
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 51,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-12.00000000000019960265841727",
+        "gross_fraction_sum": "-0.04145432161689060486215507116",
+        "mean_gross_basis_points": "-7.676726225350112011510198363",
+        "gross_fraction_without_top10": "-0.1336410886006557229738593999",
+        "positive_count": 14
+      },
+      "uncapped": {
+        "ideal_sum_r": "-36.55162176533144275079758951",
+        "gross_fraction_sum": "-0.1223075679580658096730633355",
+        "mean_gross_basis_points": "-22.64954962186403882834506213",
+        "gross_fraction_without_top10": "-0.1849244086585429694489107208",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 31,
+      "common_known": 30,
+      "capped_states": {
+        "STOP_FIRST": 22,
+        "TARGET_FIRST": 8,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 29,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-6.000000000000258724081701807",
+        "gross_fraction_sum": "-0.04276459419714361883842936603",
+        "mean_gross_basis_points": "-14.25486473238120627947645534",
+        "gross_fraction_without_top10": "-0.06575502435868130182108622543",
+        "positive_count": 8
+      },
+      "uncapped": {
+        "ideal_sum_r": "-5.27667057444314185228604924",
+        "gross_fraction_sum": "-0.06316590393957839030868088813",
+        "mean_gross_basis_points": "-21.05530131319279676956029604",
+        "gross_fraction_without_top10": "-0.06963821334460181638925546902",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 134,
+      "common_known": 133,
+      "capped_states": {
+        "STOP_FIRST": 93,
+        "TARGET_FIRST": 40,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 124,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "-12.99999999999911738269953742",
+        "gross_fraction_sum": "-0.1332971520160421660338074388",
+        "mean_gross_basis_points": "-10.02234225684527564163965705",
+        "gross_fraction_without_top10": "-0.2688806361934439499209483785",
+        "positive_count": 40
+      },
+      "uncapped": {
+        "ideal_sum_r": "109.2002688186872676485447963",
+        "gross_fraction_sum": "0.08142208757051141994527315184",
+        "mean_gross_basis_points": "6.121961471467024056035575326",
+        "gross_fraction_without_top10": "-0.5497161006704665165614519374",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 8,
+      "common_known": 8,
+      "capped_states": {
+        "STOP_FIRST": 5,
+        "TARGET_FIRST": 3
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 8
+      },
+      "capped": {
+        "ideal_sum_r": "1.000000000000052631578947368",
+        "gross_fraction_sum": "-0.01080376120674096219658476248",
+        "mean_gross_basis_points": "-13.50470150842620274573095310",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 3
+      },
+      "uncapped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.02179863693453050953747256554",
+        "mean_gross_basis_points": "-27.24829616816313692184070692",
+        "gross_fraction_without_top10": "0E-29",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "TARGET_FIRST": 20,
+        "STOP_FIRST": 25
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 8,
+        "STOP_FIRST": 37
+      },
+      "capped": {
+        "ideal_sum_r": "15.00000000000024713279028447",
+        "gross_fraction_sum": "0.1229562131610297950593650244",
+        "mean_gross_basis_points": "27.32360292467328779097000542",
+        "gross_fraction_without_top10": "-0.0746459357981056541769506790",
+        "positive_count": 20
+      },
+      "uncapped": {
+        "ideal_sum_r": "-5.961024291280882577659225715",
+        "gross_fraction_sum": "0.07505718218126651648183966409",
+        "mean_gross_basis_points": "16.67937381805922588485325869",
+        "gross_fraction_without_top10": "-0.1783348958868785158806469477",
+        "positive_count": 8
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 27,
+      "common_known": 27,
+      "capped_states": {
+        "TARGET_FIRST": 8,
+        "STOP_FIRST": 19
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 25,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-2.999999999999978818929198203",
+        "gross_fraction_sum": "0.003281576860835581284150378777",
+        "mean_gross_basis_points": "1.215398837346511586722362510",
+        "gross_fraction_without_top10": "-0.04084354731497202958378748286",
+        "positive_count": 8
+      },
+      "uncapped": {
+        "ideal_sum_r": "21.86081871345029239766081872",
+        "gross_fraction_sum": "0.07685742346954455271291251148",
+        "mean_gross_basis_points": "28.46571239612761211589352277",
+        "gross_fraction_without_top10": "-0.05040332856741560208607002132",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 170,
+      "common_known": 170,
+      "capped_states": {
+        "STOP_FIRST": 107,
+        "TARGET_FIRST": 63
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 149,
+        "HORIZON_MARK": 21
+      },
+      "capped": {
+        "ideal_sum_r": "18.99999999999949686135335563",
+        "gross_fraction_sum": "0.04754335992423460665697805472",
+        "mean_gross_basis_points": "2.796668230837329803351650278",
+        "gross_fraction_without_top10": "-0.1276310482809002565921076665",
+        "positive_count": 63
+      },
+      "uncapped": {
+        "ideal_sum_r": "31.11470620843341316770658740",
+        "gross_fraction_sum": "0.1411231841507405180787600014",
+        "mean_gross_basis_points": "8.301363773572971651691764788",
+        "gross_fraction_without_top10": "-0.4266755762161432017780900313",
+        "positive_count": 21
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 8,
+      "common_known": 8,
+      "capped_states": {
+        "STOP_FIRST": 5,
+        "TARGET_FIRST": 3
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 8
+      },
+      "capped": {
+        "ideal_sum_r": "1.000000000000052631578947368",
+        "gross_fraction_sum": "-0.01080376120674096219658476248",
+        "mean_gross_basis_points": "-13.50470150842620274573095310",
+        "gross_fraction_without_top10": "-1E-29",
+        "positive_count": 3
+      },
+      "uncapped": {
+        "ideal_sum_r": "-8",
+        "gross_fraction_sum": "-0.02179863693453050953747256554",
+        "mean_gross_basis_points": "-27.24829616816313692184070692",
+        "gross_fraction_without_top10": "0E-29",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "TARGET_FIRST": 20,
+        "STOP_FIRST": 25
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 8,
+        "STOP_FIRST": 37
+      },
+      "capped": {
+        "ideal_sum_r": "15.00000000000024713279028447",
+        "gross_fraction_sum": "0.1229562131610297950593650244",
+        "mean_gross_basis_points": "27.32360292467328779097000542",
+        "gross_fraction_without_top10": "-0.0746459357981056541769506790",
+        "positive_count": 20
+      },
+      "uncapped": {
+        "ideal_sum_r": "-5.961024291280882577659225715",
+        "gross_fraction_sum": "0.07505718218126651648183966409",
+        "mean_gross_basis_points": "16.67937381805922588485325869",
+        "gross_fraction_without_top10": "-0.1783348958868785158806469477",
+        "positive_count": 8
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 28,
+      "common_known": 28,
+      "capped_states": {
+        "TARGET_FIRST": 8,
+        "STOP_FIRST": 20
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 26,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-3.999999999999978818929198203",
+        "gross_fraction_sum": "0.001568035668148762011695109527",
+        "mean_gross_basis_points": "0.5600127386245578613196819739",
+        "gross_fraction_without_top10": "-0.04255708850765884885624275211",
+        "positive_count": 8
+      },
+      "uncapped": {
+        "ideal_sum_r": "20.86081871345029239766081872",
+        "gross_fraction_sum": "0.07514388227685773344045724223",
+        "mean_gross_basis_points": "26.83710081316347622873472937",
+        "gross_fraction_without_top10": "-0.05211686976010242135852529057",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-08",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 169,
+      "common_known": 169,
+      "capped_states": {
+        "STOP_FIRST": 106,
+        "TARGET_FIRST": 63
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 148,
+        "HORIZON_MARK": 21
+      },
+      "capped": {
+        "ideal_sum_r": "19.99999999999949686135335563",
+        "gross_fraction_sum": "0.04925690111692142592943332398",
+        "mean_gross_basis_points": "2.914609533545646504700196685",
+        "gross_fraction_without_top10": "-0.1259175070882134373196523972",
+        "positive_count": 63
+      },
+      "uncapped": {
+        "ideal_sum_r": "32.11470620843341316770658740",
+        "gross_fraction_sum": "0.1428367253434273373512152707",
+        "mean_gross_basis_points": "8.451877239256055464568950929",
+        "gross_fraction_without_top10": "-0.4249620350234563825056347620",
+        "positive_count": 21
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 16,
+      "common_known": 16,
+      "capped_states": {
+        "STOP_FIRST": 9,
+        "TARGET_FIRST": 7
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 15,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "4.999999999999998579545454545",
+        "gross_fraction_sum": "0.02081171965212593236498569141",
+        "mean_gross_basis_points": "13.00732478257870772811605713",
+        "gross_fraction_without_top10": "-0.01530837742092766589527003516",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "3.82882882882882882882882883",
+        "gross_fraction_sum": "0.05031846547208355434402326799",
+        "mean_gross_basis_points": "31.44904092005222146501454249",
+        "gross_fraction_without_top10": "-0.02039858153501370953434666517",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 46,
+      "common_known": 46,
+      "capped_states": {
+        "STOP_FIRST": 26,
+        "TARGET_FIRST": 20
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 40,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "14.00000000000095388564904025",
+        "gross_fraction_sum": "0.01063572263722218559376566414",
+        "mean_gross_basis_points": "2.312113616787431650818622639",
+        "gross_fraction_without_top10": "-0.06817551952361660403276824868",
+        "positive_count": 20
+      },
+      "uncapped": {
+        "ideal_sum_r": "11.72898545691302235124529486",
+        "gross_fraction_sum": "0.03593830983515536634251435741",
+        "mean_gross_basis_points": "7.812676051120731813590077698",
+        "gross_fraction_without_top10": "-0.1213051357416447159764528520",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 31,
+      "capped_states": {
+        "TARGET_FIRST": 12,
+        "STOP_FIRST": 19,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 28,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "4.999999999999534160232859542",
+        "gross_fraction_sum": "-0.005701616133042384512429472123",
+        "mean_gross_basis_points": "-1.839231010658833713686926491",
+        "gross_fraction_without_top10": "-0.05469901449021627808837527445",
+        "positive_count": 12
+      },
+      "uncapped": {
+        "ideal_sum_r": "21.59573789204732705833997516",
+        "gross_fraction_sum": "0.03161352502202269372833037275",
+        "mean_gross_basis_points": "10.19791129742667539623560411",
+        "gross_fraction_without_top10": "-0.06290115927176933106376850609",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 121,
+      "common_known": 121,
+      "capped_states": {
+        "STOP_FIRST": 85,
+        "TARGET_FIRST": 36
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 114,
+        "HORIZON_MARK": 7
+      },
+      "capped": {
+        "ideal_sum_r": "-13.00000000000031548157263303",
+        "gross_fraction_sum": "-0.06988492555063242829972916725",
+        "mean_gross_basis_points": "-5.775613681870448619812327872",
+        "gross_fraction_without_top10": "-0.1830139120046833346172557680",
+        "positive_count": 36
+      },
+      "uncapped": {
+        "ideal_sum_r": "-42.82141978931883087922092688",
+        "gross_fraction_sum": "-0.2272432935879606110568620878",
+        "mean_gross_basis_points": "-18.78043748660831496337703205",
+        "gross_fraction_without_top10": "-0.3911225238404528270543424083",
+        "positive_count": 7
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 16,
+      "common_known": 16,
+      "capped_states": {
+        "STOP_FIRST": 9,
+        "TARGET_FIRST": 7
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 15,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "4.999999999999998579545454545",
+        "gross_fraction_sum": "0.02081171965212593236498569141",
+        "mean_gross_basis_points": "13.00732478257870772811605713",
+        "gross_fraction_without_top10": "-0.01530837742092766589527003516",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "3.82882882882882882882882883",
+        "gross_fraction_sum": "0.05031846547208355434402326799",
+        "mean_gross_basis_points": "31.44904092005222146501454249",
+        "gross_fraction_without_top10": "-0.02039858153501370953434666517",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 46,
+      "common_known": 46,
+      "capped_states": {
+        "STOP_FIRST": 26,
+        "TARGET_FIRST": 20
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 40,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "14.00000000000095388564904025",
+        "gross_fraction_sum": "0.01063572263722218559376566414",
+        "mean_gross_basis_points": "2.312113616787431650818622639",
+        "gross_fraction_without_top10": "-0.06817551952361660403276824868",
+        "positive_count": 20
+      },
+      "uncapped": {
+        "ideal_sum_r": "11.72898545691302235124529486",
+        "gross_fraction_sum": "0.03593830983515536634251435741",
+        "mean_gross_basis_points": "7.812676051120731813590077698",
+        "gross_fraction_without_top10": "-0.1213051357416447159764528520",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 31,
+      "capped_states": {
+        "TARGET_FIRST": 12,
+        "STOP_FIRST": 19,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 28,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "4.999999999999534160232859542",
+        "gross_fraction_sum": "-0.005701616133042384512429472123",
+        "mean_gross_basis_points": "-1.839231010658833713686926491",
+        "gross_fraction_without_top10": "-0.05469901449021627808837527445",
+        "positive_count": 12
+      },
+      "uncapped": {
+        "ideal_sum_r": "21.59573789204732705833997516",
+        "gross_fraction_sum": "0.03161352502202269372833037275",
+        "mean_gross_basis_points": "10.19791129742667539623560411",
+        "gross_fraction_without_top10": "-0.06290115927176933106376850609",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 121,
+      "common_known": 121,
+      "capped_states": {
+        "STOP_FIRST": 85,
+        "TARGET_FIRST": 36
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 114,
+        "HORIZON_MARK": 7
+      },
+      "capped": {
+        "ideal_sum_r": "-13.00000000000031548157263303",
+        "gross_fraction_sum": "-0.06988492555063242829972916725",
+        "mean_gross_basis_points": "-5.775613681870448619812327872",
+        "gross_fraction_without_top10": "-0.1830139120046833346172557680",
+        "positive_count": 36
+      },
+      "uncapped": {
+        "ideal_sum_r": "-42.82141978931883087922092688",
+        "gross_fraction_sum": "-0.2272432935879606110568620878",
+        "mean_gross_basis_points": "-18.78043748660831496337703205",
+        "gross_fraction_without_top10": "-0.3911225238404528270543424083",
+        "positive_count": 7
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 12,
+      "common_known": 12,
+      "capped_states": {
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 10,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "3.000000000000029597264035407",
+        "gross_fraction_sum": "0.01767897567692019059351010736",
+        "mean_gross_basis_points": "14.73247973076682549459175613",
+        "gross_fraction_without_top10": "-0.00886770989407628460758324694",
+        "positive_count": 5
+      },
+      "uncapped": {
+        "ideal_sum_r": "34.53543307086614173228346457",
+        "gross_fraction_sum": "0.1386184146673444969454217047",
+        "mean_gross_basis_points": "115.5153455561204141211847539",
+        "gross_fraction_without_top10": "-0.0101318753706497767875823254",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 58,
+      "common_known": 58,
+      "capped_states": {
+        "STOP_FIRST": 45,
+        "TARGET_FIRST": 13
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 53,
+        "HORIZON_MARK": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-19.00000000000034769096707836",
+        "gross_fraction_sum": "-0.03555275170750396096018983972",
+        "mean_gross_basis_points": "-6.129784777155855337963765469",
+        "gross_fraction_without_top10": "-0.1539612465720903178423334262",
+        "positive_count": 13
+      },
+      "uncapped": {
+        "ideal_sum_r": "-33.10146619542170383393751930",
+        "gross_fraction_sum": "-0.07489970456518324877491457843",
+        "mean_gross_basis_points": "-12.91374216641090496119216869",
+        "gross_fraction_without_top10": "-0.1822113698464132699404294159",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 30,
+      "capped_states": {
+        "STOP_FIRST": 26,
+        "SAME_BAR_BOTH_AMBIGUOUS": 2,
+        "TARGET_FIRST": 4
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 31,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-17.99999999999998548793854764",
+        "gross_fraction_sum": "-0.03253299387402295354891242650",
+        "mean_gross_basis_points": "-10.84433129134098451630414217",
+        "gross_fraction_without_top10": "-0.05576111567806517139042408264",
+        "positive_count": 4
+      },
+      "uncapped": {
+        "ideal_sum_r": "-28.52613240418118466898954704",
+        "gross_fraction_sum": "-0.06072302030470745234178543432",
+        "mean_gross_basis_points": "-20.24100676823581744726181144",
+        "gross_fraction_without_top10": "-0.05656627845084170568979459998",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 174,
+      "common_known": 173,
+      "capped_states": {
+        "STOP_FIRST": 133,
+        "TARGET_FIRST": 40,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 160,
+        "HORIZON_MARK": 14
+      },
+      "capped": {
+        "ideal_sum_r": "-52.99999999999969831039959839",
+        "gross_fraction_sum": "-0.1485550034864136083634941785",
+        "mean_gross_basis_points": "-8.586994421179977362051686618",
+        "gross_fraction_without_top10": "-0.3679530368963484747709530157",
+        "positive_count": 40
+      },
+      "uncapped": {
+        "ideal_sum_r": "31.00807531687031470535225400",
+        "gross_fraction_sum": "0.03340873094069181389628083204",
+        "mean_gross_basis_points": "1.931140516802995022906406476",
+        "gross_fraction_without_top10": "-0.5536319532365973888318144238",
+        "positive_count": 14
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 12,
+      "common_known": 12,
+      "capped_states": {
+        "STOP_FIRST": 7,
+        "TARGET_FIRST": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 10,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "3.000000000000029597264035407",
+        "gross_fraction_sum": "0.01767897567692019059351010736",
+        "mean_gross_basis_points": "14.73247973076682549459175613",
+        "gross_fraction_without_top10": "-0.00886770989407628460758324694",
+        "positive_count": 5
+      },
+      "uncapped": {
+        "ideal_sum_r": "34.53543307086614173228346457",
+        "gross_fraction_sum": "0.1386184146673444969454217047",
+        "mean_gross_basis_points": "115.5153455561204141211847539",
+        "gross_fraction_without_top10": "-0.0101318753706497767875823254",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 58,
+      "common_known": 58,
+      "capped_states": {
+        "STOP_FIRST": 45,
+        "TARGET_FIRST": 13
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 53,
+        "HORIZON_MARK": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-19.00000000000034769096707836",
+        "gross_fraction_sum": "-0.03555275170750396096018983972",
+        "mean_gross_basis_points": "-6.129784777155855337963765469",
+        "gross_fraction_without_top10": "-0.1539612465720903178423334262",
+        "positive_count": 13
+      },
+      "uncapped": {
+        "ideal_sum_r": "-33.10146619542170383393751930",
+        "gross_fraction_sum": "-0.07489970456518324877491457843",
+        "mean_gross_basis_points": "-12.91374216641090496119216869",
+        "gross_fraction_without_top10": "-0.1822113698464132699404294159",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 30,
+      "capped_states": {
+        "STOP_FIRST": 26,
+        "SAME_BAR_BOTH_AMBIGUOUS": 2,
+        "TARGET_FIRST": 4
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 31,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-17.99999999999998548793854764",
+        "gross_fraction_sum": "-0.03253299387402295354891242650",
+        "mean_gross_basis_points": "-10.84433129134098451630414217",
+        "gross_fraction_without_top10": "-0.05576111567806517139042408264",
+        "positive_count": 4
+      },
+      "uncapped": {
+        "ideal_sum_r": "-28.52613240418118466898954704",
+        "gross_fraction_sum": "-0.06072302030470745234178543432",
+        "mean_gross_basis_points": "-20.24100676823581744726181144",
+        "gross_fraction_without_top10": "-0.05656627845084170568979459998",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-09",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 174,
+      "common_known": 173,
+      "capped_states": {
+        "STOP_FIRST": 133,
+        "TARGET_FIRST": 40,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 160,
+        "HORIZON_MARK": 14
+      },
+      "capped": {
+        "ideal_sum_r": "-52.99999999999969831039959839",
+        "gross_fraction_sum": "-0.1485550034864136083634941785",
+        "mean_gross_basis_points": "-8.586994421179977362051686618",
+        "gross_fraction_without_top10": "-0.3679530368963484747709530157",
+        "positive_count": 40
+      },
+      "uncapped": {
+        "ideal_sum_r": "31.00807531687031470535225400",
+        "gross_fraction_sum": "0.03340873094069181389628083204",
+        "mean_gross_basis_points": "1.931140516802995022906406476",
+        "gross_fraction_without_top10": "-0.5536319532365973888318144238",
+        "positive_count": 14
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 38,
+      "common_known": 38,
+      "capped_states": {
+        "HORIZON_MARK": 2,
+        "STOP_FIRST": 27,
+        "TARGET_FIRST": 9
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 6,
+        "STOP_FIRST": 32
+      },
+      "capped": {
+        "ideal_sum_r": "-9.04973821989513904189034811",
+        "gross_fraction_sum": "-0.2184794676736453005695899130",
+        "mean_gross_basis_points": "-57.49459675622244751831313500",
+        "gross_fraction_without_top10": "-0.2972425388257682362794171220",
+        "positive_count": 9
+      },
+      "uncapped": {
+        "ideal_sum_r": "24.55700535682005452281044016",
+        "gross_fraction_sum": "-0.1364829633273141448713025900",
+        "mean_gross_basis_points": "-35.91656929666161707139541842",
+        "gross_fraction_without_top10": "-0.3077210091247719028012787350",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 111,
+      "common_known": 111,
+      "capped_states": {
+        "STOP_FIRST": 74,
+        "TARGET_FIRST": 35,
+        "HORIZON_MARK": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 95,
+        "HORIZON_MARK": 16
+      },
+      "capped": {
+        "ideal_sum_r": "-1.724740901992383889601764955",
+        "gross_fraction_sum": "0.01675509957235661728982394933",
+        "mean_gross_basis_points": "1.509468429942037593677833273",
+        "gross_fraction_without_top10": "-0.2607172315337825427799208522",
+        "positive_count": 37
+      },
+      "uncapped": {
+        "ideal_sum_r": "1.61392559616897093429157342",
+        "gross_fraction_sum": "-0.06258563028972083117101302915",
+        "mean_gross_basis_points": "-5.638345071146020826217390014",
+        "gross_fraction_without_top10": "-0.5067373621056192956751771468",
+        "positive_count": 16
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 49,
+      "common_known": 49,
+      "capped_states": {
+        "STOP_FIRST": 33,
+        "TARGET_FIRST": 16
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 47,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-1.000000000000406159756882916",
+        "gross_fraction_sum": "0.04490312028121026430904042401",
+        "mean_gross_basis_points": "9.163902098206176389600086533",
+        "gross_fraction_without_top10": "-0.09118198938023640107668405399",
+        "positive_count": 16
+      },
+      "uncapped": {
+        "ideal_sum_r": "-30.74090676229508196721311475",
+        "gross_fraction_sum": "-0.04093644860778744087417119705",
+        "mean_gross_basis_points": "-8.354377266895396096769632051",
+        "gross_fraction_without_top10": "-0.1696278905761623204289401302",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 229,
+      "common_known": 227,
+      "capped_states": {
+        "TARGET_FIRST": 65,
+        "STOP_FIRST": 160,
+        "HORIZON_MARK": 2,
+        "SAME_BAR_BOTH_AMBIGUOUS": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 203,
+        "HORIZON_MARK": 26
+      },
+      "capped": {
+        "ideal_sum_r": "-31.25071022727242226382553730",
+        "gross_fraction_sum": "-0.2505330367672962976675398056",
+        "mean_gross_basis_points": "-11.03669765494697346553038791",
+        "gross_fraction_without_top10": "-0.5313469784763713055380225265",
+        "positive_count": 65
+      },
+      "uncapped": {
+        "ideal_sum_r": "-5.59526340770407365399248249",
+        "gross_fraction_sum": "-0.07249733959700288488710213997",
+        "mean_gross_basis_points": "-3.193715400749025765951636122",
+        "gross_fraction_without_top10": "-0.8621814643522287544864501722",
+        "positive_count": 24
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 38,
+      "common_known": 38,
+      "capped_states": {
+        "HORIZON_MARK": 2,
+        "STOP_FIRST": 27,
+        "TARGET_FIRST": 9
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 6,
+        "STOP_FIRST": 32
+      },
+      "capped": {
+        "ideal_sum_r": "-9.04973821989513904189034811",
+        "gross_fraction_sum": "-0.2184794676736453005695899130",
+        "mean_gross_basis_points": "-57.49459675622244751831313500",
+        "gross_fraction_without_top10": "-0.2972425388257682362794171220",
+        "positive_count": 9
+      },
+      "uncapped": {
+        "ideal_sum_r": "24.55700535682005452281044016",
+        "gross_fraction_sum": "-0.1364829633273141448713025900",
+        "mean_gross_basis_points": "-35.91656929666161707139541842",
+        "gross_fraction_without_top10": "-0.3077210091247719028012787350",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 111,
+      "common_known": 111,
+      "capped_states": {
+        "STOP_FIRST": 74,
+        "TARGET_FIRST": 35,
+        "HORIZON_MARK": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 95,
+        "HORIZON_MARK": 16
+      },
+      "capped": {
+        "ideal_sum_r": "-1.724740901992383889601764955",
+        "gross_fraction_sum": "0.01675509957235661728982394933",
+        "mean_gross_basis_points": "1.509468429942037593677833273",
+        "gross_fraction_without_top10": "-0.2607172315337825427799208522",
+        "positive_count": 37
+      },
+      "uncapped": {
+        "ideal_sum_r": "1.61392559616897093429157342",
+        "gross_fraction_sum": "-0.06258563028972083117101302915",
+        "mean_gross_basis_points": "-5.638345071146020826217390014",
+        "gross_fraction_without_top10": "-0.5067373621056192956751771468",
+        "positive_count": 16
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 49,
+      "common_known": 49,
+      "capped_states": {
+        "STOP_FIRST": 33,
+        "TARGET_FIRST": 16
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 47,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-1.000000000000406159756882916",
+        "gross_fraction_sum": "0.04490312028121026430904042401",
+        "mean_gross_basis_points": "9.163902098206176389600086533",
+        "gross_fraction_without_top10": "-0.09118198938023640107668405399",
+        "positive_count": 16
+      },
+      "uncapped": {
+        "ideal_sum_r": "-30.74090676229508196721311475",
+        "gross_fraction_sum": "-0.04093644860778744087417119705",
+        "mean_gross_basis_points": "-8.354377266895396096769632051",
+        "gross_fraction_without_top10": "-0.1696278905761623204289401302",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 229,
+      "common_known": 227,
+      "capped_states": {
+        "TARGET_FIRST": 65,
+        "STOP_FIRST": 160,
+        "HORIZON_MARK": 2,
+        "SAME_BAR_BOTH_AMBIGUOUS": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 203,
+        "HORIZON_MARK": 26
+      },
+      "capped": {
+        "ideal_sum_r": "-31.25071022727242226382553730",
+        "gross_fraction_sum": "-0.2505330367672962976675398056",
+        "mean_gross_basis_points": "-11.03669765494697346553038791",
+        "gross_fraction_without_top10": "-0.5313469784763713055380225265",
+        "positive_count": 65
+      },
+      "uncapped": {
+        "ideal_sum_r": "-5.59526340770407365399248249",
+        "gross_fraction_sum": "-0.07249733959700288488710213997",
+        "mean_gross_basis_points": "-3.193715400749025765951636122",
+        "gross_fraction_without_top10": "-0.8621814643522287544864501722",
+        "positive_count": 24
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 16,
+      "common_known": 16,
+      "capped_states": {
+        "STOP_FIRST": 11,
+        "TARGET_FIRST": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 16
+      },
+      "capped": {
+        "ideal_sum_r": "-0.999999999999927810548994638",
+        "gross_fraction_sum": "-0.04132706825135593572380076480",
+        "mean_gross_basis_points": "-25.82941765709745982737547800",
+        "gross_fraction_without_top10": "-0.07704665650138493908287897437",
+        "positive_count": 5
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16",
+        "gross_fraction_sum": "-0.1110523960042555385173245494",
+        "mean_gross_basis_points": "-69.40774750265971157332784338",
+        "gross_fraction_without_top10": "-0.07974578741006394163717544594",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 80,
+      "common_known": 80,
+      "capped_states": {
+        "TARGET_FIRST": 23,
+        "STOP_FIRST": 56,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 11,
+        "STOP_FIRST": 69
+      },
+      "capped": {
+        "ideal_sum_r": "-8.691717791411357800120210866",
+        "gross_fraction_sum": "-0.08762256140793706280071564268",
+        "mean_gross_basis_points": "-10.95282017599213285008945534",
+        "gross_fraction_without_top10": "-0.3039425849551140544138710118",
+        "positive_count": 24
+      },
+      "uncapped": {
+        "ideal_sum_r": "-18.42040160512611948566622323",
+        "gross_fraction_sum": "-0.2272960127246784317631136166",
+        "mean_gross_basis_points": "-28.41200159058480397038920208",
+        "gross_fraction_without_top10": "-0.5058083417287584010879345443",
+        "positive_count": 11
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 40,
+      "common_known": 40,
+      "capped_states": {
+        "STOP_FIRST": 30,
+        "TARGET_FIRST": 10
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 38,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-10.00000000000015281812717112",
+        "gross_fraction_sum": "-0.06976979280556932996849435553",
+        "mean_gross_basis_points": "-17.44244820139233249212358888",
+        "gross_fraction_without_top10": "-0.1253529773764717230328368323",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "-26.15178221699960830395613004",
+        "gross_fraction_sum": "-0.09156257743413720360830759526",
+        "mean_gross_basis_points": "-22.89064435853430090207689882",
+        "gross_fraction_without_top10": "-0.1371181256654196780215642262",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 272,
+      "common_known": 272,
+      "capped_states": {
+        "TARGET_FIRST": 93,
+        "STOP_FIRST": 179
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 31,
+        "STOP_FIRST": 241
+      },
+      "capped": {
+        "ideal_sum_r": "7.000000000000155311436772413",
+        "gross_fraction_sum": "0.05367913600862565006166920611",
+        "mean_gross_basis_points": "1.973497647375943016973132578",
+        "gross_fraction_without_top10": "-0.2414342183362011192426169039",
+        "positive_count": 93
+      },
+      "uncapped": {
+        "ideal_sum_r": "-30.83258121452286935466210449",
+        "gross_fraction_sum": "-0.3000426821608415578452806936",
+        "mean_gross_basis_points": "-11.03098096179564550901767256",
+        "gross_fraction_without_top10": "-0.9103268848542451626829083170",
+        "positive_count": 31
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 16,
+      "common_known": 16,
+      "capped_states": {
+        "STOP_FIRST": 11,
+        "TARGET_FIRST": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 16
+      },
+      "capped": {
+        "ideal_sum_r": "-0.999999999999927810548994638",
+        "gross_fraction_sum": "-0.04132706825135593572380076480",
+        "mean_gross_basis_points": "-25.82941765709745982737547800",
+        "gross_fraction_without_top10": "-0.07704665650138493908287897437",
+        "positive_count": 5
+      },
+      "uncapped": {
+        "ideal_sum_r": "-16",
+        "gross_fraction_sum": "-0.1110523960042555385173245494",
+        "mean_gross_basis_points": "-69.40774750265971157332784338",
+        "gross_fraction_without_top10": "-0.07974578741006394163717544594",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 80,
+      "common_known": 80,
+      "capped_states": {
+        "TARGET_FIRST": 23,
+        "STOP_FIRST": 56,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 11,
+        "STOP_FIRST": 69
+      },
+      "capped": {
+        "ideal_sum_r": "-8.691717791411357800120210866",
+        "gross_fraction_sum": "-0.08762256140793706280071564268",
+        "mean_gross_basis_points": "-10.95282017599213285008945534",
+        "gross_fraction_without_top10": "-0.3039425849551140544138710118",
+        "positive_count": 24
+      },
+      "uncapped": {
+        "ideal_sum_r": "-18.42040160512611948566622323",
+        "gross_fraction_sum": "-0.2272960127246784317631136166",
+        "mean_gross_basis_points": "-28.41200159058480397038920208",
+        "gross_fraction_without_top10": "-0.5058083417287584010879345443",
+        "positive_count": 11
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 40,
+      "common_known": 40,
+      "capped_states": {
+        "STOP_FIRST": 30,
+        "TARGET_FIRST": 10
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 38,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "-10.00000000000015281812717112",
+        "gross_fraction_sum": "-0.06976979280556932996849435553",
+        "mean_gross_basis_points": "-17.44244820139233249212358888",
+        "gross_fraction_without_top10": "-0.1253529773764717230328368323",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "-26.15178221699960830395613004",
+        "gross_fraction_sum": "-0.09156257743413720360830759526",
+        "mean_gross_basis_points": "-22.89064435853430090207689882",
+        "gross_fraction_without_top10": "-0.1371181256654196780215642262",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-10",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 272,
+      "common_known": 272,
+      "capped_states": {
+        "TARGET_FIRST": 93,
+        "STOP_FIRST": 179
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 31,
+        "STOP_FIRST": 241
+      },
+      "capped": {
+        "ideal_sum_r": "7.000000000000155311436772413",
+        "gross_fraction_sum": "0.05367913600862565006166920611",
+        "mean_gross_basis_points": "1.973497647375943016973132578",
+        "gross_fraction_without_top10": "-0.2414342183362011192426169039",
+        "positive_count": 93
+      },
+      "uncapped": {
+        "ideal_sum_r": "-30.83258121452286935466210449",
+        "gross_fraction_sum": "-0.3000426821608415578452806936",
+        "mean_gross_basis_points": "-11.03098096179564550901767256",
+        "gross_fraction_without_top10": "-0.9103268848542451626829083170",
+        "positive_count": 31
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 47,
+      "common_known": 47,
+      "capped_states": {
+        "STOP_FIRST": 33,
+        "TARGET_FIRST": 14
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 44,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-5.000000000000041294840893108",
+        "gross_fraction_sum": "-0.08014906745551696012355324597",
+        "mean_gross_basis_points": "-17.05299307564190640926664808",
+        "gross_fraction_without_top10": "-0.2207047696667620406983786151",
+        "positive_count": 14
+      },
+      "uncapped": {
+        "ideal_sum_r": "-34.97295004125605218501393365",
+        "gross_fraction_sum": "-0.2288590221614960642197567254",
+        "mean_gross_basis_points": "-48.69340897053107749356526072",
+        "gross_fraction_without_top10": "-0.2872324296765775984047399534",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 197,
+      "common_known": 197,
+      "capped_states": {
+        "STOP_FIRST": 154,
+        "TARGET_FIRST": 43
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 191,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-68.00000000000006332407734932",
+        "gross_fraction_sum": "-0.5926810794305253799435380960",
+        "mean_gross_basis_points": "-30.08533398124494314434203533",
+        "gross_fraction_without_top10": "-0.8227690527029766122913768632",
+        "positive_count": 43
+      },
+      "uncapped": {
+        "ideal_sum_r": "-167.7931057563587684069611781",
+        "gross_fraction_sum": "-1.112017509970619838569964538",
+        "mean_gross_basis_points": "-56.44758933861014408984591563",
+        "gross_fraction_without_top10": "-1.279454802238673689460328435",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 53,
+      "common_known": 52,
+      "capped_states": {
+        "STOP_FIRST": 36,
+        "TARGET_FIRST": 16,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 49,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "-3.999999999999899696829990360",
+        "gross_fraction_sum": "-0.05285079510074193412911536914",
+        "mean_gross_basis_points": "-10.16361444245037194790680176",
+        "gross_fraction_without_top10": "-0.1665645074357655738784974978",
+        "positive_count": 16
+      },
+      "uncapped": {
+        "ideal_sum_r": "-25.33166023166023166023166024",
+        "gross_fraction_sum": "-0.1571498788279722524401655335",
+        "mean_gross_basis_points": "-30.22113054384081777695491029",
+        "gross_fraction_without_top10": "-0.2447275620650996385296493028",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 315,
+      "common_known": 314,
+      "capped_states": {
+        "TARGET_FIRST": 64,
+        "STOP_FIRST": 249,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 305,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "-121.8081632653063703814160380",
+        "gross_fraction_sum": "-0.7117573869991812513839418369",
+        "mean_gross_basis_points": "-22.66743270698029463006184194",
+        "gross_fraction_without_top10": "-1.027141051562286924605060867",
+        "positive_count": 64
+      },
+      "uncapped": {
+        "ideal_sum_r": "-257.7205060472248115772730747",
+        "gross_fraction_sum": "-1.596079025022789624980280911",
+        "mean_gross_basis_points": "-50.83054219817801353440385067",
+        "gross_fraction_without_top10": "-1.843868041403891993207342009",
+        "positive_count": 8
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 47,
+      "common_known": 47,
+      "capped_states": {
+        "STOP_FIRST": 33,
+        "TARGET_FIRST": 14
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 44,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-5.000000000000041294840893108",
+        "gross_fraction_sum": "-0.08014906745551696012355324597",
+        "mean_gross_basis_points": "-17.05299307564190640926664808",
+        "gross_fraction_without_top10": "-0.2207047696667620406983786151",
+        "positive_count": 14
+      },
+      "uncapped": {
+        "ideal_sum_r": "-34.97295004125605218501393365",
+        "gross_fraction_sum": "-0.2288590221614960642197567254",
+        "mean_gross_basis_points": "-48.69340897053107749356526072",
+        "gross_fraction_without_top10": "-0.2872324296765775984047399534",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 197,
+      "common_known": 197,
+      "capped_states": {
+        "STOP_FIRST": 154,
+        "TARGET_FIRST": 43
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 191,
+        "HORIZON_MARK": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-68.00000000000006332407734932",
+        "gross_fraction_sum": "-0.5926810794305253799435380960",
+        "mean_gross_basis_points": "-30.08533398124494314434203533",
+        "gross_fraction_without_top10": "-0.8227690527029766122913768632",
+        "positive_count": 43
+      },
+      "uncapped": {
+        "ideal_sum_r": "-167.7931057563587684069611781",
+        "gross_fraction_sum": "-1.112017509970619838569964538",
+        "mean_gross_basis_points": "-56.44758933861014408984591563",
+        "gross_fraction_without_top10": "-1.279454802238673689460328435",
+        "positive_count": 6
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 53,
+      "common_known": 52,
+      "capped_states": {
+        "STOP_FIRST": 36,
+        "TARGET_FIRST": 16,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 49,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "-3.999999999999899696829990360",
+        "gross_fraction_sum": "-0.05285079510074193412911536914",
+        "mean_gross_basis_points": "-10.16361444245037194790680176",
+        "gross_fraction_without_top10": "-0.1665645074357655738784974978",
+        "positive_count": 16
+      },
+      "uncapped": {
+        "ideal_sum_r": "-25.33166023166023166023166024",
+        "gross_fraction_sum": "-0.1571498788279722524401655335",
+        "mean_gross_basis_points": "-30.22113054384081777695491029",
+        "gross_fraction_without_top10": "-0.2447275620650996385296493028",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 315,
+      "common_known": 314,
+      "capped_states": {
+        "TARGET_FIRST": 64,
+        "STOP_FIRST": 249,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1,
+        "HORIZON_MARK": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 305,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "-121.8081632653063703814160380",
+        "gross_fraction_sum": "-0.7117573869991812513839418369",
+        "mean_gross_basis_points": "-22.66743270698029463006184194",
+        "gross_fraction_without_top10": "-1.027141051562286924605060867",
+        "positive_count": 64
+      },
+      "uncapped": {
+        "ideal_sum_r": "-257.7205060472248115772730747",
+        "gross_fraction_sum": "-1.596079025022789624980280911",
+        "mean_gross_basis_points": "-50.83054219817801353440385067",
+        "gross_fraction_without_top10": "-1.843868041403891993207342009",
+        "positive_count": 8
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 29,
+      "common_known": 29,
+      "capped_states": {
+        "STOP_FIRST": 19,
+        "TARGET_FIRST": 10
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 26,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "1.000000000000174178737923154",
+        "gross_fraction_sum": "0.04406064354446069091117089738",
+        "mean_gross_basis_points": "15.19332536015885893488651634",
+        "gross_fraction_without_top10": "-0.07427670159246718894869347352",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "15.97399822736390353127769744",
+        "gross_fraction_sum": "0.07026733684049681877383026947",
+        "mean_gross_basis_points": "24.23011615189545474959664464",
+        "gross_fraction_without_top10": "-0.1097183361157080984140646466",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 91,
+      "common_known": 91,
+      "capped_states": {
+        "STOP_FIRST": 57,
+        "TARGET_FIRST": 34
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 91
+      },
+      "capped": {
+        "ideal_sum_r": "10.99999999999986313663453724",
+        "gross_fraction_sum": "0.03436433929185833995475537176",
+        "mean_gross_basis_points": "3.776301021083334060962128765",
+        "gross_fraction_without_top10": "-0.1578578453330526294667992319",
+        "positive_count": 34
+      },
+      "uncapped": {
+        "ideal_sum_r": "-91",
+        "gross_fraction_sum": "-0.6114024608903715153237606139",
+        "mean_gross_basis_points": "-67.18708361432654014546819933",
+        "gross_fraction_without_top10": "-0.5879669963625219016018455298",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 38,
+      "common_known": 38,
+      "capped_states": {
+        "STOP_FIRST": 19,
+        "TARGET_FIRST": 19
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 35,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "19.00000000000016643557268937",
+        "gross_fraction_sum": "0.08637686976146433979847507038",
+        "mean_gross_basis_points": "22.73075520038535257854607115",
+        "gross_fraction_without_top10": "-0.03063763704435837821937486402",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "-21.48901785082496744320309209",
+        "gross_fraction_sum": "-0.02212687640245306533649389243",
+        "mean_gross_basis_points": "-5.822862211171859299077340113",
+        "gross_fraction_without_top10": "-0.1118254673923126134204471536",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 290,
+      "common_known": 289,
+      "capped_states": {
+        "STOP_FIRST": 186,
+        "TARGET_FIRST": 103,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 262,
+        "HORIZON_MARK": 28
+      },
+      "capped": {
+        "ideal_sum_r": "19.99999999999975245499375894",
+        "gross_fraction_sum": "0.3023602720197892923822058929",
+        "mean_gross_basis_points": "10.46229314947367793710054993",
+        "gross_fraction_without_top10": "0.0096577579862586966729003121",
+        "positive_count": 103
+      },
+      "uncapped": {
+        "ideal_sum_r": "-125.5579152702443099288751577",
+        "gross_fraction_sum": "-0.5553050360077246715134311954",
+        "mean_gross_basis_points": "-19.21470712829497133264467804",
+        "gross_fraction_without_top10": "-1.186406745099770653475782114",
+        "positive_count": 28
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 29,
+      "common_known": 29,
+      "capped_states": {
+        "STOP_FIRST": 19,
+        "TARGET_FIRST": 10
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 26,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "1.000000000000174178737923154",
+        "gross_fraction_sum": "0.04406064354446069091117089738",
+        "mean_gross_basis_points": "15.19332536015885893488651634",
+        "gross_fraction_without_top10": "-0.07427670159246718894869347352",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "15.97399822736390353127769744",
+        "gross_fraction_sum": "0.07026733684049681877383026947",
+        "mean_gross_basis_points": "24.23011615189545474959664464",
+        "gross_fraction_without_top10": "-0.1097183361157080984140646466",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 93,
+      "common_known": 93,
+      "capped_states": {
+        "STOP_FIRST": 58,
+        "TARGET_FIRST": 35
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 93
+      },
+      "capped": {
+        "ideal_sum_r": "11.99999999999979791924323289",
+        "gross_fraction_sum": "0.02870851357405065232855504497",
+        "mean_gross_basis_points": "3.086936943446306701995166126",
+        "gross_fraction_without_top10": "-0.1635136710508603170929995587",
+        "positive_count": 35
+      },
+      "uncapped": {
+        "ideal_sum_r": "-93",
+        "gross_fraction_sum": "-0.6257479157247333871952855426",
+        "mean_gross_basis_points": "-67.28472212093907389196618738",
+        "gross_fraction_without_top10": "-0.6024355327160445263258882690",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 38,
+      "common_known": 38,
+      "capped_states": {
+        "STOP_FIRST": 19,
+        "TARGET_FIRST": 19
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 35,
+        "HORIZON_MARK": 3
+      },
+      "capped": {
+        "ideal_sum_r": "19.00000000000016643557268937",
+        "gross_fraction_sum": "0.08637686976146433979847507038",
+        "mean_gross_basis_points": "22.73075520038535257854607115",
+        "gross_fraction_without_top10": "-0.03063763704435837821937486402",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "-21.48901785082496744320309209",
+        "gross_fraction_sum": "-0.02212687640245306533649389243",
+        "mean_gross_basis_points": "-5.822862211171859299077340113",
+        "gross_fraction_without_top10": "-0.1118254673923126134204471536",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-11",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 288,
+      "common_known": 287,
+      "capped_states": {
+        "STOP_FIRST": 185,
+        "TARGET_FIRST": 102,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 260,
+        "HORIZON_MARK": 28
+      },
+      "capped": {
+        "ideal_sum_r": "18.99999999999981767238506330",
+        "gross_fraction_sum": "0.3080160977375969800084062199",
+        "mean_gross_basis_points": "10.73226821385355331039742926",
+        "gross_fraction_without_top10": "0.0153135837040663842991006391",
+        "positive_count": 102
+      },
+      "uncapped": {
+        "ideal_sum_r": "-123.5579152702443099288751577",
+        "gross_fraction_sum": "-0.5409595811733627996419062668",
+        "mean_gross_basis_points": "-18.84876589454225782724412079",
+        "gross_fraction_without_top10": "-1.172061290265408781604257185",
+        "positive_count": 28
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 17,
+      "common_known": 17,
+      "capped_states": {
+        "STOP_FIRST": 11,
+        "TARGET_FIRST": 6
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 15,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "0.999999999999785647748007298",
+        "gross_fraction_sum": "-0.002621328248328901776385063821",
+        "mean_gross_basis_points": "-1.541957793134648103755919895",
+        "gross_fraction_without_top10": "-0.02965121298464512590066418461",
+        "positive_count": 6
+      },
+      "uncapped": {
+        "ideal_sum_r": "52.51981351981351981351981352",
+        "gross_fraction_sum": "0.03350197056701049162915496433",
+        "mean_gross_basis_points": "19.70704151000617154656174372",
+        "gross_fraction_without_top10": "-0.03441851826954480412335871141",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 77,
+      "common_known": 76,
+      "capped_states": {
+        "STOP_FIRST": 44,
+        "TARGET_FIRST": 32,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 67,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "19.99999999999904826427054382",
+        "gross_fraction_sum": "0.06563755200258794231510393284",
+        "mean_gross_basis_points": "8.636520000340518725671570111",
+        "gross_fraction_without_top10": "-0.08098022568650466604804810956",
+        "positive_count": 32
+      },
+      "uncapped": {
+        "ideal_sum_r": "20.95491238523588502312708780",
+        "gross_fraction_sum": "0.1145171791026264757774827144",
+        "mean_gross_basis_points": "15.06804988192453628651088347",
+        "gross_fraction_without_top10": "-0.2679940122877442300559715242",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 43,
+      "common_known": 43,
+      "capped_states": {
+        "STOP_FIRST": 30,
+        "TARGET_FIRST": 13
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 38,
+        "HORIZON_MARK": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-4.000000000000398066748066745",
+        "gross_fraction_sum": "-0.01457998471313873863772858232",
+        "mean_gross_basis_points": "-3.390694119334590380867112167",
+        "gross_fraction_without_top10": "-0.08308383460609020055663438383",
+        "positive_count": 13
+      },
+      "uncapped": {
+        "ideal_sum_r": "52.29230769230769230769230770",
+        "gross_fraction_sum": "0.2105657613678006649634230611",
+        "mean_gross_basis_points": "48.96878171344201510777280491",
+        "gross_fraction_without_top10": "-0.1053563976846850898317680224",
+        "positive_count": 5
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 151,
+      "common_known": 150,
+      "capped_states": {
+        "STOP_FIRST": 104,
+        "TARGET_FIRST": 46,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 136,
+        "HORIZON_MARK": 15
+      },
+      "capped": {
+        "ideal_sum_r": "-11.99999999999937632372752076",
+        "gross_fraction_sum": "-0.1061474593036380751343771637",
+        "mean_gross_basis_points": "-7.076497286909205008958477580",
+        "gross_fraction_without_top10": "-0.2404662928352061098486645748",
+        "positive_count": 46
+      },
+      "uncapped": {
+        "ideal_sum_r": "89.90264309816470326223514491",
+        "gross_fraction_sum": "0.6290588961335940857283344700",
+        "mean_gross_basis_points": "41.93725974223960571522229800",
+        "gross_fraction_without_top10": "-0.3595657769937580586519520250",
+        "positive_count": 15
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 17,
+      "common_known": 17,
+      "capped_states": {
+        "STOP_FIRST": 11,
+        "TARGET_FIRST": 6
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 15,
+        "HORIZON_MARK": 2
+      },
+      "capped": {
+        "ideal_sum_r": "0.999999999999785647748007298",
+        "gross_fraction_sum": "-0.002621328248328901776385063821",
+        "mean_gross_basis_points": "-1.541957793134648103755919895",
+        "gross_fraction_without_top10": "-0.02965121298464512590066418461",
+        "positive_count": 6
+      },
+      "uncapped": {
+        "ideal_sum_r": "52.51981351981351981351981352",
+        "gross_fraction_sum": "0.03350197056701049162915496433",
+        "mean_gross_basis_points": "19.70704151000617154656174372",
+        "gross_fraction_without_top10": "-0.03441851826954480412335871141",
+        "positive_count": 2
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 77,
+      "common_known": 76,
+      "capped_states": {
+        "STOP_FIRST": 44,
+        "TARGET_FIRST": 32,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 67,
+        "HORIZON_MARK": 10
+      },
+      "capped": {
+        "ideal_sum_r": "19.99999999999904826427054382",
+        "gross_fraction_sum": "0.06563755200258794231510393284",
+        "mean_gross_basis_points": "8.636520000340518725671570111",
+        "gross_fraction_without_top10": "-0.08098022568650466604804810956",
+        "positive_count": 32
+      },
+      "uncapped": {
+        "ideal_sum_r": "20.95491238523588502312708780",
+        "gross_fraction_sum": "0.1145171791026264757774827144",
+        "mean_gross_basis_points": "15.06804988192453628651088347",
+        "gross_fraction_without_top10": "-0.2679940122877442300559715242",
+        "positive_count": 10
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 43,
+      "common_known": 43,
+      "capped_states": {
+        "STOP_FIRST": 30,
+        "TARGET_FIRST": 13
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 38,
+        "HORIZON_MARK": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-4.000000000000398066748066745",
+        "gross_fraction_sum": "-0.01457998471313873863772858232",
+        "mean_gross_basis_points": "-3.390694119334590380867112167",
+        "gross_fraction_without_top10": "-0.08308383460609020055663438383",
+        "positive_count": 13
+      },
+      "uncapped": {
+        "ideal_sum_r": "52.29230769230769230769230770",
+        "gross_fraction_sum": "0.2105657613678006649634230611",
+        "mean_gross_basis_points": "48.96878171344201510777280491",
+        "gross_fraction_without_top10": "-0.1053563976846850898317680224",
+        "positive_count": 5
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 151,
+      "common_known": 150,
+      "capped_states": {
+        "STOP_FIRST": 104,
+        "TARGET_FIRST": 46,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 136,
+        "HORIZON_MARK": 15
+      },
+      "capped": {
+        "ideal_sum_r": "-11.99999999999937632372752076",
+        "gross_fraction_sum": "-0.1061474593036380751343771637",
+        "mean_gross_basis_points": "-7.076497286909205008958477580",
+        "gross_fraction_without_top10": "-0.2404662928352061098486645748",
+        "positive_count": 46
+      },
+      "uncapped": {
+        "ideal_sum_r": "89.90264309816470326223514491",
+        "gross_fraction_sum": "0.6290588961335940857283344700",
+        "mean_gross_basis_points": "41.93725974223960571522229800",
+        "gross_fraction_without_top10": "-0.3595657769937580586519520250",
+        "positive_count": 15
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 6,
+      "common_known": 6,
+      "capped_states": {
+        "TARGET_FIRST": 3,
+        "STOP_FIRST": 3
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 5,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "3.000000000000181818181818182",
+        "gross_fraction_sum": "0.007321743014140250317834526010",
+        "mean_gross_basis_points": "12.20290502356708386305754335",
+        "gross_fraction_without_top10": "0E-30",
+        "positive_count": 3
+      },
+      "uncapped": {
+        "ideal_sum_r": "-0.729166666666666666666666667",
+        "gross_fraction_sum": "0.009586521465194367124764095627",
+        "mean_gross_basis_points": "15.97753577532394520794015938",
+        "gross_fraction_without_top10": "1.0E-29",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "STOP_FIRST": 28,
+        "TARGET_FIRST": 17
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 41,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "6.000000000000043273788327408",
+        "gross_fraction_sum": "0.04563682617661565793303820683",
+        "mean_gross_basis_points": "10.14151692813681287400849041",
+        "gross_fraction_without_top10": "-0.05727423960402144366362085707",
+        "positive_count": 17
+      },
+      "uncapped": {
+        "ideal_sum_r": "-29.79950900163666121112929623",
+        "gross_fraction_sum": "-0.06043114809466009090660053290",
+        "mean_gross_basis_points": "-13.42914402103557575702234064",
+        "gross_fraction_without_top10": "-0.1169596618300718007413731079",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 30,
+      "common_known": 30,
+      "capped_states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 20
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 3,
+        "STOP_FIRST": 27
+      },
+      "capped": {
+        "ideal_sum_r": "-3.10319927779186E-13",
+        "gross_fraction_sum": "-0.002723090615780600259269242796",
+        "mean_gross_basis_points": "-0.9076968719268667530897475987",
+        "gross_fraction_without_top10": "-0.04623451247866932395854370226",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "30.20328947368421052631578947",
+        "gross_fraction_sum": "0.06834136198896952726389955696",
+        "mean_gross_basis_points": "22.78045399632317575463318565",
+        "gross_fraction_without_top10": "-0.05217045653320837066850038884",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 92,
+      "common_known": 92,
+      "capped_states": {
+        "TARGET_FIRST": 19,
+        "STOP_FIRST": 73
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 91,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-34.99999999999962927620024121",
+        "gross_fraction_sum": "-0.1511652561913766145391831276",
+        "mean_gross_basis_points": "-16.43100610775832766730251387",
+        "gross_fraction_without_top10": "-0.2314769040890570603399069327",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "-79.28228924980665119876256767",
+        "gross_fraction_sum": "-0.2641437439609863948000201529",
+        "mean_gross_basis_points": "-28.71127651749852117391523401",
+        "gross_fraction_without_top10": "-0.3044140305409254674504742092",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 6,
+      "common_known": 6,
+      "capped_states": {
+        "TARGET_FIRST": 3,
+        "STOP_FIRST": 3
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 5,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "3.000000000000181818181818182",
+        "gross_fraction_sum": "0.007321743014140250317834526010",
+        "mean_gross_basis_points": "12.20290502356708386305754335",
+        "gross_fraction_without_top10": "0E-30",
+        "positive_count": 3
+      },
+      "uncapped": {
+        "ideal_sum_r": "-0.729166666666666666666666667",
+        "gross_fraction_sum": "0.009586521465194367124764095627",
+        "mean_gross_basis_points": "15.97753577532394520794015938",
+        "gross_fraction_without_top10": "1.0E-29",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 45,
+      "common_known": 45,
+      "capped_states": {
+        "STOP_FIRST": 28,
+        "TARGET_FIRST": 17
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 41,
+        "HORIZON_MARK": 4
+      },
+      "capped": {
+        "ideal_sum_r": "6.000000000000043273788327408",
+        "gross_fraction_sum": "0.04563682617661565793303820683",
+        "mean_gross_basis_points": "10.14151692813681287400849041",
+        "gross_fraction_without_top10": "-0.05727423960402144366362085707",
+        "positive_count": 17
+      },
+      "uncapped": {
+        "ideal_sum_r": "-29.79950900163666121112929623",
+        "gross_fraction_sum": "-0.06043114809466009090660053290",
+        "mean_gross_basis_points": "-13.42914402103557575702234064",
+        "gross_fraction_without_top10": "-0.1169596618300718007413731079",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 30,
+      "common_known": 30,
+      "capped_states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 20
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 3,
+        "STOP_FIRST": 27
+      },
+      "capped": {
+        "ideal_sum_r": "-3.10319927779186E-13",
+        "gross_fraction_sum": "-0.002723090615780600259269242796",
+        "mean_gross_basis_points": "-0.9076968719268667530897475987",
+        "gross_fraction_without_top10": "-0.04623451247866932395854370226",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "30.20328947368421052631578947",
+        "gross_fraction_sum": "0.06834136198896952726389955696",
+        "mean_gross_basis_points": "22.78045399632317575463318565",
+        "gross_fraction_without_top10": "-0.05217045653320837066850038884",
+        "positive_count": 3
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2025-12",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 92,
+      "common_known": 92,
+      "capped_states": {
+        "TARGET_FIRST": 19,
+        "STOP_FIRST": 73
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 91,
+        "HORIZON_MARK": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-34.99999999999962927620024121",
+        "gross_fraction_sum": "-0.1511652561913766145391831276",
+        "mean_gross_basis_points": "-16.43100610775832766730251387",
+        "gross_fraction_without_top10": "-0.2314769040890570603399069327",
+        "positive_count": 19
+      },
+      "uncapped": {
+        "ideal_sum_r": "-79.28228924980665119876256767",
+        "gross_fraction_sum": "-0.2641437439609863948000201529",
+        "mean_gross_basis_points": "-28.71127651749852117391523401",
+        "gross_fraction_without_top10": "-0.3044140305409254674504742092",
+        "positive_count": 1
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 23,
+      "common_known": 23,
+      "capped_states": {
+        "STOP_FIRST": 18,
+        "TARGET_FIRST": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 23
+      },
+      "capped": {
+        "ideal_sum_r": "-7.999999999999980570394953665",
+        "gross_fraction_sum": "-0.06368201575290921792436600519",
+        "mean_gross_basis_points": "-27.68783293604748605407217617",
+        "gross_fraction_without_top10": "-0.06852725175522624691852291491",
+        "positive_count": 5
+      },
+      "uncapped": {
+        "ideal_sum_r": "-23",
+        "gross_fraction_sum": "-0.08326264194237603799311075806",
+        "mean_gross_basis_points": "-36.20114867059827738830902524",
+        "gross_fraction_without_top10": "-0.06894863984594123041939321617",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 100,
+      "common_known": 94,
+      "capped_states": {
+        "STOP_FIRST": 71,
+        "TARGET_FIRST": 27,
+        "RIGHT_CENSORED": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 89,
+        "RIGHT_CENSORED": 6,
+        "HORIZON_MARK": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-25.00000000000048965668450470",
+        "gross_fraction_sum": "-0.09921313069951445722709148161",
+        "mean_gross_basis_points": "-10.55458837228877204543526400",
+        "gross_fraction_without_top10": "-0.2082031794746420257453525846",
+        "positive_count": 23
+      },
+      "uncapped": {
+        "ideal_sum_r": "-15.72202064278027164349839739",
+        "gross_fraction_sum": "-0.1253266649628578774856107942",
+        "mean_gross_basis_points": "-13.33262393221892313676710577",
+        "gross_fraction_without_top10": "-0.3048246574673596363026959037",
+        "positive_count": 5
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 44,
+      "common_known": 44,
+      "capped_states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 34
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 4,
+        "STOP_FIRST": 40
+      },
+      "capped": {
+        "ideal_sum_r": "-14.00000000000009452821869489",
+        "gross_fraction_sum": "-0.03658069409355281887521975198",
+        "mean_gross_basis_points": "-8.313794112171095198913579995",
+        "gross_fraction_without_top10": "-0.09255968443638280209542005343",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "60.83822055137844611528822055",
+        "gross_fraction_sum": "0.1186905032523906071142209205",
+        "mean_gross_basis_points": "26.97511437554331979868657284",
+        "gross_fraction_without_top10": "-0.1028588765164392275814348046",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 179,
+      "common_known": 166,
+      "capped_states": {
+        "STOP_FIRST": 115,
+        "TARGET_FIRST": 59,
+        "RIGHT_CENSORED": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 146,
+        "HORIZON_MARK": 20,
+        "RIGHT_CENSORED": 13
+      },
+      "capped": {
+        "ideal_sum_r": "-13.00000000000015319385148129",
+        "gross_fraction_sum": "0.1128985448213339633172592558",
+        "mean_gross_basis_points": "6.801117157911684537184292518",
+        "gross_fraction_without_top10": "-0.0764436235111090530039200291",
+        "positive_count": 51
+      },
+      "uncapped": {
+        "ideal_sum_r": "18.33441033480057097278158861",
+        "gross_fraction_sum": "0.3408981968105809049987884517",
+        "mean_gross_basis_points": "20.53603595244463283125231637",
+        "gross_fraction_without_top10": "-0.2812344563684837285954569442",
+        "positive_count": 20
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 23,
+      "common_known": 23,
+      "capped_states": {
+        "STOP_FIRST": 18,
+        "TARGET_FIRST": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 23
+      },
+      "capped": {
+        "ideal_sum_r": "-7.999999999999980570394953665",
+        "gross_fraction_sum": "-0.06368201575290921792436600519",
+        "mean_gross_basis_points": "-27.68783293604748605407217617",
+        "gross_fraction_without_top10": "-0.06852725175522624691852291491",
+        "positive_count": 5
+      },
+      "uncapped": {
+        "ideal_sum_r": "-23",
+        "gross_fraction_sum": "-0.08326264194237603799311075806",
+        "mean_gross_basis_points": "-36.20114867059827738830902524",
+        "gross_fraction_without_top10": "-0.06894863984594123041939321617",
+        "positive_count": 0
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 100,
+      "common_known": 94,
+      "capped_states": {
+        "STOP_FIRST": 71,
+        "TARGET_FIRST": 27,
+        "RIGHT_CENSORED": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 89,
+        "RIGHT_CENSORED": 6,
+        "HORIZON_MARK": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-25.00000000000048965668450470",
+        "gross_fraction_sum": "-0.09921313069951445722709148161",
+        "mean_gross_basis_points": "-10.55458837228877204543526400",
+        "gross_fraction_without_top10": "-0.2082031794746420257453525846",
+        "positive_count": 23
+      },
+      "uncapped": {
+        "ideal_sum_r": "-15.72202064278027164349839739",
+        "gross_fraction_sum": "-0.1253266649628578774856107942",
+        "mean_gross_basis_points": "-13.33262393221892313676710577",
+        "gross_fraction_without_top10": "-0.3048246574673596363026959037",
+        "positive_count": 5
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 44,
+      "common_known": 44,
+      "capped_states": {
+        "TARGET_FIRST": 10,
+        "STOP_FIRST": 34
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 4,
+        "STOP_FIRST": 40
+      },
+      "capped": {
+        "ideal_sum_r": "-14.00000000000009452821869489",
+        "gross_fraction_sum": "-0.03658069409355281887521975198",
+        "mean_gross_basis_points": "-8.313794112171095198913579995",
+        "gross_fraction_without_top10": "-0.09255968443638280209542005343",
+        "positive_count": 10
+      },
+      "uncapped": {
+        "ideal_sum_r": "60.83822055137844611528822055",
+        "gross_fraction_sum": "0.1186905032523906071142209205",
+        "mean_gross_basis_points": "26.97511437554331979868657284",
+        "gross_fraction_without_top10": "-0.1028588765164392275814348046",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 179,
+      "common_known": 166,
+      "capped_states": {
+        "STOP_FIRST": 115,
+        "TARGET_FIRST": 59,
+        "RIGHT_CENSORED": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 146,
+        "HORIZON_MARK": 20,
+        "RIGHT_CENSORED": 13
+      },
+      "capped": {
+        "ideal_sum_r": "-13.00000000000015319385148129",
+        "gross_fraction_sum": "0.1128985448213339633172592558",
+        "mean_gross_basis_points": "6.801117157911684537184292518",
+        "gross_fraction_without_top10": "-0.0764436235111090530039200291",
+        "positive_count": 51
+      },
+      "uncapped": {
+        "ideal_sum_r": "18.33441033480057097278158861",
+        "gross_fraction_sum": "0.3408981968105809049987884517",
+        "mean_gross_basis_points": "20.53603595244463283125231637",
+        "gross_fraction_without_top10": "-0.2812344563684837285954569442",
+        "positive_count": 20
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 21,
+      "common_known": 20,
+      "capped_states": {
+        "STOP_FIRST": 13,
+        "TARGET_FIRST": 8
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 16,
+        "HORIZON_MARK": 4,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "1.000000000000278546653482205",
+        "gross_fraction_sum": "-0.005734569766235660803113822630",
+        "mean_gross_basis_points": "-2.867284883117830401556911315",
+        "gross_fraction_without_top10": "-0.03795004617984347612538362506",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "22.27404474748711476745363318",
+        "gross_fraction_sum": "0.05580271384364675974791079769",
+        "mean_gross_basis_points": "27.90135692182337987395539884",
+        "gross_fraction_without_top10": "-0.03795004617984347612538362503",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 64,
+      "common_known": 61,
+      "capped_states": {
+        "STOP_FIRST": 43,
+        "TARGET_FIRST": 21
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 57,
+        "HORIZON_MARK": 4,
+        "RIGHT_CENSORED": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-7.000000000000275191399682996",
+        "gross_fraction_sum": "-0.01883673022839694413486507423",
+        "mean_gross_basis_points": "-3.087988562032285923748372825",
+        "gross_fraction_without_top10": "-0.1375168068924678753943846726",
+        "positive_count": 18
+      },
+      "uncapped": {
+        "ideal_sum_r": "-19.06003250314076817843402309",
+        "gross_fraction_sum": "-0.1772504468927769301822374389",
+        "mean_gross_basis_points": "-29.05745031029130002987498998",
+        "gross_fraction_without_top10": "-0.2260817279207482660188134623",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 31,
+      "capped_states": {
+        "TARGET_FIRST": 14,
+        "STOP_FIRST": 18
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 4,
+        "STOP_FIRST": 27,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "8.00000000000034459755598414",
+        "gross_fraction_sum": "0.06078256239474336612313610692",
+        "mean_gross_basis_points": "19.60727819185269874939874417",
+        "gross_fraction_without_top10": "-0.02614592976305722415647718097",
+        "positive_count": 13
+      },
+      "uncapped": {
+        "ideal_sum_r": "-1.273104527992283939599646240",
+        "gross_fraction_sum": "0.08466327832334576580055405085",
+        "mean_gross_basis_points": "27.31073494301476316146904866",
+        "gross_fraction_without_top10": "-0.05030798917113930599094702545",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 183,
+      "common_known": 178,
+      "capped_states": {
+        "STOP_FIRST": 114,
+        "TARGET_FIRST": 69
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 162,
+        "HORIZON_MARK": 16,
+        "RIGHT_CENSORED": 5
+      },
+      "capped": {
+        "ideal_sum_r": "14.00000000000034459297725669",
+        "gross_fraction_sum": "0.06098759978375942973954836303",
+        "mean_gross_basis_points": "3.426269650773001670761143990",
+        "gross_fraction_without_top10": "-0.1012200178266573514366284802",
+        "positive_count": 64
+      },
+      "uncapped": {
+        "ideal_sum_r": "-22.42784288663440105966901372",
+        "gross_fraction_sum": "-0.05934799639461795824196873183",
+        "mean_gross_basis_points": "-3.334157100821233609099366957",
+        "gross_fraction_without_top10": "-0.4724015112591743535323783446",
+        "positive_count": 16
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 21,
+      "common_known": 20,
+      "capped_states": {
+        "STOP_FIRST": 13,
+        "TARGET_FIRST": 8
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 16,
+        "HORIZON_MARK": 4,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "1.000000000000278546653482205",
+        "gross_fraction_sum": "-0.005734569766235660803113822630",
+        "mean_gross_basis_points": "-2.867284883117830401556911315",
+        "gross_fraction_without_top10": "-0.03795004617984347612538362506",
+        "positive_count": 7
+      },
+      "uncapped": {
+        "ideal_sum_r": "22.27404474748711476745363318",
+        "gross_fraction_sum": "0.05580271384364675974791079769",
+        "mean_gross_basis_points": "27.90135692182337987395539884",
+        "gross_fraction_without_top10": "-0.03795004617984347612538362503",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 64,
+      "common_known": 61,
+      "capped_states": {
+        "STOP_FIRST": 43,
+        "TARGET_FIRST": 21
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 57,
+        "HORIZON_MARK": 4,
+        "RIGHT_CENSORED": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-7.000000000000275191399682996",
+        "gross_fraction_sum": "-0.01883673022839694413486507423",
+        "mean_gross_basis_points": "-3.087988562032285923748372825",
+        "gross_fraction_without_top10": "-0.1375168068924678753943846726",
+        "positive_count": 18
+      },
+      "uncapped": {
+        "ideal_sum_r": "-19.06003250314076817843402309",
+        "gross_fraction_sum": "-0.1772504468927769301822374389",
+        "mean_gross_basis_points": "-29.05745031029130002987498998",
+        "gross_fraction_without_top10": "-0.2260817279207482660188134623",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 32,
+      "common_known": 31,
+      "capped_states": {
+        "TARGET_FIRST": 14,
+        "STOP_FIRST": 18
+      },
+      "uncapped_states": {
+        "HORIZON_MARK": 4,
+        "STOP_FIRST": 27,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "8.00000000000034459755598414",
+        "gross_fraction_sum": "0.06078256239474336612313610692",
+        "mean_gross_basis_points": "19.60727819185269874939874417",
+        "gross_fraction_without_top10": "-0.02614592976305722415647718097",
+        "positive_count": 13
+      },
+      "uncapped": {
+        "ideal_sum_r": "-1.273104527992283939599646240",
+        "gross_fraction_sum": "0.08466327832334576580055405085",
+        "mean_gross_basis_points": "27.31073494301476316146904866",
+        "gross_fraction_without_top10": "-0.05030798917113930599094702545",
+        "positive_count": 4
+      }
+    },
+    {
+      "scope": "month",
+      "label": "2026-01",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 183,
+      "common_known": 178,
+      "capped_states": {
+        "STOP_FIRST": 114,
+        "TARGET_FIRST": 69
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 162,
+        "HORIZON_MARK": 16,
+        "RIGHT_CENSORED": 5
+      },
+      "capped": {
+        "ideal_sum_r": "14.00000000000034459297725669",
+        "gross_fraction_sum": "0.06098759978375942973954836303",
+        "mean_gross_basis_points": "3.426269650773001670761143990",
+        "gross_fraction_without_top10": "-0.1012200178266573514366284802",
+        "positive_count": 64
+      },
+      "uncapped": {
+        "ideal_sum_r": "-22.42784288663440105966901372",
+        "gross_fraction_sum": "-0.05934799639461795824196873183",
+        "mean_gross_basis_points": "-3.334157100821233609099366957",
+        "gross_fraction_without_top10": "-0.4724015112591743535323783446",
+        "positive_count": 16
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 252,
+      "common_known": 251,
+      "capped_states": {
+        "TARGET_FIRST": 76,
+        "STOP_FIRST": 173,
+        "HORIZON_MARK": 2,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 230,
+        "HORIZON_MARK": 22
+      },
+      "capped": {
+        "ideal_sum_r": "-21.04973821989545446176187636",
+        "gross_fraction_sum": "-0.3348771784780504874672508096",
+        "mean_gross_basis_points": "-13.34172025808966085526895656",
+        "gross_fraction_without_top10": "-0.5424350281461304601984561410",
+        "positive_count": 76
+      },
+      "uncapped": {
+        "ideal_sum_r": "68.82053852217106740504674304",
+        "gross_fraction_sum": "-0.01666706133411192983298039283",
+        "mean_gross_basis_points": "-0.6640263479725868459354738179",
+        "gross_fraction_without_top10": "-0.9225794499831853272028222812",
+        "positive_count": 20
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 974,
+      "common_known": 967,
+      "capped_states": {
+        "STOP_FIRST": 670,
+        "TARGET_FIRST": 299,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1,
+        "RIGHT_CENSORED": 2,
+        "HORIZON_MARK": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 869,
+        "HORIZON_MARK": 99,
+        "RIGHT_CENSORED": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-77.72474090199310112474581486",
+        "gross_fraction_sum": "-0.7021467684338166067224081183",
+        "mean_gross_basis_points": "-7.261083437785073492475781989",
+        "gross_fraction_without_top10": "-1.063453419651404947329336265",
+        "positive_count": 297
+      },
+      "uncapped": {
+        "ideal_sum_r": "-110.7721909606848882112131462",
+        "gross_fraction_sum": "-0.4797444960526176297399616392",
+        "mean_gross_basis_points": "-4.961163351112902065563202060",
+        "gross_fraction_without_top10": "-1.511161489836856818001546335",
+        "positive_count": 99
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 412,
+      "common_known": 405,
+      "capped_states": {
+        "STOP_FIRST": 270,
+        "TARGET_FIRST": 135,
+        "SAME_BAR_BOTH_AMBIGUOUS": 6,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 383,
+        "HORIZON_MARK": 28,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-2.915385836639330E-12",
+        "gross_fraction_sum": "-0.02100132486629605767795931834",
+        "mean_gross_basis_points": "-0.5185512312665693253817115640",
+        "gross_fraction_without_top10": "-0.2243742825152098929453025701",
+        "positive_count": 135
+      },
+      "uncapped": {
+        "ideal_sum_r": "166.4332409745657187488962629",
+        "gross_fraction_sum": "0.2318022524398276176090046082",
+        "mean_gross_basis_points": "5.723512405921669570592706375",
+        "gross_fraction_without_top10": "-0.8137400664272669555327126698",
+        "positive_count": 28
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 1770,
+      "common_known": 1752,
+      "capped_states": {
+        "STOP_FIRST": 1226,
+        "TARGET_FIRST": 530,
+        "RIGHT_CENSORED": 5,
+        "HORIZON_MARK": 4,
+        "SAME_BAR_BOTH_AMBIGUOUS": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 1583,
+        "HORIZON_MARK": 174,
+        "RIGHT_CENSORED": 13
+      },
+      "capped": {
+        "ideal_sum_r": "-183.6531085258368669527780292",
+        "gross_fraction_sum": "-1.024883273623967688561756719",
+        "mean_gross_basis_points": "-5.849790374566025619644730131",
+        "gross_fraction_without_top10": "-1.433824229895068692460698595",
+        "positive_count": 523
+      },
+      "uncapped": {
+        "ideal_sum_r": "217.0993743254694989553916901",
+        "gross_fraction_sum": "0.6400339905918003726113274450",
+        "mean_gross_basis_points": "3.653162046756851441845476284",
+        "gross_fraction_without_top10": "-0.6637023479520441056117081180",
+        "positive_count": 170
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 250,
+      "common_known": 249,
+      "capped_states": {
+        "TARGET_FIRST": 76,
+        "STOP_FIRST": 171,
+        "HORIZON_MARK": 2,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 228,
+        "HORIZON_MARK": 22
+      },
+      "capped": {
+        "ideal_sum_r": "-19.04973821989545446176187636",
+        "gross_fraction_sum": "-0.3123450955919001036315940842",
+        "mean_gross_basis_points": "-12.54397974264659050729293511",
+        "gross_fraction_without_top10": "-0.5199029452599800763627994156",
+        "positive_count": 76
+      },
+      "uncapped": {
+        "ideal_sum_r": "70.82053852217106740504674304",
+        "gross_fraction_sum": "0.005865021552038454002676332720",
+        "mean_gross_basis_points": "0.2355430342184118073363989044",
+        "gross_fraction_without_top10": "-0.9000473670970349433671655557",
+        "positive_count": 20
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 974,
+      "common_known": 967,
+      "capped_states": {
+        "STOP_FIRST": 670,
+        "TARGET_FIRST": 299,
+        "SAME_BAR_BOTH_AMBIGUOUS": 1,
+        "RIGHT_CENSORED": 2,
+        "HORIZON_MARK": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 869,
+        "HORIZON_MARK": 99,
+        "RIGHT_CENSORED": 6
+      },
+      "capped": {
+        "ideal_sum_r": "-77.72474090199310112474581486",
+        "gross_fraction_sum": "-0.7021467684338166067224081183",
+        "mean_gross_basis_points": "-7.261083437785073492475781989",
+        "gross_fraction_without_top10": "-1.063453419651404947329336265",
+        "positive_count": 297
+      },
+      "uncapped": {
+        "ideal_sum_r": "-110.7721909606848882112131462",
+        "gross_fraction_sum": "-0.4797444960526176297399616392",
+        "mean_gross_basis_points": "-4.961163351112902065563202060",
+        "gross_fraction_without_top10": "-1.511161489836856818001546335",
+        "positive_count": 99
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 413,
+      "common_known": 406,
+      "capped_states": {
+        "STOP_FIRST": 271,
+        "TARGET_FIRST": 135,
+        "SAME_BAR_BOTH_AMBIGUOUS": 6,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 384,
+        "HORIZON_MARK": 28,
+        "OPEN_GAP_TOUCH_NOT_FILL": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-1.000000000002915385836639333",
+        "gross_fraction_sum": "-0.03780274872665847589757019838",
+        "mean_gross_basis_points": "-0.9311021853856767462455713887",
+        "gross_fraction_without_top10": "-0.2411757063755723111649134502",
+        "positive_count": 135
+      },
+      "uncapped": {
+        "ideal_sum_r": "165.4332409745657187488962629",
+        "gross_fraction_sum": "0.2150008285794651993893937280",
+        "mean_gross_basis_points": "5.295586910824265994812653399",
+        "gross_fraction_without_top10": "-0.8305414902876293737523235500",
+        "positive_count": 28
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "long",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 1771,
+      "common_known": 1753,
+      "capped_states": {
+        "STOP_FIRST": 1227,
+        "TARGET_FIRST": 530,
+        "RIGHT_CENSORED": 5,
+        "HORIZON_MARK": 4,
+        "SAME_BAR_BOTH_AMBIGUOUS": 5
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 1584,
+        "HORIZON_MARK": 174,
+        "RIGHT_CENSORED": 13
+      },
+      "capped": {
+        "ideal_sum_r": "-184.6531085258368669527780291",
+        "gross_fraction_sum": "-1.030613932649755654177802565",
+        "mean_gross_basis_points": "-5.879143939816061917728480120",
+        "gross_fraction_without_top10": "-1.439554888920856658076744441",
+        "positive_count": 523
+      },
+      "uncapped": {
+        "ideal_sum_r": "216.0993743254694989553916901",
+        "gross_fraction_sum": "0.6343033315660124069952815998",
+        "mean_gross_basis_points": "3.618387516063961249260020535",
+        "gross_fraction_without_top10": "-0.6694330069778320712277539632",
+        "positive_count": 170
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 132,
+      "common_known": 131,
+      "capped_states": {
+        "STOP_FIRST": 86,
+        "TARGET_FIRST": 46
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 119,
+        "HORIZON_MARK": 12,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "4.000000000000555188934725357",
+        "gross_fraction_sum": "-0.01283962331668176634495899927",
+        "mean_gross_basis_points": "-0.9801239173039516293861831504",
+        "gross_fraction_without_top10": "-0.1584759726619159197482576943",
+        "positive_count": 45
+      },
+      "uncapped": {
+        "ideal_sum_r": "19.94884405859395253906279050",
+        "gross_fraction_sum": "0.03862953908252122604875952245",
+        "mean_gross_basis_points": "2.948819777291696644943474996",
+        "gross_fraction_without_top10": "-0.4697235593112593989526782820",
+        "positive_count": 12
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 582,
+      "common_known": 579,
+      "capped_states": {
+        "STOP_FIRST": 402,
+        "TARGET_FIRST": 178,
+        "HORIZON_MARK": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 532,
+        "HORIZON_MARK": 47,
+        "RIGHT_CENSORED": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-50.14888910615266926380374224",
+        "gross_fraction_sum": "-0.06826979399083605050144252550",
+        "mean_gross_basis_points": "-1.179098341810639905033549663",
+        "gross_fraction_without_top10": "-0.3929319901238658455966566298",
+        "positive_count": 177
+      },
+      "uncapped": {
+        "ideal_sum_r": "-267.1294948746929792747299569",
+        "gross_fraction_sum": "-1.466980075304475959982869282",
+        "mean_gross_basis_points": "-25.33644344221892849711345910",
+        "gross_fraction_without_top10": "-2.105742921403602205711191077",
+        "positive_count": 46
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 333,
+      "common_known": 329,
+      "capped_states": {
+        "TARGET_FIRST": 110,
+        "STOP_FIRST": 220,
+        "SAME_BAR_BOTH_AMBIGUOUS": 3
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 310,
+        "HORIZON_MARK": 22,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-2.000000000000325994164698426",
+        "gross_fraction_sum": "0.03638139098980299208525395458",
+        "mean_gross_basis_points": "1.105817355313160853655135398",
+        "gross_fraction_without_top10": "-0.1572156666355200484306994510",
+        "positive_count": 109
+      },
+      "uncapped": {
+        "ideal_sum_r": "-118.5106420352533027708514024",
+        "gross_fraction_sum": "-0.2346596512695090925158839969",
+        "mean_gross_basis_points": "-7.132512196641613754282188356",
+        "gross_fraction_without_top10": "-0.7481255530375855969943424936",
+        "positive_count": 22
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "base",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 1946,
+      "common_known": 1937,
+      "capped_states": {
+        "STOP_FIRST": 1337,
+        "TARGET_FIRST": 603,
+        "HORIZON_MARK": 2,
+        "SAME_BAR_BOTH_AMBIGUOUS": 4
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 1755,
+        "HORIZON_MARK": 186,
+        "RIGHT_CENSORED": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-140.3307316304005692970231185",
+        "gross_fraction_sum": "-0.6928285531376347280798613685",
+        "mean_gross_basis_points": "-3.576812354866467362312139228",
+        "gross_fraction_without_top10": "-1.086249563386103523192663985",
+        "positive_count": 599
+      },
+      "uncapped": {
+        "ideal_sum_r": "-381.7824064182709571513021782",
+        "gross_fraction_sum": "-2.196091909139326125043393181",
+        "mean_gross_basis_points": "-11.33759374878330472402371286",
+        "gross_fraction_without_top10": "-3.213493726193787499984594791",
+        "positive_count": 185
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 132,
+      "common_known": 131,
+      "capped_states": {
+        "STOP_FIRST": 86,
+        "TARGET_FIRST": 46
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 119,
+        "HORIZON_MARK": 12,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "4.000000000000555188934725357",
+        "gross_fraction_sum": "-0.01283962331668176634495899927",
+        "mean_gross_basis_points": "-0.9801239173039516293861831504",
+        "gross_fraction_without_top10": "-0.1584759726619159197482576943",
+        "positive_count": 45
+      },
+      "uncapped": {
+        "ideal_sum_r": "19.94884405859395253906279050",
+        "gross_fraction_sum": "0.03862953908252122604875952245",
+        "mean_gross_basis_points": "2.948819777291696644943474996",
+        "gross_fraction_without_top10": "-0.4697235593112593989526782820",
+        "positive_count": 12
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "NEGATIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 585,
+      "common_known": 582,
+      "capped_states": {
+        "STOP_FIRST": 403,
+        "TARGET_FIRST": 180,
+        "HORIZON_MARK": 2
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 534,
+        "HORIZON_MARK": 48,
+        "RIGHT_CENSORED": 3
+      },
+      "capped": {
+        "ideal_sum_r": "-47.14888910615273448119504658",
+        "gross_fraction_sum": "-0.05225353030420180857607968893",
+        "mean_gross_basis_points": "-0.8978269811718523810322970607",
+        "gross_fraction_without_top10": "-0.3769157264372316036712937932",
+        "positive_count": 179
+      },
+      "uncapped": {
+        "ideal_sum_r": "-266.6986854752151724862182076",
+        "gross_fraction_sum": "-1.454985170823517418783238461",
+        "mean_gross_basis_points": "-24.99974520315322025400753369",
+        "gross_fraction_without_top10": "-2.093748016922643664511560256",
+        "positive_count": 47
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "NEGATIVE",
+      "denominator": 334,
+      "common_known": 330,
+      "capped_states": {
+        "TARGET_FIRST": 110,
+        "STOP_FIRST": 221,
+        "SAME_BAR_BOTH_AMBIGUOUS": 3
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 311,
+        "HORIZON_MARK": 22,
+        "RIGHT_CENSORED": 1
+      },
+      "capped": {
+        "ideal_sum_r": "-3.000000000000325994164698426",
+        "gross_fraction_sum": "0.03466784979711617281279868532",
+        "mean_gross_basis_points": "1.050540902942914327660566222",
+        "gross_fraction_without_top10": "-0.1589292078282068677031547203",
+        "positive_count": 109
+      },
+      "uncapped": {
+        "ideal_sum_r": "-119.5106420352533027708514024",
+        "gross_fraction_sum": "-0.2363731924621959117883392662",
+        "mean_gross_basis_points": "-7.162824014005936720858765642",
+        "gross_fraction_without_top10": "-0.7498390942302724162667977629",
+        "positive_count": 22
+      }
+    },
+    {
+      "scope": "overall",
+      "label": "ALL",
+      "side": "short",
+      "unit": "quote",
+      "previous_sign": "POSITIVE",
+      "signal_sign": "POSITIVE",
+      "denominator": 1942,
+      "common_known": 1933,
+      "capped_states": {
+        "STOP_FIRST": 1335,
+        "TARGET_FIRST": 601,
+        "HORIZON_MARK": 2,
+        "SAME_BAR_BOTH_AMBIGUOUS": 4
+      },
+      "uncapped_states": {
+        "STOP_FIRST": 1752,
+        "HORIZON_MARK": 185,
+        "RIGHT_CENSORED": 5
+      },
+      "capped": {
+        "ideal_sum_r": "-142.3307316304005040796318141",
+        "gross_fraction_sum": "-0.7071312756315821507327689355",
+        "mean_gross_basis_points": "-3.658206288833844545953279542",
+        "gross_fraction_without_top10": "-1.100552285880050945845571552",
+        "positive_count": 597
+      },
+      "uncapped": {
+        "ideal_sum_r": "-381.2132158177487639398139276",
+        "gross_fraction_sum": "-2.206373272427597846970568736",
+        "mean_gross_basis_points": "-11.41424352005999920833196449",
+        "gross_fraction_without_top10": "-3.223775089482059221911770346",
+        "positive_count": 184
+      }
+    }
+  ],
+  "first_count": 6401,
+  "flow_sha256": "3e269fc086d381b531876ec231ad27379630f88dec2110704de112dc8e5c1eba",
+  "tail_sha256": "3f55a0f37cb438040d6ddb57cf9dc90798499d548bd6ca5f9052a2f08990b879",
+  "contract_sha256": "eca30860c02ea81d54d9f4d941560d60fdcf684b5ae20b1cfb5a518f40797106",
+  "implementation_sha256": "6c5b9be4a97938692c77cde6cfa3d5794a2465a7ae52473bf7199325b1ceae1f",
+  "threshold_search": false,
+  "portfolio_simulated": false,
+  "economic_validation": false,
+  "policy_promoted": false,
+  "authenticated_flow_receipts": false,
+  "untouched_holdout": false,
+  "exchange_requests": 0,
+  "financial_writes": 0
+}

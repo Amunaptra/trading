@@ -1,0 +1,41 @@
+{
+  "schema_version": "candidate_prebuild_spec_v1",
+  "candidate_id": "HYP-PERP-BASIS-CONVERGENCE-0005-V0",
+  "status": "FROZEN_PRE_OUTCOME_DATA_NOT_READY",
+  "runtime_authority": "NONE",
+  "economic_mechanism": "A positive perpetual premium beyond the executable friction band may converge through funding and arbitrage pressure.",
+  "novelty_boundary": "Return source is compression of perp-spot mispricing, not the funding coupon tested by delta-neutral funding carry.",
+  "data": {
+    "required": ["perpetual_mark", "perpetual_executable_bid_ask", "spot_executable_bid_ask", "index_price", "premium_index", "funding_schedule", "both_leg_depth"],
+    "observation_bucket": "5m_closed",
+    "point_in_time_rule": "All prices, cost estimates and funding information must be known at decision_time."
+  },
+  "signal": {
+    "premium_formula": "perpetual_executable_mid/spot_executable_mid-1",
+    "eligible_side": "positive premium only",
+    "entry": "short perpetual and long spot when premium > 2.0 * expected full two-leg round-trip friction",
+    "entry_multiplier": 2.0,
+    "trial_count": 1,
+    "forbidden": ["multiplier grid", "negative-premium sibling", "outcome-selected symbols"]
+  },
+  "exit": {
+    "convergence": "premium <= 1.0 * contemporaneous full two-leg friction band",
+    "maximum_holding_hours": 4,
+    "funding": "exact signed cashflow for carried funding timestamps"
+  },
+  "cost_and_capacity": {
+    "model": "CostModelV2 independently for spot and perpetual entry/exit legs",
+    "capacity": "minimum executable capacity of both legs with partial-fill and leg-risk evidence",
+    "base_and_stress": "independently observed/estimated components; no scalar stress multiplier"
+  },
+  "minimum_sample": {"nonoverlapping_dislocations": 200, "insufficient_classification": "NO_OPPORTUNITY"},
+  "development_gate": {
+    "baseline_net_expectancy_bps": ">0",
+    "stress_net_expectancy_bps": ">0",
+    "block_bootstrap_net_lcb95_bps": ">0",
+    "max_symbol_positive_pnl_share": 0.35,
+    "both_leg_capacity": "PASS"
+  },
+  "reopen_condition": "At least 6 new months or a new market-dislocation period; multiplier retuning is forbidden.",
+  "promotion_boundary": "Research success remains EXECUTION_BLOCKED until synchronized hedge intent, partial-fill recovery and leg-risk guard are separately approved in V4."
+}

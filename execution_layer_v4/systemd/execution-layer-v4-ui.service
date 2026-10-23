@@ -1,0 +1,16 @@
+[Unit]
+Description=Execution Layer V4 UI
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/ai-server/trading/execution_layer_v4/ui
+Environment=EXECUTION_V4_ROOT=/srv/ai-server/trading/execution_layer_v4
+Environment=UI_HOST=0.0.0.0
+Environment=UI_PORT=8094
+ExecStart=/srv/ai-server/trading/execution_layer_v4/ui/.venv/bin/gunicorn --bind 0.0.0.0:8094 --workers 1 --threads 4 --timeout 30 app:app
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,68 @@
+{
+  "schema_version": "candidate_outcome_registry_v1",
+  "updated_at": "2026-09-02",
+  "runtime_authority": "NONE",
+  "prebuild_registry_sha256": "eb4aa4036819e7a49a037ee34261a7ce547cec394d6a5782c94848f5378b3109",
+  "candidates": [
+    {
+      "candidate_id": "HYP-ORDER-FLOW-PERSISTENCE-0004-V0",
+      "status": "REJECT_PREBUILD_ECONOMICS_NO_AGGTRADES_BACKFILL",
+      "outcome_runs": 1,
+      "data_role": "COARSE_15M_AGGREGATE_EQUIVALENT_FOR_FROZEN_OFI_FORMULA",
+      "partition": "DEVELOPMENT_ONLY",
+      "validation_read": false,
+      "holdout_read": false,
+      "result_path": "research_lab/reports/order_flow_coarse_prebuild_v1_20260817.json",
+      "result_file_sha256": "bc7a565ce67239e837efd6c537c70f00a4e84b20ba96055aec1e5734deaa522f",
+      "result_payload_sha256": "db4be019613800f3f18c05727d5d377871770ac2f94d1d4b934aa21d6bce981a",
+      "data_audit_path": "research_lab/reports/order_flow_15m_archive_audit_v1_20260817.json",
+      "data_audit_file_sha256": "5f548884f8e991637223749e3afb2ba95c3a50fdb4f0381e8d115e294f726a39"
+    },
+    {
+      "candidate_id": "HYP-PERP-BASIS-CONVERGENCE-0005-V0",
+      "status": "REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE",
+      "outcome_runs": 0,
+      "partition": "PREOUTCOME_FORWARD_CAPTURE_ONLY",
+      "validation_read": false,
+      "holdout_read": false,
+      "result_path": "research_lab/reports/basis_forward_prebuild_gate_v1_20260902.json",
+      "result_file_sha256": "68ec2c90fdc8a4c952818a84b0768efd6e82496f5b69e09a189581d294ab54cf",
+      "result_payload_sha256": "0b7a0e5e9f747e885ff941cc97d986aa5200c9713f40f669a21f57ade81d9bbd",
+      "preoutcome_evidence": {
+        "eligible_symbol_observations": 39685,
+        "maximum_executable_positive_premium_bps": 34.94107974787441,
+        "minimum_frozen_entry_hurdle_bps": 40.0,
+        "qualifying_observations": 0,
+        "outcomes_read": false
+      },
+      "data_audit_path": "research_lab/reports/basis_data_readiness_audit_v1_20260817.json",
+      "data_audit_file_sha256": "70012fce4d46f9703d0258c36ebde8ba7c3c6f5a8e9665f4d189211808396d67",
+      "data_audit_payload_sha256": "f2d9b917881360c8f88ac245b378a5e3f0bb5c033440195c01c96d5f6e33d7a5",
+      "hard_blockers": [
+        "perpetual_executable_bid_ask",
+        "spot_executable_bid_ask",
+        "perpetual_depth",
+        "spot_depth"
+      ],
+      "forward_capture": {
+        "status": "ACTIVE_AUXILIARY_EVIDENCE_NOT_STRATEGY_ELIGIBLE",
+        "started_at": "2026-08-17T07:58:43.551000+00:00",
+        "service": "alpha-basis-forward-capture.service",
+        "contract_path": "docs/arch/alpha_program_v1/BasisForwardCaptureContractV1.md",
+        "data_root": "data_lake/research/alpha_program_v1/perp_spot_basis_forward",
+        "first_record_sha256": "27f6958171ef7a8a2ce218533c3062f14d030f6ea4c37ca355e12d84e9810c2d"
+      }
+    },
+    {
+      "candidate_id": "HYP-FACTOR-NEUTRAL-RESIDUAL-0006-V0",
+      "status": "FALSIFIED_LOCAL_RELATIVE_VALUE",
+      "outcome_runs": 1,
+      "partition": "DEVELOPMENT_ONLY",
+      "validation_read": false,
+      "holdout_read": false,
+      "result_path": "research_lab/reports/factor_neutral_residual_prebuild_v1_20260817.json",
+      "result_file_sha256": "9653dddadf576e8cd1431b49ded0845ea707a04ffdcf546665367e709cf9b52d",
+      "result_payload_sha256": "a3daccfd6ed6dc7090ff626401980717426df0d4ebf75db94ccf361b7517ea0a"
+    }
+  ]
+}

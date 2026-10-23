@@ -1,0 +1,1121 @@
+{
+  "controls": 12,
+  "controls_sha256": "17be3f3f7ebbd964c6f5a1bad1e5e908303daf7684d52e87ca452e2f98a25708",
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "implementation_sha256": "1778b179fad4a58c3273011223a08c29d06862a59da491e447b678956ff1bb30",
+  "rows": [
+    {
+      "candidate": "81a74b3ff455a64ae974d222d9d04f202eded5209571abe891f51bef4018cebe",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.07224,
+      "original_native_level": 0.07216,
+      "original_native_stop": 0.07135,
+      "original_outcome": "profit_lock",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791895199999,
+          "kind": "HIGH",
+          "pivot_at": 1791894599999,
+          "price": 0.07216
+        },
+        "failed_at": null,
+        "first_cross": 1791896999999,
+        "identity": "32cab35a7e9a88547e0dbd38aa53facf653fae4bc8593df41cf986a75285659f",
+        "origin": {
+          "confirmed_at": 1791896399999,
+          "kind": "LOW",
+          "pivot_at": 1791895799999,
+          "price": 0.0711
+        },
+        "peak": 0.07233,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.07186,
+          "close_time": 1791895799999,
+          "high": 0.07187,
+          "low": 0.0711,
+          "open": 0.07111
+        },
+        {
+          "close": 0.07137,
+          "close_time": 1791896099999,
+          "high": 0.07186,
+          "low": 0.07129,
+          "open": 0.07186
+        },
+        {
+          "close": 0.07157,
+          "close_time": 1791896399999,
+          "high": 0.07169,
+          "low": 0.07135,
+          "open": 0.07138
+        },
+        {
+          "close": 0.07204,
+          "close_time": 1791896699999,
+          "high": 0.07213,
+          "low": 0.07145,
+          "open": 0.07157
+        },
+        {
+          "close": 0.07224,
+          "close_time": 1791896999999,
+          "high": 0.07233,
+          "low": 0.07184,
+          "open": 0.07204
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891299999,
+          "kind": "HIGH",
+          "pivot_at": 1791890699999,
+          "price": 0.07318
+        },
+        {
+          "confirmed_at": 1791894599999,
+          "kind": "LOW",
+          "pivot_at": 1791893999999,
+          "price": 0.07074
+        },
+        {
+          "confirmed_at": 1791895199999,
+          "kind": "HIGH",
+          "pivot_at": 1791894599999,
+          "price": 0.07216
+        },
+        {
+          "confirmed_at": 1791896399999,
+          "kind": "LOW",
+          "pivot_at": 1791895799999,
+          "price": 0.0711
+        }
+      ],
+      "side": "long",
+      "source_close": 1791896999999,
+      "symbol": "NILUSDT"
+    },
+    {
+      "candidate": "c1910c31f8336c670e0b4d91d7deca9fd945c97419fdadd02b8e1c877e13d402",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.001591,
+      "original_native_level": 0.001589,
+      "original_native_stop": 0.001575,
+      "original_outcome": "stop",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791893699999,
+          "kind": "HIGH",
+          "pivot_at": 1791893099999,
+          "price": 0.001571
+        },
+        "failed_at": null,
+        "first_cross": 1791894899999,
+        "identity": "9bc03650467bebb9efdf31f31642f53e37ca666a58e75e4bfb419d2ac1d8273b",
+        "origin": {
+          "confirmed_at": 1791894599999,
+          "kind": "LOW",
+          "pivot_at": 1791893999999,
+          "price": 0.001555
+        },
+        "peak": 0.001592,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.001582,
+          "close_time": 1791895799999,
+          "high": 0.001582,
+          "low": 0.001569,
+          "open": 0.001573
+        },
+        {
+          "close": 0.001584,
+          "close_time": 1791896099999,
+          "high": 0.001586,
+          "low": 0.001579,
+          "open": 0.001581
+        },
+        {
+          "close": 0.001585,
+          "close_time": 1791896399999,
+          "high": 0.001589,
+          "low": 0.001583,
+          "open": 0.001585
+        },
+        {
+          "close": 0.001578,
+          "close_time": 1791896699999,
+          "high": 0.001588,
+          "low": 0.001576,
+          "open": 0.001585
+        },
+        {
+          "close": 0.001591,
+          "close_time": 1791896999999,
+          "high": 0.001592,
+          "low": 0.001575,
+          "open": 0.001578
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891299999,
+          "kind": "HIGH",
+          "pivot_at": 1791890699999,
+          "price": 0.001592
+        },
+        {
+          "confirmed_at": 1791893099999,
+          "kind": "LOW",
+          "pivot_at": 1791892499999,
+          "price": 0.001559
+        },
+        {
+          "confirmed_at": 1791893699999,
+          "kind": "HIGH",
+          "pivot_at": 1791893099999,
+          "price": 0.001571
+        },
+        {
+          "confirmed_at": 1791894599999,
+          "kind": "LOW",
+          "pivot_at": 1791893999999,
+          "price": 0.001555
+        }
+      ],
+      "side": "long",
+      "source_close": 1791896999999,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "candidate": "65c67a6184a18ceccd67a14001c817543be1eaadbd2b9afcb1cfe4467c6a96c4",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.16777,
+      "original_native_level": 0.16712,
+      "original_native_stop": 0.16611,
+      "original_outcome": "profit_lock",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791895799999,
+          "kind": "HIGH",
+          "pivot_at": 1791895199999,
+          "price": 0.16712
+        },
+        "failed_at": null,
+        "first_cross": 1791896699999,
+        "identity": "04155c289372a47fc0471310beceb542c53829375a84021cc299a7ee649811ba",
+        "origin": {
+          "confirmed_at": 1791896399999,
+          "kind": "LOW",
+          "pivot_at": 1791895799999,
+          "price": 0.16563
+        },
+        "peak": 0.16837,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.16691,
+          "close_time": 1791895799999,
+          "high": 0.16695,
+          "low": 0.16563,
+          "open": 0.16596
+        },
+        {
+          "close": 0.16644,
+          "close_time": 1791896099999,
+          "high": 0.16694,
+          "low": 0.16616,
+          "open": 0.16692
+        },
+        {
+          "close": 0.16664,
+          "close_time": 1791896399999,
+          "high": 0.16683,
+          "low": 0.16611,
+          "open": 0.1664
+        },
+        {
+          "close": 0.1676,
+          "close_time": 1791896699999,
+          "high": 0.16837,
+          "low": 0.16615,
+          "open": 0.16666
+        },
+        {
+          "close": 0.16777,
+          "close_time": 1791896999999,
+          "high": 0.16797,
+          "low": 0.1667,
+          "open": 0.16759
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891299999,
+          "kind": "HIGH",
+          "pivot_at": 1791890699999,
+          "price": 0.17077
+        },
+        {
+          "confirmed_at": 1791893099999,
+          "kind": "LOW",
+          "pivot_at": 1791892499999,
+          "price": 0.16351
+        },
+        {
+          "confirmed_at": 1791895799999,
+          "kind": "HIGH",
+          "pivot_at": 1791895199999,
+          "price": 0.16712
+        },
+        {
+          "confirmed_at": 1791896399999,
+          "kind": "LOW",
+          "pivot_at": 1791895799999,
+          "price": 0.16563
+        }
+      ],
+      "side": "long",
+      "source_close": 1791896999999,
+      "symbol": "USELESSUSDT"
+    },
+    {
+      "candidate": "255779b87597c909007872d6a7c068fcc0a0d43b4d00b063c9ec4093e9a10fd3",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.020118,
+      "original_native_level": 0.020117,
+      "original_native_stop": 0.019918,
+      "original_outcome": "stop",
+      "parent": null,
+      "parent_active": false,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": false,
+      "recent_prices": [
+        {
+          "close": 0.020063,
+          "close_time": 1791896399999,
+          "high": 0.020071,
+          "low": 0.019988,
+          "open": 0.02002
+        },
+        {
+          "close": 0.019955,
+          "close_time": 1791896699999,
+          "high": 0.020091,
+          "low": 0.019927,
+          "open": 0.020074
+        },
+        {
+          "close": 0.020002,
+          "close_time": 1791896999999,
+          "high": 0.020036,
+          "low": 0.019918,
+          "open": 0.019955
+        },
+        {
+          "close": 0.020119,
+          "close_time": 1791897299999,
+          "high": 0.020121,
+          "low": 0.019988,
+          "open": 0.020022
+        },
+        {
+          "close": 0.020118,
+          "close_time": 1791897599999,
+          "high": 0.020156,
+          "low": 0.020083,
+          "open": 0.020117
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891899999,
+          "kind": "HIGH",
+          "pivot_at": 1791891299999,
+          "price": 0.020303
+        },
+        {
+          "confirmed_at": 1791896099999,
+          "kind": "LOW",
+          "pivot_at": 1791895499999,
+          "price": 0.019892
+        },
+        {
+          "confirmed_at": 1791896399999,
+          "kind": "HIGH",
+          "pivot_at": 1791895799999,
+          "price": 0.020106
+        },
+        {
+          "confirmed_at": 1791897599999,
+          "kind": "LOW",
+          "pivot_at": 1791896999999,
+          "price": 0.019918
+        }
+      ],
+      "side": "long",
+      "source_close": 1791897599999,
+      "symbol": "DODOXUSDT"
+    },
+    {
+      "candidate": "a542b8fb159464f57510ffcb368cc38e10bd0150bc12b6e3dfe942496fbeed8f",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.06019,
+      "original_native_level": 0.06012,
+      "original_native_stop": 0.0597,
+      "original_outcome": "stop",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791897299999,
+          "kind": "HIGH",
+          "pivot_at": 1791896699999,
+          "price": 0.06014
+        },
+        "failed_at": null,
+        "first_cross": 1791897599999,
+        "identity": "cb6b9e9d3f4d5590c78314823719b62f7d34632b52b0ffd06ec6bf97d54a621b",
+        "origin": {
+          "confirmed_at": 1791897599999,
+          "kind": "LOW",
+          "pivot_at": 1791896999999,
+          "price": 0.0597
+        },
+        "peak": 0.06025,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.06005,
+          "close_time": 1791896399999,
+          "high": 0.0601,
+          "low": 0.05991,
+          "open": 0.05993
+        },
+        {
+          "close": 0.05981,
+          "close_time": 1791896699999,
+          "high": 0.06014,
+          "low": 0.0598,
+          "open": 0.06006
+        },
+        {
+          "close": 0.05997,
+          "close_time": 1791896999999,
+          "high": 0.05998,
+          "low": 0.0597,
+          "open": 0.05981
+        },
+        {
+          "close": 0.06006,
+          "close_time": 1791897299999,
+          "high": 0.0601,
+          "low": 0.05994,
+          "open": 0.05997
+        },
+        {
+          "close": 0.06019,
+          "close_time": 1791897599999,
+          "high": 0.06025,
+          "low": 0.06001,
+          "open": 0.06006
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891299999,
+          "kind": "HIGH",
+          "pivot_at": 1791890699999,
+          "price": 0.06035
+        },
+        {
+          "confirmed_at": 1791894599999,
+          "kind": "LOW",
+          "pivot_at": 1791893999999,
+          "price": 0.05924
+        },
+        {
+          "confirmed_at": 1791897299999,
+          "kind": "HIGH",
+          "pivot_at": 1791896699999,
+          "price": 0.06014
+        },
+        {
+          "confirmed_at": 1791897599999,
+          "kind": "LOW",
+          "pivot_at": 1791896999999,
+          "price": 0.0597
+        }
+      ],
+      "side": "long",
+      "source_close": 1791897599999,
+      "symbol": "SANDUSDT"
+    },
+    {
+      "candidate": "50c3cad5106618b058927c3c18d35ee9502969e347a1223b3975593b4d2df95f",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.2355,
+      "original_native_level": 0.2345,
+      "original_native_stop": 0.2335,
+      "original_outcome": "profit_lock",
+      "parent": null,
+      "parent_active": false,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": false,
+      "recent_prices": [
+        {
+          "close": 0.2333,
+          "close_time": 1791896699999,
+          "high": 0.2342,
+          "low": 0.2333,
+          "open": 0.2342
+        },
+        {
+          "close": 0.2339,
+          "close_time": 1791896999999,
+          "high": 0.234,
+          "low": 0.2331,
+          "open": 0.2334
+        },
+        {
+          "close": 0.2339,
+          "close_time": 1791897299999,
+          "high": 0.2342,
+          "low": 0.2337,
+          "open": 0.2339
+        },
+        {
+          "close": 0.2346,
+          "close_time": 1791897599999,
+          "high": 0.2347,
+          "low": 0.2335,
+          "open": 0.2338
+        },
+        {
+          "close": 0.2355,
+          "close_time": 1791897899999,
+          "high": 0.2355,
+          "low": 0.2343,
+          "open": 0.2345
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891299999,
+          "kind": "HIGH",
+          "pivot_at": 1791890699999,
+          "price": 0.2364
+        },
+        {
+          "confirmed_at": 1791897599999,
+          "kind": "LOW",
+          "pivot_at": 1791896999999,
+          "price": 0.2331
+        }
+      ],
+      "side": "long",
+      "source_close": 1791897899999,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "candidate": "51a5a065e010720ba5c896e28b7ef657dcf3ac742aad24a1ecc4295d26ddeebe",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 1.5019,
+      "original_native_level": 1.497,
+      "original_native_stop": 1.4908,
+      "original_outcome": "stop",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791896699999,
+          "kind": "HIGH",
+          "pivot_at": 1791896099999,
+          "price": 1.4918
+        },
+        "failed_at": null,
+        "first_cross": 1791896999999,
+        "identity": "fcc3c3479959f68c16d03194f92ef9654b16610d6ab928d82472702dc2e04bd9",
+        "origin": {
+          "confirmed_at": 1791896999999,
+          "kind": "LOW",
+          "pivot_at": 1791896399999,
+          "price": 1.4856
+        },
+        "peak": 1.5033,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 1.49,
+          "close_time": 1791896699999,
+          "high": 1.4911,
+          "low": 1.4863,
+          "open": 1.4887
+        },
+        {
+          "close": 1.4934,
+          "close_time": 1791896999999,
+          "high": 1.4945,
+          "low": 1.4875,
+          "open": 1.4901
+        },
+        {
+          "close": 1.4931,
+          "close_time": 1791897299999,
+          "high": 1.4953,
+          "low": 1.4908,
+          "open": 1.4937
+        },
+        {
+          "close": 1.4946,
+          "close_time": 1791897599999,
+          "high": 1.5007,
+          "low": 1.4923,
+          "open": 1.4931
+        },
+        {
+          "close": 1.5019,
+          "close_time": 1791897899999,
+          "high": 1.5033,
+          "low": 1.4924,
+          "open": 1.4947
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791895799999,
+          "kind": "HIGH",
+          "pivot_at": 1791895199999,
+          "price": 1.4967
+        },
+        {
+          "confirmed_at": 1791896099999,
+          "kind": "LOW",
+          "pivot_at": 1791895499999,
+          "price": 1.4856
+        },
+        {
+          "confirmed_at": 1791896699999,
+          "kind": "HIGH",
+          "pivot_at": 1791896099999,
+          "price": 1.4918
+        },
+        {
+          "confirmed_at": 1791896999999,
+          "kind": "LOW",
+          "pivot_at": 1791896399999,
+          "price": 1.4856
+        }
+      ],
+      "side": "long",
+      "source_close": 1791897899999,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "candidate": "1e593d7ae71fe6258ec2262e70bab43826cdebabe2b2a58bbc8f7b1fa227ac47",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 106.94,
+      "original_native_level": 106.71,
+      "original_native_stop": 106.33,
+      "original_outcome": "tp1",
+      "parent": null,
+      "parent_active": false,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": false,
+      "recent_prices": [
+        {
+          "close": 106.18,
+          "close_time": 1791896699999,
+          "high": 106.63,
+          "low": 106.18,
+          "open": 106.62
+        },
+        {
+          "close": 106.44,
+          "close_time": 1791896999999,
+          "high": 106.48,
+          "low": 106.08,
+          "open": 106.19
+        },
+        {
+          "close": 106.43,
+          "close_time": 1791897299999,
+          "high": 106.5,
+          "low": 106.35,
+          "open": 106.45
+        },
+        {
+          "close": 106.63,
+          "close_time": 1791897599999,
+          "high": 106.68,
+          "low": 106.33,
+          "open": 106.43
+        },
+        {
+          "close": 106.94,
+          "close_time": 1791897899999,
+          "high": 106.94,
+          "low": 106.53,
+          "open": 106.64
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791891299999,
+          "kind": "HIGH",
+          "pivot_at": 1791890699999,
+          "price": 107.46
+        },
+        {
+          "confirmed_at": 1791894899999,
+          "kind": "LOW",
+          "pivot_at": 1791894299999,
+          "price": 105.67
+        }
+      ],
+      "side": "long",
+      "source_close": 1791897899999,
+      "symbol": "SOLUSDT"
+    },
+    {
+      "candidate": "af7c93d94288c66be5a7be9b32455a1b148f7e62f82dc530247288fdb6919eb7",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.01179,
+      "original_native_level": 0.01176,
+      "original_native_stop": 0.01152,
+      "original_outcome": "stop",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791901799999,
+          "kind": "HIGH",
+          "pivot_at": 1791901199999,
+          "price": 0.01176
+        },
+        "failed_at": null,
+        "first_cross": 1791903899999,
+        "identity": "22316082a1551557568527db2baebf1d082181a85458dbb8f51cbbdbfe9b92e6",
+        "origin": {
+          "confirmed_at": 1791903299999,
+          "kind": "LOW",
+          "pivot_at": 1791902699999,
+          "price": 0.0115
+        },
+        "peak": 0.01186,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.01162,
+          "close_time": 1791902699999,
+          "high": 0.01165,
+          "low": 0.0115,
+          "open": 0.01152
+        },
+        {
+          "close": 0.01162,
+          "close_time": 1791902999999,
+          "high": 0.01166,
+          "low": 0.01157,
+          "open": 0.01162
+        },
+        {
+          "close": 0.01162,
+          "close_time": 1791903299999,
+          "high": 0.01164,
+          "low": 0.01152,
+          "open": 0.01161
+        },
+        {
+          "close": 0.01164,
+          "close_time": 1791903599999,
+          "high": 0.01167,
+          "low": 0.0116,
+          "open": 0.01161
+        },
+        {
+          "close": 0.01179,
+          "close_time": 1791903899999,
+          "high": 0.01186,
+          "low": 0.01162,
+          "open": 0.01164
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791898499999,
+          "kind": "HIGH",
+          "pivot_at": 1791897899999,
+          "price": 0.0119
+        },
+        {
+          "confirmed_at": 1791899999999,
+          "kind": "LOW",
+          "pivot_at": 1791899399999,
+          "price": 0.01139
+        },
+        {
+          "confirmed_at": 1791901799999,
+          "kind": "HIGH",
+          "pivot_at": 1791901199999,
+          "price": 0.01176
+        },
+        {
+          "confirmed_at": 1791903299999,
+          "kind": "LOW",
+          "pivot_at": 1791902699999,
+          "price": 0.0115
+        }
+      ],
+      "side": "long",
+      "source_close": 1791903899999,
+      "symbol": "BLURUSDT"
+    },
+    {
+      "candidate": "72790c4f3dd33be2a9ad833d6e05561a047f4260ebd91e2271a1afbdc568ef39",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 0.4222,
+      "original_native_level": 0.421,
+      "original_native_stop": 0.4171,
+      "original_outcome": "profit_lock",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791901499999,
+          "kind": "HIGH",
+          "pivot_at": 1791900899999,
+          "price": 0.4149
+        },
+        "failed_at": null,
+        "first_cross": 1791902399999,
+        "identity": "9933a14d6eac007d96a4befea8acde41cac62ab2abf9d1b977e2ff0eb33d4be0",
+        "origin": {
+          "confirmed_at": 1791902099999,
+          "kind": "LOW",
+          "pivot_at": 1791901499999,
+          "price": 0.41
+        },
+        "peak": 0.4226,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.4204,
+          "close_time": 1791902999999,
+          "high": 0.421,
+          "low": 0.4178,
+          "open": 0.4185
+        },
+        {
+          "close": 0.4172,
+          "close_time": 1791903299999,
+          "high": 0.4203,
+          "low": 0.417,
+          "open": 0.4203
+        },
+        {
+          "close": 0.4195,
+          "close_time": 1791903599999,
+          "high": 0.4201,
+          "low": 0.4171,
+          "open": 0.4172
+        },
+        {
+          "close": 0.4212,
+          "close_time": 1791903899999,
+          "high": 0.4216,
+          "low": 0.4193,
+          "open": 0.4195
+        },
+        {
+          "close": 0.4222,
+          "close_time": 1791904199999,
+          "high": 0.4226,
+          "low": 0.42,
+          "open": 0.4211
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791900599999,
+          "kind": "LOW",
+          "pivot_at": 1791899999999,
+          "price": 0.4082
+        },
+        {
+          "confirmed_at": 1791901499999,
+          "kind": "HIGH",
+          "pivot_at": 1791900899999,
+          "price": 0.4149
+        },
+        {
+          "confirmed_at": 1791902099999,
+          "kind": "LOW",
+          "pivot_at": 1791901499999,
+          "price": 0.41
+        },
+        {
+          "confirmed_at": 1791903599999,
+          "kind": "HIGH",
+          "pivot_at": 1791902999999,
+          "price": 0.421
+        }
+      ],
+      "side": "long",
+      "source_close": 1791904199999,
+      "symbol": "STXUSDT"
+    },
+    {
+      "candidate": "2fc04ee919028a9af12cb018de5f650f12d32d0a327873f7b6fa4e4c03425ff8",
+      "child": {
+        "boundary": {
+          "confirmed_at": 1791898799999,
+          "kind": "HIGH",
+          "pivot_at": 1791898199999,
+          "price": 0.20626
+        },
+        "failed_at": null,
+        "failure_reason": null,
+        "first_cross": 1791900899999,
+        "identity": "4b2ee7a5838a64b1d5a8e197e1e0d3e467d18d5a3628d80a1a66c316782267c2",
+        "origin": {
+          "confirmed_at": 1791900599999,
+          "kind": "LOW",
+          "pivot_at": 1791899999999,
+          "price": 0.20321
+        },
+        "parent_id": "79ee8d40b25b7c3dac0e06f1bea2ad6efa1218f93528037896c3f99b68e07a1c",
+        "peak": 0.20937,
+        "predecessor_id": null,
+        "sequence": 1,
+        "side": "long",
+        "structural_class": "MIXED_OR_EQUAL"
+      },
+      "earlier_prefix_unknown": true,
+      "entry": 0.20937,
+      "original_native_level": 0.20896,
+      "original_native_stop": 0.20613,
+      "original_outcome": "stop",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791897299999,
+          "kind": "HIGH",
+          "pivot_at": 1791896699999,
+          "price": 0.20514
+        },
+        "failed_at": null,
+        "first_cross": 1791897899999,
+        "identity": "79ee8d40b25b7c3dac0e06f1bea2ad6efa1218f93528037896c3f99b68e07a1c",
+        "origin": {
+          "confirmed_at": 1791897599999,
+          "kind": "LOW",
+          "pivot_at": 1791896999999,
+          "price": 0.20339
+        },
+        "peak": 0.20937,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 0.20626,
+          "close_time": 1791903899999,
+          "high": 0.20765,
+          "low": 0.20621,
+          "open": 0.20744
+        },
+        {
+          "close": 0.20646,
+          "close_time": 1791904199999,
+          "high": 0.20652,
+          "low": 0.20563,
+          "open": 0.20629
+        },
+        {
+          "close": 0.20822,
+          "close_time": 1791904499999,
+          "high": 0.20832,
+          "low": 0.20613,
+          "open": 0.20639
+        },
+        {
+          "close": 0.20899,
+          "close_time": 1791904799999,
+          "high": 0.20909,
+          "low": 0.20796,
+          "open": 0.20822
+        },
+        {
+          "close": 0.20937,
+          "close_time": 1791905099999,
+          "high": 0.20937,
+          "low": 0.20764,
+          "open": 0.20896
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791902399999,
+          "kind": "HIGH",
+          "pivot_at": 1791901799999,
+          "price": 0.20896
+        },
+        {
+          "confirmed_at": 1791902999999,
+          "kind": "LOW",
+          "pivot_at": 1791902399999,
+          "price": 0.20617
+        },
+        {
+          "confirmed_at": 1791903599999,
+          "kind": "HIGH",
+          "pivot_at": 1791902999999,
+          "price": 0.20791
+        },
+        {
+          "confirmed_at": 1791904799999,
+          "kind": "LOW",
+          "pivot_at": 1791904199999,
+          "price": 0.20563
+        }
+      ],
+      "side": "long",
+      "source_close": 1791905099999,
+      "symbol": "LSKUSDT"
+    },
+    {
+      "candidate": "addfc0f79a81e109936cc18d19a78eb5041c6d42b4b1564b453922ddff500c6f",
+      "child": null,
+      "earlier_prefix_unknown": true,
+      "entry": 1.5044,
+      "original_native_level": 1.4997,
+      "original_native_stop": 1.4854,
+      "original_outcome": "stop",
+      "parent": {
+        "boundary": {
+          "confirmed_at": 1791901799999,
+          "kind": "HIGH",
+          "pivot_at": 1791901199999,
+          "price": 1.4905
+        },
+        "failed_at": null,
+        "first_cross": 1791902699999,
+        "identity": "9b1ab16d11de54f61e9e22016bdc4a7bd29589dfc6960e624dd13517a9f7114c",
+        "origin": {
+          "confirmed_at": 1791902699999,
+          "kind": "LOW",
+          "pivot_at": 1791902099999,
+          "price": 1.4784
+        },
+        "peak": 1.5064,
+        "side": "long"
+      },
+      "parent_active": true,
+      "parent_requirement_is_research_policy_not_universal_price_fact": true,
+      "parent_requirement_passes": true,
+      "recent_prices": [
+        {
+          "close": 1.4971,
+          "close_time": 1791903899999,
+          "high": 1.4982,
+          "low": 1.489,
+          "open": 1.4905
+        },
+        {
+          "close": 1.4905,
+          "close_time": 1791904199999,
+          "high": 1.497,
+          "low": 1.4882,
+          "open": 1.497
+        },
+        {
+          "close": 1.495,
+          "close_time": 1791904499999,
+          "high": 1.4964,
+          "low": 1.4905,
+          "open": 1.4905
+        },
+        {
+          "close": 1.487,
+          "close_time": 1791904799999,
+          "high": 1.497,
+          "low": 1.4864,
+          "open": 1.4948
+        },
+        {
+          "close": 1.5044,
+          "close_time": 1791905099999,
+          "high": 1.5064,
+          "low": 1.4854,
+          "open": 1.4867
+        }
+      ],
+      "retained_turns": [
+        {
+          "confirmed_at": 1791900599999,
+          "kind": "LOW",
+          "pivot_at": 1791899999999,
+          "price": 1.4717
+        },
+        {
+          "confirmed_at": 1791901799999,
+          "kind": "HIGH",
+          "pivot_at": 1791901199999,
+          "price": 1.4905
+        },
+        {
+          "confirmed_at": 1791902699999,
+          "kind": "LOW",
+          "pivot_at": 1791902099999,
+          "price": 1.4784
+        },
+        {
+          "confirmed_at": 1791903899999,
+          "kind": "HIGH",
+          "pivot_at": 1791903299999,
+          "price": 1.4997
+        }
+      ],
+      "side": "long",
+      "source_close": 1791905099999,
+      "symbol": "MOVRUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "source_sha256": "2140e09bd0671b0be877eebd21afd95481be2970ba6d848ac6a0b99a5498601c"
+}

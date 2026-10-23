@@ -1,0 +1,401 @@
+{
+  "capacity": {
+    "counters": {
+      "authority_relation:breakout_aligned": 75,
+      "authority_relation:neutral": 120,
+      "authority_relation:opposite_only": 29,
+      "breakout_events": 3245,
+      "result:breakout_reward_risk_below_minimum": 107,
+      "result:failure_not_confirmed": 3021,
+      "result:invalid_price_geometry": 3,
+      "result:plan_ready": 88,
+      "result:stop_distance_exceeds_strategy_cap": 26
+    },
+    "symbols": 78,
+    "unique_plans": 88
+  },
+  "cohorts": {
+    "core_all": {
+      "by_split": {
+        "audit": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 15,
+            "high_95": 0.5306168822826163,
+            "low_95": -1.0291690296513702
+          },
+          "closed": 24,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 14,
+            "strategy_trail_stop": 10
+          },
+          "expectancy_usdt": -0.25701826883998374,
+          "generated_plans": 24,
+          "gross_expectancy_usdt": 0.043178266503944344,
+          "gross_usdt": 1.0362783960946629,
+          "losses": 14,
+          "median_giveback_r": 1.2180043152129447,
+          "median_holding_hours": 3.541666666666667,
+          "median_mae_r": -1.006337397796961,
+          "median_mfe_r": 0.8563149793240141,
+          "mfe_ge_1r": 10,
+          "mfe_ge_2r": 7,
+          "net_usdt": -6.1684384521596085,
+          "open_at_outcome_end": 0,
+          "profit_factor": 0.751562651154751,
+          "wins": 10
+        },
+        "train": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 17,
+            "high_95": 0.5219777828048355,
+            "low_95": -0.7642651809538781
+          },
+          "closed": 36,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 18,
+            "strategy_trail_stop": 18
+          },
+          "expectancy_usdt": -0.17008706686001884,
+          "generated_plans": 36,
+          "gross_expectancy_usdt": 0.12858282278905606,
+          "gross_usdt": 4.628981620406018,
+          "losses": 18,
+          "median_giveback_r": 1.1963677398815598,
+          "median_holding_hours": 2.916666666666667,
+          "median_mae_r": -0.9427221436632856,
+          "median_mfe_r": 0.992738641042705,
+          "mfe_ge_1r": 18,
+          "mfe_ge_2r": 10,
+          "net_usdt": -6.123134406960679,
+          "open_at_outcome_end": 0,
+          "profit_factor": 0.8079236377798589,
+          "wins": 18
+        },
+        "validation": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 16,
+            "high_95": 0.7000305677142196,
+            "low_95": -0.4702301457896858
+          },
+          "closed": 28,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 12,
+            "strategy_trail_stop": 16
+          },
+          "expectancy_usdt": 0.08933725689042811,
+          "generated_plans": 28,
+          "gross_expectancy_usdt": 0.3106421781273168,
+          "gross_usdt": 8.697980987564868,
+          "losses": 12,
+          "median_giveback_r": 1.2921491820531565,
+          "median_holding_hours": 4.25,
+          "median_mae_r": -0.6496798994937091,
+          "median_mfe_r": 1.0750412575539867,
+          "mfe_ge_1r": 16,
+          "mfe_ge_2r": 8,
+          "net_usdt": 2.501443192931988,
+          "open_at_outcome_end": 0,
+          "profit_factor": 1.1205868605588891,
+          "wins": 16
+        }
+      },
+      "passes_combined_ci": false,
+      "passes_split_economics": false,
+      "validation_audit_combined": {
+        "bootstrap_ci_expectancy_usdt": {
+          "cluster_count": 31,
+          "high_95": 0.429613777544436,
+          "low_95": -0.5534476853844307
+        },
+        "bootstrap_utc_day_95ci_expectancy_usdt": {
+          "cluster_count": 31,
+          "high_95": 0.429613777544436,
+          "low_95": -0.5534476853844307
+        },
+        "closed": 52,
+        "excluded": 0,
+        "exit_reasons": {
+          "initial_stop": 26,
+          "strategy_trail_stop": 26
+        },
+        "expectancy_usdt": -0.07051913960053122,
+        "generated_plans": 52,
+        "gross_expectancy_usdt": 0.18719729583960643,
+        "gross_usdt": 9.734259383659532,
+        "losses": 26,
+        "median_giveback_r": 1.2561330874033403,
+        "median_holding_hours": 4.208333333333334,
+        "median_mae_r": -0.969018583338987,
+        "median_mfe_r": 0.9888051853214682,
+        "mfe_ge_1r": 26,
+        "mfe_ge_2r": 15,
+        "net_usdt": -3.6669952592276207,
+        "open_at_outcome_end": 0,
+        "profit_factor": 0.9195355494812354,
+        "wins": 26
+      }
+    },
+    "not_breakout_aligned": {
+      "by_split": {
+        "audit": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 13,
+            "high_95": 0.9595785012475349,
+            "low_95": -0.8082077212477974
+          },
+          "closed": 17,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 8,
+            "strategy_trail_stop": 9
+          },
+          "expectancy_usdt": 0.13217561929192195,
+          "generated_plans": 17,
+          "gross_expectancy_usdt": 0.4138987291820392,
+          "gross_usdt": 7.036278396094664,
+          "losses": 8,
+          "median_giveback_r": 1.223856731691714,
+          "median_holding_hours": 4.25,
+          "median_mae_r": -0.3680485338726036,
+          "median_mfe_r": 1.0188626126126057,
+          "mfe_ge_1r": 9,
+          "mfe_ge_2r": 6,
+          "net_usdt": 2.2469855279626727,
+          "open_at_outcome_end": 0,
+          "profit_factor": 1.1631476585695608,
+          "wins": 9
+        },
+        "train": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 14,
+            "high_95": 0.5465241894295855,
+            "low_95": -1.1017879151255068
+          },
+          "closed": 25,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 14,
+            "strategy_trail_stop": 11
+          },
+          "expectancy_usdt": -0.3965355767122037,
+          "generated_plans": 25,
+          "gross_expectancy_usdt": -0.09538586698429025,
+          "gross_usdt": -2.3846466746072563,
+          "losses": 14,
+          "median_giveback_r": 1.1791483113069128,
+          "median_holding_hours": 2.3333333333333335,
+          "median_mae_r": -1.0229431535875981,
+          "median_mfe_r": 0.8265240641711175,
+          "mfe_ge_1r": 11,
+          "mfe_ge_2r": 6,
+          "net_usdt": -9.913389417805094,
+          "open_at_outcome_end": 0,
+          "profit_factor": 0.599195221981057,
+          "wins": 11
+        },
+        "validation": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 13,
+            "high_95": 0.6310064302548164,
+            "low_95": -0.9678964165147647
+          },
+          "closed": 19,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 11,
+            "strategy_trail_stop": 8
+          },
+          "expectancy_usdt": -0.220051667599604,
+          "generated_plans": 19,
+          "gross_expectancy_usdt": 0.0052952484005740425,
+          "gross_usdt": 0.10060971961090709,
+          "losses": 11,
+          "median_giveback_r": 1.3259404484744486,
+          "median_holding_hours": 4.166666666666667,
+          "median_mae_r": -1.0353593713889673,
+          "median_mfe_r": 0.7827956989247313,
+          "mfe_ge_1r": 8,
+          "mfe_ge_2r": 5,
+          "net_usdt": -4.180981684392476,
+          "open_at_outcome_end": 0,
+          "profit_factor": 0.7803046809932254,
+          "wins": 8
+        }
+      },
+      "passes_combined_ci": false,
+      "passes_split_economics": false,
+      "validation_audit_combined": {
+        "bootstrap_ci_expectancy_usdt": {
+          "cluster_count": 26,
+          "high_95": 0.5933388921059423,
+          "low_95": -0.6488010720502311
+        },
+        "bootstrap_utc_day_95ci_expectancy_usdt": {
+          "cluster_count": 26,
+          "high_95": 0.5933388921059423,
+          "low_95": -0.6488010720502311
+        },
+        "closed": 36,
+        "excluded": 0,
+        "exit_reasons": {
+          "initial_stop": 19,
+          "strategy_trail_stop": 17
+        },
+        "expectancy_usdt": -0.05372211545638342,
+        "generated_plans": 36,
+        "gross_expectancy_usdt": 0.19824689210293256,
+        "gross_usdt": 7.13688811570557,
+        "losses": 19,
+        "median_giveback_r": 1.3103336893972908,
+        "median_holding_hours": 4.208333333333334,
+        "median_mae_r": -1.017927008259355,
+        "median_mfe_r": 0.9120235699441381,
+        "mfe_ge_1r": 17,
+        "mfe_ge_2r": 11,
+        "net_usdt": -1.9339961564298034,
+        "open_at_outcome_end": 0,
+        "profit_factor": 0.9410430459831429,
+        "wins": 17
+      }
+    },
+    "opposite_only": {
+      "by_split": {
+        "audit": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 5,
+            "high_95": 2.4555803087746213,
+            "low_95": -1.7396790835922713
+          },
+          "closed": 5,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 3,
+            "strategy_trail_stop": 2
+          },
+          "expectancy_usdt": 0.1419630804873341,
+          "generated_plans": 5,
+          "gross_expectancy_usdt": 0.3985063291139241,
+          "gross_usdt": 1.9925316455696207,
+          "losses": 3,
+          "median_giveback_r": 1.223856731691714,
+          "median_holding_hours": 1.9166666666666667,
+          "median_mae_r": -1.0165016501650033,
+          "median_mfe_r": 0.9240924092409148,
+          "mfe_ge_1r": 2,
+          "mfe_ge_2r": 2,
+          "net_usdt": 0.7098154024366705,
+          "open_at_outcome_end": 0,
+          "profit_factor": 1.1365365048006792,
+          "wins": 2
+        },
+        "train": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 4,
+            "high_95": 2.2228519651081813,
+            "low_95": -1.230553820552711
+          },
+          "closed": 8,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 3,
+            "strategy_trail_stop": 5
+          },
+          "expectancy_usdt": 0.6393206609017901,
+          "generated_plans": 8,
+          "gross_expectancy_usdt": 1.0321449880668232,
+          "gross_usdt": 8.257159904534586,
+          "losses": 3,
+          "median_giveback_r": 1.1916219372233994,
+          "median_holding_hours": 2.4583333333333335,
+          "median_mae_r": -0.5342572008387252,
+          "median_mfe_r": 2.537876373865058,
+          "mfe_ge_1r": 5,
+          "mfe_ge_2r": 5,
+          "net_usdt": 5.1145652872143215,
+          "open_at_outcome_end": 0,
+          "profit_factor": 1.9070772585778204,
+          "wins": 5
+        },
+        "validation": {
+          "bootstrap_utc_day_95ci_expectancy_usdt": {
+            "cluster_count": 1,
+            "high_95": -0.13746253914207274,
+            "low_95": -0.13746253914207274
+          },
+          "closed": 2,
+          "excluded": 0,
+          "exit_reasons": {
+            "initial_stop": 1,
+            "strategy_trail_stop": 1
+          },
+          "expectancy_usdt": -0.13746253914207274,
+          "generated_plans": 2,
+          "gross_expectancy_usdt": -0.002952513737389695,
+          "gross_usdt": -0.00590502747477939,
+          "losses": 1,
+          "median_giveback_r": 1.2426533516266847,
+          "median_holding_hours": 9.458333333333334,
+          "median_mae_r": -0.5605577123780155,
+          "median_mfe_r": 1.2406850091350914,
+          "mfe_ge_1r": 1,
+          "mfe_ge_2r": 0,
+          "net_usdt": -0.2749250782841455,
+          "open_at_outcome_end": 0,
+          "profit_factor": 0.8323438294884635,
+          "wins": 1
+        }
+      },
+      "passes_combined_ci": false,
+      "passes_split_economics": false,
+      "validation_audit_combined": {
+        "bootstrap_ci_expectancy_usdt": {
+          "cluster_count": 6,
+          "high_95": 1.7629766978326362,
+          "low_95": -1.2817612518959194
+        },
+        "bootstrap_utc_day_95ci_expectancy_usdt": {
+          "cluster_count": 6,
+          "high_95": 1.7629766978326362,
+          "low_95": -1.2817612518959194
+        },
+        "closed": 7,
+        "excluded": 0,
+        "exit_reasons": {
+          "initial_stop": 4,
+          "strategy_trail_stop": 3
+        },
+        "expectancy_usdt": 0.0621271891646465,
+        "generated_plans": 7,
+        "gross_expectancy_usdt": 0.28380380258497734,
+        "gross_usdt": 1.9866266180948413,
+        "losses": 4,
+        "median_giveback_r": 1.223856731691714,
+        "median_holding_hours": 4.25,
+        "median_mae_r": -1.0165016501650033,
+        "median_mfe_r": 0.9240924092409148,
+        "mfe_ge_1r": 3,
+        "mfe_ge_2r": 2,
+        "net_usdt": 0.43489032415252504,
+        "open_at_outcome_end": 0,
+        "profit_factor": 1.0635940553503167,
+        "wins": 3
+      }
+    }
+  },
+  "contract": {
+    "entry_end": "2026-07-25T00:00:00Z",
+    "entry_start": "2026-05-04T00:00:00Z",
+    "hypothesis_spec": "docs/arch/hypotheses/breakout_failure_range_reversal_v2/HypothesisSpecV1.yaml",
+    "outcome_end": "2026-08-02T12:00:00Z",
+    "registry_sha256": "45c765166a89a71bacc63b6b2b70de92928538a2a3e5a6d151ca9194b8007b74",
+    "settings_sha256": "8eb3e48a7a522db09ddae524c175373fed0b49aa11846622544991dfbd519b9c",
+    "universe_sha256": "2648d260d59600ed5148f16532ad0bfc021ecc84642bd4dfd23421d528664bd9"
+  },
+  "passing_cohorts": [],
+  "schema_version": "breakout_failure_range_reversal_v2_diagnostic_v1",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "V2_MECHANISM_NOT_SUPPORTED"
+}

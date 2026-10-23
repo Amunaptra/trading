@@ -1,0 +1,47 @@
+{
+  "verified_at": "2026-10-04T11:26:31.142638+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_signal_handoff_v2_20261004T111414Z",
+  "state": "HOT_PUBLICATION_INSTALLED_V4_DISPATCH_NOT_ACTIVE",
+  "tests_passed": 47,
+  "source_health": "HEALTHY_SOURCE",
+  "context_ready": 32,
+  "source_acceptance_complete": true,
+  "source_health_reasons": [],
+  "pending_history_repairs": {},
+  "orders_enabled": false,
+  "execution_authority": "NONE",
+  "exchange_writes": 0,
+  "signal_publication": {
+    "active_plan_count": 1,
+    "added": 1,
+    "consumer_state": "V4_DISPATCH_NOT_ACTIVE",
+    "duplicate": 0,
+    "expired_before_write": 0,
+    "orders_enabled": false,
+    "plan_ids": [
+      "51c8510813b2de2e54d175d2f3d828d0a71da2a7edae55808e7f0a0f7ae01f03"
+    ],
+    "plans_added_and_still_current": 1,
+    "published_at_ms": 1791112805747,
+    "snapshot_hash": "38f8f17a49999da30829956d051d43e117d8c132c815f789b1bffbbbc1be2dd9",
+    "state": "PUBLISHED",
+    "status": "PUBLISHED"
+  },
+  "source_started": "2026-10-04T11:15:46.912414663Z",
+  "protected_count": 8,
+  "protected_unchanged": true,
+  "sealed_count": 25,
+  "sealed_unchanged": true,
+  "installed_hashes": {
+    "research_lab/cpc_successor_v1/run_coverage_feed_v2.py": "1c22ebc89db1dde5e6fc6cf9b6a1f35fb53c7fdb4a5abbf9d7191f540042c9fe",
+    "research_lab/cpc_successor_v1/signal_outbox_v2.py": "d864149e6439c20471e3b424d320919ab6271a9de22ee4cc36c1f95e74676dd8",
+    "execution_layer_v4/src/successor_v4_intent_v2.py": "34c324f01b2fccd6a4c2c9e17723f12b27e63fc8a44c24b40575d75568de634d",
+    "research_lab/cpc_successor_v1/tests/test_signal_outbox_v2.py": "84251c2eeff0107bfe5abda8b36314e898651d543989817ccd3e7277b2a816f3",
+    "execution_layer_v4/tests/test_successor_v4_intent_v2.py": "23f27b94f8ee6c3ab3f080fe072b787b4eface3e882d94a705237b1446fe08d3",
+    "tools/deploy_successor_signal_handoff_v2_20261004.py": "b6359ed6eea3148f320144d1829e99d00701856268f5d0c4d3338f9f78272075",
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "bb7959f866e405b72a70f5af56de9803ab540785789dd92ba8d2b450a3637677",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "a67051f0d33a0a28d5136050dcd760ca9eb4d74f36cc24fc55859d7e4cd8e70c",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "7b55de789a1c268917f6fa98037cd005051b779d3483238ae866cd635bf049bc",
+    "docs/arch/cpc_successor_v1/SUCCESSOR_SIGNAL_HANDOFF_V2_20261004.md": "89f56aa0f0577bcbb466e7a6c519d7d473560ad2177d5b2802433ebd5b04fc2e"
+  }
+}

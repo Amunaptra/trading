@@ -1,0 +1,125 @@
+schema_version: FalsifiabilityCardV1
+hypothesis_id: trend_continuation_pullback_v1
+spec_ref: HypothesisSpecV1.yaml
+  spec_sha256: 8dfef19d97beda7a78e4d17ce4d0d951a905786c3d82ba21a396bf532be2b554  # bu tam spec sürümüne bağlı
+author: Claude (Fable 5)
+date: 2026-07-24
+status_note: DRAFT — Codex karşı-imzası + operatör mührü bekliyor
+
+economic_thesis: >
+  Güçlü 1h expansion + kontrollü pullback + kapanmış-mum reclaim; sıkışan counter-trend
+  likiditesi continuation'a yakıt. Saf yönlü, carry/spread değil.
+counterparty_and_payment: >
+  Fade eden counter-trend + reclaim'de stop olan geç ters katılımcılar. Ödeme: onların
+  stop/likidasyon akışı continuation yönünde likidite sağlar.
+payoff_mechanism: directional_continuation
+
+required_observables:
+  - name: closed_1h_ohlcv
+    source: data_lake/parquet/binance_um/klines (timeframe=1h)
+    event_time_semantics: open_time; yalnız close_time<=event_time barlar
+    resolution: 1h
+    coverage: 511 sembol, 2026-02-11..2026-07-23, 1.37M bar (medyan 2609/sembol)
+    freshness: batch/historical
+    direct_or_proxy: direct
+  - name: closed_4h_ohlcv
+    source: klines (timeframe=4h)
+    event_time_semantics: kapanmış 4h; yön filtresi
+    resolution: 4h
+    coverage: 354K bar (medyan 701/sembol)
+    freshness: batch
+    direct_or_proxy: direct
+  - name: atr_ema_features
+    source: derived from OHLCV
+    event_time_semantics: yalnız kapanmış bar
+    resolution: 1h/4h
+    coverage: tam (OHLCV'den)
+    freshness: batch
+    direct_or_proxy: direct
+  - name: funding_rate
+    source: data_lake funding parquet (~1664 parça, Codex raporu)
+    event_time_semantics: funding_time; held pozisyon için
+    resolution: 8h
+    coverage: CODEX_CONFIRM  # kline penceresiyle örtüşme + event-time coverage doğrulanacak
+    freshness: batch
+    direct_or_proxy: direct
+  - name: bid_ask_spread_depth
+    source: YOK (tarihsel top-of-book parquet mevcut değil)
+    event_time_semantics: n/a
+    resolution: n/a
+    coverage: MISSING
+    freshness: n/a
+    direct_or_proxy: proxy  # -> muhafazakâr sabit spread/slippage sınırı (cost_v1_conservative)
+
+execution_dependencies:
+  queue_position: NO       # entry taker (next-bar-open); kuyruk konumu edge işaretini belirlemez
+  partial_fill: NO         # likit alt perp'te bar-open taker full fill varsayımı + slippage bound
+  latency: LOW             # bar-seviye karar; HFT latency edge'i değil
+  cross_venue_legging: NO  # tek bacak, tek venue (futures)
+  borrow_or_transfer: NO
+  account_fee_tier: MATTERS # net sonuç fee tier'a duyarlı -> muhafazakâr taker tier + 1.5x stress
+
+identifiability:
+  entry_observable_without_lookahead: YES   # kapanmış-mum trigger, entry next-bar-open
+  exit_order_resolvable: YES                # stop/target/horizon first-passage kapanmış barlarda
+  same_bar_ambiguity_policy: pessimistic_sl_first
+  counterfactual_fill_model: next_bar_open_taker + conservative slippage/spread bound
+
+cost_completeness:
+  fee: yes_conservative_taker
+  spread: proxy_conservative_bound   # tarihsel yok
+  slippage: proxy_conservative_bound
+  funding: yes_if_coverage_confirmed
+  borrow_transfer: n/a
+  net_test_possible_under_bound: YES  # işaret gözlenir; maliyet muhafazakâr sınırla test edilir
+
+sample_capacity:
+  data_window: [2026-02-11, 2026-07-23]  # ~162 gün
+  gross_event_capacity: AMPLE            # 511 sembol x ~5 ay; yüzler-binler mertebesi (kesin sayı harness'ta)
+  sealed_oos_window: [2026-06-20, 2026-07-23]  # ~33 gün
+  expected_oos_events: LIKELY_>=200      # gross bol; kesinleşme harness'ta
+  independent_days_oos: ~33_calendar (>=20 ulaşılabilir)
+  expected_regimes_oos: BORDERLINE       # ~33 günde >=3 AYRI rejim şüpheli  <-- BAĞLAYICI KISIT
+  binding_constraint: regime_independence_on_sealed_oos
+
+domain_gap:
+  demo_vs_live: LOW_for_this_class  # likit alt perp'te taker yön girişi demo/canlı arası küçük fark; mikroyapı edge'i DEĞİL (bu yüzden #1)
+  historical_vs_realtime: LOW        # replay kapanmış barlarla; realtime paralel
+  proxy_sensitivity: spread/slippage proxy -> 1.5x cost stress zorunlu; stress'te edge kaybolursa gerçek sonuç (proxy artefaktı değil)
+
+pre_registered_falsifier: >
+  Sealed-OOS'ta: fee-sonrası beklenti %95 alt GA <= 0, VEYA PF < 1.15, VEYA edge tek
+  rejim/sembol/haftaca taşınıyor, VEYA 1.5x cost-stress'te beklenti < 0 -> hipotez REJECTED.
+
+decision:
+  status: PASS_CONSERVATIVE_BOUND
+  # Gerekçe: edge işareti DOĞRUDAN gözlenir (yönlü, kapanmış-mum, taker -> queue/adverse-selection
+  # bağımlılığı YOK). Yalnız fill MALİYETİ proxy (muhafazakâr sınırlı). Bu yüzden PASS_OBSERVABLE
+  # değil, PASS_CONSERVATIVE_BOUND.
+  capacity_flag: REGIME_INDEPENDENCE_BORDERLINE
+  # Sealed-OOS ~33 günde >=3 ayrı rejim kuşkulu. Codex karşı-imzasında rejim sayısı ölçülmeli:
+  #   - >=3 ayrı rejim doğrulanırsa: PASS_CONSERVATIVE_BOUND geçerli, harness'a hazır.
+  #   - <3 ise: INSUFFICIENT_CAPACITY -> ya forward-accumulate (birkaç ay daha) ya da
+  #     rejim kapısını belgelenmiş caveat'la gevşet; sahte-pozitif üretme.
+  reasons:
+    - observability_strong_directional_taker
+    - cost_is_conservative_bounded_proxy_not_optimistic
+    - gross_event_capacity_ample
+    - binding_risk_is_oos_regime_diversity_not_trade_count
+  guard_1_ack: null_result_is_platform_success_not_failure
+  guard_2_ack: capacity_quantified_regime_axis_is_binding
+
+# ---- Codex karşı-imza (salt-okunur doğrulama; buraya yazacak) ----
+codex_countersign:
+  funding_coverage_confirmed: null      # PASS/FAIL + bulgu
+  event_time_sufficiency: null
+  oos_regime_count_measured: null       # >=3 ? bu kapasite_flag'i çözer
+  verdict: null                          # PASS_OBSERVABLE / PASS_CONSERVATIVE_BOUND / MEASUREMENT_BUILD_REQUIRED / INSUFFICIENT_CAPACITY / REJECT_UNIDENTIFIABLE
+  notes: null
+
+# ---- Operatör mührü (harness öncesi) ----
+operator_seal:
+  spec_sha256: null
+  card_sha256: null
+  sealed_at: null
+  signature: null

@@ -1,0 +1,44 @@
+{
+  "schema_version": "candidate_prebuild_spec_v1",
+  "candidate_id": "HYP-ORDER-FLOW-PERSISTENCE-0004-V0",
+  "status": "FROZEN_PRE_OUTCOME_DATA_NOT_READY",
+  "runtime_authority": "NONE",
+  "economic_mechanism": "Persistent aggressive liquidity consumption may reflect informed demand or order splitting that is not fully incorporated into the next-hour price.",
+  "novelty_boundary": "Measures aggressor-side liquidity consumption, not a renamed price-trend, breakout, reversal or indicator threshold.",
+  "data": {
+    "primary_source": "Binance USD-M official aggTrades archive",
+    "coarse_diagnostic_source": "closed 15m kline taker-buy quote and total quote volume",
+    "symbols": ["ADAUSDT", "AVAXUSDT", "BNBUSDT", "BTCUSDT", "DOGEUSDT", "ETHUSDT", "LINKUSDT", "SOLUSDT", "SUIUSDT", "XRPUSDT"],
+    "bucket": "15m_closed",
+    "required_fields": ["aggressive_buy_quote", "aggressive_sell_quote", "bucket_close_time", "next_executable_observation"],
+    "point_in_time_rule": "Only trades with event_time <= bucket_close_time; decision and entry occur after the bucket is complete."
+  },
+  "signal": {
+    "formula": "ofi15=(aggressive_buy_quote-aggressive_sell_quote)/(aggressive_buy_quote+aggressive_sell_quote)",
+    "history": "trailing 60 calendar days per symbol, past buckets only",
+    "upper_event": "ofi15 >= trailing percentile 0.90",
+    "lower_event": "ofi15 <= trailing percentile 0.10",
+    "side": "upper LONG, lower SHORT",
+    "trial_count": 1,
+    "forbidden": ["threshold grid", "sign flip", "outcome-based symbol exclusion", "same-bucket outcome"]
+  },
+  "execution_observation": {
+    "entry": "first executable observation strictly after the closed 15m bucket",
+    "exit": "exactly 1h after entry at executable observation",
+    "tp_sl": "none in primary mechanism test",
+    "overlap": "no overlapping position for the same symbol"
+  },
+  "cost_model": "CostModelV2 BASE and STRESS; every component must carry evidence quality and source reference",
+  "minimum_sample": {"total_nonoverlapping_events": 1000, "symbols_required": 8, "events_per_required_symbol": 75},
+  "development_gate": {
+    "expected_sign_symbols_min": 7,
+    "baseline_net_expectancy_bps": ">0",
+    "stress_net_expectancy_bps": ">0",
+    "common_calendar_block_bootstrap_net_lcb95_bps": ">0",
+    "max_symbol_positive_pnl_share": 0.35,
+    "max_market_context_positive_pnl_share": 0.60,
+    "contemporaneous_return_control": "If future-return relation disappears after controlling for current-bucket return, classify FALSIFIED_LOCAL_CONTEMPORANEOUS_IMPACT_ONLY."
+  },
+  "reopen_condition": "At least 6 new calendar months or a materially different pre-registered venue/data observable; no threshold retuning.",
+  "promotion_boundary": "Development -> one sealed Validation run -> one untouched Holdout run -> V4 execution-contract tests; any specification change resets the sequence."
+}

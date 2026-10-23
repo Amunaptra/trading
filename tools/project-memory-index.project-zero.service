@@ -1,0 +1,9 @@
+[Unit]
+Description=Build Trading Project Memory Nomic Embedding Index
+After=memory-service.service
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+ExecStart=/srv/ai-server/trading/project_memory/scripts/run_project_memory_index_on_change.sh
+TimeoutStartSec=15min

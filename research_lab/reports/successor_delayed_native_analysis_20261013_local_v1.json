@@ -1,0 +1,444 @@
+{
+  "economic_cure": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "implementation_sha256": "853652646316df147ed00ad27af227918b11048ae4329af39a594ec0ea141b8d",
+  "not_an_http_latency_measurement": true,
+  "rows": [
+    {
+      "actual_native_source_close": 1791896999999,
+      "candidate": "81a74b3ff455a64ae974d222d9d04f202eded5209571abe891f51bef4018cebe",
+      "context_transitions": [],
+      "earlier_admission_or_profitability_proved": false,
+      "observed_price_leg_cross": 1791896999999,
+      "original_status_sequence": [
+        {
+          "close": 1791896699999,
+          "context": 1791896399999,
+          "level": 0.07216,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791896999999,
+          "context": 1791896399999,
+          "level": 0.07216,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        }
+      ],
+      "outcome": "profit_lock",
+      "source_delay_from_observed_price_cross_ms": 0,
+      "symbol": "NILUSDT"
+    },
+    {
+      "actual_native_source_close": 1791896999999,
+      "candidate": "c1910c31f8336c670e0b4d91d7deca9fd945c97419fdadd02b8e1c877e13d402",
+      "context_transitions": [
+        {
+          "causality_of_stop_proved": false,
+          "closed_breaches_since_old_context": [],
+          "distance_to_old_boundary_r": "0.0625",
+          "emitted_legacy_room_r": 2.87500000000001,
+          "level_lowered": true,
+          "new_context": 1791896399999,
+          "new_level": "0.001589",
+          "old_boundary_ahead_of_actual_entry": true,
+          "old_context": 1791892799999,
+          "old_level": "0.001592",
+          "source_target_beyond_old_boundary": true,
+          "unbroken_old_level": true,
+          "wick_reaches_since_old_context": [
+            1791896999999
+          ]
+        }
+      ],
+      "earlier_admission_or_profitability_proved": false,
+      "observed_price_leg_cross": 1791894899999,
+      "original_status_sequence": [
+        {
+          "close": 1791894599999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791894899999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791895199999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791895499999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791895799999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791896099999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791896399999,
+          "context": 1791892799999,
+          "level": 0.001592,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791896699999,
+          "context": 1791896399999,
+          "level": 0.001589,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791896999999,
+          "context": 1791896399999,
+          "level": 0.001589,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        }
+      ],
+      "outcome": "stop",
+      "source_delay_from_observed_price_cross_ms": 2100000,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "actual_native_source_close": 1791897899999,
+      "candidate": "51a5a065e010720ba5c896e28b7ef657dcf3ac742aad24a1ecc4295d26ddeebe",
+      "context_transitions": [],
+      "earlier_admission_or_profitability_proved": false,
+      "observed_price_leg_cross": 1791896999999,
+      "original_status_sequence": [
+        {
+          "close": 1791896699999,
+          "context": 1791896399999,
+          "level": 1.497,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791896999999,
+          "context": 1791896399999,
+          "level": 1.497,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791897299999,
+          "context": 1791896399999,
+          "level": 1.497,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791897599999,
+          "context": 1791896399999,
+          "level": 1.497,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791897899999,
+          "context": 1791896399999,
+          "level": 1.497,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        }
+      ],
+      "outcome": "stop",
+      "source_delay_from_observed_price_cross_ms": 900000,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "actual_native_source_close": 1791904199999,
+      "candidate": "72790c4f3dd33be2a9ad833d6e05561a047f4260ebd91e2271a1afbdc568ef39",
+      "context_transitions": [
+        {
+          "causality_of_stop_proved": false,
+          "closed_breaches_since_old_context": [
+            1791902699999,
+            1791902999999,
+            1791903599999,
+            1791903899999,
+            1791904199999
+          ],
+          "distance_to_old_boundary_r": null,
+          "emitted_legacy_room_r": 5.549019607843142,
+          "level_lowered": false,
+          "new_context": 1791903599999,
+          "new_level": "0.421",
+          "old_boundary_ahead_of_actual_entry": false,
+          "old_context": 1791899999999,
+          "old_level": "0.4178",
+          "source_target_beyond_old_boundary": null,
+          "unbroken_old_level": false,
+          "wick_reaches_since_old_context": [
+            1791902699999,
+            1791902999999,
+            1791903299999,
+            1791903599999,
+            1791903899999,
+            1791904199999
+          ]
+        }
+      ],
+      "earlier_admission_or_profitability_proved": false,
+      "observed_price_leg_cross": 1791902399999,
+      "original_status_sequence": [
+        {
+          "close": 1791902099999,
+          "context": 1791899999999,
+          "level": 0.4178,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791902399999,
+          "context": 1791899999999,
+          "level": 0.4178,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791902699999,
+          "context": 1791899999999,
+          "level": 0.4178,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        },
+        {
+          "close": 1791902999999,
+          "context": 1791899999999,
+          "level": 0.4178,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        },
+        {
+          "close": 1791903299999,
+          "context": 1791899999999,
+          "level": 0.4178,
+          "reasons": [
+            "closed_back_inside_frozen_base"
+          ],
+          "status": "INVALIDATED"
+        },
+        {
+          "close": 1791903599999,
+          "context": 1791899999999,
+          "level": 0.4178,
+          "reasons": [
+            "closed_back_inside_frozen_base"
+          ],
+          "status": "INVALIDATED"
+        },
+        {
+          "close": 1791903899999,
+          "context": 1791903599999,
+          "level": 0.421,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        },
+        {
+          "close": 1791904199999,
+          "context": 1791903599999,
+          "level": 0.421,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        }
+      ],
+      "outcome": "profit_lock",
+      "source_delay_from_observed_price_cross_ms": 1800000,
+      "symbol": "STXUSDT"
+    },
+    {
+      "actual_native_source_close": 1791905099999,
+      "candidate": "addfc0f79a81e109936cc18d19a78eb5041c6d42b4b1564b453922ddff500c6f",
+      "context_transitions": [
+        {
+          "causality_of_stop_proved": false,
+          "closed_breaches_since_old_context": [],
+          "distance_to_old_boundary_r": "0.2210526315789473684210526316",
+          "emitted_legacy_room_r": 2.7842105263158006,
+          "level_lowered": true,
+          "new_context": 1791903599999,
+          "new_level": "1.4997",
+          "old_boundary_ahead_of_actual_entry": true,
+          "old_context": 1791899999999,
+          "old_level": "1.5086",
+          "source_target_beyond_old_boundary": true,
+          "unbroken_old_level": true,
+          "wick_reaches_since_old_context": []
+        }
+      ],
+      "earlier_admission_or_profitability_proved": false,
+      "observed_price_leg_cross": 1791902699999,
+      "original_status_sequence": [
+        {
+          "close": 1791902399999,
+          "context": 1791899999999,
+          "level": 1.5086,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791902699999,
+          "context": 1791899999999,
+          "level": 1.5086,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791902999999,
+          "context": 1791899999999,
+          "level": 1.5086,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791903299999,
+          "context": 1791899999999,
+          "level": 1.5086,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791903599999,
+          "context": 1791899999999,
+          "level": 1.5086,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791903899999,
+          "context": 1791903599999,
+          "level": 1.4997,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791904199999,
+          "context": 1791903599999,
+          "level": 1.4997,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791904499999,
+          "context": 1791903599999,
+          "level": 1.4997,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791904799999,
+          "context": 1791903599999,
+          "level": 1.4997,
+          "reasons": [
+            "no_closed_5m_breakout"
+          ],
+          "status": "WAIT_BREAKOUT"
+        },
+        {
+          "close": 1791905099999,
+          "context": 1791903599999,
+          "level": 1.4997,
+          "reasons": [
+            "closed_5m_structure_window"
+          ],
+          "status": "ENTRY_WINDOW_OBSERVED"
+        }
+      ],
+      "outcome": "stop",
+      "source_delay_from_observed_price_cross_ms": 2400000,
+      "symbol": "MOVRUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "selected_actual_sources": 5,
+  "source_reference_discontinuity_observed": true,
+  "source_sha256": "8cd177ccc4c9107b73a432a53fd8b3004d0d5655389fe1b8cec991e9b385e6bc",
+  "threshold_search": false,
+  "trace_decisions": 34
+}

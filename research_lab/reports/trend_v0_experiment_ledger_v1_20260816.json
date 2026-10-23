@@ -1,0 +1,149 @@
+{
+  "dataset_seal_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+  "effective_trials": 12,
+  "fixed_semantics": {
+    "context_timeframe": "last_closed_4h_soft",
+    "cooldown": "6h_after_stop_else_1h",
+    "cost_model": "CostModelV1_conservative",
+    "decision_timeframe": "1h_closed",
+    "development_only_until_champion": true,
+    "exit": "score_zero_cross_or_336h_max_hold_or_protective_stop"
+  },
+  "hypothesis_id": "HYP-TREND-TSMOM-0001-V0",
+  "ledger_payload_sha256": "b8ff999e1829dbeee8b6974c0729e2b5e08ac5ea4bffe3a9a914916fe145208e",
+  "schema_version": "TrendV0ExperimentLedgerV1",
+  "trials": [
+    {
+      "atr_stop_trail_multiple": 2.5,
+      "entry_threshold": 0.25,
+      "horizons_1h": [
+        24,
+        72,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H1_T0.25_ATR2.5"
+    },
+    {
+      "atr_stop_trail_multiple": 3.5,
+      "entry_threshold": 0.25,
+      "horizons_1h": [
+        24,
+        72,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H1_T0.25_ATR3.5"
+    },
+    {
+      "atr_stop_trail_multiple": 2.5,
+      "entry_threshold": 0.4,
+      "horizons_1h": [
+        24,
+        72,
+        168
+      ],
+      "primary": true,
+      "trial_id": "H1_T0.40_ATR2.5"
+    },
+    {
+      "atr_stop_trail_multiple": 3.5,
+      "entry_threshold": 0.4,
+      "horizons_1h": [
+        24,
+        72,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H1_T0.40_ATR3.5"
+    },
+    {
+      "atr_stop_trail_multiple": 2.5,
+      "entry_threshold": 0.6,
+      "horizons_1h": [
+        24,
+        72,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H1_T0.60_ATR2.5"
+    },
+    {
+      "atr_stop_trail_multiple": 3.5,
+      "entry_threshold": 0.6,
+      "horizons_1h": [
+        24,
+        72,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H1_T0.60_ATR3.5"
+    },
+    {
+      "atr_stop_trail_multiple": 2.5,
+      "entry_threshold": 0.25,
+      "horizons_1h": [
+        12,
+        48,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H2_T0.25_ATR2.5"
+    },
+    {
+      "atr_stop_trail_multiple": 3.5,
+      "entry_threshold": 0.25,
+      "horizons_1h": [
+        12,
+        48,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H2_T0.25_ATR3.5"
+    },
+    {
+      "atr_stop_trail_multiple": 2.5,
+      "entry_threshold": 0.4,
+      "horizons_1h": [
+        12,
+        48,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H2_T0.40_ATR2.5"
+    },
+    {
+      "atr_stop_trail_multiple": 3.5,
+      "entry_threshold": 0.4,
+      "horizons_1h": [
+        12,
+        48,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H2_T0.40_ATR3.5"
+    },
+    {
+      "atr_stop_trail_multiple": 2.5,
+      "entry_threshold": 0.6,
+      "horizons_1h": [
+        12,
+        48,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H2_T0.60_ATR2.5"
+    },
+    {
+      "atr_stop_trail_multiple": 3.5,
+      "entry_threshold": 0.6,
+      "horizons_1h": [
+        12,
+        48,
+        168
+      ],
+      "primary": false,
+      "trial_id": "H2_T0.60_ATR3.5"
+    }
+  ]
+}

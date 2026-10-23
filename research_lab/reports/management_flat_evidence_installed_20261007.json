@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "tests": 67,
+  "skips": 0,
+  "staging_tests": 202,
+  "original_hashes": {
+    "execution_layer_v4/profit_lock_mirror_once.py": "99db2bc37dcb5ac34b467ebb1beb4b6e0b8e91935bdd839c7c65dad67db5e0d1",
+    "execution_layer_v4/tests/test_management_position_snapshot.py": "1e075f33dd1d61ad7c2950fad24b178da4cdb22942ffaa4eea47ffc9f29ab2a2"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/profit_lock_mirror_once.py": "353387b05c7564c1773946d62bf7e2840e81444b20c35ea7980bc772403d67cb",
+    "execution_layer_v4/tests/test_management_position_snapshot.py": "51225a67675dbbfd1bb0ed822ecb96a6436634b3f9605980c35aac8dda950999",
+    "execution_layer_v4/tests/test_management_flat_evidence.py": "c01812f0ca783bec93b2fa9fab1f67210b44bd0087b3cd576c02222779de299d"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "restarts": 0,
+  "write_budget_seconds": 60,
+  "action_corridor_unchanged": true,
+  "account_reads_for_ten_positions": 1,
+  "write_time_position_checks_unchanged": true,
+  "authenticated_flat_evidence_required": true,
+  "closed_preparation_siblings_skip_only_when_authenticated": true
+}

@@ -1,0 +1,106 @@
+{
+  "at": "2026-10-05T20:55:29.142251+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_feed_startup_20261005T205212Z",
+  "jobs": [
+    {
+      "id": 165,
+      "state": "SUCCESS",
+      "progress": {
+        "percent": 100,
+        "description": "Update completed for 'trading-entry-v2'",
+        "extra": null
+      }
+    },
+    {
+      "id": 167,
+      "state": "SUCCESS",
+      "progress": {
+        "percent": 100,
+        "description": "Started 'trading-entry-v2' app",
+        "extra": null
+      }
+    }
+  ],
+  "app_state": "STOPPED",
+  "compose_exact": true,
+  "feed": null,
+  "other_owner_drift": [],
+  "sealed_unchanged": true,
+  "source": {
+    "now_ms": 1791233729269,
+    "age_ms": 2247401,
+    "status": {
+      "generated_at_ms": 1791231481868,
+      "started_at_ms": 1791153455007,
+      "health_state": "STOPPED",
+      "health_reasons": [
+        "connection_not_confirmed",
+        "context_warming_or_unavailable"
+      ],
+      "connected": false,
+      "subscription_acknowledged": false,
+      "membership_sha256": "2f6a3bc033618440294e0983d527dcb563b89eead96fd3b9184918da640e5861",
+      "counters": {
+        "audit_rows_written": 34956,
+        "closed_events": 16640,
+        "closed_work_evaluated": 16640,
+        "contexts_captured": 1459,
+        "demo_commission_get_attempts": 45,
+        "long_ENTRY_WINDOW_OBSERVED": 20,
+        "long_INVALIDATED": 619,
+        "long_UNAVAILABLE": 11195,
+        "long_WAIT_BREAKOUT": 3915,
+        "long_WAIT_CONTEXT": 166,
+        "long_WAIT_GEOMETRY": 185,
+        "long_WAIT_RETEST": 540,
+        "market_CURRENT_MARKET_EVALUATED": 36,
+        "market_EXPIRED": 10,
+        "market_RESOURCE_DEFERRED": 11,
+        "market_UNAVAILABLE": 8,
+        "market_capture_pairs_started": 45,
+        "market_long_ENTRY_MARKET_WINDOW_OBSERVED": 9,
+        "market_long_UNAVAILABLE": 2,
+        "market_long_WAIT_MARKET_GEOMETRY": 3,
+        "market_short_ENTRY_MARKET_WINDOW_OBSERVED": 16,
+        "market_short_UNAVAILABLE": 1,
+        "market_short_WAIT_MARKET_GEOMETRY": 5,
+        "pattern_batches": 8311,
+        "public_depth_get_attempts": 45,
+        "public_history_get_attempts": 70,
+        "short_ENTRY_WINDOW_OBSERVED": 34,
+        "short_INVALIDATED": 591,
+        "short_UNAVAILABLE": 11195,
+        "short_WAIT_BREAKOUT": 4059,
+        "short_WAIT_CONTEXT": 166,
+        "short_WAIT_GEOMETRY": 157,
+        "short_WAIT_RETEST": 438,
+        "signal_SIGNAL_PLAN_DRAFT_READY": 25,
+        "signal_plans_added": 25,
+        "signal_plans_expired_before_write": 0,
+        "ws_connection_attempts": 1,
+        "ws_frames": 2194602
+      },
+      "missing_context_symbols": [
+        "1000000BOBUSDT",
+        "WUSDT"
+      ],
+      "missing_current_closed_symbols": [],
+      "rest_error": null,
+      "last_ws_error": null
+    },
+    "symbol_count": 64,
+    "consumer": {
+      "generated_at_ms": 1791233729250,
+      "state": "ACTIVE_DEMO",
+      "orders_enabled": true,
+      "symbol_count": 64,
+      "source_handoff_state": "CURRENT_OUTBOX_VALIDATED",
+      "quote_feed": null,
+      "active_reservations": []
+    }
+  },
+  "startup_restored": false,
+  "blocker": "selected_public_symbol_1000000BOBUSDT_SETTLING",
+  "restart_loop_stopped": true,
+  "cold_boot_tested": false
+}

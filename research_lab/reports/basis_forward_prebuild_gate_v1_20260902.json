@@ -1,0 +1,128 @@
+{
+  "authority": "RESEARCH_ONLY_PREOUTCOME_GATE",
+  "candidate_id": "HYP-PERP-BASIS-CONVERGENCE-0005-V0",
+  "capture_verification": {
+    "eligible_observations": 39685,
+    "files": 17,
+    "first_observation_close_ms": 1786953600000,
+    "ineligible_observations": 2995,
+    "last_observation_close_ms": 1788361200000,
+    "last_record_sha256": "9a9f6bd773af01d61fddb2e92e5748a153566f8e2f3ffbb0ed1ab596ff7edfa4",
+    "records": 4268,
+    "root": "data_lake/research/alpha_program_v1/perp_spot_basis_forward",
+    "schema_version": "BasisForwardCaptureVerificationV1",
+    "verified": true
+  },
+  "cost_floor": {
+    "entry_multiplier": 2.0,
+    "execution_sides": 4,
+    "fee_bps_per_side": 5.0,
+    "full_roundtrip_fee_floor_bps": 20.0,
+    "interpretation": "Most permissive deterministic floor; omitted frictions can only raise the hurdle.",
+    "required_entry_premium_bps_strictly_greater_than": 40.0,
+    "source_ref": "docs/arch/alpha_program_v1/ResearchProtocolV1.md fee floor and frozen candidate multiplier",
+    "spread_slippage_depth_impact_included": false
+  },
+  "decision": "REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE",
+  "generated_at": "2026-09-02T15:02:35.261626+00:00",
+  "holdout_read": false,
+  "invariants": {
+    "capital_changed": false,
+    "capture_files_rewritten": false,
+    "collector_changed": false,
+    "exchange_changed": false,
+    "v4_changed": false
+  },
+  "observations": {
+    "by_symbol": {
+      "ADAUSDT": {
+        "eligible_observations": 3843,
+        "premium_bps_max": 32.332563510393264,
+        "premium_bps_p95": 0.0,
+        "premium_bps_p99": 4.466279589103728,
+        "qualifying_observations": 0
+      },
+      "AVAXUSDT": {
+        "eligible_observations": 3952,
+        "premium_bps_max": 23.170233065286094,
+        "premium_bps_p95": 1.3281976358081593,
+        "premium_bps_p99": 2.8332625017712942,
+        "qualifying_observations": 0
+      },
+      "BNBUSDT": {
+        "eligible_observations": 4044,
+        "premium_bps_max": 20.486302434339354,
+        "premium_bps_p95": 7.5069324222876155,
+        "premium_bps_p99": 9.332637340038197,
+        "qualifying_observations": 0
+      },
+      "BTCUSDT": {
+        "eligible_observations": 4062,
+        "premium_bps_max": 12.581483073743627,
+        "premium_bps_p95": 0.32195750161001513,
+        "premium_bps_p99": 2.242707604955818,
+        "qualifying_observations": 0
+      },
+      "DOGEUSDT": {
+        "eligible_observations": 3946,
+        "premium_bps_max": 26.74988854213245,
+        "premium_bps_p95": 0.0,
+        "premium_bps_p99": 2.224694104562275,
+        "qualifying_observations": 0
+      },
+      "ETHUSDT": {
+        "eligible_observations": 4042,
+        "premium_bps_max": 15.85067344723079,
+        "premium_bps_p95": -2.2598405785201336,
+        "premium_bps_p99": 0.041525997349634025,
+        "qualifying_observations": 0
+      },
+      "LINKUSDT": {
+        "eligible_observations": 3990,
+        "premium_bps_max": 28.632784538296097,
+        "premium_bps_p95": 0.8625150940155812,
+        "premium_bps_p99": 5.326231691078487,
+        "qualifying_observations": 0
+      },
+      "SOLUSDT": {
+        "eligible_observations": 3980,
+        "premium_bps_max": 14.950662812718285,
+        "premium_bps_p95": 0.0,
+        "premium_bps_p99": 2.149613069646339,
+        "qualifying_observations": 0
+      },
+      "SUIUSDT": {
+        "eligible_observations": 3881,
+        "premium_bps_max": 32.98236711911873,
+        "premium_bps_p95": 4.852013585636694,
+        "premium_bps_p99": 7.575757575757347,
+        "qualifying_observations": 0
+      },
+      "XRPUSDT": {
+        "eligible_observations": 3945,
+        "premium_bps_max": 34.94107974787441,
+        "premium_bps_p95": -1.3650013650012838,
+        "premium_bps_p99": 1.3667737306088945,
+        "qualifying_observations": 0
+      }
+    },
+    "eligible": 39685,
+    "ineligible": 2995,
+    "premium_bps_max": 34.94107974787441,
+    "premium_bps_min": -28.563656147986283,
+    "premium_bps_p50": -5.070703912830599,
+    "premium_bps_p95": 5.459927009396903,
+    "premium_bps_p99": 7.339449541285958
+  },
+  "outcomes_read": false,
+  "payload_sha256": "0b7a0e5e9f747e885ff941cc97d986aa5200c9713f40f669a21f57ade81d9bbd",
+  "runtime_authority": "NONE",
+  "sample_gate": {
+    "minimum_nonoverlapping_dislocations": 200,
+    "pass": false,
+    "qualifying_raw_observations": 0
+  },
+  "schema_version": "BasisForwardPrebuildGateV1",
+  "strategy_authority": "NONE",
+  "validation_read": false
+}

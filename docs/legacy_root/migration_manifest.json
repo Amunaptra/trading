@@ -1,0 +1,94 @@
+{
+  "manifest_version": "v1_20260515",
+  "root": "/srv/ai-server/trading",
+  "purpose": "Portable migration manifest for trading signal/research platform",
+  "migration_mode_recommendation": "cold_migration_preferred",
+  "bundles": {
+    "runtime_bundle": [
+      "ws_collector",
+      "signal_layer",
+      "crypto"
+    ],
+    "research_bundle": [
+      "research_lab",
+      "data_lake",
+      "parquet"
+    ],
+    "backup_bundle": [
+      "backups",
+      "install_package"
+    ]
+  },
+  "critical_services": [
+    "crypto-ws-collector.service",
+    "signal-layer-cycle.timer",
+    "signal-layer-cycle.service",
+    "signal-shadow-tracker.service",
+    "signal-experimental-cycle.timer",
+    "signal-experimental-cycle.service",
+    "signal-admin-dashboard.service",
+    "chronos-consensus.service"
+  ],
+  "known_ports": {
+    "ws_collector_api": 8000,
+    "chronos_forecast_api": 8820,
+    "dashboard": 8721
+  },
+  "python_envs": {
+    "signal_layer": "/srv/ai-server/trading/signal_layer/.venv",
+    "research_lab": "/srv/ai-server/trading/research_lab/.venv",
+    "ws_collector": "/srv/ai-server/trading/ws_collector/.venv"
+  },
+  "critical_runtime_files": {
+    "signal_layer": [
+      "runtime/latest_signals.json",
+      "runtime/tradeable_plans.json",
+      "runtime/shadow_positions.json",
+      "runtime/shadow_summary.json",
+      "runtime/performance_report.json",
+      "runtime/experimental_positions.json",
+      "runtime/experimental_summary.json",
+      "runtime/experimental_relaxed_tp1_shadow_positions.json",
+      "runtime/experimental_relaxed_tp1_shadow_summary.json"
+    ],
+    "research_lab": [
+      "reports/research_trade_archive_master.jsonl",
+      "reports/research_trade_archive.jsonl",
+      "reports/experimental_research_archive.jsonl",
+      "reports/experimental_context_analysis.json",
+      "reports/experimental_policy_variant_analysis.json",
+      "reports/main_hypotheses.json",
+      "reports/main_cross_hypotheses.json"
+    ]
+  },
+  "archive_dirs": [
+    "signal_layer/runtime/archive",
+    "signal_layer/data/archive",
+    "research_lab/reports/archive",
+    "backups"
+  ],
+  "disposable_or_rebuildable": [
+    "__pycache__",
+    ".pytest_cache",
+    "*.tmp",
+    "*.log.tmp",
+    ".venv"
+  ],
+  "restore_notes": [
+    "Prefer recreating Python virtualenvs on target server instead of copying .venv.",
+    "Copy systemd unit files and drop-ins from /etc/systemd/system separately.",
+    "Run daemon-reload after restoring units.",
+    "Do not blindly resume active shadow positions after migration unless stateful migration is intended.",
+    "Research scripts must remain read-only against live signal_layer runtime."
+  ],
+  "post_restore_healthchecks": [
+    "systemctl is-active crypto-ws-collector.service",
+    "curl -s http://127.0.0.1:8000/ws-collector/status | jq '.'",
+    "systemctl is-active signal-shadow-tracker.service",
+    "systemctl is-active signal-experimental-cycle.timer",
+    "systemctl is-active chronos-consensus.service",
+    "curl -s http://127.0.0.1:8721/dashboard/experimental.html | head",
+    "cd /srv/ai-server/trading/research_lab && source .venv/bin/activate && python scripts/research_safety_check.py"
+  ],
+  "update_rule": "Update this manifest whenever a new service, port, model path, runtime directory, archive directory, or pipeline dependency is added."
+}

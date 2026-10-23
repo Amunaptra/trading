@@ -1,0 +1,139 @@
+{
+  "bootstrap": {
+    "method": "whole_7_calendar_day_blocks",
+    "resamples": 10000,
+    "seed": 57003
+  },
+  "costs": {
+    "base_round_trip_bps": 26.0,
+    "stress_round_trip_bps": 39.0
+  },
+  "hypothesis_id": "HYP-INTRADAY-HOUR-PAIR-0003-V0",
+  "passing_trials": [],
+  "report_payload_sha256": "9eee90670cb13fb9f5715a7fa03008c797be24d1a139c21c450fb630b9c17e56",
+  "runtime_authority": "NONE",
+  "schema_version": "intraday_timing_prebuild_v1",
+  "scope": {
+    "end_exclusive": "2025-12-26T00:00:00+00:00",
+    "holdout_read": false,
+    "partition": "DEVELOPMENT_ONLY",
+    "start": "2025-02-01T00:00:00+00:00",
+    "symbol": "BTCUSDT",
+    "validation_read": false
+  },
+  "trials": [
+    {
+      "gross_expectancy_bps": 0.32621507239406594,
+      "net_base_ci95_bps": [
+        -29.756517413074736,
+        -21.50111701029323
+      ],
+      "net_base_expectancy_bps": -25.673784927605926,
+      "net_base_profit_factor": 0.15475738460573357,
+      "net_stress_expectancy_bps": -38.673784927605936,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 3,
+      "published_sign": -1,
+      "target_hour": 5,
+      "trial_id": "H03_H05_NEG"
+    },
+    {
+      "gross_expectancy_bps": -2.3966901982771325,
+      "net_base_ci95_bps": [
+        -35.112118174268005,
+        -21.553494711104765
+      ],
+      "net_base_expectancy_bps": -28.396690198277128,
+      "net_base_profit_factor": 0.3333553180760787,
+      "net_stress_expectancy_bps": -41.39669019827714,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 3,
+      "published_sign": -1,
+      "target_hour": 15,
+      "trial_id": "H03_H15_NEG"
+    },
+    {
+      "gross_expectancy_bps": -1.9410129122979471,
+      "net_base_ci95_bps": [
+        -33.27004503817401,
+        -22.566523632705223
+      ],
+      "net_base_expectancy_bps": -27.941012912297943,
+      "net_base_profit_factor": 0.2238794613225358,
+      "net_stress_expectancy_bps": -40.94101291229796,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 3,
+      "published_sign": 1,
+      "target_hour": 17,
+      "trial_id": "H03_H17_POS"
+    },
+    {
+      "gross_expectancy_bps": -1.8042614071322474,
+      "net_base_ci95_bps": [
+        -32.84622124921566,
+        -22.681482882463506
+      ],
+      "net_base_expectancy_bps": -27.80426140713224,
+      "net_base_profit_factor": 0.17911219489208713,
+      "net_stress_expectancy_bps": -40.80426140713226,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 8,
+      "published_sign": 1,
+      "target_hour": 22,
+      "trial_id": "H08_H22_POS"
+    },
+    {
+      "gross_expectancy_bps": -0.6373994743159759,
+      "net_base_ci95_bps": [
+        -29.996546937585553,
+        -23.109456926276366
+      ],
+      "net_base_expectancy_bps": -26.637399474315966,
+      "net_base_profit_factor": 0.0994086768763033,
+      "net_stress_expectancy_bps": -39.63739947431598,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 10,
+      "published_sign": -1,
+      "target_hour": 11,
+      "trial_id": "H10_H11_NEG"
+    },
+    {
+      "gross_expectancy_bps": -2.2251560532875194,
+      "net_base_ci95_bps": [
+        -32.4967024255958,
+        -24.215047209799188
+      ],
+      "net_base_expectancy_bps": -28.225156053287517,
+      "net_base_profit_factor": 0.102907656557145,
+      "net_stress_expectancy_bps": -41.22515605328752,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 12,
+      "published_sign": -1,
+      "target_hour": 13,
+      "trial_id": "H12_H13_NEG"
+    },
+    {
+      "gross_expectancy_bps": 0.42403348819094344,
+      "net_base_ci95_bps": [
+        -30.805046177716267,
+        -20.42520887810246
+      ],
+      "net_base_expectancy_bps": -25.575966511809053,
+      "net_base_profit_factor": 0.2044975282378122,
+      "net_stress_expectancy_bps": -38.575966511809064,
+      "observation_count": 328,
+      "pass_prebuild": false,
+      "predictor_hour": 22,
+      "published_sign": -1,
+      "target_hour": 23,
+      "trial_id": "H22_H23_NEG"
+    }
+  ],
+  "verdict": "REJECT_PREBUILD_ECONOMICS"
+}

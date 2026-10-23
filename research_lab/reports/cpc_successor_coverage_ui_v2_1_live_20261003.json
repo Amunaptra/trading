@@ -1,0 +1,1211 @@
+{
+  "verified_at": "2026-10-03T15:12:16.404602+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/coverage_ui_v2_1_20261003T145845Z",
+  "response_bytes": 23573,
+  "projection": {
+    "connected": true,
+    "context_ready_count": 32,
+    "counters": {
+      "audit_rows_written": 14619,
+      "closed_events": 6944,
+      "closed_work_evaluated": 6944,
+      "contexts_captured": 608,
+      "demo_commission_get_attempts": 30,
+      "long_ENTRY_WINDOW_OBSERVED": 24,
+      "long_INVALIDATED": 328,
+      "long_UNAVAILABLE": 3851,
+      "long_WAIT_BREAKOUT": 2309,
+      "long_WAIT_CONTEXT": 20,
+      "long_WAIT_GEOMETRY": 98,
+      "long_WAIT_RETEST": 314,
+      "market_CURRENT_MARKET_EVALUATED": 25,
+      "market_EXPIRED": 8,
+      "market_RESOURCE_DEFERRED": 8,
+      "market_UNAVAILABLE": 5,
+      "market_capture_pairs_started": 30,
+      "market_long_ENTRY_MARKET_WINDOW_OBSERVED": 12,
+      "market_long_WAIT_MARKET_GEOMETRY": 5,
+      "market_short_ENTRY_MARKET_WINDOW_OBSERVED": 6,
+      "market_short_WAIT_MARKET_GEOMETRY": 2,
+      "pattern_batches": 4410,
+      "public_depth_get_attempts": 30,
+      "public_history_get_attempts": 36,
+      "short_ENTRY_WINDOW_OBSERVED": 14,
+      "short_INVALIDATED": 330,
+      "short_UNAVAILABLE": 3851,
+      "short_WAIT_BREAKOUT": 2408,
+      "short_WAIT_CONTEXT": 20,
+      "short_WAIT_GEOMETRY": 94,
+      "short_WAIT_RETEST": 227,
+      "ws_connection_attempts": 1,
+      "ws_frames": 1090803
+    },
+    "diagnostic_notional_usdt": 100,
+    "diagnostics": [],
+    "economic_validation": false,
+    "eligible_for_execution": false,
+    "execution_authority": "NONE",
+    "generated_at_ms": 1791040333479,
+    "health_state": "HEALTHY_SOURCE",
+    "inflight": 0,
+    "latest_reason_counts": {
+      "insufficient_remaining_target_space": 1,
+      "no_closed_5m_breakout": 24,
+      "old_breakout_not_a_current_entry": 1,
+      "quote_volume_below_floor": 38
+    },
+    "market_rows": [
+      {
+        "close_age_seconds": 436.4,
+        "close_time": 1791039899999,
+        "completed_at_ms": 1791039905462,
+        "entry": 0.07515,
+        "estimated_cost_r": 0.0707686435185084,
+        "estimated_net_target_r": 2.234786912037045,
+        "extension_r": 0.12962962962963107,
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "room_r": 8.111111111111132,
+        "same_latest_close": false,
+        "side": "long",
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED",
+        "stop": 0.07407,
+        "symbol": "SANDUSDT",
+        "target": 0.07763999999999999,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 1936.4,
+        "close_time": 1791038399999,
+        "completed_at_ms": 1791038415015,
+        "entry": null,
+        "estimated_cost_r": null,
+        "estimated_net_target_r": null,
+        "extension_r": null,
+        "reason_codes": [
+          "original_close_expired_or_superseded"
+        ],
+        "room_r": null,
+        "same_latest_close": false,
+        "side": "-",
+        "status": "EXPIRED",
+        "stop": null,
+        "symbol": "QNTUSDT",
+        "target": null,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 1936.4,
+        "close_time": 1791038399999,
+        "completed_at_ms": 1791038415014,
+        "entry": null,
+        "estimated_cost_r": null,
+        "estimated_net_target_r": null,
+        "extension_r": null,
+        "reason_codes": [
+          "original_close_expired_or_superseded"
+        ],
+        "room_r": null,
+        "same_latest_close": false,
+        "side": "-",
+        "status": "EXPIRED",
+        "stop": null,
+        "symbol": "BTCUSDT",
+        "target": null,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 11836.4,
+        "close_time": 1791028499999,
+        "completed_at_ms": 1791028505153,
+        "entry": 2684.32,
+        "estimated_cost_r": 3.656705084745231,
+        "estimated_net_target_r": -1.707552542373447,
+        "extension_r": 0.9491525423725548,
+        "reason_codes": [
+          "current_cost_r_above_ceiling",
+          "current_net_target_r_below_floor"
+        ],
+        "room_r": 12.542372881352222,
+        "same_latest_close": false,
+        "side": "long",
+        "status": "WAIT_MARKET_GEOMETRY",
+        "stop": 2683.73,
+        "symbol": "ETHUSDT",
+        "target": 2685.47,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 14536.4,
+        "close_time": 1791025799999,
+        "completed_at_ms": 1791025812819,
+        "entry": null,
+        "estimated_cost_r": null,
+        "estimated_net_target_r": null,
+        "extension_r": null,
+        "reason_codes": [
+          "public_depth_transport_unavailable__demo_commission_transport_unavailable"
+        ],
+        "room_r": null,
+        "same_latest_close": false,
+        "side": "-",
+        "status": "UNAVAILABLE",
+        "stop": null,
+        "symbol": "BRUSDT",
+        "target": null,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 16636.4,
+        "close_time": 1791023699999,
+        "completed_at_ms": 1791023705492,
+        "entry": 0.0249665810763874,
+        "estimated_cost_r": 0.0963185915260021,
+        "estimated_net_target_r": 1.6087944875877676,
+        "extension_r": 0.19157540164415984,
+        "reason_codes": [
+          "current_remaining_target_space_insufficient"
+        ],
+        "room_r": 2.0607421692558874,
+        "same_latest_close": false,
+        "side": "long",
+        "status": "WAIT_MARKET_GEOMETRY",
+        "stop": 0.024452,
+        "symbol": "AGTUSDT",
+        "target": 0.025844,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 28336.4,
+        "close_time": 1791011999999,
+        "completed_at_ms": 1791012005613,
+        "entry": 0.3002,
+        "estimated_cost_r": 0.44466666666671034,
+        "estimated_net_target_r": 0.555333333333228,
+        "extension_r": 0.4444444444444513,
+        "reason_codes": [
+          "current_cost_r_above_ceiling",
+          "current_net_target_r_below_floor",
+          "current_remaining_target_space_insufficient"
+        ],
+        "room_r": 1.555555555555487,
+        "same_latest_close": false,
+        "side": "long",
+        "status": "WAIT_MARKET_GEOMETRY",
+        "stop": 0.2993,
+        "symbol": "0GUSDT",
+        "target": 0.3011,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 32536.4,
+        "close_time": 1791007799999,
+        "completed_at_ms": 1791007806432,
+        "entry": 4.163,
+        "estimated_cost_r": 0.1492291666666689,
+        "estimated_net_target_r": 1.6632708333333242,
+        "extension_r": 0.10416666666666435,
+        "reason_codes": [
+          "current_remaining_target_space_insufficient"
+        ],
+        "room_r": 2.0833333333333424,
+        "same_latest_close": false,
+        "side": "short",
+        "status": "WAIT_MARKET_GEOMETRY",
+        "stop": 4.211,
+        "symbol": "ILVUSDT",
+        "target": 4.0760000000000005,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 50236.4,
+        "close_time": 1790990099999,
+        "completed_at_ms": 1790990105578,
+        "entry": 0.2213,
+        "estimated_cost_r": 0.18469333333332583,
+        "estimated_net_target_r": 1.6153066666666964,
+        "extension_r": 0.26666666666665556,
+        "reason_codes": [
+          "closed_5m_and_current_market_joined"
+        ],
+        "room_r": 3.133333333333337,
+        "same_latest_close": false,
+        "side": "long",
+        "status": "ENTRY_MARKET_WINDOW_OBSERVED",
+        "stop": 0.2198,
+        "symbol": "FETUSDT",
+        "target": 0.22400000000000003,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 57436.4,
+        "close_time": 1790982899999,
+        "completed_at_ms": 1790982915025,
+        "entry": null,
+        "estimated_cost_r": null,
+        "estimated_net_target_r": null,
+        "extension_r": null,
+        "reason_codes": [
+          "original_close_expired_or_superseded"
+        ],
+        "room_r": null,
+        "same_latest_close": false,
+        "side": "-",
+        "status": "EXPIRED",
+        "stop": null,
+        "symbol": "ARUSDT",
+        "target": null,
+        "window_fresh": false
+      },
+      {
+        "close_age_seconds": 57436.4,
+        "close_time": 1790982899999,
+        "completed_at_ms": 1790982915025,
+        "entry": null,
+        "estimated_cost_r": null,
+        "estimated_net_target_r": null,
+        "extension_r": null,
+        "reason_codes": [
+          "original_close_expired_or_superseded"
+        ],
+        "room_r": null,
+        "same_latest_close": false,
+        "side": "-",
+        "status": "EXPIRED",
+        "stop": null,
+        "symbol": "NEARUSDT",
+        "target": null,
+        "window_fresh": false
+      }
+    ],
+    "membership_sha256": "3fcdc0299c2202f7fa97485dc6301af00553ce63f18d9dae7f9e871379813de4",
+    "missing_context_symbols": [],
+    "not_account_allocation": true,
+    "orders_enabled": false,
+    "pending": 0,
+    "read_only": true,
+    "rows": [
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 717,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.04231400320427183,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "0GUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 717,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.04231400320427183,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "0GUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 561,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.6213468836399575,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "1000000BOBUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 561,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.6213468836399575,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "1000000BOBUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3188,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 1.0,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "AGTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3188,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.75,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "AGTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3189,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.7135350672960397,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "ARPAUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3189,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.46353506729603966,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "ARPAUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 618,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.5699781907332037,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "ARUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 618,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.31997819073320366,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "ARUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3157,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.021910515761809333,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "BARDUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3157,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.27191051576180936,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "BARDUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 844,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.75,
+        "regime_direction": "DOWN",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "BRUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 844,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 1.0,
+        "regime_direction": "DOWN",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "BRUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 328,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.35850370858623015,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "BSBUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 328,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.35850370858623015,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "BSBUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 860,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.09678877066231835,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "BTCUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 860,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.09678877066231835,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "BTCUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 1564,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.2679632728584066,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "COLLECTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 1564,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.2679632728584066,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "COLLECTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 546,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.006802672869501914,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "DOODUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 546,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.006802672869501914,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "DOODUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 161,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.30254323543902445,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "DOTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 161,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.30254323543902445,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "DOTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 845,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.0021464138909504595,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "ETHUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 845,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.0021464138909504595,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "ETHUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 1729,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.20522021927325024,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "FETUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 1729,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.20522021927325024,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "FETUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 2092,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.14418912803150757,
+        "regime_direction": "DOWN",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "GRIFFAINUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 2092,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.14418912803150757,
+        "regime_direction": "DOWN",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "GRIFFAINUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 716,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.06058622333207694,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "GRTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 716,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.06058622333207694,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "GRTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3170,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.26351041015121907,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "ILVUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3170,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.013510410151219045,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "ILVUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 568,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.1405231169115662,
+        "regime_direction": "DOWN",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "KMNOUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 568,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.1405231169115662,
+        "regime_direction": "DOWN",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "KMNOUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3170,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.29381058116419917,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "KNCUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3170,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.29381058116419917,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "KNCUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 1858,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.30395399521072386,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "MAVIAUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 1858,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.30395399521072386,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "MAVIAUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 327,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.31881598133247957,
+        "regime_direction": "DOWN",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "NEARUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 327,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.31881598133247957,
+        "regime_direction": "DOWN",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "NEARUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 717,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.037540762723180125,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "NEIROUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 717,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.037540762723180125,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "NEIROUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3171,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.018470923572849046,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "PENDLEUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3171,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.018470923572849046,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "PENDLEUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 183,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.1213844346382289,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "PYTHUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 183,
+        "reason_codes": [
+          "insufficient_remaining_target_space"
+        ],
+        "regime_confidence": 0.1213844346382289,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_GEOMETRY",
+        "symbol": "PYTHUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 237,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.03754820015330961,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "QNTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 237,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.03754820015330961,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "QNTUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 421,
+        "reason_codes": [
+          "old_breakout_not_a_current_entry"
+        ],
+        "regime_confidence": 0.8538176934037359,
+        "regime_direction": "UP",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_RETEST",
+        "symbol": "SANDUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 421,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.6038176934037359,
+        "regime_direction": "UP",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "SANDUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 564,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.09461981320534038,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "SPORTFUNUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 564,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.3446198132053404,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "SPORTFUNUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 179,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.1114947178618684,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "SPXUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 179,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.1114947178618684,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "SPXUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3169,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.1221379943639199,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "THEUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3169,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.3721379943639199,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "THEUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 561,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.10506603220681739,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "USTCUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 561,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.10506603220681739,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "USTCUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3160,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.2112038204792537,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "USUALUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 3160,
+        "reason_codes": [
+          "quote_volume_below_floor"
+        ],
+        "regime_confidence": 0.4612038204792537,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "UNAVAILABLE",
+        "symbol": "USUALUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 326,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.03165332058994573,
+        "regime_direction": "NEUTRAL",
+        "side": "long",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "XRPUSDT"
+      },
+      {
+        "close_age_seconds": 136.4,
+        "close_time": 1791040199999,
+        "close_to_evaluation_ms": 326,
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_confidence": 0.03165332058994573,
+        "regime_direction": "NEUTRAL",
+        "side": "short",
+        "stale": false,
+        "status": "WAIT_BREAKOUT",
+        "symbol": "XRPUSDT"
+      }
+    ],
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorCoverageUiV2.1",
+    "source_age_seconds": 2.9,
+    "source_available": true,
+    "started_at_ms": 1790975224320,
+    "subscription_acknowledged": true,
+    "symbol_count": 32,
+    "updated_at": "2026-10-03T15:12:16.399516+00:00"
+  },
+  "protected_unchanged": true,
+  "sealed_unchanged": true,
+  "protected_count": 7,
+  "sealed_count": 18,
+  "installed_hashes": {
+    "execution_layer_v4/ui/app.py": "a41e9fbc4fb8b9dd09b10a83e71155e3cc2aa6fead4645b2d6c473ff421e96ac",
+    "execution_layer_v4/ui/static/app.js": "c10614c55477067f76a92322c25a6671ce8ac6bb1015ef1620399d52dc737437",
+    "execution_layer_v4/ui/templates/index.html": "219798a87ea041f9925802b0df949e21c7904309510a98cd8425a067852fbe92",
+    "execution_layer_v4/tests/test_ui_coverage_overview.py": "0a278dfe4197293a8342f369790958628c3d337c0abc06b6191f1159c332eb9b",
+    "tools/test_coverage_ui_v2_1.js": "bef192c84bca97117153a2844c62159958043937c0a31dd497739847eb01b0da",
+    "tools/deploy_coverage_ui_v2_1_20261003.py": "935f1dd856a41ad2c0a3a1da02b78185f8f04de57517bd7c53315d1a71196f2c",
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "8d6d2601d8c916704cacd9dfab557182b5565fe3714ff2eb33f5983eddac5dbb",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "03b967e5942f58e0076d9c544cdff62bc41895805be8a8b25669c63f481a6083",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "dd5600562c156cc9172aaff55cbd27c19476880227ce6a43b4432c7fbd8360b2",
+    "docs/arch/cpc_successor_v1/COVERAGE_UI_V2_1_20261003.md": "dc10dcd15e6a6dcfe4eace39e73c4a080dd168a90ddf91283acb5f1891df0cc3"
+  }
+}

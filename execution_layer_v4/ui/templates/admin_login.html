@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Execution V4 Admin Login</title>
+  <link rel="stylesheet" href="/static/styles.css?v=20260707-restore">
+</head>
+<body>
+  <main class="wrap auth-wrap">
+    <section class="panel auth-panel">
+      <div class="panel-head">
+        <div>
+          <h1>Execution V4 Admin</h1>
+          <div class="sub">Server-side session ve password hash ile korunur.</div>
+        </div>
+      </div>
+      {% if error %}
+      <div class="notice bad">{{ error }}</div>
+      {% endif %}
+      <form method="post">
+        <div class="field">
+          <label for="username">Kullanici</label>
+          <input id="username" name="username" autocomplete="username" autofocus>
+        </div>
+        <div class="field">
+          <label for="password">Sifre</label>
+          <input id="password" name="password" type="password" autocomplete="current-password">
+        </div>
+        <div class="actions-row">
+          <button type="submit">Giris</button>
+          <a class="pill link-pill" href="/">V4 Dashboard</a>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,3270 @@
+{
+  "absence_inferred": false,
+  "captured_head": {
+    "head": {
+      "daily_bytes": 1683593473,
+      "day": "2026-10-14",
+      "last_batch_sha256": "6edc6ece8a25fa2e4429b83a8270e7f1acf71dc4b344f81bb8623228009b8125",
+      "previous_record_sha256": "b4f4aeeeb11a577acece389536e9dcfa6999da987e3ddb9edf8023ca18f7deec",
+      "rows": 2731971,
+      "schema_version": "CPCSuccessorSegmentHeadV2",
+      "segment": 26,
+      "segment_bytes": 6017104
+    },
+    "head_sha256": "1b60452851a9e7e7db848aff8cc3eb0a2a9c76e772227f281b53d3e3f7a79317"
+  },
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "expected": 5,
+  "financial_writes": 0,
+  "full_birth_cohort_included": false,
+  "full_chain_verified": false,
+  "inputs": {
+    "successor_change_epochs_20261014_v1.json": "e5251eaf762f866b219e60adb7ee416e7ea458fa9aefd5ced3e7ece00fcc3f8f",
+    "successor_current_loss_delta_20261014T1740_v1.json": "74a2a1920b6edd3f77008b23a7beef72fbacfb80525c79951c8de6cdaf3e76a5"
+  },
+  "matched": 5,
+  "missing": [],
+  "rows": [
+    {
+      "candidate": "836ac2daf2186d5a450498d1b192d7939327befb92db7dd6503b4d934ce759c2",
+      "cash": {
+        "binance_closed_at": "2026-10-14T17:26:06.075000+00:00",
+        "closed_at": "2026-10-14T17:26:06.075000+00:00",
+        "commission_usdt": "0.07542479",
+        "db_materialized_at": "2026-10-14T17:26:24.497707+00:00",
+        "engine": "cpc_successor_entry_v2",
+        "entry_price": "157.620",
+        "evaluation_eligible": true,
+        "evaluation_id": "successor_protection_clean_20261005",
+        "evaluation_reason": "NATURAL_PROTECTED",
+        "funding_reconciliation": {
+          "asof_ms": 1791999161750,
+          "canonical_net_pnl_unchanged": true,
+          "entry_time_join_basis": "ORDER_CREATED_TIME_EXACT",
+          "final_settlement": false,
+          "funding_cash_flow_usdt": "0",
+          "funding_fee_usdt": "0",
+          "net_including_funding_asof_usdt": "-0.65742479",
+          "status": "RECONCILED_AS_OF",
+          "transaction_ids": []
+        },
+        "id": "AAVEUSDT_1ba39823ca62",
+        "last_price": "156.650",
+        "latency_seconds": 0.491,
+        "locked_pnl_usdt": null,
+        "locked_r": null,
+        "net_pnl_usdt": "-0.65742479",
+        "opened_at": "2026-10-14T16:50:07.260000+00:00",
+        "outcome": "stop",
+        "plan_hash": "1ba39823ca6247c5ec880e994c1fa2467716dcd6f50994a715b13aac03278bff",
+        "plan_source_layer": "cpc_successor_entry_v2",
+        "pnl_class": "loss",
+        "projection_completed_at": "2026-10-14T17:26:21.379998+00:00",
+        "publication_timing_version": 2,
+        "qty": "0.6",
+        "realized_pnl_usdt": "-0.58200000",
+        "realized_r": "-1.021052631578947368421052632",
+        "reporting_cohort_id": "cpc_successor_v1",
+        "side": "long",
+        "source_detail": "cpc_successor_entry_v2",
+        "source_label": "Signal",
+        "source_layer": "execution_layer_v4",
+        "status": "closed",
+        "strategy_source": null,
+        "successor_candidate_id": "836ac2daf2186d5a450498d1b192d7939327befb92db7dd6503b4d934ce759c2",
+        "symbol": "AAVEUSDT",
+        "timeframe": "5m",
+        "trigger_pnl_usdt": "-0.5700",
+        "trigger_r": "-1",
+        "updated_at": "2026-10-14T17:26:21.558104+00:00",
+        "v4_mirror_source": null,
+        "v4_synced_at": "2026-10-14T17:26:21.558104+00:00"
+      },
+      "flow_evidence": {
+        "as_of_ms": 1791996602190,
+        "bars": [
+          {
+            "close_time": 1791989699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791989999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996599999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996600794,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "4055.3",
+                  "quote_volume": "638038.9110",
+                  "taker_buy_base": "2509.1",
+                  "taker_buy_quote": "394979.7360",
+                  "trade_count": 3017
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:AAVEUSDT:1791996600794:530080093ca9cd79e4ce9e039b729f457edca604737281dd5d61caead83915f6",
+                "values": {
+                  "base_volume": "4055.3",
+                  "quote_volume": "638038.9110",
+                  "signed_quote_delta": "151920.5610",
+                  "taker_buy_base": "2509.1",
+                  "taker_buy_quote": "394979.7360",
+                  "taker_sell_base": "1546.2",
+                  "taker_sell_quote": "243059.1750",
+                  "trade_count": 3017
+                }
+              }
+            ],
+            "observed_at_ms": 1791996600794,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:AAVEUSDT:1791996600794:530080093ca9cd79e4ce9e039b729f457edca604737281dd5d61caead83915f6",
+            "values": {
+              "base_volume": "4055.3",
+              "quote_volume": "638038.9110",
+              "signed_quote_delta": "151920.5610",
+              "taker_buy_base": "2509.1",
+              "taker_buy_quote": "394979.7360",
+              "taker_sell_base": "1546.2",
+              "taker_sell_quote": "243059.1750",
+              "trade_count": 3017
+            }
+          }
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "evidence_id": "7c835b00d244bc49a86c43b857b042f17104908dd40f98ab0b8f68e0e477d084",
+        "execution_authority": "NONE",
+        "price_evidence_id": "e2247d4fa64d4db5343e2ff7db87d2d9646a8b06a075e74c9e2f18e30f894d46",
+        "request_count": 0,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorWorkFlowEvidenceV2-research",
+        "symbol": "AAVEUSDT"
+      },
+      "original_native_result": {
+        "as_of_ms": 1791996602187,
+        "barrier_evidence": {
+          "age_hours": 25,
+          "barrier_id": "9fe0d30729b38c28197edf3030760d2dfef2dffd414207c91b50bdfa328ef102",
+          "closed_breach_count": 5,
+          "confirmed_at_ms": 1791910799999,
+          "evaluated_at_ms": 1791993599999,
+          "first_closed_breach_ms": 1791939599999,
+          "last_closed_breach_ms": 1791953999999,
+          "lifecycle_state": "CROSSED_AND_RETURNED",
+          "pivot_close_time": 1791903599999,
+          "price": 161.02,
+          "side": "long",
+          "wick_touch_count": 9
+        },
+        "barrier_price": 161.02,
+        "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+        "base_close_time": 1791993599999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1791993599999,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "entry_extension_r": 0.5514018691588706,
+        "execution_authority": "NONE",
+        "first_breakout_close_time": 1791996599999,
+        "frozen_breakout_level": 157.15,
+        "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+        "market_read_requested": false,
+        "pattern_observed": true,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "regime_context": {
+          "adx14_1h": 18.96706129894696,
+          "confidence": 0.15746099812980646,
+          "confidence_components": {
+            "direction_strength": 0.44988856608516137,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.0
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.22494428304258068,
+          "dmi14_4h": -0.42640654856038956,
+          "state": "RANGING"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "remaining_target_space_r": 3.0654205607476026,
+        "risk_distance": 1.0700000000000216,
+        "route": "CLOSED_5M_BREAKOUT",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "long",
+        "signal_close_time": 1791996599999,
+        "signal_reference": 157.74,
+        "source_evidence_id": "e2247d4fa64d4db5343e2ff7db87d2d9646a8b06a075e74c9e2f18e30f894d46",
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 156.67,
+        "symbol": "AAVEUSDT",
+        "target_price": 159.88000000000005,
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+        "work_close_time": 1791996599999
+      },
+      "original_pattern_event": {
+        "aggressor_flow_evidence": {
+          "execution_authority": "NONE",
+          "gzip_base64": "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",
+          "price_evidence_id": "e2247d4fa64d4db5343e2ff7db87d2d9646a8b06a075e74c9e2f18e30f894d46",
+          "raw_bytes": 26016,
+          "raw_sha256": "e881337c1e47c5b0bc72993dc8a39d1dd1709d3f2086550ba0a69c2b5a57b042",
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorWorkFlowInputsArchiveV2-research"
+        },
+        "close_time": 1791996599999,
+        "close_to_evaluation_ms": 2191,
+        "eligible_for_execution": false,
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "evaluated_at_ms": 1791996602190,
+        "execution_authority": "NONE",
+        "kind": "PATTERN_EVALUATION",
+        "market_admission": "PENDING_CURRENT_COHORT",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "policy_sha256": "3671c505521724fccd4954f89e71ca7d173a05c365cec9ac7e5655ba2173a109",
+        "previous_record_sha256": "80d12d9ea9283aaa9bc38879bacb9bdcb532b5dba0b41b619038de0cb4a7aa09",
+        "recorded_at_ms": 1791996602192,
+        "results": {
+          "long": {
+            "as_of_ms": 1791996602187,
+            "barrier_evidence": {
+              "age_hours": 25,
+              "barrier_id": "9fe0d30729b38c28197edf3030760d2dfef2dffd414207c91b50bdfa328ef102",
+              "closed_breach_count": 5,
+              "confirmed_at_ms": 1791910799999,
+              "evaluated_at_ms": 1791993599999,
+              "first_closed_breach_ms": 1791939599999,
+              "last_closed_breach_ms": 1791953999999,
+              "lifecycle_state": "CROSSED_AND_RETURNED",
+              "pivot_close_time": 1791903599999,
+              "price": 161.02,
+              "side": "long",
+              "wick_touch_count": 9
+            },
+            "barrier_price": 161.02,
+            "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+            "base_close_time": 1791993599999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791993599999,
+            "economic_validation": false,
+            "eligible_for_execution": false,
+            "entry_extension_r": 0.5514018691588706,
+            "execution_authority": "NONE",
+            "first_breakout_close_time": 1791996599999,
+            "frozen_breakout_level": 157.15,
+            "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+            "market_read_requested": false,
+            "pattern_observed": true,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "closed_5m_structure_window"
+            ],
+            "regime_context": {
+              "adx14_1h": 18.96706129894696,
+              "confidence": 0.15746099812980646,
+              "confidence_components": {
+                "direction_strength": 0.44988856608516137,
+                "side_aligned_4h": 0.0,
+                "trend_strength": 0.0
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.22494428304258068,
+              "dmi14_4h": -0.42640654856038956,
+              "state": "RANGING"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "remaining_target_space_r": 3.0654205607476026,
+            "risk_distance": 1.0700000000000216,
+            "route": "CLOSED_5M_BREAKOUT",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "long",
+            "signal_close_time": 1791996599999,
+            "signal_reference": 157.74,
+            "source_evidence_id": "e2247d4fa64d4db5343e2ff7db87d2d9646a8b06a075e74c9e2f18e30f894d46",
+            "status": "ENTRY_WINDOW_OBSERVED",
+            "stop_price": 156.67,
+            "symbol": "AAVEUSDT",
+            "target_price": 159.88000000000005,
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791996599999
+          },
+          "short": {
+            "as_of_ms": 1791996602187,
+            "base_close_time": 1791993599999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791993599999,
+            "eligible_for_execution": false,
+            "execution_authority": "NONE",
+            "frozen_breakout_level": 155.19,
+            "market_read_requested": false,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "no_closed_5m_breakout"
+            ],
+            "regime_context": {
+              "adx14_1h": 18.96706129894696,
+              "confidence": 0.40746099812980646,
+              "confidence_components": {
+                "direction_strength": 0.44988856608516137,
+                "side_aligned_4h": 1.0,
+                "trend_strength": 0.0
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.22494428304258068,
+              "dmi14_4h": -0.42640654856038956,
+              "state": "RANGING"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "short",
+            "source_evidence_id": "e2247d4fa64d4db5343e2ff7db87d2d9646a8b06a075e74c9e2f18e30f894d46",
+            "status": "WAIT_BREAKOUT",
+            "symbol": "AAVEUSDT",
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791996599999
+          }
+        },
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorCoverageAuditV2",
+        "symbol": "AAVEUSDT"
+      },
+      "pointer": {
+        "bytes": 9225,
+        "offset": 20002376,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "d4dcc6e190ac2cc6eea728b97884190e0f2dd22ce97c4c4f152052094b3b02cd"
+      },
+      "record_sha256": "d4dcc6e190ac2cc6eea728b97884190e0f2dd22ce97c4c4f152052094b3b02cd",
+      "signal": {
+        "candidate_id": "836ac2daf2186d5a450498d1b192d7939327befb92db7dd6503b4d934ce759c2",
+        "close_time": 1791996599999,
+        "context_timeframes": [
+          "1h",
+          "4h"
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "engine": "cpc_successor_entry_v2",
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "entry_reference": "157.73",
+        "estimated_public_cost_r": "0.12847547169810433",
+        "estimated_public_net_target_r": "1.899826415094403",
+        "executable": false,
+        "execution_authority": "NONE",
+        "expires_at_ms": 1791996614999,
+        "frozen_breakout_level": "157.15",
+        "join_evidence_id": "d93cbc44bd42df48b221052f1f12db5c0cf30a5ce0a373e4d8e84cb7f4962782",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "plan_hash": "1ba39823ca6247c5ec880e994c1fa2467716dcd6f50994a715b13aac03278bff",
+        "prepared_at_ms": 1791996602549,
+        "risk_allocation": "UNBOUND",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorSignalPlanDraftV2",
+        "side": "long",
+        "source_evidence_id": "e2247d4fa64d4db5343e2ff7db87d2d9646a8b06a075e74c9e2f18e30f894d46",
+        "stop_price": "156.67",
+        "symbol": "AAVEUSDT",
+        "target_mode": "FIXED_PRICE_NOT_RECOMPUTED_FROM_FILL",
+        "target_price": "159.88000000000005",
+        "timeframe": "5m"
+      }
+    },
+    {
+      "candidate": "d70800a8fbcfb87f927adc5522ac95ccd43e802757f0ca9cac8f804b7cdfd8de",
+      "cash": {
+        "binance_closed_at": "2026-10-14T17:29:27.068000+00:00",
+        "closed_at": "2026-10-14T17:29:27.068000+00:00",
+        "commission_usdt": "0.07959083",
+        "db_materialized_at": "2026-10-14T17:29:54.192782+00:00",
+        "engine": "cpc_successor_entry_v2",
+        "entry_price": "0.0020570",
+        "evaluation_eligible": true,
+        "evaluation_id": "successor_protection_clean_20261005",
+        "evaluation_reason": "NATURAL_PROTECTED",
+        "funding_reconciliation": {
+          "asof_ms": 1791999161750,
+          "canonical_net_pnl_unchanged": true,
+          "entry_time_join_basis": "ORDER_CREATED_TIME_EXACT",
+          "final_settlement": false,
+          "funding_cash_flow_usdt": "0",
+          "funding_fee_usdt": "0",
+          "net_including_funding_asof_usdt": "-0.75902483",
+          "status": "RECONCILED_AS_OF",
+          "transaction_ids": []
+        },
+        "id": "GALAUSDT_1de05a1035f2",
+        "last_price": "0.0020430",
+        "latency_seconds": 0.294,
+        "locked_pnl_usdt": null,
+        "locked_r": null,
+        "net_pnl_usdt": "-0.75902483",
+        "opened_at": "2026-10-14T17:05:06.836000+00:00",
+        "outcome": "stop",
+        "plan_hash": "1de05a1035f2c6fa8a2839a21bade3301b2715fb3aabab1e2d64fa5d6856cdc4",
+        "plan_source_layer": "cpc_successor_entry_v2",
+        "pnl_class": "loss",
+        "projection_completed_at": "2026-10-14T17:29:50.714807+00:00",
+        "publication_timing_version": 2,
+        "qty": "48531",
+        "realized_pnl_usdt": "-0.67943400",
+        "realized_r": "-1.0",
+        "reporting_cohort_id": "cpc_successor_v1",
+        "side": "long",
+        "source_detail": "cpc_successor_entry_v2",
+        "source_label": "Signal",
+        "source_layer": "execution_layer_v4",
+        "status": "closed",
+        "strategy_source": null,
+        "successor_candidate_id": "d70800a8fbcfb87f927adc5522ac95ccd43e802757f0ca9cac8f804b7cdfd8de",
+        "symbol": "GALAUSDT",
+        "timeframe": "5m",
+        "trigger_pnl_usdt": "-0.6794340",
+        "trigger_r": "-1",
+        "updated_at": "2026-10-14T17:29:50.907091+00:00",
+        "v4_mirror_source": null,
+        "v4_synced_at": "2026-10-14T17:29:50.907091+00:00"
+      },
+      "flow_evidence": {
+        "as_of_ms": 1791997500286,
+        "bars": [
+          {
+            "close_time": 1791990599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996599999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996603746,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "26196932",
+                  "quote_volume": "53656.0911290",
+                  "taker_buy_base": "18008576",
+                  "taker_buy_quote": "36884.7391060",
+                  "trade_count": 653
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:GALAUSDT:1791996603746:d932d010331301a42750e80f80dbe799b93fd5543decd020c2f27d2da60a5499",
+                "values": {
+                  "base_volume": "26196932",
+                  "quote_volume": "53656.0911290",
+                  "signed_quote_delta": "20113.3870830",
+                  "taker_buy_base": "18008576",
+                  "taker_buy_quote": "36884.7391060",
+                  "taker_sell_base": "8188356",
+                  "taker_sell_quote": "16771.3520230",
+                  "trade_count": 653
+                }
+              }
+            ],
+            "observed_at_ms": 1791996603746,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:GALAUSDT:1791996603746:d932d010331301a42750e80f80dbe799b93fd5543decd020c2f27d2da60a5499",
+            "values": {
+              "base_volume": "26196932",
+              "quote_volume": "53656.0911290",
+              "signed_quote_delta": "20113.3870830",
+              "taker_buy_base": "18008576",
+              "taker_buy_quote": "36884.7391060",
+              "taker_sell_base": "8188356",
+              "taker_sell_quote": "16771.3520230",
+              "trade_count": 653
+            }
+          },
+          {
+            "close_time": 1791996899999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996901802,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "17349828",
+                  "quote_volume": "35516.5890620",
+                  "taker_buy_base": "11218879",
+                  "taker_buy_quote": "22968.4939610",
+                  "trade_count": 343
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:GALAUSDT:1791996901802:09debc29b7611b852c441acf9e609df85129df825d2a0956defb01df0b950e25",
+                "values": {
+                  "base_volume": "17349828",
+                  "quote_volume": "35516.5890620",
+                  "signed_quote_delta": "10420.3988600",
+                  "taker_buy_base": "11218879",
+                  "taker_buy_quote": "22968.4939610",
+                  "taker_sell_base": "6130949",
+                  "taker_sell_quote": "12548.0951010",
+                  "trade_count": 343
+                }
+              }
+            ],
+            "observed_at_ms": 1791996901802,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:GALAUSDT:1791996901802:09debc29b7611b852c441acf9e609df85129df825d2a0956defb01df0b950e25",
+            "values": {
+              "base_volume": "17349828",
+              "quote_volume": "35516.5890620",
+              "signed_quote_delta": "10420.3988600",
+              "taker_buy_base": "11218879",
+              "taker_buy_quote": "22968.4939610",
+              "taker_sell_base": "6130949",
+              "taker_sell_quote": "12548.0951010",
+              "trade_count": 343
+            }
+          },
+          {
+            "close_time": 1791997199999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997200821,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "14896568",
+                  "quote_volume": "30510.6493060",
+                  "taker_buy_base": "10745436",
+                  "taker_buy_quote": "22012.7349870",
+                  "trade_count": 321
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:GALAUSDT:1791997200821:e454a0d17b5e6b0e4eb96a8fbd229d03444090d5322c9b68c107e05d72623e41",
+                "values": {
+                  "base_volume": "14896568",
+                  "quote_volume": "30510.6493060",
+                  "signed_quote_delta": "13514.8206680",
+                  "taker_buy_base": "10745436",
+                  "taker_buy_quote": "22012.7349870",
+                  "taker_sell_base": "4151132",
+                  "taker_sell_quote": "8497.9143190",
+                  "trade_count": 321
+                }
+              }
+            ],
+            "observed_at_ms": 1791997200821,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:GALAUSDT:1791997200821:e454a0d17b5e6b0e4eb96a8fbd229d03444090d5322c9b68c107e05d72623e41",
+            "values": {
+              "base_volume": "14896568",
+              "quote_volume": "30510.6493060",
+              "signed_quote_delta": "13514.8206680",
+              "taker_buy_base": "10745436",
+              "taker_buy_quote": "22012.7349870",
+              "taker_sell_base": "4151132",
+              "taker_sell_quote": "8497.9143190",
+              "trade_count": 321
+            }
+          },
+          {
+            "close_time": 1791997499999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997500241,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "43188977",
+                  "quote_volume": "88826.6046980",
+                  "taker_buy_base": "29527910",
+                  "taker_buy_quote": "60732.6117790",
+                  "trade_count": 761
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:GALAUSDT:1791997500241:e08a17325f0275b09d129b7fb4a8dac979a574c230d2bacbd8ecfaece420d446",
+                "values": {
+                  "base_volume": "43188977",
+                  "quote_volume": "88826.6046980",
+                  "signed_quote_delta": "32638.6188600",
+                  "taker_buy_base": "29527910",
+                  "taker_buy_quote": "60732.6117790",
+                  "taker_sell_base": "13661067",
+                  "taker_sell_quote": "28093.9929190",
+                  "trade_count": 761
+                }
+              }
+            ],
+            "observed_at_ms": 1791997500241,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:GALAUSDT:1791997500241:e08a17325f0275b09d129b7fb4a8dac979a574c230d2bacbd8ecfaece420d446",
+            "values": {
+              "base_volume": "43188977",
+              "quote_volume": "88826.6046980",
+              "signed_quote_delta": "32638.6188600",
+              "taker_buy_base": "29527910",
+              "taker_buy_quote": "60732.6117790",
+              "taker_sell_base": "13661067",
+              "taker_sell_quote": "28093.9929190",
+              "trade_count": 761
+            }
+          }
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "evidence_id": "0bfd956c791ad42a68953a73d83ef68405cf8acb2ef5144ce90122df2d9a09ef",
+        "execution_authority": "NONE",
+        "price_evidence_id": "4cb41831db03ec589e1f1d8424da5dc8fe7ead79aa49106e652d61552afa4871",
+        "request_count": 0,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorWorkFlowEvidenceV2-research",
+        "symbol": "GALAUSDT"
+      },
+      "original_native_result": {
+        "as_of_ms": 1791997500282,
+        "barrier_evidence": {
+          "age_hours": 536,
+          "barrier_id": "9fba9e96b61bf90430a3aa36e3446c36040051bed238586a04d6d60149c2e1cd",
+          "closed_breach_count": 474,
+          "confirmed_at_ms": 1790074799999,
+          "evaluated_at_ms": 1791997199999,
+          "first_closed_breach_ms": 1790085599999,
+          "last_closed_breach_ms": 1791971999999,
+          "lifecycle_state": "CROSSED_AND_RETURNED",
+          "pivot_close_time": 1790067599999,
+          "price": 0.002098,
+          "side": "long",
+          "wick_touch_count": 30
+        },
+        "barrier_price": 0.002098,
+        "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+        "base_close_time": 1791997199999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1791997199999,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "entry_extension_r": 0.2307692307692282,
+        "execution_authority": "NONE",
+        "first_breakout_close_time": 1791997499999,
+        "frozen_breakout_level": 0.002053,
+        "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+        "market_read_requested": false,
+        "pattern_observed": true,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "regime_context": {
+          "adx14_1h": 39.274314548649585,
+          "confidence": 0.6942369575247376,
+          "confidence_components": {
+            "direction_strength": 0.8821447615764169,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.9637157274324792
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.44107238078820843,
+          "dmi14_4h": -0.5840725215883913,
+          "state": "TRENDING"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "remaining_target_space_r": 3.230769230769228,
+        "risk_distance": 1.299999999999999e-05,
+        "route": "CLOSED_5M_BREAKOUT",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "long",
+        "signal_close_time": 1791997499999,
+        "signal_reference": 0.002056,
+        "source_evidence_id": "4cb41831db03ec589e1f1d8424da5dc8fe7ead79aa49106e652d61552afa4871",
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.002043,
+        "symbol": "GALAUSDT",
+        "target_price": 0.002082,
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+        "work_close_time": 1791997499999
+      },
+      "original_pattern_event": {
+        "aggressor_flow_evidence": {
+          "execution_authority": "NONE",
+          "gzip_base64": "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",
+          "price_evidence_id": "4cb41831db03ec589e1f1d8424da5dc8fe7ead79aa49106e652d61552afa4871",
+          "raw_bytes": 28895,
+          "raw_sha256": "f26d6c8b431c4aadf6d4ea1dee2e59e0b4890fa1421a5bb8f8350b95db8ce4fd",
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorWorkFlowInputsArchiveV2-research"
+        },
+        "close_time": 1791997499999,
+        "close_to_evaluation_ms": 287,
+        "eligible_for_execution": false,
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "evaluated_at_ms": 1791997500286,
+        "execution_authority": "NONE",
+        "kind": "PATTERN_EVALUATION",
+        "market_admission": "PENDING_CURRENT_COHORT",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "policy_sha256": "3671c505521724fccd4954f89e71ca7d173a05c365cec9ac7e5655ba2173a109",
+        "previous_record_sha256": "d17be949b686d40367a9473f926284cbf67c6384077f9f0e5ffbc4b8081af5fb",
+        "recorded_at_ms": 1791997500288,
+        "results": {
+          "long": {
+            "as_of_ms": 1791997500282,
+            "barrier_evidence": {
+              "age_hours": 536,
+              "barrier_id": "9fba9e96b61bf90430a3aa36e3446c36040051bed238586a04d6d60149c2e1cd",
+              "closed_breach_count": 474,
+              "confirmed_at_ms": 1790074799999,
+              "evaluated_at_ms": 1791997199999,
+              "first_closed_breach_ms": 1790085599999,
+              "last_closed_breach_ms": 1791971999999,
+              "lifecycle_state": "CROSSED_AND_RETURNED",
+              "pivot_close_time": 1790067599999,
+              "price": 0.002098,
+              "side": "long",
+              "wick_touch_count": 30
+            },
+            "barrier_price": 0.002098,
+            "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "economic_validation": false,
+            "eligible_for_execution": false,
+            "entry_extension_r": 0.2307692307692282,
+            "execution_authority": "NONE",
+            "first_breakout_close_time": 1791997499999,
+            "frozen_breakout_level": 0.002053,
+            "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+            "market_read_requested": false,
+            "pattern_observed": true,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "closed_5m_structure_window"
+            ],
+            "regime_context": {
+              "adx14_1h": 39.274314548649585,
+              "confidence": 0.6942369575247376,
+              "confidence_components": {
+                "direction_strength": 0.8821447615764169,
+                "side_aligned_4h": 0.0,
+                "trend_strength": 0.9637157274324792
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.44107238078820843,
+              "dmi14_4h": -0.5840725215883913,
+              "state": "TRENDING"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "remaining_target_space_r": 3.230769230769228,
+            "risk_distance": 1.299999999999999e-05,
+            "route": "CLOSED_5M_BREAKOUT",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "long",
+            "signal_close_time": 1791997499999,
+            "signal_reference": 0.002056,
+            "source_evidence_id": "4cb41831db03ec589e1f1d8424da5dc8fe7ead79aa49106e652d61552afa4871",
+            "status": "ENTRY_WINDOW_OBSERVED",
+            "stop_price": 0.002043,
+            "symbol": "GALAUSDT",
+            "target_price": 0.002082,
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          },
+          "short": {
+            "as_of_ms": 1791997500282,
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "eligible_for_execution": false,
+            "execution_authority": "NONE",
+            "frozen_breakout_level": 0.002015,
+            "market_read_requested": false,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "no_closed_5m_breakout"
+            ],
+            "regime_context": {
+              "adx14_1h": 39.274314548649585,
+              "confidence": 0.9442369575247376,
+              "confidence_components": {
+                "direction_strength": 0.8821447615764169,
+                "side_aligned_4h": 1.0,
+                "trend_strength": 0.9637157274324792
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.44107238078820843,
+              "dmi14_4h": -0.5840725215883913,
+              "state": "TRENDING"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "short",
+            "source_evidence_id": "4cb41831db03ec589e1f1d8424da5dc8fe7ead79aa49106e652d61552afa4871",
+            "status": "WAIT_BREAKOUT",
+            "symbol": "GALAUSDT",
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          }
+        },
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorCoverageAuditV2",
+        "symbol": "GALAUSDT"
+      },
+      "pointer": {
+        "bytes": 9504,
+        "offset": 50765961,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "71fa8ea277eb4bc35d24c0f36cacdfdbbd704aec494ecf08f5f9b92bc07f7db3"
+      },
+      "record_sha256": "71fa8ea277eb4bc35d24c0f36cacdfdbbd704aec494ecf08f5f9b92bc07f7db3",
+      "signal": {
+        "candidate_id": "d70800a8fbcfb87f927adc5522ac95ccd43e802757f0ca9cac8f804b7cdfd8de",
+        "close_time": 1791997499999,
+        "context_timeframes": [
+          "1h",
+          "4h"
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "engine": "cpc_successor_entry_v2",
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "entry_reference": "0.002057",
+        "estimated_public_cost_r": "0.18897142857141125",
+        "estimated_public_net_target_r": "1.5967428571429343",
+        "executable": false,
+        "execution_authority": "NONE",
+        "expires_at_ms": 1791997514999,
+        "frozen_breakout_level": "0.002053",
+        "join_evidence_id": "f4da42320ccb69727951ac2b593bd3d8299cf35f2c5b0f332b7f427fad42101b",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "plan_hash": "1de05a1035f2c6fa8a2839a21bade3301b2715fb3aabab1e2d64fa5d6856cdc4",
+        "prepared_at_ms": 1791997501595,
+        "risk_allocation": "UNBOUND",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorSignalPlanDraftV2",
+        "side": "long",
+        "source_evidence_id": "4cb41831db03ec589e1f1d8424da5dc8fe7ead79aa49106e652d61552afa4871",
+        "stop_price": "0.002043",
+        "symbol": "GALAUSDT",
+        "target_mode": "FIXED_PRICE_NOT_RECOMPUTED_FROM_FILL",
+        "target_price": "0.002082",
+        "timeframe": "5m"
+      }
+    },
+    {
+      "candidate": "5f374e8ec8b9074a322e0c217b4eb13b0f66910e3c8eb7035a51f42b9c298f8b",
+      "cash": {
+        "binance_closed_at": "2026-10-14T17:22:05.071000+00:00",
+        "closed_at": "2026-10-14T17:22:05.071000+00:00",
+        "commission_usdt": "0.09943767",
+        "db_materialized_at": "2026-10-14T17:22:20.300193+00:00",
+        "engine": "cpc_successor_entry_v2",
+        "entry_price": "0.0007368",
+        "evaluation_eligible": true,
+        "evaluation_id": "successor_protection_clean_20261005",
+        "evaluation_reason": "NATURAL_PROTECTED",
+        "funding_reconciliation": {
+          "asof_ms": 1791999161750,
+          "canonical_net_pnl_unchanged": true,
+          "entry_time_join_basis": "ORDER_CREATED_TIME_EXACT",
+          "final_settlement": false,
+          "funding_cash_flow_usdt": "0",
+          "funding_fee_usdt": "0",
+          "net_including_funding_asof_usdt": "-0.81730147",
+          "status": "RECONCILED_AS_OF",
+          "transaction_ids": []
+        },
+        "id": "BOMEUSDT_4af565b67966",
+        "last_price": "0.0007315",
+        "latency_seconds": 0.268,
+        "locked_pnl_usdt": null,
+        "locked_r": null,
+        "net_pnl_usdt": "-0.81730147",
+        "opened_at": "2026-10-14T17:05:07.425000+00:00",
+        "outcome": "stop",
+        "plan_hash": "4af565b67966d9b0fde730f4bff52fcd3d3ff851d6513ffdf192c4f049522871",
+        "plan_source_layer": "cpc_successor_entry_v2",
+        "pnl_class": "loss",
+        "projection_completed_at": "2026-10-14T17:22:16.731217+00:00",
+        "publication_timing_version": 2,
+        "qty": "135446",
+        "realized_pnl_usdt": "-0.71786380",
+        "realized_r": "-0.7464788732394366197183098592",
+        "reporting_cohort_id": "cpc_successor_v1",
+        "side": "long",
+        "source_detail": "cpc_successor_entry_v2",
+        "source_label": "Signal",
+        "source_layer": "execution_layer_v4",
+        "status": "closed",
+        "strategy_source": null,
+        "successor_candidate_id": "5f374e8ec8b9074a322e0c217b4eb13b0f66910e3c8eb7035a51f42b9c298f8b",
+        "symbol": "BOMEUSDT",
+        "timeframe": "5m",
+        "trigger_pnl_usdt": "-0.9616666",
+        "trigger_r": "-1",
+        "updated_at": "2026-10-14T17:22:16.942665+00:00",
+        "v4_mirror_source": null,
+        "v4_synced_at": "2026-10-14T17:22:16.942665+00:00"
+      },
+      "flow_evidence": {
+        "as_of_ms": 1791997501404,
+        "bars": [
+          {
+            "close_time": 1791990599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996599999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996601021,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "145206071",
+                  "quote_volume": "106084.0576126",
+                  "taker_buy_base": "68105929",
+                  "taker_buy_quote": "49765.8718476",
+                  "trade_count": 1924
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:BOMEUSDT:1791996601021:094a7cd6fa735f9e0f750c5b6864a0aa855560a5a4239ddda21e455e155bf908",
+                "values": {
+                  "base_volume": "145206071",
+                  "quote_volume": "106084.0576126",
+                  "signed_quote_delta": "-6552.3139174",
+                  "taker_buy_base": "68105929",
+                  "taker_buy_quote": "49765.8718476",
+                  "taker_sell_base": "77100142",
+                  "taker_sell_quote": "56318.1857650",
+                  "trade_count": 1924
+                }
+              }
+            ],
+            "observed_at_ms": 1791996601021,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:BOMEUSDT:1791996601021:094a7cd6fa735f9e0f750c5b6864a0aa855560a5a4239ddda21e455e155bf908",
+            "values": {
+              "base_volume": "145206071",
+              "quote_volume": "106084.0576126",
+              "signed_quote_delta": "-6552.3139174",
+              "taker_buy_base": "68105929",
+              "taker_buy_quote": "49765.8718476",
+              "taker_sell_base": "77100142",
+              "taker_sell_quote": "56318.1857650",
+              "trade_count": 1924
+            }
+          },
+          {
+            "close_time": 1791996899999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996900591,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "99193687",
+                  "quote_volume": "72547.2316026",
+                  "taker_buy_base": "48614352",
+                  "taker_buy_quote": "35550.4786217",
+                  "trade_count": 1249
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:BOMEUSDT:1791996900591:8609fb5f6ee6279b7e5e80e90646c942c1609ef7e0b8de585d6685468093123c",
+                "values": {
+                  "base_volume": "99193687",
+                  "quote_volume": "72547.2316026",
+                  "signed_quote_delta": "-1446.2743592",
+                  "taker_buy_base": "48614352",
+                  "taker_buy_quote": "35550.4786217",
+                  "taker_sell_base": "50579335",
+                  "taker_sell_quote": "36996.7529809",
+                  "trade_count": 1249
+                }
+              }
+            ],
+            "observed_at_ms": 1791996900591,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:BOMEUSDT:1791996900591:8609fb5f6ee6279b7e5e80e90646c942c1609ef7e0b8de585d6685468093123c",
+            "values": {
+              "base_volume": "99193687",
+              "quote_volume": "72547.2316026",
+              "signed_quote_delta": "-1446.2743592",
+              "taker_buy_base": "48614352",
+              "taker_buy_quote": "35550.4786217",
+              "taker_sell_base": "50579335",
+              "taker_sell_quote": "36996.7529809",
+              "trade_count": 1249
+            }
+          },
+          {
+            "close_time": 1791997199999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997200640,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "74261227",
+                  "quote_volume": "54392.1912305",
+                  "taker_buy_base": "54345722",
+                  "taker_buy_quote": "39814.0461540",
+                  "trade_count": 1108
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:BOMEUSDT:1791997200640:f752238f2faef027fd443d362543bdf9c8a8375f6d1027246c183386f4e234c4",
+                "values": {
+                  "base_volume": "74261227",
+                  "quote_volume": "54392.1912305",
+                  "signed_quote_delta": "25235.9010775",
+                  "taker_buy_base": "54345722",
+                  "taker_buy_quote": "39814.0461540",
+                  "taker_sell_base": "19915505",
+                  "taker_sell_quote": "14578.1450765",
+                  "trade_count": 1108
+                }
+              }
+            ],
+            "observed_at_ms": 1791997200640,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:BOMEUSDT:1791997200640:f752238f2faef027fd443d362543bdf9c8a8375f6d1027246c183386f4e234c4",
+            "values": {
+              "base_volume": "74261227",
+              "quote_volume": "54392.1912305",
+              "signed_quote_delta": "25235.9010775",
+              "taker_buy_base": "54345722",
+              "taker_buy_quote": "39814.0461540",
+              "taker_sell_base": "19915505",
+              "taker_sell_quote": "14578.1450765",
+              "trade_count": 1108
+            }
+          },
+          {
+            "close_time": 1791997499999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997500323,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "134891234",
+                  "quote_volume": "99240.0796220",
+                  "taker_buy_base": "75759787",
+                  "taker_buy_quote": "55744.5450872",
+                  "trade_count": 2196
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:BOMEUSDT:1791997500323:6475fb9c84ffbc3dac4d6d6e25de34aea3b5f55c25753ba92b51b443ebf6c490",
+                "values": {
+                  "base_volume": "134891234",
+                  "quote_volume": "99240.0796220",
+                  "signed_quote_delta": "12249.0105524",
+                  "taker_buy_base": "75759787",
+                  "taker_buy_quote": "55744.5450872",
+                  "taker_sell_base": "59131447",
+                  "taker_sell_quote": "43495.5345348",
+                  "trade_count": 2196
+                }
+              }
+            ],
+            "observed_at_ms": 1791997500323,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:BOMEUSDT:1791997500323:6475fb9c84ffbc3dac4d6d6e25de34aea3b5f55c25753ba92b51b443ebf6c490",
+            "values": {
+              "base_volume": "134891234",
+              "quote_volume": "99240.0796220",
+              "signed_quote_delta": "12249.0105524",
+              "taker_buy_base": "75759787",
+              "taker_buy_quote": "55744.5450872",
+              "taker_sell_base": "59131447",
+              "taker_sell_quote": "43495.5345348",
+              "trade_count": 2196
+            }
+          }
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "evidence_id": "71a0f1f8272322d5906523dcfa1bb350a40cc0e93f6af78a7221502b4c2b2a9a",
+        "execution_authority": "NONE",
+        "price_evidence_id": "7661ea99bcf551b3b302a3874cef053b0009bcbcce6bd7288132a16933b1b2eb",
+        "request_count": 0,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorWorkFlowEvidenceV2-research",
+        "symbol": "BOMEUSDT"
+      },
+      "original_native_result": {
+        "as_of_ms": 1791997501397,
+        "barrier_evidence": {
+          "age_hours": 4,
+          "barrier_id": "c013bb7ef36b104ce92fddb8668073e7c5e255dad0ede601248f1b7e47303e0c",
+          "closed_breach_count": 0,
+          "confirmed_at_ms": 1791989999999,
+          "evaluated_at_ms": 1791997199999,
+          "first_closed_breach_ms": null,
+          "last_closed_breach_ms": null,
+          "lifecycle_state": "UNBROKEN_SINCE_CONFIRMATION",
+          "pivot_close_time": 1791982799999,
+          "price": 0.0007947,
+          "side": "long",
+          "wick_touch_count": 0
+        },
+        "barrier_price": 0.0007947,
+        "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+        "base_close_time": 1791997199999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1791997199999,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "entry_extension_r": 0.3333333333333333,
+        "execution_authority": "NONE",
+        "first_breakout_close_time": 1791997499999,
+        "frozen_breakout_level": 0.0007343,
+        "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+        "market_read_requested": false,
+        "pattern_observed": true,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "regime_context": {
+          "adx14_1h": 32.436802120611794,
+          "confidence": 0.5987360424122359,
+          "confidence_components": {
+            "direction_strength": 1.0,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.6218401060305897
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.5856123471200854,
+          "dmi14_4h": -0.556934606705396,
+          "state": "TRENDING"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "remaining_target_space_r": 8.42028985507245,
+        "risk_distance": 6.900000000000005e-06,
+        "route": "CLOSED_5M_BREAKOUT",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "long",
+        "signal_close_time": 1791997499999,
+        "signal_reference": 0.0007366,
+        "source_evidence_id": "7661ea99bcf551b3b302a3874cef053b0009bcbcce6bd7288132a16933b1b2eb",
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.0007297,
+        "symbol": "BOMEUSDT",
+        "target_price": 0.0007504,
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+        "work_close_time": 1791997499999
+      },
+      "original_pattern_event": {
+        "aggressor_flow_evidence": {
+          "execution_authority": "NONE",
+          "gzip_base64": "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",
+          "price_evidence_id": "7661ea99bcf551b3b302a3874cef053b0009bcbcce6bd7288132a16933b1b2eb",
+          "raw_bytes": 29100,
+          "raw_sha256": "3c0ecbf47b95dff3766750b7995b725e33971bef05c0c4749008dd7918486bc1",
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorWorkFlowInputsArchiveV2-research"
+        },
+        "close_time": 1791997499999,
+        "close_to_evaluation_ms": 1405,
+        "eligible_for_execution": false,
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "evaluated_at_ms": 1791997501404,
+        "execution_authority": "NONE",
+        "kind": "PATTERN_EVALUATION",
+        "market_admission": "PENDING_CURRENT_COHORT",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "policy_sha256": "3671c505521724fccd4954f89e71ca7d173a05c365cec9ac7e5655ba2173a109",
+        "previous_record_sha256": "7365d65ae2b6903c4e71ed812d9a8644b414c8ff1c34706dae06a594e4f6004d",
+        "recorded_at_ms": 1791997501406,
+        "results": {
+          "long": {
+            "as_of_ms": 1791997501397,
+            "barrier_evidence": {
+              "age_hours": 4,
+              "barrier_id": "c013bb7ef36b104ce92fddb8668073e7c5e255dad0ede601248f1b7e47303e0c",
+              "closed_breach_count": 0,
+              "confirmed_at_ms": 1791989999999,
+              "evaluated_at_ms": 1791997199999,
+              "first_closed_breach_ms": null,
+              "last_closed_breach_ms": null,
+              "lifecycle_state": "UNBROKEN_SINCE_CONFIRMATION",
+              "pivot_close_time": 1791982799999,
+              "price": 0.0007947,
+              "side": "long",
+              "wick_touch_count": 0
+            },
+            "barrier_price": 0.0007947,
+            "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "economic_validation": false,
+            "eligible_for_execution": false,
+            "entry_extension_r": 0.3333333333333333,
+            "execution_authority": "NONE",
+            "first_breakout_close_time": 1791997499999,
+            "frozen_breakout_level": 0.0007343,
+            "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+            "market_read_requested": false,
+            "pattern_observed": true,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "closed_5m_structure_window"
+            ],
+            "regime_context": {
+              "adx14_1h": 32.436802120611794,
+              "confidence": 0.5987360424122359,
+              "confidence_components": {
+                "direction_strength": 1.0,
+                "side_aligned_4h": 0.0,
+                "trend_strength": 0.6218401060305897
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.5856123471200854,
+              "dmi14_4h": -0.556934606705396,
+              "state": "TRENDING"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "remaining_target_space_r": 8.42028985507245,
+            "risk_distance": 6.900000000000005e-06,
+            "route": "CLOSED_5M_BREAKOUT",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "long",
+            "signal_close_time": 1791997499999,
+            "signal_reference": 0.0007366,
+            "source_evidence_id": "7661ea99bcf551b3b302a3874cef053b0009bcbcce6bd7288132a16933b1b2eb",
+            "status": "ENTRY_WINDOW_OBSERVED",
+            "stop_price": 0.0007297,
+            "symbol": "BOMEUSDT",
+            "target_price": 0.0007504,
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          },
+          "short": {
+            "as_of_ms": 1791997501397,
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "eligible_for_execution": false,
+            "execution_authority": "NONE",
+            "frozen_breakout_level": 0.0007154,
+            "market_read_requested": false,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "no_closed_5m_breakout"
+            ],
+            "regime_context": {
+              "adx14_1h": 32.436802120611794,
+              "confidence": 0.8487360424122359,
+              "confidence_components": {
+                "direction_strength": 1.0,
+                "side_aligned_4h": 1.0,
+                "trend_strength": 0.6218401060305897
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.5856123471200854,
+              "dmi14_4h": -0.556934606705396,
+              "state": "TRENDING"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "short",
+            "source_evidence_id": "7661ea99bcf551b3b302a3874cef053b0009bcbcce6bd7288132a16933b1b2eb",
+            "status": "WAIT_BREAKOUT",
+            "symbol": "BOMEUSDT",
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          }
+        },
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorCoverageAuditV2",
+        "symbol": "BOMEUSDT"
+      },
+      "pointer": {
+        "bytes": 9689,
+        "offset": 52073827,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "1f44de962b3a20b6f795a3b904629af06ec4a9276e5aba54f925c125eae85205"
+      },
+      "record_sha256": "1f44de962b3a20b6f795a3b904629af06ec4a9276e5aba54f925c125eae85205",
+      "signal": {
+        "candidate_id": "5f374e8ec8b9074a322e0c217b4eb13b0f66910e3c8eb7035a51f42b9c298f8b",
+        "close_time": 1791997499999,
+        "context_timeframes": [
+          "1h",
+          "4h"
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "engine": "cpc_successor_entry_v2",
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "entry_reference": "0.0007365810514524513",
+        "estimated_public_cost_r": "0.13335643691151733",
+        "estimated_public_net_target_r": "1.8749047486120918",
+        "executable": false,
+        "execution_authority": "NONE",
+        "expires_at_ms": 1791997514999,
+        "frozen_breakout_level": "0.0007343",
+        "join_evidence_id": "8cc77d4f0f1357b9616351b19b11199ae10c4c5520c44162625a29d03a611c86",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "plan_hash": "4af565b67966d9b0fde730f4bff52fcd3d3ff851d6513ffdf192c4f049522871",
+        "prepared_at_ms": 1791997503662,
+        "risk_allocation": "UNBOUND",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorSignalPlanDraftV2",
+        "side": "long",
+        "source_evidence_id": "7661ea99bcf551b3b302a3874cef053b0009bcbcce6bd7288132a16933b1b2eb",
+        "stop_price": "0.0007297",
+        "symbol": "BOMEUSDT",
+        "target_mode": "FIXED_PRICE_NOT_RECOMPUTED_FROM_FILL",
+        "target_price": "0.0007504",
+        "timeframe": "5m"
+      }
+    },
+    {
+      "candidate": "a3110dbb1e6e6f96927d627268e46764ca8b6c50081e7a65554e508b8a304454",
+      "cash": {
+        "binance_closed_at": "2026-10-14T17:28:11.103000+00:00",
+        "closed_at": "2026-10-14T17:28:11.103000+00:00",
+        "commission_usdt": "0.09926280",
+        "db_materialized_at": "2026-10-14T17:28:31.370360+00:00",
+        "engine": "cpc_successor_entry_v2",
+        "entry_price": "1.410000",
+        "evaluation_eligible": true,
+        "evaluation_id": "successor_protection_clean_20261005",
+        "evaluation_reason": "NATURAL_PROTECTED",
+        "funding_reconciliation": {
+          "asof_ms": 1791999161750,
+          "canonical_net_pnl_unchanged": true,
+          "entry_time_join_basis": "ORDER_CREATED_TIME_EXACT",
+          "final_settlement": false,
+          "funding_cash_flow_usdt": "0",
+          "funding_fee_usdt": "0",
+          "net_including_funding_asof_usdt": "-0.94766280",
+          "status": "RECONCILED_AS_OF",
+          "transaction_ids": []
+        },
+        "id": "MOVRUSDT_2f3fda22e16a",
+        "last_price": "1.398000",
+        "latency_seconds": 0.264,
+        "locked_pnl_usdt": null,
+        "locked_r": null,
+        "net_pnl_usdt": "-0.94766280",
+        "opened_at": "2026-10-14T17:05:08.910000+00:00",
+        "outcome": "stop",
+        "plan_hash": "2f3fda22e16a3392db314e826a767d5b1bcd28293b54d958eaeff7810c542aaf",
+        "plan_source_layer": "cpc_successor_entry_v2",
+        "pnl_class": "loss",
+        "projection_completed_at": "2026-10-14T17:28:27.765920+00:00",
+        "publication_timing_version": 2,
+        "qty": "70.70",
+        "realized_pnl_usdt": "-0.84840000",
+        "realized_r": "-0.9448818897637795275590551181",
+        "reporting_cohort_id": "cpc_successor_v1",
+        "side": "long",
+        "source_detail": "cpc_successor_entry_v2",
+        "source_label": "Signal",
+        "source_layer": "execution_layer_v4",
+        "status": "closed",
+        "strategy_source": null,
+        "successor_candidate_id": "a3110dbb1e6e6f96927d627268e46764ca8b6c50081e7a65554e508b8a304454",
+        "symbol": "MOVRUSDT",
+        "timeframe": "5m",
+        "trigger_pnl_usdt": "-0.84840000",
+        "trigger_r": "-0.9448818897637795275590551181",
+        "updated_at": "2026-10-14T17:28:27.946257+00:00",
+        "v4_mirror_source": null,
+        "v4_synced_at": "2026-10-14T17:28:27.946257+00:00"
+      },
+      "flow_evidence": {
+        "as_of_ms": 1791997500352,
+        "bars": [
+          {
+            "close_time": 1791990599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996599999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996600721,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "24114.04",
+                  "quote_volume": "33878.94307400",
+                  "taker_buy_base": "10726.92",
+                  "taker_buy_quote": "15072.78986500",
+                  "trade_count": 1111
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:MOVRUSDT:1791996600721:55b02af57f28eadb3d1fde2e03f7fdb27ceda6683a9f5e176d139a47b1e47372",
+                "values": {
+                  "base_volume": "24114.04",
+                  "quote_volume": "33878.94307400",
+                  "signed_quote_delta": "-3733.36334400",
+                  "taker_buy_base": "10726.92",
+                  "taker_buy_quote": "15072.78986500",
+                  "taker_sell_base": "13387.12",
+                  "taker_sell_quote": "18806.15320900",
+                  "trade_count": 1111
+                }
+              }
+            ],
+            "observed_at_ms": 1791996600721,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:MOVRUSDT:1791996600721:55b02af57f28eadb3d1fde2e03f7fdb27ceda6683a9f5e176d139a47b1e47372",
+            "values": {
+              "base_volume": "24114.04",
+              "quote_volume": "33878.94307400",
+              "signed_quote_delta": "-3733.36334400",
+              "taker_buy_base": "10726.92",
+              "taker_buy_quote": "15072.78986500",
+              "taker_sell_base": "13387.12",
+              "taker_sell_quote": "18806.15320900",
+              "trade_count": 1111
+            }
+          },
+          {
+            "close_time": 1791996899999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996900710,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "19058.93",
+                  "quote_volume": "26693.63461800",
+                  "taker_buy_base": "10014.30",
+                  "taker_buy_quote": "14029.35194700",
+                  "trade_count": 989
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:MOVRUSDT:1791996900710:b44ad33439a36e0bf179eaf1e67873dee32fde8cd2e5c4ee1431f0bb7401a710",
+                "values": {
+                  "base_volume": "19058.93",
+                  "quote_volume": "26693.63461800",
+                  "signed_quote_delta": "1365.06927600",
+                  "taker_buy_base": "10014.30",
+                  "taker_buy_quote": "14029.35194700",
+                  "taker_sell_base": "9044.63",
+                  "taker_sell_quote": "12664.28267100",
+                  "trade_count": 989
+                }
+              }
+            ],
+            "observed_at_ms": 1791996900710,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:MOVRUSDT:1791996900710:b44ad33439a36e0bf179eaf1e67873dee32fde8cd2e5c4ee1431f0bb7401a710",
+            "values": {
+              "base_volume": "19058.93",
+              "quote_volume": "26693.63461800",
+              "signed_quote_delta": "1365.06927600",
+              "taker_buy_base": "10014.30",
+              "taker_buy_quote": "14029.35194700",
+              "taker_sell_base": "9044.63",
+              "taker_sell_quote": "12664.28267100",
+              "trade_count": 989
+            }
+          },
+          {
+            "close_time": 1791997199999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997200860,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "11580.90",
+                  "quote_volume": "16204.18049900",
+                  "taker_buy_base": "5454.81",
+                  "taker_buy_quote": "7633.87486500",
+                  "trade_count": 635
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:MOVRUSDT:1791997200860:c602e86b3caf5e602e79266dbce923d7fc2194a0d54b9064136c981deb6d913a",
+                "values": {
+                  "base_volume": "11580.90",
+                  "quote_volume": "16204.18049900",
+                  "signed_quote_delta": "-936.43076900",
+                  "taker_buy_base": "5454.81",
+                  "taker_buy_quote": "7633.87486500",
+                  "taker_sell_base": "6126.09",
+                  "taker_sell_quote": "8570.30563400",
+                  "trade_count": 635
+                }
+              }
+            ],
+            "observed_at_ms": 1791997200860,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:MOVRUSDT:1791997200860:c602e86b3caf5e602e79266dbce923d7fc2194a0d54b9064136c981deb6d913a",
+            "values": {
+              "base_volume": "11580.90",
+              "quote_volume": "16204.18049900",
+              "signed_quote_delta": "-936.43076900",
+              "taker_buy_base": "5454.81",
+              "taker_buy_quote": "7633.87486500",
+              "taker_sell_base": "6126.09",
+              "taker_sell_quote": "8570.30563400",
+              "trade_count": 635
+            }
+          },
+          {
+            "close_time": 1791997499999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997500246,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "32047.50",
+                  "quote_volume": "45091.75360800",
+                  "taker_buy_base": "15040.45",
+                  "taker_buy_quote": "21166.97658800",
+                  "trade_count": 1404
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:MOVRUSDT:1791997500246:7c9bcbeae71277944c73a673701b596449c7a5acac9d26bf268e01d12f712ba1",
+                "values": {
+                  "base_volume": "32047.50",
+                  "quote_volume": "45091.75360800",
+                  "signed_quote_delta": "-2757.80043200",
+                  "taker_buy_base": "15040.45",
+                  "taker_buy_quote": "21166.97658800",
+                  "taker_sell_base": "17007.05",
+                  "taker_sell_quote": "23924.77702000",
+                  "trade_count": 1404
+                }
+              }
+            ],
+            "observed_at_ms": 1791997500246,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:MOVRUSDT:1791997500246:7c9bcbeae71277944c73a673701b596449c7a5acac9d26bf268e01d12f712ba1",
+            "values": {
+              "base_volume": "32047.50",
+              "quote_volume": "45091.75360800",
+              "signed_quote_delta": "-2757.80043200",
+              "taker_buy_base": "15040.45",
+              "taker_buy_quote": "21166.97658800",
+              "taker_sell_base": "17007.05",
+              "taker_sell_quote": "23924.77702000",
+              "trade_count": 1404
+            }
+          }
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "evidence_id": "7e44239610e508e521c1c528dd404dcc5a35112309c5b57c88ed1155e45aebb5",
+        "execution_authority": "NONE",
+        "price_evidence_id": "2a80e2bf456acb8a6432e6f15c19c2a68a31453dc9ce203c5c5bada426f1c751",
+        "request_count": 0,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorWorkFlowEvidenceV2-research",
+        "symbol": "MOVRUSDT"
+      },
+      "original_native_result": {
+        "as_of_ms": 1791997500348,
+        "barrier_evidence": {
+          "age_hours": 25,
+          "barrier_id": "f16facc074c329c109492b8ef885bb35ae41ecd245fb95c9970da37704940d3c",
+          "closed_breach_count": 3,
+          "confirmed_at_ms": 1791914399999,
+          "evaluated_at_ms": 1791997199999,
+          "first_closed_breach_ms": 1791961199999,
+          "last_closed_breach_ms": 1791968399999,
+          "lifecycle_state": "CROSSED_AND_RETURNED",
+          "pivot_close_time": 1791907199999,
+          "price": 1.5126,
+          "side": "long",
+          "wick_touch_count": 4
+        },
+        "barrier_price": 1.5126,
+        "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+        "base_close_time": 1791997199999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1791997199999,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "entry_extension_r": 0.19117647058822979,
+        "execution_authority": "NONE",
+        "first_breakout_close_time": 1791997499999,
+        "frozen_breakout_level": 1.4083,
+        "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+        "market_read_requested": false,
+        "pattern_observed": true,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "regime_context": {
+          "adx14_1h": 24.101998324235556,
+          "confidence": 0.34923348026285495,
+          "confidence_components": {
+            "direction_strength": 0.7634100393661253,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.20509991621177778
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.38170501968306264,
+          "dmi14_4h": -0.24944858978562942,
+          "state": "TRANSITION"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "remaining_target_space_r": 7.47794117647055,
+        "risk_distance": 0.013600000000000056,
+        "route": "CLOSED_5M_BREAKOUT",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "long",
+        "signal_close_time": 1791997499999,
+        "signal_reference": 1.4109,
+        "source_evidence_id": "2a80e2bf456acb8a6432e6f15c19c2a68a31453dc9ce203c5c5bada426f1c751",
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 1.3973,
+        "symbol": "MOVRUSDT",
+        "target_price": 1.4381000000000002,
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+        "work_close_time": 1791997499999
+      },
+      "original_pattern_event": {
+        "aggressor_flow_evidence": {
+          "execution_authority": "NONE",
+          "gzip_base64": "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",
+          "price_evidence_id": "2a80e2bf456acb8a6432e6f15c19c2a68a31453dc9ce203c5c5bada426f1c751",
+          "raw_bytes": 28388,
+          "raw_sha256": "cf253fe4f73ad238c9da2404051fed6aea7fa5f765b15f7812627742de6494e7",
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorWorkFlowInputsArchiveV2-research"
+        },
+        "close_time": 1791997499999,
+        "close_to_evaluation_ms": 353,
+        "eligible_for_execution": false,
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "evaluated_at_ms": 1791997500352,
+        "execution_authority": "NONE",
+        "kind": "PATTERN_EVALUATION",
+        "market_admission": "PENDING_CURRENT_COHORT",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "policy_sha256": "3671c505521724fccd4954f89e71ca7d173a05c365cec9ac7e5655ba2173a109",
+        "previous_record_sha256": "53b2aebf850dc43fc25b113300359b0691923c1059a49bf7efbf7fdbb71a60c1",
+        "recorded_at_ms": 1791997500354,
+        "results": {
+          "long": {
+            "as_of_ms": 1791997500348,
+            "barrier_evidence": {
+              "age_hours": 25,
+              "barrier_id": "f16facc074c329c109492b8ef885bb35ae41ecd245fb95c9970da37704940d3c",
+              "closed_breach_count": 3,
+              "confirmed_at_ms": 1791914399999,
+              "evaluated_at_ms": 1791997199999,
+              "first_closed_breach_ms": 1791961199999,
+              "last_closed_breach_ms": 1791968399999,
+              "lifecycle_state": "CROSSED_AND_RETURNED",
+              "pivot_close_time": 1791907199999,
+              "price": 1.5126,
+              "side": "long",
+              "wick_touch_count": 4
+            },
+            "barrier_price": 1.5126,
+            "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "economic_validation": false,
+            "eligible_for_execution": false,
+            "entry_extension_r": 0.19117647058822979,
+            "execution_authority": "NONE",
+            "first_breakout_close_time": 1791997499999,
+            "frozen_breakout_level": 1.4083,
+            "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+            "market_read_requested": false,
+            "pattern_observed": true,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "closed_5m_structure_window"
+            ],
+            "regime_context": {
+              "adx14_1h": 24.101998324235556,
+              "confidence": 0.34923348026285495,
+              "confidence_components": {
+                "direction_strength": 0.7634100393661253,
+                "side_aligned_4h": 0.0,
+                "trend_strength": 0.20509991621177778
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.38170501968306264,
+              "dmi14_4h": -0.24944858978562942,
+              "state": "TRANSITION"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "remaining_target_space_r": 7.47794117647055,
+            "risk_distance": 0.013600000000000056,
+            "route": "CLOSED_5M_BREAKOUT",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "long",
+            "signal_close_time": 1791997499999,
+            "signal_reference": 1.4109,
+            "source_evidence_id": "2a80e2bf456acb8a6432e6f15c19c2a68a31453dc9ce203c5c5bada426f1c751",
+            "status": "ENTRY_WINDOW_OBSERVED",
+            "stop_price": 1.3973,
+            "symbol": "MOVRUSDT",
+            "target_price": 1.4381000000000002,
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          },
+          "short": {
+            "as_of_ms": 1791997500348,
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "eligible_for_execution": false,
+            "execution_authority": "NONE",
+            "frozen_breakout_level": 1.382,
+            "market_read_requested": false,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "no_closed_5m_breakout"
+            ],
+            "regime_context": {
+              "adx14_1h": 24.101998324235556,
+              "confidence": 0.599233480262855,
+              "confidence_components": {
+                "direction_strength": 0.7634100393661253,
+                "side_aligned_4h": 1.0,
+                "trend_strength": 0.20509991621177778
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.38170501968306264,
+              "dmi14_4h": -0.24944858978562942,
+              "state": "TRANSITION"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "short",
+            "source_evidence_id": "2a80e2bf456acb8a6432e6f15c19c2a68a31453dc9ce203c5c5bada426f1c751",
+            "status": "WAIT_BREAKOUT",
+            "symbol": "MOVRUSDT",
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          }
+        },
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorCoverageAuditV2",
+        "symbol": "MOVRUSDT"
+      },
+      "pointer": {
+        "bytes": 9728,
+        "offset": 50941207,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "c1e866333f78ba130ba8d59c621d6f33f404c2ef00ee174a2943f36aefebfd47"
+      },
+      "record_sha256": "c1e866333f78ba130ba8d59c621d6f33f404c2ef00ee174a2943f36aefebfd47",
+      "signal": {
+        "candidate_id": "a3110dbb1e6e6f96927d627268e46764ca8b6c50081e7a65554e508b8a304454",
+        "close_time": 1791997499999,
+        "context_timeframes": [
+          "1h",
+          "4h"
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "engine": "cpc_successor_entry_v2",
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "entry_reference": "1.4108753661161078",
+        "estimated_public_cost_r": "0.13749692035599825",
+        "estimated_public_net_target_r": "1.867946885066618",
+        "executable": false,
+        "execution_authority": "NONE",
+        "expires_at_ms": 1791997514999,
+        "frozen_breakout_level": "1.4083",
+        "join_evidence_id": "4391d0f512c9eb54990dc2db2777e5364d423316dd1bc36aaaddc35814ab298a",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "plan_hash": "2f3fda22e16a3392db314e826a767d5b1bcd28293b54d958eaeff7810c542aaf",
+        "prepared_at_ms": 1791997502504,
+        "risk_allocation": "UNBOUND",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorSignalPlanDraftV2",
+        "side": "long",
+        "source_evidence_id": "2a80e2bf456acb8a6432e6f15c19c2a68a31453dc9ce203c5c5bada426f1c751",
+        "stop_price": "1.3973",
+        "symbol": "MOVRUSDT",
+        "target_mode": "FIXED_PRICE_NOT_RECOMPUTED_FROM_FILL",
+        "target_price": "1.4381000000000002",
+        "timeframe": "5m"
+      }
+    },
+    {
+      "candidate": "beb9c761503ce94aa25b8eca61a1861cdd753f79185fc7d320b72e7d821252b0",
+      "cash": {
+        "binance_closed_at": "2026-10-14T17:16:58.078000+00:00",
+        "closed_at": "2026-10-14T17:16:58.078000+00:00",
+        "commission_usdt": "0.07938918",
+        "db_materialized_at": "2026-10-14T17:17:15.181785+00:00",
+        "engine": "cpc_successor_entry_v2",
+        "entry_price": "1171.79",
+        "evaluation_eligible": true,
+        "evaluation_id": "successor_protection_clean_20261005",
+        "evaluation_reason": "NATURAL_PROTECTED",
+        "funding_reconciliation": {
+          "asof_ms": 1791999161750,
+          "canonical_net_pnl_unchanged": true,
+          "entry_time_join_basis": "ORDER_CREATED_TIME_EXACT",
+          "final_settlement": false,
+          "funding_cash_flow_usdt": "0",
+          "funding_fee_usdt": "0",
+          "net_including_funding_asof_usdt": "-0.81057918",
+          "status": "RECONCILED_AS_OF",
+          "transaction_ids": []
+        },
+        "id": "ZECUSDT_7b639c6b20ae",
+        "last_price": "1163.187764705882352941176471",
+        "latency_seconds": 0.303,
+        "locked_pnl_usdt": null,
+        "locked_r": null,
+        "net_pnl_usdt": "-0.81057918",
+        "opened_at": "2026-10-14T17:05:10.485000+00:00",
+        "outcome": "stop",
+        "plan_hash": "7b639c6b20ae337d1cdba78f0bb7df7fc40f335408781bb5b327ffb0d908ea94",
+        "plan_source_layer": "cpc_successor_entry_v2",
+        "pnl_class": "loss",
+        "projection_completed_at": "2026-10-14T17:17:12.135930+00:00",
+        "publication_timing_version": 2,
+        "qty": "0.085",
+        "realized_pnl_usdt": "-0.73119000",
+        "realized_r": "-1.001424364856536328151749640",
+        "reporting_cohort_id": "cpc_successor_v1",
+        "side": "long",
+        "source_detail": "cpc_successor_entry_v2",
+        "source_label": "Signal",
+        "source_layer": "execution_layer_v4",
+        "status": "closed",
+        "strategy_source": null,
+        "successor_candidate_id": "beb9c761503ce94aa25b8eca61a1861cdd753f79185fc7d320b72e7d821252b0",
+        "symbol": "ZECUSDT",
+        "timeframe": "5m",
+        "trigger_pnl_usdt": "-0.73015",
+        "trigger_r": "-1",
+        "updated_at": "2026-10-14T17:17:12.315369+00:00",
+        "v4_mirror_source": null,
+        "v4_synced_at": "2026-10-14T17:17:12.315369+00:00"
+      },
+      "flow_evidence": {
+        "as_of_ms": 1791997500691,
+        "bars": [
+          {
+            "close_time": 1791990599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791990899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791991799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791992999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993599999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791993899999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994199999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994499999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791994799999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995099999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995399999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995699999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791995999999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996299999,
+            "observations": [],
+            "observed_at_ms": null,
+            "quality": "MISSING",
+            "reason": "no_retained_flow",
+            "source_ref": null,
+            "values": null
+          },
+          {
+            "close_time": 1791996599999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996600293,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "10493.156",
+                  "quote_volume": "12256597.06329",
+                  "taker_buy_base": "5909.937",
+                  "taker_buy_quote": "6903395.10367",
+                  "trade_count": 26390
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:ZECUSDT:1791996600293:29579fb696616278e981b7d9fd713493f210517d6b5287dfa0207353a9e73a13",
+                "values": {
+                  "base_volume": "10493.156",
+                  "quote_volume": "12256597.06329",
+                  "signed_quote_delta": "1550193.14405",
+                  "taker_buy_base": "5909.937",
+                  "taker_buy_quote": "6903395.10367",
+                  "taker_sell_base": "4583.219",
+                  "taker_sell_quote": "5353201.95962",
+                  "trade_count": 26390
+                }
+              }
+            ],
+            "observed_at_ms": 1791996600293,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:ZECUSDT:1791996600293:29579fb696616278e981b7d9fd713493f210517d6b5287dfa0207353a9e73a13",
+            "values": {
+              "base_volume": "10493.156",
+              "quote_volume": "12256597.06329",
+              "signed_quote_delta": "1550193.14405",
+              "taker_buy_base": "5909.937",
+              "taker_buy_quote": "6903395.10367",
+              "taker_sell_base": "4583.219",
+              "taker_sell_quote": "5353201.95962",
+              "trade_count": 26390
+            }
+          },
+          {
+            "close_time": 1791996899999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791996900204,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "5804.079",
+                  "quote_volume": "6767145.15347",
+                  "taker_buy_base": "2348.624",
+                  "taker_buy_quote": "2739629.96164",
+                  "trade_count": 19277
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:ZECUSDT:1791996900204:2627cab4d1f95ef3f3bdf0542bba15f7a10f4c1888c974ba2fa44f1d4e24101f",
+                "values": {
+                  "base_volume": "5804.079",
+                  "quote_volume": "6767145.15347",
+                  "signed_quote_delta": "-1287885.23019",
+                  "taker_buy_base": "2348.624",
+                  "taker_buy_quote": "2739629.96164",
+                  "taker_sell_base": "3455.455",
+                  "taker_sell_quote": "4027515.19183",
+                  "trade_count": 19277
+                }
+              }
+            ],
+            "observed_at_ms": 1791996900204,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:ZECUSDT:1791996900204:2627cab4d1f95ef3f3bdf0542bba15f7a10f4c1888c974ba2fa44f1d4e24101f",
+            "values": {
+              "base_volume": "5804.079",
+              "quote_volume": "6767145.15347",
+              "signed_quote_delta": "-1287885.23019",
+              "taker_buy_base": "2348.624",
+              "taker_buy_quote": "2739629.96164",
+              "taker_sell_base": "3455.455",
+              "taker_sell_quote": "4027515.19183",
+              "trade_count": 19277
+            }
+          },
+          {
+            "close_time": 1791997199999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997200277,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "4011.021",
+                  "quote_volume": "4671616.26330",
+                  "taker_buy_base": "2540.985",
+                  "taker_buy_quote": "2959517.18046",
+                  "trade_count": 14254
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:ZECUSDT:1791997200277:8f83e99d804157dfbd7956cb9bd87205801ab7cec5906004bfa858c0d01fda27",
+                "values": {
+                  "base_volume": "4011.021",
+                  "quote_volume": "4671616.26330",
+                  "signed_quote_delta": "1247418.09762",
+                  "taker_buy_base": "2540.985",
+                  "taker_buy_quote": "2959517.18046",
+                  "taker_sell_base": "1470.036",
+                  "taker_sell_quote": "1712099.08284",
+                  "trade_count": 14254
+                }
+              }
+            ],
+            "observed_at_ms": 1791997200277,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:ZECUSDT:1791997200277:8f83e99d804157dfbd7956cb9bd87205801ab7cec5906004bfa858c0d01fda27",
+            "values": {
+              "base_volume": "4011.021",
+              "quote_volume": "4671616.26330",
+              "signed_quote_delta": "1247418.09762",
+              "taker_buy_base": "2540.985",
+              "taker_buy_quote": "2959517.18046",
+              "taker_sell_base": "1470.036",
+              "taker_sell_quote": "1712099.08284",
+              "trade_count": 14254
+            }
+          },
+          {
+            "close_time": 1791997499999,
+            "observations": [
+              {
+                "execution_authority": "NONE",
+                "observed_at_ms": 1791997500269,
+                "quality": "OK",
+                "raw_fields": {
+                  "base_volume": "8031.093",
+                  "quote_volume": "9399526.96421",
+                  "taker_buy_base": "5431.358",
+                  "taker_buy_quote": "6356635.36575",
+                  "trade_count": 25009
+                },
+                "reason": null,
+                "runtime_authority": "NONE",
+                "schema_version": "CPCSuccessorAggressorFlowV1-research",
+                "source_ref": "public-ws-kline:ZECUSDT:1791997500269:f9405d00b0742866810d5ee2e740af1c3f13f621ddb29a3492a0901ba49d2db5",
+                "values": {
+                  "base_volume": "8031.093",
+                  "quote_volume": "9399526.96421",
+                  "signed_quote_delta": "3313743.76729",
+                  "taker_buy_base": "5431.358",
+                  "taker_buy_quote": "6356635.36575",
+                  "taker_sell_base": "2599.735",
+                  "taker_sell_quote": "3042891.59846",
+                  "trade_count": 25009
+                }
+              }
+            ],
+            "observed_at_ms": 1791997500269,
+            "quality": "OK",
+            "reason": null,
+            "source_ref": "public-ws-kline:ZECUSDT:1791997500269:f9405d00b0742866810d5ee2e740af1c3f13f621ddb29a3492a0901ba49d2db5",
+            "values": {
+              "base_volume": "8031.093",
+              "quote_volume": "9399526.96421",
+              "signed_quote_delta": "3313743.76729",
+              "taker_buy_base": "5431.358",
+              "taker_buy_quote": "6356635.36575",
+              "taker_sell_base": "2599.735",
+              "taker_sell_quote": "3042891.59846",
+              "trade_count": 25009
+            }
+          }
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "evidence_id": "878057e86834513b87653a5a8efdceb581cc96b32205217b0bf5640e11d24882",
+        "execution_authority": "NONE",
+        "price_evidence_id": "6f47a0d10ea03aeabf78248a30472404d63fc0a8cafc00724f06425d98d697d0",
+        "request_count": 0,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorWorkFlowEvidenceV2-research",
+        "symbol": "ZECUSDT"
+      },
+      "original_native_result": {
+        "as_of_ms": 1791997500671,
+        "barrier_evidence": {
+          "age_hours": 137,
+          "barrier_id": "042c1a35849639df5d535d90fd0a5dac4ef638e97bed7747ec4b28dac731c257",
+          "closed_breach_count": 124,
+          "confirmed_at_ms": 1791511199999,
+          "evaluated_at_ms": 1791997199999,
+          "first_closed_breach_ms": 1791514799999,
+          "last_closed_breach_ms": 1791986399999,
+          "lifecycle_state": "CROSSED_AND_RETURNED",
+          "pivot_close_time": 1791503999999,
+          "price": 1195.2,
+          "side": "long",
+          "wick_touch_count": 12
+        },
+        "barrier_price": 1195.2,
+        "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+        "base_close_time": 1791997199999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1791997199999,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "entry_extension_r": 0.028708133971293296,
+        "execution_authority": "NONE",
+        "first_breakout_close_time": 1791997499999,
+        "frozen_breakout_level": 1171.32,
+        "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+        "market_read_requested": false,
+        "pattern_observed": true,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "regime_context": {
+          "adx14_1h": 24.927106947311195,
+          "confidence": 0.4212025711124042,
+          "confidence_components": {
+            "direction_strength": 0.9218869490462296,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 0.24635534736555975
+          },
+          "direction": "DOWN",
+          "dmi14_1h": -0.4609434745231148,
+          "dmi14_4h": -0.2756020593041875,
+          "state": "TRANSITION"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "remaining_target_space_r": 2.8277511961722945,
+        "risk_distance": 8.3599999999999,
+        "route": "CLOSED_5M_BREAKOUT",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "long",
+        "signal_close_time": 1791997499999,
+        "signal_reference": 1171.56,
+        "source_evidence_id": "6f47a0d10ea03aeabf78248a30472404d63fc0a8cafc00724f06425d98d697d0",
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 1163.2,
+        "symbol": "ZECUSDT",
+        "target_price": 1188.2799999999997,
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+        "work_close_time": 1791997499999
+      },
+      "original_pattern_event": {
+        "aggressor_flow_evidence": {
+          "execution_authority": "NONE",
+          "gzip_base64": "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",
+          "price_evidence_id": "6f47a0d10ea03aeabf78248a30472404d63fc0a8cafc00724f06425d98d697d0",
+          "raw_bytes": 28394,
+          "raw_sha256": "658c4e1a896ff68389d281a5fa91ed210b25bc0c40cfec708e8c7037f353de94",
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorWorkFlowInputsArchiveV2-research"
+        },
+        "close_time": 1791997499999,
+        "close_to_evaluation_ms": 692,
+        "eligible_for_execution": false,
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "evaluated_at_ms": 1791997500691,
+        "execution_authority": "NONE",
+        "kind": "PATTERN_EVALUATION",
+        "market_admission": "PENDING_CURRENT_COHORT",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "policy_sha256": "3671c505521724fccd4954f89e71ca7d173a05c365cec9ac7e5655ba2173a109",
+        "previous_record_sha256": "54e49370bf640502d2cc6973478ece4cb275a3e5793a48760277375fc5bd363d",
+        "recorded_at_ms": 1791997500692,
+        "results": {
+          "long": {
+            "as_of_ms": 1791997500671,
+            "barrier_evidence": {
+              "age_hours": 137,
+              "barrier_id": "042c1a35849639df5d535d90fd0a5dac4ef638e97bed7747ec4b28dac731c257",
+              "closed_breach_count": 124,
+              "confirmed_at_ms": 1791511199999,
+              "evaluated_at_ms": 1791997199999,
+              "first_closed_breach_ms": 1791514799999,
+              "last_closed_breach_ms": 1791986399999,
+              "lifecycle_state": "CROSSED_AND_RETURNED",
+              "pivot_close_time": 1791503999999,
+              "price": 1195.2,
+              "side": "long",
+              "wick_touch_count": 12
+            },
+            "barrier_price": 1195.2,
+            "barrier_role_contract": "ALL_CONFIRMED_LEGACY_WITH_LIFECYCLE_PROVENANCE_NOT_VALIDATED",
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "economic_validation": false,
+            "eligible_for_execution": false,
+            "entry_extension_r": 0.028708133971293296,
+            "execution_authority": "NONE",
+            "first_breakout_close_time": 1791997499999,
+            "frozen_breakout_level": 1171.32,
+            "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+            "market_read_requested": false,
+            "pattern_observed": true,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "closed_5m_structure_window"
+            ],
+            "regime_context": {
+              "adx14_1h": 24.927106947311195,
+              "confidence": 0.4212025711124042,
+              "confidence_components": {
+                "direction_strength": 0.9218869490462296,
+                "side_aligned_4h": 0.0,
+                "trend_strength": 0.24635534736555975
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.4609434745231148,
+              "dmi14_4h": -0.2756020593041875,
+              "state": "TRANSITION"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "remaining_target_space_r": 2.8277511961722945,
+            "risk_distance": 8.3599999999999,
+            "route": "CLOSED_5M_BREAKOUT",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "long",
+            "signal_close_time": 1791997499999,
+            "signal_reference": 1171.56,
+            "source_evidence_id": "6f47a0d10ea03aeabf78248a30472404d63fc0a8cafc00724f06425d98d697d0",
+            "status": "ENTRY_WINDOW_OBSERVED",
+            "stop_price": 1163.2,
+            "symbol": "ZECUSDT",
+            "target_price": 1188.2799999999997,
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          },
+          "short": {
+            "as_of_ms": 1791997500671,
+            "base_close_time": 1791997199999,
+            "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+            "decision_time": 1791997199999,
+            "eligible_for_execution": false,
+            "execution_authority": "NONE",
+            "frozen_breakout_level": 1143.64,
+            "market_read_requested": false,
+            "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+            "reason_codes": [
+              "no_closed_5m_breakout"
+            ],
+            "regime_context": {
+              "adx14_1h": 24.927106947311195,
+              "confidence": 0.6712025711124042,
+              "confidence_components": {
+                "direction_strength": 0.9218869490462296,
+                "side_aligned_4h": 1.0,
+                "trend_strength": 0.24635534736555975
+              },
+              "direction": "DOWN",
+              "dmi14_1h": -0.4609434745231148,
+              "dmi14_4h": -0.2756020593041875,
+              "state": "TRANSITION"
+            },
+            "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+            "runtime_authority": "NONE",
+            "schema_version": "CPCSuccessorEntryWindowV2",
+            "side": "short",
+            "source_evidence_id": "6f47a0d10ea03aeabf78248a30472404d63fc0a8cafc00724f06425d98d697d0",
+            "status": "WAIT_BREAKOUT",
+            "symbol": "ZECUSDT",
+            "version": "CPCSuccessorClosed5mEntryWindowV2.1.0",
+            "work_close_time": 1791997499999
+          }
+        },
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorCoverageAuditV2",
+        "symbol": "ZECUSDT"
+      },
+      "pointer": {
+        "bytes": 9983,
+        "offset": 51435014,
+        "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl",
+        "record_sha256": "93e009f0cd8e190dc7a09704330ee3163c0256eeaba8be74d5711d14197faa24"
+      },
+      "record_sha256": "93e009f0cd8e190dc7a09704330ee3163c0256eeaba8be74d5711d14197faa24",
+      "signal": {
+        "candidate_id": "beb9c761503ce94aa25b8eca61a1861cdd753f79185fc7d320b72e7d821252b0",
+        "close_time": 1791997499999,
+        "context_timeframes": [
+          "1h",
+          "4h"
+        ],
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "engine": "cpc_successor_entry_v2",
+        "entry_policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+        "entry_reference": "1171.96",
+        "estimated_public_cost_r": "0.10816986301369773",
+        "estimated_public_net_target_r": "1.754843835616408",
+        "executable": false,
+        "execution_authority": "NONE",
+        "expires_at_ms": 1791997514999,
+        "frozen_breakout_level": "1171.32",
+        "join_evidence_id": "bac8671988c5063d60ac565095732fca9074e7721fb0255eea0634a98cdf84ce",
+        "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+        "orders_enabled": false,
+        "plan_hash": "7b639c6b20ae337d1cdba78f0bb7df7fc40f335408781bb5b327ffb0d908ea94",
+        "prepared_at_ms": 1791997505248,
+        "risk_allocation": "UNBOUND",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorSignalPlanDraftV2",
+        "side": "long",
+        "source_evidence_id": "6f47a0d10ea03aeabf78248a30472404d63fc0a8cafc00724f06425d98d697d0",
+        "stop_price": "1163.2",
+        "symbol": "ZECUSDT",
+        "target_mode": "FIXED_PRICE_NOT_RECOMPUTED_FROM_FILL",
+        "target_price": "1188.2799999999997",
+        "timeframe": "5m"
+      }
+    }
+  ],
+  "runtime_authority": "NONE",
+  "scanned_bytes": 201313402,
+  "scans": [
+    {
+      "committed_bytes": 67097842,
+      "first_record_sha256": "3126e13e49506171dc78885c266ef29ff000f8336d4b490e9ec65fc518c7e15e",
+      "first_recorded_ms": 1791993303574,
+      "last_record_sha256": "87456f7e67fa266db8b0ffa354251951e49a6d2685a89237a0feda370d133ea5",
+      "last_recorded_ms": 1791996000643,
+      "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000023.jsonl"
+    },
+    {
+      "committed_bytes": 67107499,
+      "first_record_sha256": "c6fe192738642ea07151553c62582acd73301a191c2ba5340d3d5cc2cb52a133",
+      "first_recorded_ms": 1791996000647,
+      "last_record_sha256": "5309e69f7b3718af349d733ab661207ce10075fc228039aa068bd8f9ca42e2f9",
+      "last_recorded_ms": 1791998102187,
+      "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000024.jsonl"
+    },
+    {
+      "committed_bytes": 67108061,
+      "first_record_sha256": "e96a41abd077436f2a8c2280fe32071ffbc89892707c063cc60966ec37d32fa0",
+      "first_recorded_ms": 1791998102189,
+      "last_record_sha256": "fff1621511f34f5f547ad69e4b214c60ab8702687a4b9c05de28fedb7fccd380",
+      "last_recorded_ms": 1792001100706,
+      "path": "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage/date=2026-10-14/segment=000025.jsonl"
+    }
+  ]
+}

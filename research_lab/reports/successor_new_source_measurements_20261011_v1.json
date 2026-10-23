@@ -1,0 +1,920 @@
+{
+  "volume": {
+    "denominator": 7,
+    "quality": {
+      "MEASURED": 7
+    },
+    "rows": [
+      {
+        "candidate": "2aad4274c467feaec81d512c6d17a3a4411abdbc158b0749de2ecb2d0ff936ff",
+        "symbol": "OGNUSDT",
+        "side": "long",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "2.441625199304392528243992755",
+          "signal_over_base_mean": "2.215470366429788008760071494",
+          "last_three_over_first_three_mean": "1.203033948265190101413147988"
+        },
+        "source_dataset": 1
+      },
+      {
+        "candidate": "d2098f2f347abc07b67950a5148099dd9fe54e9f745ea9b4046c0a138f5dc1c5",
+        "symbol": "MINAUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "1.364582868849015939486175331",
+          "signal_over_base_mean": "1.430503425028550608038046928",
+          "last_three_over_first_three_mean": "0.7442197831011978608453561505"
+        },
+        "source_dataset": 1
+      },
+      {
+        "candidate": "0485bb8a5d1bea9334c0a061d0990f608a2d01bde45cacb01409146cf6a2d101",
+        "symbol": "ZKUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "1.325510607946858995639425279",
+          "signal_over_base_mean": "0.8967335643340312557935808596",
+          "last_three_over_first_three_mean": "0.2552698520365895509858866305"
+        },
+        "source_dataset": 1
+      },
+      {
+        "candidate": "d7426322d2c0a77e2b6a7267341a5e972d36e231ef7a8b413de06feeb2c0f7f2",
+        "symbol": "WUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "1.126353477970064921733231013",
+          "signal_over_base_mean": "0.8477855842447381317457699480",
+          "last_three_over_first_three_mean": "0.2687486937255628158974806685"
+        },
+        "source_dataset": 1
+      },
+      {
+        "candidate": "568d6faa6999e2127e6d1307fc1af5cc615227478fc71edfd35c45983b286bee",
+        "symbol": "AEROUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "1.607011776962318783455541751",
+          "signal_over_base_mean": "1.421743484476338768525977108",
+          "last_three_over_first_three_mean": "0.2534490058273397298240064689"
+        },
+        "source_dataset": 1
+      },
+      {
+        "candidate": "80a03a419558c1d8569eddefa2b85678a0099bbd3a19d33a5ddb066d5c93f941",
+        "symbol": "KAIAUSDT",
+        "side": "long",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "1.634180962405633629302988744",
+          "signal_over_base_mean": "1.294151829628735878290640120",
+          "last_three_over_first_three_mean": "0.4385858511456598804717610926"
+        },
+        "source_dataset": 1
+      },
+      {
+        "candidate": "b9c8f571dd431a5809b389d0a54f77060a21228c105bfd4b051bed739c358524",
+        "symbol": "LUMIAUSDT",
+        "side": "long",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "after_retention_cutover": true,
+        "quality": "MEASURED",
+        "reasons": {},
+        "features": {
+          "signal_over_base_median": "1.436736163344053555476739746",
+          "signal_over_base_mean": "1.299383157180588274045270800",
+          "last_three_over_first_three_mean": "1.370252791135452321234520730"
+        },
+        "source_dataset": 1
+      }
+    ],
+    "groups": [
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "n": 2,
+        "quality": {
+          "MEASURED": 2
+        },
+        "features": {
+          "signal_over_base_median": {
+            "n": 2,
+            "median": "1.939180681324223041860366250"
+          },
+          "signal_over_base_mean": {
+            "n": 2,
+            "median": "1.757426761805188141402671147"
+          },
+          "last_three_over_first_three_mean": {
+            "n": 2,
+            "median": "1.286643369700321211323834359"
+          }
+        }
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "n": 1,
+        "quality": {
+          "MEASURED": 1
+        },
+        "features": {
+          "signal_over_base_median": {
+            "n": 1,
+            "median": "1.634180962405633629302988744"
+          },
+          "signal_over_base_mean": {
+            "n": 1,
+            "median": "1.294151829628735878290640120"
+          },
+          "last_three_over_first_three_mean": {
+            "n": 1,
+            "median": "0.4385858511456598804717610926"
+          }
+        }
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "n": 1,
+        "quality": {
+          "MEASURED": 1
+        },
+        "features": {
+          "signal_over_base_median": {
+            "n": 1,
+            "median": "1.364582868849015939486175331"
+          },
+          "signal_over_base_mean": {
+            "n": 1,
+            "median": "1.430503425028550608038046928"
+          },
+          "last_three_over_first_three_mean": {
+            "n": 1,
+            "median": "0.7442197831011978608453561505"
+          }
+        }
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "n": 3,
+        "quality": {
+          "MEASURED": 3
+        },
+        "features": {
+          "signal_over_base_median": {
+            "n": 3,
+            "median": "1.325510607946858995639425279"
+          },
+          "signal_over_base_mean": {
+            "n": 3,
+            "median": "0.8967335643340312557935808596"
+          },
+          "last_three_over_first_three_mean": {
+            "n": 3,
+            "median": "0.2552698520365895509858866305"
+          }
+        }
+      }
+    ],
+    "volume_unit": "BASE_ASSET",
+    "not_aggressor_flow": true,
+    "threshold_search": false,
+    "selection_bias": "Only complete retained windows; not representative of all trades",
+    "economic_validation": false,
+    "runtime_authority": "NONE",
+    "execution_authority": "NONE",
+    "exchange_requests": 0
+  },
+  "shape": {
+    "denominator": 7,
+    "measured": 7,
+    "unknown": [],
+    "rows": [
+      {
+        "candidate": "2aad4274c467feaec81d512c6d17a3a4411abdbc158b0749de2ecb2d0ff936ff",
+        "symbol": "OGNUSDT",
+        "side": "long",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791648299999,
+        "decision_time": 1791647999999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.9142857142857142857142857143",
+          "signal_directional_close_location": "0.9714285714285714285714285714",
+          "base_directional_displacement_fraction": "0.01515151515151515151515151515",
+          "base_path_efficiency": "0.009174311926605504587155963303",
+          "last_three_directional_displacement_r": "0.9047619047619047619047619048",
+          "base_start_to_signal_fraction": "0.5151515151515151515151515152",
+          "base_start_to_signal_r": "0.5396825396825396825396825397"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      },
+      {
+        "candidate": "d2098f2f347abc07b67950a5148099dd9fe54e9f745ea9b4046c0a138f5dc1c5",
+        "symbol": "MINAUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791649199999,
+        "decision_time": 1791647999999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.875",
+          "signal_directional_close_location": "0.875",
+          "base_directional_displacement_fraction": "0.07638888888888888888888888889",
+          "base_path_efficiency": "0.04280155642023346303501945525",
+          "last_three_directional_displacement_r": "0.6027397260273972602739726027",
+          "base_start_to_signal_fraction": "0.4097222222222222222222222222",
+          "base_start_to_signal_r": "0.8082191780821917808219178082"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      },
+      {
+        "candidate": "0485bb8a5d1bea9334c0a061d0990f608a2d01bde45cacb01409146cf6a2d101",
+        "symbol": "ZKUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791656099999,
+        "decision_time": 1791655199999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.3584905660377358490566037736",
+          "signal_directional_close_location": "0.7075471698113207547169811321",
+          "base_directional_displacement_fraction": "-0.005899705014749262536873156342",
+          "base_path_efficiency": "0.002237136465324384787472035794",
+          "last_three_directional_displacement_r": "0.7344827586206896551724137931",
+          "base_start_to_signal_fraction": "0.6312684365781710914454277286",
+          "base_start_to_signal_r": "0.7379310344827586206896551724"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      },
+      {
+        "candidate": "d7426322d2c0a77e2b6a7267341a5e972d36e231ef7a8b413de06feeb2c0f7f2",
+        "symbol": "WUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791656099999,
+        "decision_time": 1791655199999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.6619718309859154929577464789",
+          "signal_directional_close_location": "0.7042253521126760563380281690",
+          "base_directional_displacement_fraction": "0.01543209876543209876543209877",
+          "base_path_efficiency": "0.009633911368015414258188824663",
+          "last_three_directional_displacement_r": "0.7192118226600985221674876847",
+          "base_start_to_signal_fraction": "0.4660493827160493827160493827",
+          "base_start_to_signal_r": "0.7438423645320197044334975369"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      },
+      {
+        "candidate": "568d6faa6999e2127e6d1307fc1af5cc615227478fc71edfd35c45983b286bee",
+        "symbol": "AEROUSDT",
+        "side": "short",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791654599999,
+        "decision_time": 1791651599999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.765625",
+          "signal_directional_close_location": "0.765625",
+          "base_directional_displacement_fraction": "0.5215517241379310344827586207",
+          "base_path_efficiency": "0.3915857605177993527508090615",
+          "last_three_directional_displacement_r": "0.8037383177570093457943925234",
+          "base_start_to_signal_fraction": "0.8060344827586206896551724138",
+          "base_start_to_signal_r": "1.747663551401869158878504673"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      },
+      {
+        "candidate": "80a03a419558c1d8569eddefa2b85678a0099bbd3a19d33a5ddb066d5c93f941",
+        "symbol": "KAIAUSDT",
+        "side": "long",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "stop",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791654599999,
+        "decision_time": 1791651599999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.5357142857142857142857142857",
+          "signal_directional_close_location": "0.5892857142857142857142857143",
+          "base_directional_displacement_fraction": "-0.5779816513761467889908256881",
+          "base_path_efficiency": "0.3913043478260869565217391304",
+          "last_three_directional_displacement_r": "0.6111111111111111111111111111",
+          "base_start_to_signal_fraction": "0.4587155963302752293577981651",
+          "base_start_to_signal_r": "0.9259259259259259259259259259"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      },
+      {
+        "candidate": "b9c8f571dd431a5809b389d0a54f77060a21228c105bfd4b051bed739c358524",
+        "symbol": "LUMIAUSDT",
+        "side": "long",
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "outcome": "profit_lock",
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close": 1791668099999,
+        "decision_time": 1791665999999,
+        "directional_body_label": "FAVORABLE",
+        "volume_status": "CAPTURED_NOT_ANALYZED",
+        "features": {
+          "signal_directional_body_fraction": "0.7080291970802919708029197080",
+          "signal_directional_close_location": "0.7080291970802919708029197080",
+          "base_directional_displacement_fraction": "0.3605442176870748299319727891",
+          "base_path_efficiency": "0.2294372294372294372294372294",
+          "last_three_directional_displacement_r": "0.7142857142857142857142857143",
+          "base_start_to_signal_fraction": "0.7380952380952380952380952381",
+          "base_start_to_signal_r": "1.55"
+        },
+        "undefined_fields": [],
+        "source_dataset": 1
+      }
+    ],
+    "groups": [
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "n": 2,
+        "body_labels": {
+          "FAVORABLE": 2
+        },
+        "features": {
+          "signal_directional_body_fraction": {
+            "measured": 2,
+            "median": "0.811157455683003128258602711"
+          },
+          "signal_directional_close_location": {
+            "measured": 2,
+            "median": "0.8397288842544316996871741395"
+          },
+          "base_directional_displacement_fraction": {
+            "measured": 2,
+            "median": "0.1878478664192949907235621521"
+          },
+          "base_path_efficiency": {
+            "measured": 2,
+            "median": "0.1193057706819174709082965964"
+          },
+          "last_three_directional_displacement_r": {
+            "measured": 2,
+            "median": "0.8095238095238095238095238095"
+          },
+          "base_start_to_signal_fraction": {
+            "measured": 2,
+            "median": "0.6266233766233766233766233765"
+          },
+          "base_start_to_signal_r": {
+            "measured": 2,
+            "median": "1.044841269841269841269841270"
+          }
+        }
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "n": 1,
+        "body_labels": {
+          "FAVORABLE": 1
+        },
+        "features": {
+          "signal_directional_body_fraction": {
+            "measured": 1,
+            "median": "0.5357142857142857142857142857"
+          },
+          "signal_directional_close_location": {
+            "measured": 1,
+            "median": "0.5892857142857142857142857143"
+          },
+          "base_directional_displacement_fraction": {
+            "measured": 1,
+            "median": "-0.5779816513761467889908256881"
+          },
+          "base_path_efficiency": {
+            "measured": 1,
+            "median": "0.3913043478260869565217391304"
+          },
+          "last_three_directional_displacement_r": {
+            "measured": 1,
+            "median": "0.6111111111111111111111111111"
+          },
+          "base_start_to_signal_fraction": {
+            "measured": 1,
+            "median": "0.4587155963302752293577981651"
+          },
+          "base_start_to_signal_r": {
+            "measured": 1,
+            "median": "0.9259259259259259259259259259"
+          }
+        }
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "n": 1,
+        "body_labels": {
+          "FAVORABLE": 1
+        },
+        "features": {
+          "signal_directional_body_fraction": {
+            "measured": 1,
+            "median": "0.875"
+          },
+          "signal_directional_close_location": {
+            "measured": 1,
+            "median": "0.875"
+          },
+          "base_directional_displacement_fraction": {
+            "measured": 1,
+            "median": "0.07638888888888888888888888889"
+          },
+          "base_path_efficiency": {
+            "measured": 1,
+            "median": "0.04280155642023346303501945525"
+          },
+          "last_three_directional_displacement_r": {
+            "measured": 1,
+            "median": "0.6027397260273972602739726027"
+          },
+          "base_start_to_signal_fraction": {
+            "measured": 1,
+            "median": "0.4097222222222222222222222222"
+          },
+          "base_start_to_signal_r": {
+            "measured": 1,
+            "median": "0.8082191780821917808219178082"
+          }
+        }
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "stop",
+        "n": 3,
+        "body_labels": {
+          "FAVORABLE": 3
+        },
+        "features": {
+          "signal_directional_body_fraction": {
+            "measured": 3,
+            "median": "0.6619718309859154929577464789"
+          },
+          "signal_directional_close_location": {
+            "measured": 3,
+            "median": "0.7075471698113207547169811321"
+          },
+          "base_directional_displacement_fraction": {
+            "measured": 3,
+            "median": "0.01543209876543209876543209877"
+          },
+          "base_path_efficiency": {
+            "measured": 3,
+            "median": "0.009633911368015414258188824663"
+          },
+          "last_three_directional_displacement_r": {
+            "measured": 3,
+            "median": "0.7344827586206896551724137931"
+          },
+          "base_start_to_signal_fraction": {
+            "measured": 3,
+            "median": "0.6312684365781710914454277286"
+          },
+          "base_start_to_signal_r": {
+            "measured": 3,
+            "median": "0.7438423645320197044334975369"
+          }
+        }
+      }
+    ],
+    "comparisons": [
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "signal_directional_body_fraction",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "signal_directional_close_location",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_directional_displacement_fraction",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_path_efficiency",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "0"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "last_three_directional_displacement_r",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_start_to_signal_fraction",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_start_to_signal_r",
+        "winners": 2,
+        "stops": 1,
+        "comparison_pairs": 2,
+        "winner_greater_plus_half_ties": "0.5"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "signal_directional_body_fraction",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "signal_directional_close_location",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_directional_displacement_fraction",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_path_efficiency",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "last_three_directional_displacement_r",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_start_to_signal_fraction",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "long",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_start_to_signal_r",
+        "winners": 0,
+        "stops": 1,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "signal_directional_body_fraction",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "signal_directional_close_location",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "1"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_directional_displacement_fraction",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "0.6666666666666666666666666667"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_path_efficiency",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "0.6666666666666666666666666667"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "last_three_directional_displacement_r",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "0"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_start_to_signal_fraction",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "0"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "profit_lock",
+        "feature": "base_start_to_signal_r",
+        "winners": 1,
+        "stops": 3,
+        "comparison_pairs": 3,
+        "winner_greater_plus_half_ties": "0.6666666666666666666666666667"
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "signal_directional_body_fraction",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "signal_directional_close_location",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_directional_displacement_fraction",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_path_efficiency",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "last_three_directional_displacement_r",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_start_to_signal_fraction",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      },
+      {
+        "source_dataset": 1,
+        "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+        "side": "short",
+        "route": "CLOSED_5M_BREAKOUT",
+        "outcome": "tp1",
+        "feature": "base_start_to_signal_r",
+        "winners": 0,
+        "stops": 3,
+        "comparison_pairs": 0,
+        "winner_greater_plus_half_ties": null
+      }
+    ],
+    "volume_quality": {
+      "CAPTURED_NOT_ANALYZED": 7
+    },
+    "threshold_search": false,
+    "economic_validation": false,
+    "runtime_authority": "NONE",
+    "execution_authority": "NONE",
+    "financial_writes": 0,
+    "exchange_requests": 0
+  }
+}

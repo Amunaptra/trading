@@ -1,0 +1,162 @@
+schema_version: ProductionPublicCoverageRepairAmendmentV2_1
+status: DRAFT_AWAITING_COUNTERSIGN
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+capital_connection: FORBIDDEN
+
+base_seal:
+  contract_sha256: e87ce358e08b5c9a4b7f4522624f42179f2efec227a594dfbe0a47b71b81c77b
+  card_sha256: b309e25152f4ec1694ae0b479c93cfa0f28ece3737e246a45bc24e7fe9d68d56
+  operator_seal_sha256: 018b322b6305378ca18a992b0823446549921a4dee7fbf3d07d10f458209c494
+  implementation_seal_sha256: 81846d0a53948a96c190a134fd69a0682cf3b95dc71b1192bd9a4db0cdc75f10
+  fetch_plan_payload_sha256: 19312f16de4869969cdba0679986d83ea3aa60c5068aba1d6468d7d228d6ec28
+  inheritance: all V2 rules remain binding unless explicitly amended below
+
+root_cause:
+  failure: >-
+    The V2 fetch correctly stopped when a bounded production-public funding
+    request returned HTTP 200 with an empty JSON array for FISUSDT.
+  why_amendment_is_required: >-
+    V2 maps an empty funding series to unresolved failure before rule_A can
+    classify the affected fixed-horizon attempts as funding-uncovered.
+  not_a_market_result: true
+  not_an_economic_rule_change: true
+
+preseal_evidence:
+  frozen_attempt_rows: 727201
+  run1_attempt_ledger_sha256: 30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f
+  run1_signed_report_sha256: 2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299
+  fetch_plan_file_sha256: 99312062c8335ad970557bcdd4fd09f8d30b1cca799975be85e5d9eda6fdd9b4
+  snapshot_funding_missing_symbols: 10
+  production_rest_recoverable_symbols:
+    - 1000WHYUSDT
+    - FIOUSDT
+    - PUFFERUSDT
+    - RDNTUSDT
+    - TRUUSDT
+  observed_empty_symbols:
+    - FISUSDT
+    - FXSUSDT
+    - PORT3USDT
+    - QUICKUSDT
+    - SLERFUSDT
+  observed_empty_rule:
+    request: exact V2 sealed window, startTime inclusive, endTime exclusive minus 1, limit 1000
+    response: HTTP 200 and a zero-length JSON array
+    snapshot_funding_rows: 0
+    run1_included_attempts: 0
+  observed_empty_attempts_exact: 6300
+  observed_empty_attempts_by_cohort:
+    15m_to_1h:
+      attempts: 5040
+      denominator: 581762
+      denominator_fraction: 0.008663336553435942
+      run1_included_attempts: 0
+      run1_exclusion_reasons:
+        path_gap_or_invalid: 4496
+        funding_cadence_unknown: 544
+    1h_to_4h:
+      attempts: 1260
+      denominator: 145439
+      denominator_fraction: 0.008663425903643452
+      run1_included_attempts: 0
+      run1_exclusion_reasons:
+        path_gap_or_invalid: 1120
+        funding_cadence_unknown: 140
+  denominator_fraction_bound_verified_per_cohort: "<0.01"
+  binance_vision_funding_probe:
+    evidence_file: docs/arch/magnitude_feasibility_v1/ProductionPublicFundingEmptyCorroborationV2_1.json
+    evidence_file_sha256: 877a7790cb990263be8b3b06b107da5a97225f7f22e04aa454582902b13cabd1
+    purpose: preseal_corroboration_only_not_merge_input
+    monthly_2026_06_archive_and_checksum: HTTP_404_FOR_ALL_FIVE
+    daily_2026_06_15_archive_and_checksum: HTTP_404_FOR_ALL_FIVE
+
+funding_empty_series_amendment:
+  classification: OBSERVED_EMPTY_RULE_A_UNCOVERED
+  eligible_only_if_all:
+    - symbol is in preseal_evidence.observed_empty_symbols
+    - exact bounded first funding page returns HTTP 200 with []
+    - frozen input snapshot has zero funding rows for the symbol
+    - frozen run1 has zero included attempts for the symbol
+    - immutable preseal Binance Vision funding corroboration report matches SHA-256 877a7790cb990263be8b3b06b107da5a97225f7f22e04aa454582902b13cabd1 and records 20 of 20 HTTP 404 results for the frozen monthly and daily probes
+  downstream:
+    - keep every affected attempt in the frozen cohort denominator
+    - preserve its frozen membership, regime, decision_time, path and economics
+    - provide an empty funding frame with columns [timestamp, funding_rate, symbol] and dtypes [int64, float64, string] to the unchanged rule_A replay
+    - count replay funding_cadence_unknown inside the existing funding exclusion rate
+  unresolved_if:
+    - any non-frozen symbol returns an empty funding series
+    - any eligible symbol returns malformed, non-200 or non-empty conflicting data
+    - any frozen evidence condition is false
+  acceptance_gate_unchanged: funding exclusion rate must remain below 0.10 in each cohort
+
+verified_kline_carry_forward:
+  source_root: research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay_v2
+  destination_contract: V2_1_READ_ONLY_REFERENCE
+  required_selection_units: 18706
+  pre_completion_state:
+    completed_day_markers: 18608
+    missing_day_markers: 98
+    missing_units_exact:
+      symbol: AERGOUSDT
+      15m: 51
+      1h: 47
+  bounded_completion_authority:
+    status: ALLOWED_ONLY_AFTER_V2_1_OPERATOR_SEAL
+    scope: exactly the 98 preidentified AERGOUSDT selection units
+    method: resume under the inherited V2 source-authority, request, checksum, validation, provenance and retry rules
+    completed_18608_refetch: FORBIDDEN
+    other_selection_unit_fetch: FORBIDDEN
+    completion_failure: unresolved failure; no carry-forward manifest
+  eligible_data: kline REST/Vision raw bytes, HTTP markers, day markers and validated kline-only ledger evidence only
+  old_partial_funding_reuse: FORBIDDEN
+  verification_before_use:
+    - old contract, operator seal and implementation seal hashes match base_seal
+    - old fetch plan payload hash matches base_seal
+    - the pre-completion marker set is exactly 18608 plan units and its 98-unit complement is exactly the frozen AERGOUSDT set above
+    - the bounded completion writes evidence only for those 98 units under unchanged V2 rules
+    - exact day-marker identity set equals all 18706 frozen selection units
+    - every referenced raw artifact exists and its response SHA-256 matches its marker
+    - every REST eligibility, Vision checksum/archive and row-count rule is re-evaluated
+    - carry-forward manifest contains zero rest_funding raw artifacts, markers, request-ledger rows or fetch-report rows
+    - carry-forward manifest is written and hash-pinned before V2.1 funding fetch
+  mutation_of_source_root:
+    before_freeze: only the bounded 98-unit completion is allowed
+    after_carry_forward_freeze: FORBIDDEN
+  silent_cross_contract_resume: FORBIDDEN
+
+fresh_funding_isolation:
+  required_symbol_set: exact 464-symbol set from the sealed V2 fetch plan
+  acquisition: all 464 symbols are fetched afresh into backfill_overlay_v2_1
+  old_v2_funding_raw_marker_ledger_or_report_read: FORBIDDEN
+  merge_funding_source_root: research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay_v2_1
+  other_funding_source_root: FORBIDDEN
+  observed_empty_frame_contract:
+    columns: [timestamp, funding_rate, symbol]
+    dtypes: [int64, float64, string]
+    row_count: 0
+    loader_contract: load_funding must return the same typed-empty schema
+  hard_checks:
+    - carry-forward manifest funding artifact count equals zero
+    - V2.1 funding fetch report has exactly one terminal result for each of 464 symbols
+    - every non-empty funding marker and raw response is rooted under backfill_overlay_v2_1
+    - each of the five observed-empty symbols has exactly one bounded HTTP-200-empty terminal result
+
+v2_1_outputs:
+  funding_fetch_root: research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay_v2_1
+  merged_snapshot_root: research_lab/validation_harness/magnitude_feasibility_v1/merged_snapshot_v2_1
+  run2_output: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run2_v2_1
+  run2_seal: docs/arch/magnitude_feasibility_v1/DataCoverageRun2SealV2_1.json
+
+unchanged:
+  - 727201 run1 identity keys and both frozen cohort denominators
+  - membership and MarketRegimeV1 labels
+  - target, loss barrier, horizon, costs and first-passage rules
+  - path-gap threshold below 0.01 for each cohort
+  - funding exclusion threshold below 0.10 for each cohort
+  - minimum symbols, UTC days and regimes
+  - zero source conflicts and zero unresolved failures after the amended classification
+  - NOT_PROMOTION_ELIGIBLE
+  - no V4, Shadow, collector, Chronos, service, runtime config, exchange account or capital connection
+
+implementation_before_operator_seal: FORBIDDEN

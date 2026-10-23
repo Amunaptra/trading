@@ -1,0 +1,245 @@
+{
+  "capacity": {
+    "diagnostic_core10": {
+      "first_event": "2026-05-16T09:59:59.999000+00:00",
+      "independent_24h_events": 47,
+      "last_event": "2026-08-22T10:59:59.999000+00:00",
+      "max_symbol_share": 0.1702127659574468,
+      "max_utc_day_share": 0.14893617021276595,
+      "symbols": 10,
+      "top_symbols": [
+        [
+          "SUIUSDT",
+          8
+        ],
+        [
+          "BNBUSDT",
+          6
+        ],
+        [
+          "ADAUSDT",
+          5
+        ],
+        [
+          "AVAXUSDT",
+          5
+        ],
+        [
+          "DOGEUSDT",
+          5
+        ],
+        [
+          "ETHUSDT",
+          4
+        ],
+        [
+          "LINKUSDT",
+          4
+        ],
+        [
+          "SOLUSDT",
+          4
+        ],
+        [
+          "BTCUSDT",
+          3
+        ],
+        [
+          "XRPUSDT",
+          3
+        ]
+      ],
+      "utc_days": 23
+    },
+    "merged_120m_events_all244": 1039,
+    "raw_joint_extreme_triggers_all244": 1154,
+    "source_matched_btc_eth": {
+      "first_event": "2026-05-17T23:59:59.999000+00:00",
+      "independent_24h_events": 7,
+      "last_event": "2026-08-21T09:59:59.999000+00:00",
+      "max_symbol_share": 0.5714285714285714,
+      "max_utc_day_share": 0.2857142857142857,
+      "symbols": 2,
+      "top_symbols": [
+        [
+          "ETHUSDT",
+          4
+        ],
+        [
+          "BTCUSDT",
+          3
+        ]
+      ],
+      "utc_days": 5
+    },
+    "wide_current_trading_proxy_241": {
+      "first_event": "2026-05-16T01:59:59.999000+00:00",
+      "independent_24h_events": 774,
+      "last_event": "2026-08-22T21:59:59.999000+00:00",
+      "max_symbol_share": 0.012919896640826873,
+      "max_utc_day_share": 0.04392764857881137,
+      "scope_warning": "capacity-only OI+price proxy; not source-backed beyond BTC/ETH and not survivorship-free",
+      "symbols": 208,
+      "top_symbols": [
+        [
+          "1000PEPEUSDT",
+          10
+        ],
+        [
+          "DOTUSDT",
+          10
+        ],
+        [
+          "1000SHIBUSDT",
+          9
+        ],
+        [
+          "NILUSDT",
+          9
+        ],
+        [
+          "TRXUSDT",
+          9
+        ],
+        [
+          "XLMUSDT",
+          9
+        ],
+        [
+          "BEATUSDT",
+          8
+        ],
+        [
+          "C98USDT",
+          8
+        ],
+        [
+          "CHZUSDT",
+          8
+        ],
+        [
+          "FETUSDT",
+          8
+        ]
+      ],
+      "utc_days": 93
+    },
+    "wide_static_proxy_244": {
+      "first_event": "2026-05-16T01:59:59.999000+00:00",
+      "independent_24h_events": 784,
+      "last_event": "2026-08-22T21:59:59.999000+00:00",
+      "max_symbol_share": 0.012755102040816327,
+      "max_utc_day_share": 0.04336734693877551,
+      "symbols": 211,
+      "top_symbols": [
+        [
+          "1000PEPEUSDT",
+          10
+        ],
+        [
+          "DOTUSDT",
+          10
+        ],
+        [
+          "1000SHIBUSDT",
+          9
+        ],
+        [
+          "NILUSDT",
+          9
+        ],
+        [
+          "TRXUSDT",
+          9
+        ],
+        [
+          "XLMUSDT",
+          9
+        ],
+        [
+          "BEATUSDT",
+          8
+        ],
+        [
+          "C98USDT",
+          8
+        ],
+        [
+          "CHZUSDT",
+          8
+        ],
+        [
+          "FETUSDT",
+          8
+        ]
+      ],
+      "utc_days": 93
+    }
+  },
+  "coverage_errors": [],
+  "data_freshness": {
+    "current_trading_fresh_1h_symbols": 241,
+    "current_trading_fresh_funding_symbols": 241,
+    "current_trading_fresh_oi_symbols": 241,
+    "current_trading_symbols": 241,
+    "exchange_status_counts": {
+      "SETTLING": 3,
+      "TRADING": 241
+    },
+    "fresh_1h_symbols": 244,
+    "fresh_funding_symbols": 241,
+    "fresh_oi_symbols": 241,
+    "funding_duplicates": 0,
+    "funding_rows": 158196,
+    "kline_duplicates": 0,
+    "kline_rows": 887915,
+    "latest_fully_closed_1h_expected": "2026-08-22T21:59:59.999000+00:00",
+    "oi_duplicates": 1,
+    "oi_rows": 2471007,
+    "recent_15d_kline_internal_gap_slots": 0,
+    "recent_15d_oi_internal_gap_slots": 29,
+    "settling_symbols": [
+      "IPUSDT",
+      "NFPUSDT",
+      "VANRYUSDT"
+    ],
+    "static_current_universe_symbols": 244,
+    "symbols_with_720h_prior_thresholds": 232
+  },
+  "data_integrity_notes": {
+    "gap_policy": "NO_IMPUTATION; strict rolling-720 eligibility excludes affected windows",
+    "historical_oi_duplicate": {
+      "count": 2,
+      "decision_loader_policy": "drop_duplicates_keep_last",
+      "storage_rewrite": "NOT_PERFORMED_SEALED_HISTORY",
+      "symbol": "SOLVUSDT",
+      "timestamp": "2026-05-13T20:30:00+00:00"
+    },
+    "recent_15d_oi_gap_slots": 29,
+    "settling_status_source": "Binance USD-M exchangeInfo read at audit time",
+    "symbols_with_recent_oi_gaps": 13
+  },
+  "generated_at": "2026-08-22T22:29:34.232162+00:00",
+  "interpretation": {
+    "architecture_binding": "ADR-001 K2 requires canonical liquidation-event feed and event-time coverage before build",
+    "regime_cost_v4_gate": "NOT_EVALUATED_NO_CAUSAL_ENTRY_EXIT_OR_OPERATOR_SEAL",
+    "source_matched_scope": "BTC and ETH only; capacity does not imply trading edge",
+    "wide_proxy_scope": "not source-backed, not survivorship-free, cannot be called liquidation without canonical event data"
+  },
+  "outcomes_read": false,
+  "pnl_fill_stop_target_future_path_read": false,
+  "proxy_rule": {
+    "decision_timeframe": "1h_closed",
+    "independence_minutes": 1440,
+    "oi_asof_age_max_minutes": 30,
+    "oi_condition": "current 1h OI change <= prior-only trailing 720-hour q01",
+    "price_condition": "current 1h return <= prior-only trailing 720-hour q05",
+    "side_interpretation": "NONE_CAPACITY_ONLY",
+    "trigger_merge_minutes": 120
+  },
+  "report_payload_sha256": "47fbffa7305b5773e8946b1ae18d2370583e2cefcbc7b613e4f7216caef05a2f",
+  "runtime_authority": "NONE",
+  "schema_version": "ForcedDeleveragingPrebuildCapacityAuditV1",
+  "source_commit": "fe8e96ac2d22bc0fd40fd032f3075f2d47ec4f04",
+  "status": "MEASUREMENT_BUILD_REQUIRED_CANONICAL_LIQUIDATION_FEED_MISSING"
+}

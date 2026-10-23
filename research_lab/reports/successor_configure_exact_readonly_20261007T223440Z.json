@@ -1,0 +1,41 @@
+{
+  "at_utc": "2026-10-07T22:34:40.733582+00:00",
+  "passed": true,
+  "rows": [
+    {
+      "symbol": "ETHUSDT",
+      "duration_ms": 1121,
+      "logical_reads": 1,
+      "result": {
+        "status": "VERIFIED_ALREADY_CONFIGURED",
+        "symbol": "ETHUSDT",
+        "leverage": 20,
+        "margin_type": "ISOLATED",
+        "configuration_writes": 0,
+        "authenticated_config_reads": 1
+      }
+    },
+    {
+      "symbol": "DOGEUSDT",
+      "duration_ms": 286,
+      "logical_reads": 1,
+      "result": {
+        "status": "VERIFIED_ALREADY_CONFIGURED",
+        "symbol": "DOGEUSDT",
+        "leverage": 20,
+        "margin_type": "ISOLATED",
+        "configuration_writes": 0,
+        "authenticated_config_reads": 1
+      }
+    }
+  ],
+  "reads": [
+    "/fapi/v1/symbolConfig",
+    "/fapi/v1/symbolConfig"
+  ],
+  "blocked_write_attempts": [],
+  "exchange_writes": 0,
+  "entry_orders_opened": 0,
+  "gateway_sha": "56c7b41beb6892173c399b943aeb91ccc9073d9ab8363efaff058f698608bebc",
+  "economic_validation": false
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Grid Lab advice UI (read-only, port 8750)
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/ui/server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

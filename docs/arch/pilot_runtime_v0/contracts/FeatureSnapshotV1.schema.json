@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/FeatureSnapshotV1.schema.json",
+  "title": "FeatureSnapshotV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "snapshot_id",
+    "symbol",
+    "as_of_event_time_ms",
+    "watermark_ms",
+    "max_component_age_ms",
+    "valid",
+    "feature_version",
+    "components",
+    "invalid_reasons"
+  ],
+  "properties": {
+    "schema_version": {"const": "FeatureSnapshotV1"},
+    "snapshot_id": {"type": "string", "minLength": 16},
+    "symbol": {"enum": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "LINKUSDT", "ADAUSDT", "AVAXUSDT", "SUIUSDT"]},
+    "as_of_event_time_ms": {"type": "integer", "minimum": 1},
+    "watermark_ms": {"type": "integer", "minimum": 1},
+    "max_component_age_ms": {"type": "integer", "minimum": 0},
+    "valid": {"type": "boolean"},
+    "feature_version": {"type": "string", "minLength": 1},
+    "components": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["feature_id", "feature_version", "timeframe", "event_time_ms", "bar_state", "value", "valid"],
+        "properties": {
+          "feature_id": {"type": "string", "minLength": 1},
+          "feature_version": {"type": "string", "minLength": 1},
+          "timeframe": {"enum": ["5m", "15m", "1h"]},
+          "event_time_ms": {"type": "integer", "minimum": 1},
+          "bar_state": {"enum": ["CLOSED", "LIVE_PARTIAL"]},
+          "value": {"type": "number"},
+          "valid": {"type": "boolean"}
+        }
+      }
+    },
+    "invalid_reasons": {"type": "array", "items": {"type": "string"}}
+  }
+}

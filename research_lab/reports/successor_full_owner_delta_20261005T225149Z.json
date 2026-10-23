@@ -1,0 +1,393 @@
+{
+  "observed_at_utc": "2026-10-05T22:51:49.263606+00:00",
+  "original_backup": "/mnt/SlotEng/Project/trading/backups/successor_full_universe_20261005T221523Z",
+  "original_before_sha256": "1ac809b7254e1048891d752d5c1f7293e49f24d4068545ec64c1b7dce935300f",
+  "original_owners": {
+    "gridlab": {
+      "start": "2026-10-05T21:42:55.674824178Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-cron-1": {
+      "start": "2026-10-05T20:31:21.18313574Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-nextcloud-1": {
+      "start": "2026-10-05T20:31:13.621864963Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-postgres-1": {
+      "start": "2026-10-05T20:31:10.647106379Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-postgres_upgrade-1": {
+      "start": "2026-10-05T20:31:09.725960544Z",
+      "restart": 0,
+      "status": "exited",
+      "oom": false
+    },
+    "ix-nextcloud-redis-1": {
+      "start": "2026-10-05T20:31:09.749316645Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-permissions-1": {
+      "start": "2026-10-05T20:31:07.324690641Z",
+      "restart": 0,
+      "status": "exited",
+      "oom": false
+    },
+    "ix-trading-successor-sweep-1": {
+      "start": "2026-10-05T20:24:25.432094454Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-successor-capture-1": {
+      "start": "2026-10-05T20:24:25.087233671Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-tailscale-tailscale-1": {
+      "start": "2026-10-05T20:24:24.072951166Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-cpc-snapshot-1": {
+      "start": "2026-10-05T20:24:25.502606382Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-runtime-health-telegram-1": {
+      "start": "2026-10-05T20:24:24.493265967Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-sync-1": {
+      "start": "2026-10-05T20:24:24.923193883Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-ui-1": {
+      "start": "2026-10-05T20:24:24.834492459Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-collector-1": {
+      "start": "2026-10-05T20:24:24.454818373Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-shared-public-capture-1": {
+      "start": "2026-10-05T20:24:25.166861618Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-liquidation-collector-1": {
+      "start": "2026-10-05T20:24:25.107571669Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-position-margin-1": {
+      "start": "2026-10-05T20:24:24.777216303Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-symbol-settings-1": {
+      "start": "2026-10-05T20:24:24.452047615Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-basis-forward-capture-1": {
+      "start": "2026-10-05T20:24:24.459135686Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-manager-1": {
+      "start": "2026-10-05T20:24:24.47373246Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-post-submit-protect-1": {
+      "start": "2026-10-05T20:24:24.607285362Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-maintenance-1": {
+      "start": "2026-10-05T20:24:25.077212096Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-merit-slot-tech-merit-slot-tech-1": {
+      "start": "2026-10-05T20:24:26.867586945Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-stream-hub-staging-backup-1": {
+      "start": "2026-10-05T20:24:25.59087284Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-stream-hub-staging-hub-1": {
+      "start": "2026-10-05T20:24:25.593490967Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-merit-slot-tech-access-proxy-1": {
+      "start": "2026-10-05T20:24:33.008765012Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-merit-slot-tech-access-tailscale-1": {
+      "start": "2026-10-05T20:24:24.864226261Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-machine-track-pro-track-pro3-ui-1": {
+      "start": "2026-10-05T20:24:26.258614485Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-machine-track-pro-track-pro3-api-1": {
+      "start": "2026-10-05T20:24:26.138684422Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    }
+  },
+  "current_owners": {
+    "gridlab": {
+      "start": "2026-10-05T22:32:28.559642429Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-cron-1": {
+      "start": "2026-10-05T20:31:21.18313574Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-nextcloud-1": {
+      "start": "2026-10-05T20:31:13.621864963Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-postgres-1": {
+      "start": "2026-10-05T20:31:10.647106379Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-postgres_upgrade-1": {
+      "start": "2026-10-05T20:31:09.725960544Z",
+      "restart": 0,
+      "status": "exited",
+      "oom": false
+    },
+    "ix-nextcloud-redis-1": {
+      "start": "2026-10-05T20:31:09.749316645Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-nextcloud-permissions-1": {
+      "start": "2026-10-05T20:31:07.324690641Z",
+      "restart": 0,
+      "status": "exited",
+      "oom": false
+    },
+    "ix-trading-successor-sweep-1": {
+      "start": "2026-10-05T20:24:25.432094454Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-successor-capture-1": {
+      "start": "2026-10-05T20:24:25.087233671Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-tailscale-tailscale-1": {
+      "start": "2026-10-05T20:24:24.072951166Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-cpc-snapshot-1": {
+      "start": "2026-10-05T20:24:25.502606382Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-runtime-health-telegram-1": {
+      "start": "2026-10-05T20:24:24.493265967Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-sync-1": {
+      "start": "2026-10-05T20:24:24.923193883Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-ui-1": {
+      "start": "2026-10-05T20:24:24.834492459Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-collector-1": {
+      "start": "2026-10-05T20:24:24.454818373Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-shared-public-capture-1": {
+      "start": "2026-10-05T20:24:25.166861618Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-liquidation-collector-1": {
+      "start": "2026-10-05T20:24:25.107571669Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-position-margin-1": {
+      "start": "2026-10-05T20:24:24.777216303Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-symbol-settings-1": {
+      "start": "2026-10-05T20:24:24.452047615Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-basis-forward-capture-1": {
+      "start": "2026-10-05T20:24:24.459135686Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-manager-1": {
+      "start": "2026-10-05T20:24:24.47373246Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-v4-post-submit-protect-1": {
+      "start": "2026-10-05T20:24:24.607285362Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-trading-maintenance-1": {
+      "start": "2026-10-05T20:24:25.077212096Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-merit-slot-tech-merit-slot-tech-1": {
+      "start": "2026-10-05T20:24:26.867586945Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-stream-hub-staging-backup-1": {
+      "start": "2026-10-05T20:24:25.59087284Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-stream-hub-staging-hub-1": {
+      "start": "2026-10-05T20:24:25.593490967Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-merit-slot-tech-access-proxy-1": {
+      "start": "2026-10-05T20:24:33.008765012Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-merit-slot-tech-access-tailscale-1": {
+      "start": "2026-10-05T20:24:24.864226261Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-machine-track-pro-track-pro3-ui-1": {
+      "start": "2026-10-05T20:24:26.258614485Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    },
+    "ix-machine-track-pro-track-pro3-api-1": {
+      "start": "2026-10-05T20:24:26.138684422Z",
+      "restart": 0,
+      "status": "running",
+      "oom": false
+    }
+  },
+  "owner_delta": {
+    "gridlab": {
+      "original": {
+        "start": "2026-10-05T21:42:55.674824178Z",
+        "restart": 0,
+        "status": "running",
+        "oom": false
+      },
+      "current": {
+        "start": "2026-10-05T22:32:28.559642429Z",
+        "restart": 0,
+        "status": "running",
+        "oom": false
+      }
+    }
+  },
+  "owners_unchanged": false,
+  "delta_cause": "UNKNOWN_NOT_ATTRIBUTED",
+  "installed_hashes_match": true,
+  "entries_enabled": false,
+  "original_baseline_modified": false,
+  "exchange_writes": 0,
+  "other_project_actions": 0,
+  "enable_authorized_by_this_observation": false
+}

@@ -1,0 +1,7 @@
+[Unit]
+Description=Grid Lab V0a eligibility builder (read-only, no orders)
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading/grid_lab
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/scripts/build_grid_candidates.py

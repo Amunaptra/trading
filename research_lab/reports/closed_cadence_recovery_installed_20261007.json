@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "tests": 40,
+  "skips": 0,
+  "original_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "fc5c07a47f24854d29da77ed7da8dfc071976280509f83f63d2a06525db4822c",
+    "execution_layer_v4/tests/test_closed_hot_first.py": "adf56406dfd1bbc36f72450ea0ec35cc59e1299978da0bf61d11abe4ddf0db3a"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "24267b0ab2e962a839f5c34691da66f42a1fcc81c20727ed2632623d60a985a9",
+    "execution_layer_v4/tests/test_closed_hot_first.py": "b891468e4bc91d15a7874f3659dc59a7ab42a3b73e0332a92a6e3cb57d1761ca"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "restarts": 0,
+  "history_rewritten": false,
+  "legacy_interval_seconds_default": 900,
+  "cadence_self_recovery": true,
+  "repair_cycle_is_hot_only": true,
+  "recovery_defer_uses_existing_interval": true,
+  "financial_history_untouched": true
+}

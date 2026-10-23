@@ -1,0 +1,138 @@
+{
+  "attempted_demo_gets": 5,
+  "captured_at": "2026-10-14T21:46:39.729638+00:00",
+  "exchange_writes": 0,
+  "intra_minute_order_available": false,
+  "no_retry": true,
+  "role": "ENTRY_MINUTE_MARK_BOUND_INCLUDES_PRE_ENTRY_AND_POST_FIRST_OBSERVATION",
+  "rows": [
+    {
+      "bars": [
+        {
+          "close": "157.74571789",
+          "close_time": 1791996659999,
+          "high": "157.74571789",
+          "low": "157.54000000",
+          "open": "157.58807032",
+          "open_time": 1791996600000
+        }
+      ],
+      "candidate": "836ac2daf2186d5a450498d1b192d7939327befb92db7dd6503b4d934ce759c2",
+      "entry_ms": 1791996607260,
+      "http_status": 200,
+      "market_environment": "binance_futures_demo",
+      "ok": true,
+      "params": {
+        "endTime": 1791996659999,
+        "interval": "1m",
+        "limit": 1,
+        "startTime": 1791996600000,
+        "symbol": "AAVEUSDT"
+      },
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "bars": [
+        {
+          "close": "0.00205600",
+          "close_time": 1791997559999,
+          "high": "0.00205700",
+          "low": "0.00205600",
+          "open": "0.00205614",
+          "open_time": 1791997500000
+        }
+      ],
+      "candidate": "d70800a8fbcfb87f927adc5522ac95ccd43e802757f0ca9cac8f804b7cdfd8de",
+      "entry_ms": 1791997506836,
+      "http_status": 200,
+      "market_environment": "binance_futures_demo",
+      "ok": true,
+      "params": {
+        "endTime": 1791997559999,
+        "interval": "1m",
+        "limit": 1,
+        "startTime": 1791997500000,
+        "symbol": "GALAUSDT"
+      },
+      "symbol": "GALAUSDT"
+    },
+    {
+      "bars": [
+        {
+          "close": "0.00073601",
+          "close_time": 1791997559999,
+          "high": "0.00073706",
+          "low": "0.00073540",
+          "open": "0.00073705",
+          "open_time": 1791997500000
+        }
+      ],
+      "candidate": "5f374e8ec8b9074a322e0c217b4eb13b0f66910e3c8eb7035a51f42b9c298f8b",
+      "entry_ms": 1791997507425,
+      "http_status": 200,
+      "market_environment": "binance_futures_demo",
+      "ok": true,
+      "params": {
+        "endTime": 1791997559999,
+        "interval": "1m",
+        "limit": 1,
+        "startTime": 1791997500000,
+        "symbol": "BOMEUSDT"
+      },
+      "symbol": "BOMEUSDT"
+    },
+    {
+      "bars": [
+        {
+          "close": "1.41000000",
+          "close_time": 1791997559999,
+          "high": "1.41000000",
+          "low": "1.40894981",
+          "open": "1.40959267",
+          "open_time": 1791997500000
+        }
+      ],
+      "candidate": "a3110dbb1e6e6f96927d627268e46764ca8b6c50081e7a65554e508b8a304454",
+      "entry_ms": 1791997508910,
+      "http_status": 200,
+      "market_environment": "binance_futures_demo",
+      "ok": true,
+      "params": {
+        "endTime": 1791997559999,
+        "interval": "1m",
+        "limit": 1,
+        "startTime": 1791997500000,
+        "symbol": "MOVRUSDT"
+      },
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "bars": [
+        {
+          "close": "1171.65000000",
+          "close_time": 1791997559999,
+          "high": "1172.51572499",
+          "low": "1171.44829054",
+          "open": "1171.88406098",
+          "open_time": 1791997500000
+        }
+      ],
+      "candidate": "beb9c761503ce94aa25b8eca61a1861cdd753f79185fc7d320b72e7d821252b0",
+      "entry_ms": 1791997510485,
+      "http_status": 200,
+      "market_environment": "binance_futures_demo",
+      "ok": true,
+      "params": {
+        "endTime": 1791997559999,
+        "interval": "1m",
+        "limit": 1,
+        "startTime": 1791997500000,
+        "symbol": "ZECUSDT"
+      },
+      "symbol": "ZECUSDT"
+    }
+  ],
+  "runtime_writes": 0,
+  "signed_requests": 0,
+  "source_sha256": "cbe3e03dca342b1723bfb2b1f772e413a2e04a37fa8be49e95787989aff25433"
+}

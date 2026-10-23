@@ -1,0 +1,171 @@
+schema_version: HypothesisSpecV1
+strategy_id: coordinated_participation_continuation_v1
+status: DRAFT_PRESEAL
+authority: VALIDATION_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+
+economic_thesis:
+  mechanism: synchronized_directional_participation
+  statement: >-
+    A cross-sectional price move has a better chance of continuing when
+    aggressive taker flow, fresh open-interest growth and broad volume
+    participation confirm the same move while funding is not yet crowded.
+  counterparty: >-
+    Passive liquidity providers, stale inventory and traders positioned
+    against the move must reprice or cover as new directional risk enters.
+  payoff_source: continuation_after_new_position_build
+  not_claimed:
+    - generic momentum edge
+    - MarketRegimeV1 predictive authority
+    - live or capital readiness
+
+lineage:
+  prior_families_reused_as_observables:
+    - relative_strength_continuation
+    - taker_flow_confirmation
+    - volume_confirmed_participation
+    - positioning_confirmation
+  novelty_boundary: >-
+    This is one pre-registered nonlinear intersection. It is not a search over
+    weights, thresholds, timeframes or subsets. Individual family outcomes are
+    not reused as strategy outcomes.
+
+dataset:
+  source_contract: Stage1ScoringContractV2
+  source_contract_path: docs/arch/alpha_discovery_v1/Stage1ScoringContractV2.yaml
+  decision_timeframe: 1h
+  membership: at_least_2160_closed_1h_bars_as_of_decision
+  minimum_cross_section_symbols: 50
+  point_in_time_only: true
+  closed_bar_rule: feature_close_time_lte_decision_time
+  no_imputation: true
+  no_partial_mean: true
+  gap_policy: exclude_and_report
+  source_as_of_exclusive: OPERATOR_SEAL_TIME
+
+feature_contract:
+  cross_section_rank: symmetric_average_midrank
+  rank_formula: 2*(average_rank-(defined_count+1)/2)/(defined_count-1)
+  winsorization: numpy_linear_q01_q99_per_decision_cross_section
+  momentum:
+    raw: mean(return_4,return_12,return_24)
+    rank: multi_horizon_momentum_rank
+  taker_flow:
+    raw_terms: [taker_imbalance, taker_imbalance_change]
+    rank: mean(taker_imbalance_rank,taker_imbalance_change_rank)
+  participation:
+    rank_mean: mean(quote_volume_log_rank,quote_volume_z48_rank,trade_count_z48_rank)
+    unit_rank: (rank_mean+1)/2
+  positioning:
+    raw_positive_required: oi_change_6h_gt_0
+    rank: oi_change_6h_z30_rank
+    max_asof_age_minutes: 30
+  funding:
+    rank: funding_z30
+    max_asof_age_hours: 9
+
+candidate_rule:
+  side: sign(multi_horizon_momentum_rank)
+  zero_side: NO_TRADE
+  all_conditions_required:
+    - abs(multi_horizon_momentum_rank) >= 0.80
+    - side * taker_flow_confirmation_rank >= 0.50
+    - participation_unit_rank >= 0.75
+    - oi_change_6h > 0
+    - oi_change_6h_z30_rank >= 0.50
+    - not(abs(funding_z30) >= 2.0 and sign(funding_z30) == side)
+  selector_score: >-
+    min(abs(momentum_rank), side*taker_flow_rank,
+    2*participation_unit_rank-1, oi_change_6h_z30_rank)
+  selection: one_highest_score_per_decision_time
+  tie_break: selector_score_desc_then_symbol_asc
+  per_symbol_cooldown: fixed_24h_nonoverlap
+  threshold_mutation_forbidden: true
+
+entry_and_outcome:
+  entry: next_closed_sequence_1h_bar_open
+  entry_style: pessimistic_taker
+  stop: entry_minus_side_times_1_25_ATR14_1h
+  target: entry_plus_side_times_2R
+  maximum_horizon_bars: 24
+  horizon_exit: final_observable_1h_close
+  same_bar_collision: stop_first
+  first_passage: true
+  mfe_mae_from_entry: true
+  outcome_path_gap: exclude_and_report
+
+cost_and_funding:
+  cost_contract: CostModelV1
+  cost_contract_sha256: 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359
+  entry_exit_assumption: taker_adverse
+  stress_multiplier: 1.5
+  funding_rule: rule_A_exclude_FIXED_HORIZON
+  funding_window: entry_to_entry_plus_24h
+  uncovered: exclude_at_entry_and_report
+
+regime_policy:
+  contract: MarketRegimeV1
+  contract_sha256: 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af
+  decision_authority: TELEMETRY_ONLY
+  eligibility_gate: forbidden
+  use: report_only_per_regime_stratification
+
+evaluation:
+  split_policy: frozen_Stage1ScoringContractV2_A_B_C
+  folds:
+    A:
+      train: [2026-05-20T00:00:00Z, 2026-06-05T00:00:00Z]
+      purge: [2026-06-05T00:00:00Z, 2026-06-09T00:00:00Z]
+      validation: [2026-06-09T00:00:00Z, 2026-06-20T00:00:00Z]
+    B:
+      train: [2026-05-20T00:00:00Z, 2026-06-20T00:00:00Z]
+      purge: [2026-06-20T00:00:00Z, 2026-06-24T00:00:00Z]
+      validation: [2026-06-24T00:00:00Z, 2026-07-08T00:00:00Z]
+    C:
+      train: [2026-05-20T00:00:00Z, 2026-07-08T00:00:00Z]
+      purge: [2026-07-08T00:00:00Z, 2026-07-12T00:00:00Z]
+      validation: [2026-07-12T00:00:00Z, 2026-07-25T00:00:00Z]
+  validation_aggregation: deduplicated_union_of_A_B_C_validation_events
+  forward_oos_after_seal: required_for_any_future_promotion_claim
+  statistics:
+    - net_expectancy
+    - gross_expectancy
+    - profit_factor
+    - utc_day_cluster_bootstrap_ci95
+    - mfe_mae
+    - first_passage_R
+    - symbol_day_regime_concentration
+    - cost_stress_1_5x
+  baselines:
+    - NO_TRADE
+    - all_momentum_threshold_candidates
+    - random_selector_same_count_and_side_balance
+  multiple_testing_family: coordinated_participation_continuation_v1_only
+
+hard_stops:
+  - insufficient_capacity_must_not_trigger_threshold_relaxation
+  - aggregate_validation_net_expectancy_lte_0
+  - any_validation_fold_net_expectancy_lte_0
+  - aggregate_validation_profit_factor_lt_1_15
+  - aggregate_validation_ci95_lower_lte_0
+  - cost_stress_1_5x_expectancy_lt_0
+  - result_depends_on_one_symbol_one_day_or_one_regime
+  - any_lookahead_or_threshold_mutation
+
+execution_applicability:
+  v4_shape: single_symbol_one_way_BOTH_compatible
+  maximum_concurrent_positions: not_defined_by_this_validation_spec
+  runtime_binding: forbidden
+  shadow_binding: forbidden
+  capital_binding: forbidden
+
+seal_requirements:
+  own_strategy_seal_required: true
+  borrow_other_strategy_seal: forbidden
+  freeze_before_outcome_evaluation:
+    - this_spec_sha256
+    - falsifiability_card_sha256
+    - CostModelV1_sha256
+    - MarketRegimeV1_sha256
+    - source_dataset_manifest_sha256
+  operator_signature_required: true

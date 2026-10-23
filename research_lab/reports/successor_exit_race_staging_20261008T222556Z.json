@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "tests": 22,
+  "network": "none",
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "financial_source_hashes": {
+    "execution_layer_v4/successor_demo_gateway_v2.py": "a7c292385d0c0fe3c7f9c49a3e4ee2a716b7a0ca329323a0e546d85c232944c5",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "66ae9cb5230d917090b1bbf8e1b0035579c412cb1d41529c953c6a45bed70aed",
+    "execution_layer_v4/src/successor_exit_execution_v2.py": "601bb422f678e3f68019837dd0fb69cdfcd3a2170ebbdc2b87847667e8bc83c3",
+    "execution_layer_v4/src/successor_reservations_v2.py": "fe4be042287a3787d49c0414cc588d187a43872df37aa1fd3192a9d0619d46f3"
+  },
+  "test_sha256": "ac80108c3f6ed2980eaeb94a339e478d66bb1eae4173594d9a62aec99e9f4b4b",
+  "canonical_code_changed": false,
+  "exchange_calls": 0,
+  "financial_writes": 0,
+  "evidence_tier": "DETERMINISTIC_RACE_MODEL_NOT_ACTUAL_DEMO",
+  "actual_partial_exit_proven": false,
+  "actual_stop_race_proven": false,
+  "overall_goal_complete": false,
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_exit_race_staging_20261008T222556Z"
+}

@@ -1,0 +1,112 @@
+{
+  "costs": {
+    "base": "5bp commission + 1.5bp spread + 2.5bp slippage per side plus signed PIT funding",
+    "stress": "5bp commission + 3bp spread + 5bp slippage per side plus adverse-only PIT funding"
+  },
+  "exhaustion": {
+    "branch_logic": "regime conditional branch OR exhaustion conditional branch; mandatory ADX remains binding",
+    "conditional_branch": "decision mom.decay_ratio.24_72 >= 2"
+  },
+  "hypothesis_id": "HYP-RSR-CONDITIONAL-LONG-0001-V0",
+  "indicator": {
+    "current_return_excluded_from_reference_sigma": true,
+    "lookback_returns": 168,
+    "metric": "rsr.signed_return_sigma_1h_168",
+    "rule": "metric <= -3.5"
+  },
+  "origin": {
+    "bounded_conditional_candidates": 8,
+    "development_report": "research_lab/reports/long_rsr_conditional_candidates_v1_20260902.json",
+    "post_hoc_development_discovery": true,
+    "selected_development_metrics": {
+      "campaigns": 50,
+      "development_fold_means_base_bps": [
+        96.8,
+        214.1,
+        99.2
+      ],
+      "mean_base_net_bps": 135.19,
+      "mean_stress_net_bps": 126.85,
+      "positive_months": "9/11"
+    },
+    "surface_trials": 144
+  },
+  "partitions": {
+    "development": {
+      "days": 328,
+      "end_exclusive": "2025-12-26T00:00:00+00:00",
+      "start_inclusive": "2025-02-01T00:00:00+00:00",
+      "state": "OPEN_FOR_DEVELOPMENT_ONLY"
+    },
+    "holdout": {
+      "days": 109,
+      "end_exclusive": "2026-08-01T00:00:00+00:00",
+      "start_inclusive": "2026-04-14T00:00:00+00:00",
+      "state": "UNTOUCHED_CLOSED"
+    },
+    "reused_from": {
+      "dataset_seal_payload_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+      "schema_version": "TrendV0DatasetSealV1",
+      "source": "docs/arch/alpha_program_v1/TrendV0DatasetSealResultV1.md"
+    },
+    "total_days": 546,
+    "validation": {
+      "days": 109,
+      "end_exclusive": "2026-04-14T00:00:00+00:00",
+      "start_inclusive": "2025-12-26T00:00:00+00:00",
+      "state": "CLOSED_UNTIL_EXPLICIT_LATER_ACTION"
+    }
+  },
+  "prohibited": [
+    "threshold changes after Validation",
+    "symbol/month exclusion after outcomes",
+    "Validation-based new indicator or regime branch",
+    "V4 or exchange authority from this specification"
+  ],
+  "promotion_eligible": false,
+  "regime": {
+    "conditional_branch": "0 <= pre-shock trend.score < 0.75",
+    "mandatory": "canonical ADX14_(t-1) < 20"
+  },
+  "risk": {
+    "maximum_hold_closed_1h_bars": 24,
+    "overlap": "one campaign per symbol",
+    "same_bar_order": "ADVERSE_FIRST",
+    "stop": "entry - decision ATR14 * 1.0"
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "ConditionalLongRsrConfirmatorySpecV1",
+  "spec_payload_sha256": "c84215d8027fe4ab6fc228c66f981ee7dd0f0c51d2be3c38c97dcb7b13a7936f",
+  "status": "FROZEN_BEFORE_VALIDATION",
+  "strategy": {
+    "entry": "next closed-1h bar open",
+    "side": "LONG_ONLY",
+    "target": "pre-shock close",
+    "target_reached_before_entry": "no campaign"
+  },
+  "strategy_id": "conditional_long_range_shock_reversion_b5_v1",
+  "timeframe": "1h_closed",
+  "universe": [
+    "ADAUSDT",
+    "AVAXUSDT",
+    "BNBUSDT",
+    "BTCUSDT",
+    "DOGEUSDT",
+    "ETHUSDT",
+    "LINKUSDT",
+    "SOLUSDT",
+    "SUIUSDT",
+    "XRPUSDT"
+  ],
+  "validation": {
+    "holdout_opened_automatically": false,
+    "no_retuning_from_validation": true,
+    "outcome_labels": {
+      "mixed": "gross > 0 but BASE <= 0 or STRESS <= 0",
+      "negative": "gross <= 0",
+      "positive": "BASE > 0 and STRESS > 0"
+    },
+    "read": "ONE_SHOT",
+    "sample_semantics": "sample count determines evidence grade, not automatic mechanism failure"
+  }
+}

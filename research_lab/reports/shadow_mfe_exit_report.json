@@ -1,0 +1,33 @@
+{
+  "schema_version": "shadow_mfe_exit_report_v1",
+  "generated_at": "2026-06-29T00:27:10.766571+00:00",
+  "source": "D:\\gravity\\trading\\signal_layer\\runtime\\shadow_positions.json",
+  "window_hours": 48,
+  "summary": {
+    "count": 0,
+    "realized_pct_sum": 0,
+    "realized_pct_avg": 0.0,
+    "mfe_pct_avg": 0.0,
+    "mfe_to_realized_gap_avg": 0.0,
+    "outcomes": {}
+  },
+  "small_profit_high_mfe": {
+    "definition": "0 < realized_pct < 0.85 and max_favorable_pct >= 1.50",
+    "summary": {
+      "count": 0,
+      "realized_pct_sum": 0,
+      "realized_pct_avg": 0.0,
+      "mfe_pct_avg": 0.0,
+      "mfe_to_realized_gap_avg": 0.0,
+      "outcomes": {}
+    },
+    "examples": []
+  },
+  "by_engine": {},
+  "by_exit_class": {},
+  "top_mfe_to_realized_gap": [],
+  "recommended_next_measurement": [
+    "If small_profit_high_mfe count remains high after target_extension telemetry, compare target_extension_count>0 rows vs baseline.",
+    "Promote adaptive profit lock only after Shadow shows higher realized_pct without larger stop-like losses."
+  ]
+}

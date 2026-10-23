@@ -1,0 +1,185 @@
+{
+  "schema_version": "strategy_registry_v1",
+  "portfolio": "price_action_strategy_portfolio",
+  "portfolio_version": "price_action_strategy_portfolio_v1",
+  "enabled": true,
+  "execution_enabled": true,
+  "collector_url": "http://127.0.0.1:8000",
+  "public_market_data": {
+    "base_url": "https://fapi.binance.com",
+    "cache_dir": "public_market_cache",
+    "timeout_seconds": 8.0,
+    "retry_attempts": 3,
+    "max_concurrency": 12
+  },
+  "symbol_limit": 100,
+  "snapshot_limit": 220,
+  "concurrency": 12,
+  "exit_policy_id": "profit_lock_trail_v1",
+  "exit_policy_version": "1",
+  "exit_policy": {
+    "activation_r": 1.0,
+    "min_stop_step_r": 0.1,
+    "floor_tiers": [
+      {
+        "min_mfe_r": 1.0,
+        "protected_r": 0.1
+      },
+      {
+        "min_mfe_r": 1.5,
+        "protected_r": 0.5
+      },
+      {
+        "min_mfe_r": 2.0,
+        "protected_r": 1.0
+      },
+      {
+        "min_mfe_r": 2.5,
+        "protected_r": 1.5
+      },
+      {
+        "min_mfe_r": 3.0,
+        "protected_r": 2.0
+      }
+    ],
+    "atr": {
+      "period": 14,
+      "timeframe": "1h",
+      "mult": 1.65
+    },
+    "mfe_giveback": {
+      "starts_at_r": 4.0,
+      "lock_ratio": 0.7
+    },
+    "time_stop": {
+      "no_progress_bars": 8,
+      "min_progress_r": 0.5,
+      "action": "close"
+    }
+  },
+  "engines": [
+    {
+      "strategy_version": "sweep_reclaim_fvg_v2",
+      "enabled": true,
+      "execution_enabled": true,
+      "config_path": "strategy_layer/config/sweep_reclaim_fvg_v1.json"
+    },
+    {
+      "strategy_version": "breakout_acceptance_continuation_v1",
+      "enabled": true,
+      "execution_enabled": true,
+      "market_data_source": "binance_futures_public",
+      "config": {
+        "range_lookback_bars": 20,
+        "breakout_search_bars": 3,
+        "min_breakout_body_atr": 0.7,
+        "min_body_outside_fraction": 0.6,
+        "confirmation_bars": 2,
+        "max_acceptance_penetration_atr": 0.25,
+        "continuation_stop_inside_atr": 0.5,
+        "execution_stop_lookback_bars": 6,
+        "execution_stop_atr_buffer": 0.5,
+        "bounded_ioc_max_executable_adverse_pct": 0.35,
+        "bounded_ioc_reward_headroom_r": 0.05,
+        "plan_ttl_minutes": 60,
+        "requested_margin_usdt": 10.0,
+        "max_margin_usdt": 30.0,
+        "requested_leverage": 10,
+        "estimated_cost_pct": 0.26,
+        "min_tp1_net_usdt": 0.5,
+        "require_refinement_data": true
+      }
+    },
+    {
+      "strategy_version": "breakout_failure_range_reversal_v1",
+      "enabled": true,
+      "execution_enabled": true,
+      "market_data_source": "binance_futures_public",
+      "config": {
+        "range_lookback_bars": 20,
+        "breakout_search_bars": 3,
+        "min_breakout_body_atr": 0.7,
+        "min_body_outside_fraction": 0.6,
+        "confirmation_bars": 2,
+        "failure_stop_buffer_atr": 0.1,
+        "execution_stop_lookback_bars": 6,
+        "execution_stop_atr_buffer": 0.5,
+        "plan_ttl_minutes": 60,
+        "requested_margin_usdt": 10.0,
+        "max_margin_usdt": 30.0,
+        "requested_leverage": 10,
+        "estimated_cost_pct": 0.26,
+        "min_tp1_net_usdt": 0.5,
+        "require_refinement_data": true
+      }
+    },
+    {
+      "strategy_version": "regime_transition_impulse_15m_v1",
+      "enabled": false,
+      "execution_enabled": false,
+      "config": {
+        "signal_lookback_bars": 20,
+        "breakout_range_bars": 12,
+        "reference_1h_bars": 3,
+        "signal_search_bars": 2,
+        "min_body_atr": 1.1,
+        "min_volume_ratio": 1.5,
+        "min_close_location": 0.75,
+        "max_range_atr": 4.0,
+        "min_directional_5m_bars": 2,
+        "max_single_5m_volume_fraction": 0.75,
+        "thesis_stop_atr": 0.75,
+        "execution_stop_lookback_bars": 6,
+        "execution_stop_atr_buffer": 0.5,
+        "bounded_ioc_max_executable_adverse_pct": 0.2,
+        "bounded_ioc_reward_headroom_r": 0.05,
+        "max_signal_emit_delay_seconds": 90,
+        "plan_ttl_minutes": 15,
+        "requested_margin_usdt": 20.0,
+        "max_margin_usdt": 30.0,
+        "requested_leverage": 10,
+        "estimated_cost_pct": 0.26,
+        "min_tp1_net_usdt": 0.5,
+        "require_refinement_data": true,
+        "exit_policy_id": "profit_lock_trail_v1",
+        "exit_policy_version": "2",
+        "exit_policy": {
+          "activation_r": 0.8,
+          "min_stop_step_r": 0.1,
+          "floor_tiers": [
+            {
+              "min_mfe_r": 0.8,
+              "protected_r": 0.2
+            },
+            {
+              "min_mfe_r": 1.2,
+              "protected_r": 0.6
+            },
+            {
+              "min_mfe_r": 1.8,
+              "protected_r": 1.2
+            },
+            {
+              "min_mfe_r": 2.5,
+              "protected_r": 1.9
+            }
+          ],
+          "atr": {
+            "period": 14,
+            "timeframe": "15m",
+            "mult": 1.8
+          },
+          "mfe_giveback": {
+            "starts_at_r": 2.5,
+            "lock_ratio": 0.75
+          },
+          "time_stop": {
+            "no_progress_bars": 6,
+            "min_progress_r": 0.4,
+            "action": "close"
+          }
+        }
+      }
+    }
+  ]
+}

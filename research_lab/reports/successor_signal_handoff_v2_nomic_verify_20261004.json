@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "V2 bounded full-plan hot handoff signal_outbox verified fill DIFFERENT risk 20261004",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2382,
+  "matches": [
+    {
+      "score": 0.6096144914627075,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-04T11:19:39.761638+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-04 — Bounded full-plan hot handoff; V4 dispatch still inactive\n\nCoverage32 consume_market now prepares full immutable same-close signal plans\nBEFORE the lossy UI/audit projection. signal_outbox_v2 publishes atomic/fsync\nbounded64-slot <=256KiB signal_plans.json under entry_v2_coverage runtime.\nOriginal "
+    },
+    {
+      "score": 0.4789373278617859,
+      "source_path": "docs/arch/cpc_successor_v1/SUCCESSOR_SIGNAL_HANDOFF_V2_20261004.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-04T11:19:39.301480+00:00",
+      "text": "# V2 tam plan yayını ve V4 fill sahiplik adaptörü\n\nTarih: 2026-10-04. Yetkili host .197:/mnt/SlotEng/Project/trading.\n\nBu aşama yeni bir Shadow/strateji servisi değil, mevcut Coverage32 beslemesinin\neksik tam-plan yayın bağlantısıdır. Demo dispatch henüz aktif değildir.\nCollector, V4 manager/sync/koruma, risk/config ve diğer projeler değiştirilmez."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "backup": "/mnt/SlotEng/Project/trading/backups/legacy_demo_namespace_20261008T224154Z",
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "tests": 43,
+  "skips": 0,
+  "network": "none",
+  "original_hashes": {
+    "test_successor_br_protection_demo.py": "45da96d3dabd53bd333f8a9ae81c656b1b700a214032c55d5c60a5644241a92b",
+    "test_successor_demo_roundtrip_v2.py": "8f49e501ec422a04f6489da23f3a881680eb899d67ef7689fa48b4be79d9b28b",
+    "test_successor_full_universe_demo.py": "0356e3e179cf79479f12abda1bec960e800492c1f7e9ceca9949899e81711220",
+    "test_successor_full_ui_demo.py": "0592d43c6a39cb8c7cb24afb0e041b73a18ec0f40806283bec7aa21e7f0813f1",
+    "test_successor_writer_namespace.py": "f9489a8982310cea3b59cac039fee023d58843ba3afb2585a6f7d23e2bbd8a7f"
+  },
+  "installed_hashes": {
+    "test_successor_br_protection_demo.py": "9762faed29bc25c20e3247e7e07f0f1ccc69e784721e5e29e6af4bd5b2fc5011",
+    "test_successor_demo_roundtrip_v2.py": "06c0507d4a399e40071f5b5432a92138bc84789cd0eb18bc944b9a3c6e5b0c08",
+    "test_successor_full_universe_demo.py": "f9623cf46dfcc043bd7f95b9924f1af55083ec16106452ab9c8c9893d251b830",
+    "test_successor_full_ui_demo.py": "aabdc0c3723f6d56b40c18a7cbb45e004beebecdf8aa260eeb9c6f405f5512cd",
+    "test_successor_writer_namespace.py": "4ccddede6175bc3902ad8241ae303e786053442787307c80f8bbeb77877dc312"
+  },
+  "boundary_hashes": {
+    "execution_layer_v4/successor_demo_consumer_v2.py": "ec7e28353f0e5da8bc8b5a13d075337f0e5348de6f9abb819d4a0551828136e4",
+    "execution_layer_v4/successor_demo_gateway_v2.py": "a7c292385d0c0fe3c7f9c49a3e4ee2a716b7a0ca329323a0e546d85c232944c5",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "66ae9cb5230d917090b1bbf8e1b0035579c412cb1d41529c953c6a45bed70aed",
+    "execution_layer_v4/src/successor_demo_transport_v2.py": "36ad483a3559deadb48f78e69f2f5a6e78741786d356eda77096074cf5b05b29",
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "boundary_unchanged": true,
+  "wrong_namespace_probes": {
+    "test_successor_br_protection_demo.py": {
+      "returncode": 1,
+      "rejected": true
+    },
+    "test_successor_demo_roundtrip_v2.py": {
+      "returncode": 1,
+      "rejected": true
+    },
+    "test_successor_full_universe_demo.py": {
+      "returncode": 1,
+      "rejected": true
+    },
+    "test_successor_full_ui_demo.py": {
+      "returncode": 1,
+      "rejected": true
+    }
+  },
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "restarts": 0,
+  "passed": true
+}

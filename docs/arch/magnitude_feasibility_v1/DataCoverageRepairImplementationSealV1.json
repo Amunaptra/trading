@@ -1,0 +1,40 @@
+{
+  "schema_version": "DataCoverageRepairImplementationSealV1",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "created_at": "2026-07-27",
+  "phase": "PRE_BUILD",
+  "review": {
+    "codex_adversarial_rounds": 3,
+    "final_verdict": "PASS_PRE_SEAL",
+    "live_tests_passed": 33,
+    "input_snapshot_files_verified": 12963,
+    "input_snapshot_bytes_verified": 1972725072
+  },
+  "files": {
+    "docs/arch/contracts/CostModelV1.yaml": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359",
+    "docs/arch/contracts/MarketRegimeV1.yaml": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af",
+    "docs/arch/magnitude_feasibility_v1/BackfillSymbolSetV1.json": "49f0b0ea4b3486c3ac15cd4425d47e8bb4fbaa6b84cac98432d300e75c39eeef",
+    "docs/arch/magnitude_feasibility_v1/DataCoverageRepairContractV1.yaml": "8e11b31f03261ddd9a486bb2c88bed90a2cd99d6fd0457a7b103ce944bb92c87",
+    "docs/arch/magnitude_feasibility_v1/ImplementationSealV1.json": "b5505e01ab4c07b1206916fdd3c84b66dc27eb71296c6613ba50c12496dafb5c",
+    "docs/arch/magnitude_feasibility_v1/InputSnapshotManifestV1.json": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "docs/arch/magnitude_feasibility_v1/MagnitudeFeasibilityContractV1.yaml": "f4c1e91cf5e1f0900b4dfff2e041f80dbc8a784be7f794b38ee9c924cf663fb8",
+    "research_lab/validation_harness/alpha_discovery_v1/__init__.py": "b416e1bb9250722c5da17bf8d15a1d1dd8d08eecf6f6896516855e7bb6a4945b",
+    "research_lab/validation_harness/alpha_discovery_v1/cost_horizon_adapter.py": "4200d0aa9646b0290d51ede76bb3556297c2a4d791123337db8ea5bb35ea929f",
+    "research_lab/validation_harness/alpha_discovery_v1/dataset_panel.py": "d3649d73a1748be095bd929089504368821335417089a07dfb5d4ef2ae1ecdc1",
+    "research_lab/validation_harness/alpha_discovery_v1/metrics_core.py": "326a2d068f00b617fda8bf4aa80d7222793637039db959a68b3d5c28235e7c7e",
+    "research_lab/validation_harness/alpha_discovery_v1/regime_panel.py": "03d890a0ec9b81817776d18ca9cf37f06ec48ae15d62c707893735d057d3ceb8",
+    "research_lab/validation_harness/magnitude_feasibility_v1/__init__.py": "9e546e53e225f62362be9ed39cab229dc73d6c0d1152768632b8e20f8c207046",
+    "research_lab/validation_harness/magnitude_feasibility_v1/backfill_fetch.py": "1c8c427fccaa96999336e43bcc2ceee8f0e98481d9727a711453ab183d544f95",
+    "research_lab/validation_harness/magnitude_feasibility_v1/coverage_merge.py": "59e31b3eb576ace153f2cd34af8b5a74a5476c8ee959f41ff7ffc958b5d0dcfc",
+    "research_lab/validation_harness/magnitude_feasibility_v1/integrity.py": "c15ee5f60560647cb6709f2d825fe3864527064cc66c7ab84fc8aa0de43722f1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/path_replay.py": "94305b454f6c301a47592733452c5088efbc181ecfd0d31dc2d408d2b135984f",
+    "research_lab/validation_harness/magnitude_feasibility_v1/report.py": "9ba1f5a80fad2ca47e43fe2203a37db0cc91129eea62a09bfda064e3cd624986",
+    "research_lab/validation_harness/magnitude_feasibility_v1/run_coverage_repaired.py": "403ab314566d766f516c64b8cd6d3998e66b5708dddba701781e7cb8d7202d41",
+    "research_lab/validation_harness/magnitude_feasibility_v1/run_feasibility.py": "f5914f0e00076ec786c997d6d49bcbd410beb0e1117f25906e4afdf09cd5b9df",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_backfill_fetch.py": "bfe07a6bcd49044a604b4a66fd38485fb5371ec483e2e857155bb365b27ad278",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_coverage_merge.py": "c57e62acf5cb242ececfdfffef8c26a02f32c83963be5fad405a7896ca2498f6",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_integrity.py": "51fe8a8b17c1c5d838e61c40d60282cec95ce6e783450acba5f384779e98884a",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_path_replay.py": "d9055c2899429289f9f490e1ecf0e3993e8395112f347c9412806a603db1023c"
+  }
+}

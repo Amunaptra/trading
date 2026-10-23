@@ -1,0 +1,396 @@
+{
+  "rows": [
+    {
+      "candidate": "8d1ef3aa1e3c3e9d5f8022bfb45f542cc02c2a116dab8a58a474a1c8f9e3d911",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "state": "EXACT_DEMO_LINKED_EXIT",
+      "check": {
+        "passed": true,
+        "errors": [],
+        "actual_algo_exit_link_proven": true,
+        "weighted_fill_price": "0.0343400",
+        "matched_fill_count": 1,
+        "trigger_to_order_update_ms": 14,
+        "trigger_clock_known": true
+      },
+      "algo": {
+        "algoId": 1000000234688533,
+        "clientAlgoId": "v4tp1_CTSIUSDT_58f363020865",
+        "symbol": "CTSIUSDT",
+        "side": "BUY",
+        "positionSide": "BOTH",
+        "orderType": "TAKE_PROFIT_MARKET",
+        "workingType": "MARK_PRICE",
+        "triggerPrice": "0.0341600",
+        "quantity": "2866",
+        "algoStatus": "FINISHED",
+        "actualOrderId": "397315869",
+        "actualPrice": "0.0343400",
+        "actualQty": "2866",
+        "createTime": 1791556511280,
+        "triggerTime": 1791556925073,
+        "updateTime": 1791556925131
+      },
+      "order": {
+        "orderId": 397315869,
+        "clientOrderId": "v4tp1_CTSIUSDT_58f363020865",
+        "symbol": "CTSIUSDT",
+        "side": "BUY",
+        "status": "FILLED",
+        "type": "MARKET",
+        "origType": "MARKET",
+        "workingType": "MARK_PRICE",
+        "reduceOnly": true,
+        "executedQty": "2866",
+        "avgPrice": "0.0343400",
+        "time": 1791556925079,
+        "updateTime": 1791556925087
+      },
+      "trades": [
+        {
+          "id": 71678198,
+          "orderId": 397315869,
+          "symbol": "CTSIUSDT",
+          "side": "BUY",
+          "qty": "2866",
+          "price": "0.0343400",
+          "realizedPnl": "0.83114000",
+          "commission": "0.03936737",
+          "commissionAsset": "USDT",
+          "time": 1791556925087,
+          "positionSide": "BOTH"
+        }
+      ]
+    },
+    {
+      "candidate": "73a16190b3c20109af1edfa7bedb6c3e4772421c4786d1499112ba6411681665",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "state": "EXACT_DEMO_LINKED_EXIT",
+      "check": {
+        "passed": true,
+        "errors": [],
+        "actual_algo_exit_link_proven": true,
+        "weighted_fill_price": "2.4415000",
+        "matched_fill_count": 1,
+        "trigger_to_order_update_ms": 30,
+        "trigger_clock_known": true
+      },
+      "algo": {
+        "algoId": 1000000234018033,
+        "clientAlgoId": "v4tp1_RAYSOLUSDT_c1e76ccb084d",
+        "symbol": "RAYSOLUSDT",
+        "side": "SELL",
+        "positionSide": "BOTH",
+        "orderType": "TAKE_PROFIT_MARKET",
+        "workingType": "MARK_PRICE",
+        "triggerPrice": "2.4605000",
+        "quantity": "41.6",
+        "algoStatus": "FINISHED",
+        "actualOrderId": "277692054",
+        "actualPrice": "2.44150000",
+        "actualQty": "41.6",
+        "createTime": 1791509106471,
+        "triggerTime": 1791515177049,
+        "updateTime": 1791515177144
+      },
+      "order": {
+        "orderId": 277692054,
+        "clientOrderId": "v4tp1_RAYSOLUSDT_c1e76ccb084d",
+        "symbol": "RAYSOLUSDT",
+        "side": "SELL",
+        "status": "FILLED",
+        "type": "MARKET",
+        "origType": "MARKET",
+        "workingType": "MARK_PRICE",
+        "reduceOnly": true,
+        "executedQty": "41.6",
+        "avgPrice": "2.44150000",
+        "time": 1791515177068,
+        "updateTime": 1791515177079
+      },
+      "trades": [
+        {
+          "id": 63799626,
+          "orderId": 277692054,
+          "symbol": "RAYSOLUSDT",
+          "side": "SELL",
+          "qty": "41.6",
+          "price": "2.4415000",
+          "realizedPnl": "2.33792000",
+          "commission": "0.05078320",
+          "commissionAsset": "USDT",
+          "time": 1791515177079,
+          "positionSide": "BOTH"
+        }
+      ]
+    },
+    {
+      "candidate": "cd73d89b3ee80711bd897fa5e184222f594412fdb0ed00c801a6c5f30734a45e",
+      "symbol": "WIFUSDT",
+      "side": "short",
+      "state": "EXACT_DEMO_LINKED_EXIT",
+      "check": {
+        "passed": true,
+        "errors": [],
+        "actual_algo_exit_link_proven": true,
+        "weighted_fill_price": "0.2163000",
+        "matched_fill_count": 1,
+        "trigger_to_order_update_ms": 12,
+        "trigger_clock_known": true
+      },
+      "algo": {
+        "algoId": 1000000233521783,
+        "clientAlgoId": "v4tp1_WIFUSDT_bcf6f7018101",
+        "symbol": "WIFUSDT",
+        "side": "BUY",
+        "positionSide": "BOTH",
+        "orderType": "TAKE_PROFIT_MARKET",
+        "workingType": "MARK_PRICE",
+        "triggerPrice": "0.2146000",
+        "quantity": "450.8",
+        "algoStatus": "FINISHED",
+        "actualOrderId": "332902063",
+        "actualPrice": "0.21630000",
+        "actualQty": "450.8",
+        "createTime": 1791471912453,
+        "triggerTime": 1791472747047,
+        "updateTime": 1791472747095
+      },
+      "order": {
+        "orderId": 332902063,
+        "clientOrderId": "v4tp1_WIFUSDT_bcf6f7018101",
+        "symbol": "WIFUSDT",
+        "side": "BUY",
+        "status": "FILLED",
+        "type": "MARKET",
+        "origType": "MARKET",
+        "workingType": "MARK_PRICE",
+        "reduceOnly": true,
+        "executedQty": "450.8",
+        "avgPrice": "0.21630000",
+        "time": 1791472747049,
+        "updateTime": 1791472747059
+      },
+      "trades": [
+        {
+          "id": 64525006,
+          "orderId": 332902063,
+          "symbol": "WIFUSDT",
+          "side": "BUY",
+          "qty": "450.8",
+          "price": "0.2163000",
+          "realizedPnl": "1.39748000",
+          "commission": "0.04875402",
+          "commissionAsset": "USDT",
+          "time": 1791472747059,
+          "positionSide": "BOTH"
+        }
+      ]
+    },
+    {
+      "candidate": "252d9c3bf3b8007f5e1b77336b066ee015968c8673aaac5a6a59d1d6f1862840",
+      "symbol": "UNIUSDT",
+      "side": "short",
+      "state": "EXACT_DEMO_LINKED_EXIT",
+      "check": {
+        "passed": true,
+        "errors": [],
+        "actual_algo_exit_link_proven": true,
+        "weighted_fill_price": "7.8210",
+        "matched_fill_count": 1,
+        "trigger_to_order_update_ms": 15,
+        "trigger_clock_known": true
+      },
+      "algo": {
+        "algoId": 1000000232095837,
+        "clientAlgoId": "v4tp1_UNIUSDT_adc30026a303",
+        "symbol": "UNIUSDT",
+        "side": "BUY",
+        "positionSide": "BOTH",
+        "orderType": "TAKE_PROFIT_MARKET",
+        "workingType": "MARK_PRICE",
+        "triggerPrice": "7.8120",
+        "quantity": "12",
+        "algoStatus": "FINISHED",
+        "actualOrderId": "479215783",
+        "actualPrice": "7.8210",
+        "actualQty": "12",
+        "createTime": 1791369914679,
+        "triggerTime": 1791385265049,
+        "updateTime": 1791385265120
+      },
+      "order": {
+        "orderId": 479215783,
+        "clientOrderId": "v4tp1_UNIUSDT_adc30026a303",
+        "symbol": "UNIUSDT",
+        "side": "BUY",
+        "status": "FILLED",
+        "type": "MARKET",
+        "origType": "MARKET",
+        "workingType": "MARK_PRICE",
+        "reduceOnly": true,
+        "executedQty": "12",
+        "avgPrice": "7.8210",
+        "time": 1791385265055,
+        "updateTime": 1791385265064
+      },
+      "trades": [
+        {
+          "id": 68303028,
+          "orderId": 479215783,
+          "symbol": "UNIUSDT",
+          "side": "BUY",
+          "qty": "12",
+          "price": "7.8210",
+          "realizedPnl": "1.74000000",
+          "commission": "0.03754080",
+          "commissionAsset": "USDT",
+          "time": 1791385265064,
+          "positionSide": "BOTH"
+        }
+      ]
+    },
+    {
+      "candidate": "37494d9cbcd763ebcfc83fd154b71161229d606d7edd4f005b37d01006d64d2f",
+      "symbol": "ZROUSDT",
+      "side": "short",
+      "state": "EXACT_DEMO_LINKED_EXIT",
+      "check": {
+        "passed": true,
+        "errors": [],
+        "actual_algo_exit_link_proven": true,
+        "weighted_fill_price": "2.2291000",
+        "matched_fill_count": 1,
+        "trigger_to_order_update_ms": 25,
+        "trigger_clock_known": true
+      },
+      "algo": {
+        "algoId": 1000000231666489,
+        "clientAlgoId": "v4tp1_ZROUSDT_862ac27cfe1e",
+        "symbol": "ZROUSDT",
+        "side": "BUY",
+        "positionSide": "BOTH",
+        "orderType": "TAKE_PROFIT_MARKET",
+        "workingType": "MARK_PRICE",
+        "triggerPrice": "2.2060000",
+        "quantity": "44.1",
+        "algoStatus": "FINISHED",
+        "actualOrderId": "262129728",
+        "actualPrice": "2.22910000",
+        "actualQty": "44.1",
+        "createTime": 1791336613430,
+        "triggerTime": 1791338476051,
+        "updateTime": 1791338476148
+      },
+      "order": {
+        "orderId": 262129728,
+        "clientOrderId": "v4tp1_ZROUSDT_862ac27cfe1e",
+        "symbol": "ZROUSDT",
+        "side": "BUY",
+        "status": "FILLED",
+        "type": "MARKET",
+        "origType": "MARKET",
+        "workingType": "MARK_PRICE",
+        "reduceOnly": true,
+        "executedQty": "44.1",
+        "avgPrice": "2.22910000",
+        "time": 1791338476060,
+        "updateTime": 1791338476076
+      },
+      "trades": [
+        {
+          "id": 75802667,
+          "orderId": 262129728,
+          "symbol": "ZROUSDT",
+          "side": "BUY",
+          "qty": "44.1",
+          "price": "2.2291000",
+          "realizedPnl": "0.82908000",
+          "commission": "0.04915165",
+          "commissionAsset": "USDT",
+          "time": 1791338476076,
+          "positionSide": "BOTH"
+        }
+      ]
+    },
+    {
+      "candidate": "41602df13ac1b5c2d4d14cdcd5398d64fc275de1d8192fb8878fcbb9e069009a",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "state": "EXACT_DEMO_LINKED_EXIT",
+      "check": {
+        "passed": true,
+        "errors": [],
+        "actual_algo_exit_link_proven": true,
+        "weighted_fill_price": "0.0487000",
+        "matched_fill_count": 1,
+        "trigger_to_order_update_ms": 15,
+        "trigger_clock_known": true
+      },
+      "algo": {
+        "algoId": 1000000231550659,
+        "clientAlgoId": "v4tp1_AINUSDT_b7eda5bf887b",
+        "symbol": "AINUSDT",
+        "side": "SELL",
+        "positionSide": "BOTH",
+        "orderType": "TAKE_PROFIT_MARKET",
+        "workingType": "MARK_PRICE",
+        "triggerPrice": "0.0504700",
+        "quantity": "2063",
+        "algoStatus": "FINISHED",
+        "actualOrderId": "244737712",
+        "actualPrice": "0.0487000",
+        "actualQty": "2063",
+        "createTime": 1791329412375,
+        "triggerTime": 1791331261056,
+        "updateTime": 1791331261111
+      },
+      "order": {
+        "orderId": 244737712,
+        "clientOrderId": "v4tp1_AINUSDT_b7eda5bf887b",
+        "symbol": "AINUSDT",
+        "side": "SELL",
+        "status": "FILLED",
+        "type": "MARKET",
+        "origType": "MARKET",
+        "workingType": "MARK_PRICE",
+        "reduceOnly": true,
+        "executedQty": "2063",
+        "avgPrice": "0.0487000",
+        "time": 1791331261060,
+        "updateTime": 1791331261071
+      },
+      "trades": [
+        {
+          "id": 69515804,
+          "orderId": 244737712,
+          "symbol": "AINUSDT",
+          "side": "SELL",
+          "qty": "2063",
+          "price": "0.0487000",
+          "realizedPnl": "1.11402000",
+          "commission": "0.05023405",
+          "commissionAsset": "USDT",
+          "time": 1791331261071,
+          "positionSide": "BOTH"
+        }
+      ]
+    }
+  ],
+  "observed_at": "2026-10-10T23:42:13.293461+00:00",
+  "basis_sha256": "832cbc01ec6624b6e28303a4fa3d91d5394d22541cb284f3372e1b4d4754c370",
+  "implementation_sha256": "f2e6ec8d6726e094f67f25e22cfe5e6a14fbfd729e46fcc4fd11435b76970109",
+  "signed_demo_gets": 18,
+  "request_counts": {
+    "/fapi/v1/algoOrder": 6,
+    "/fapi/v1/order": 6,
+    "/fapi/v1/userTrades": 6
+  },
+  "exchange_writes": 0,
+  "financial_writes": 0,
+  "environment": "binance_futures_demo",
+  "historical_exit_contract_quotes_available": false,
+  "economic_validation": false
+}

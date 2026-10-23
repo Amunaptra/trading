@@ -1,0 +1,141 @@
+schema_version: FalsifiabilityCardV1
+hypothesis_id: funding_carry_persistence_v1
+author: Codex (OpenAI)
+date: 2026-08-09
+status: CLOSED_PREBUILD_REJECTED
+authority: MEASUREMENT_SCOPE_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+
+references:
+  spec: HypothesisSpecV1.yaml
+  measurement_contract: ../../contracts/FundingCarryMeasurementContractV1.yaml
+  prior_scope: ScopeV1.md
+
+claim: >
+  A fixed, point-in-time positive-funding persistence rule produces positive net
+  return on unlevered locked capital for long Spot plus short USD-M perpetual
+  after basis PnL, four taker fills, adverse spread/slippage, and legging stress.
+
+required_observables:
+  spot_1m_ohlcv:
+    current_live_lake: ABSENT
+    official_historical_source_available: PASS
+    source: Binance public daily Spot kline archive
+  spot_agg_trades:
+    current_live_lake: ABSENT
+    official_historical_source_available: PASS
+    source: Binance public daily Spot aggTrades archive
+  perpetual_1m_ohlcv:
+    current_live_lake: ABSENT
+    measured_existing_timeframes: [5m, 15m, 1h, 4h]
+    derivation_from_5m: FORBIDDEN
+    official_historical_source_available: PASS
+  perpetual_agg_trades:
+    current_live_lake: ABSENT
+    official_historical_source_available: PASS
+  funding_events:
+    current_live_lake: PASS
+    measured_inventory_note: prior review found 1964 parquet files and seven monthly partitions for the five-symbol cohort
+  historical_bid_ask_and_queue:
+    current_live_lake: ABSENT
+    treatment: frozen_conservative_bound_only
+
+identifiability:
+  signal_lookahead_free: PASS_BY_CONTRACT
+  direction_deterministic: PASS
+  funding_event_time_direct: PASS
+  spot_event_time_direct: PASS_AFTER_INGESTION
+  four_fill_cost_exact: FAIL_PROXY_BOUND_ONLY
+  two_leg_atomic_fill_observable: FAIL_BOUND_ONLY
+  primary_return_denominator_defined: PASS
+
+v4_applicability:
+  status: FAIL_CURRENT_ARCHITECTURE
+  reason: >
+    The hypothesis requires a two-leg parent order, matched base quantity,
+    legging-failure unwind, and joint lifecycle. Sending only the perpetual leg
+    to current one-way V4 would convert carry into directional risk.
+  consequence: no_V4_or_exchange_binding
+
+sample_capacity:
+  funding_history: PASS_EXISTING
+  spot_history: NOT_INGESTED
+  exact_opportunity_count: UNKNOWN_UNTIL_MANIFEST
+  split_boundaries: UNFROZEN_UNTIL_SPOT_COVERAGE_MEASURED
+
+cost_completeness:
+  fees: PASS_FROZEN_CONSERVATIVE
+  spread_slippage: PASS_CONSERVATIVE_BOUND_NOT_DIRECT
+  basis_pnl: PASS_AFTER_SPOT_INGESTION
+  funding_cashflow: PASS_EXISTING
+  legging: PASS_CONSERVATIVE_1M_BOUND_NOT_DIRECT
+  borrow_cost: NOT_APPLICABLE_FULLY_FUNDED_SPOT_LONG
+  transfer_cost: ZERO_ONLY_IF_SAME_BINANCE_ACCOUNT_OTHERWISE_EXCLUDE
+
+pre_registered_falsifier: >
+  Reject if capacity fails, gross funding cannot cover four-fill costs, net
+  expectancy 95 percent lower bound is not above zero, PF is below 1.15, the
+  result fails 1.5x cost stress, basis losses dominate, or one symbol/week
+  carries the result.
+
+current_verdict:
+  value: REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE
+  reasons:
+    - 2669_funding_events_measured
+    - 821_three_positive_windows_measured
+    - zero_windows_cover_fee_only_cost
+    - zero_windows_cover_full_frozen_cost
+    - best_window_covers_only_45_57_percent_of_full_cost
+    - market_data_download_cannot_create_an_entry_eligible_under_frozen_rule
+  bounded_next_build:
+    - ingest_checksum_verified_daily_spot_1m_klines_for_fixed_five_symbols
+    - ingest_checksum_verified_daily_spot_aggTrades_for_fixed_five_symbols
+    - ingest_checksum_verified_daily_usdm_1m_klines_for_fixed_five_symbols
+    - ingest_checksum_verified_daily_usdm_aggTrades_for_fixed_five_symbols
+    - normalize_post_2025_microsecond_timestamps
+    - build_spot_REST_parity_report
+    - measure_overlap_and_freeze_walk_forward_boundaries
+  bounded_next_build_status: NOT_RUN_PREBUILD_GATE_FAILED
+  explicitly_not_authorized:
+    - harness_implementation
+    - runtime_or_config_change
+    - V4_binding
+    - exchange_orders
+    - capital_allocation
+
+codex_countersign:
+  contract_determinism: PASS_DRAFT
+  data_availability: MEASUREMENT_BUILD_REQUIRED
+  economic_distinctness: PASS_STRUCTURAL_NOT_DIRECTIONAL
+  execution_applicability: REJECT_CURRENT_V4
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >
+    The mechanism is economically identifiable and materially different from
+    the falsified directional hypotheses. The current dataset cannot honestly
+    validate it. A narrow Spot measurement build is required before any seal or
+    harness decision. This is not a strategy approval.
+  signed_by: Codex (OpenAI)
+  signed_at: 2026-08-09T15:20:00Z
+
+measurement_build_result:
+  operator_seal: MEASUREMENT_BUILD_SEAL.json
+  operator_seal_sha256: 125cfd127e1f912591d4aa1c1d230dced76e84002a51c702e33ef5b45a5def40
+  report: ../../../../research_lab/validation_harness/funding_carry_v1/measurement_build/prebuild_gate_report.json
+  report_file_sha256: 899f32e25960475e583445cf60968de3c8e54c63f374a6a8f215113af4bfa1ef
+  report_payload_sha256: 7476036412128a927a91831e6ff30aca4ab9382b091d833017bba39a6415e446
+  signature_file_sha256: 99d2262ad9621cd04e64d3485db7e406730fb10203b8e4f93417399629b03df4
+  funding_events: 2669
+  three_positive_windows: 821
+  fee_only_pass_windows: 0
+  full_cost_pass_windows: 0
+  independent_full_cost_pass_windows: 0
+  fee_only_cost_fraction: 0.003
+  full_cost_fraction: 0.0062
+  maximum_projected_gross_funding_fraction: 0.00282534
+  maximum_full_cost_coverage_ratio: 0.4557
+  outcomes_read: false
+  market_data_downloaded: false
+  v4_or_exchange_touched: false
+  verdict: REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE
+  signed_by: Codex (OpenAI)
+  signed_at: 2026-08-09T20:40:00Z

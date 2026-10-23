@@ -1,0 +1,40 @@
+{
+  "schema_version": "MagnitudeFeasibilityFalsifiabilityCardV1",
+  "status": "OPERATOR_SEALED_DEMO_OFFLINE",
+  "authority": "2026-07-27 operator confirmation: all Binance/V4 execution is demo and work may continue",
+  "question": "Is +1 USDT before -1 USDT path magnitude sufficiently available at fixed 200 USDT notional under the frozen conservative cost bound?",
+  "falsifiers": [
+    "no single cohort conjunctively passes capacity, exclusion, conservative pair-rate >=0.20 and conservative UTC-day CI lower >=0.15",
+    "capacity below the frozen anchor/day/regime minima",
+    "funding or total exclusions at or above 0.10 without a constrained verdict",
+    "any future-data use in membership, entry, funding cadence or regime join",
+    "winner-side selection represented as executable performance"
+  ],
+  "interpretation": {
+    "pass": "Magnitude exists often enough to justify a separate direction-selection hypothesis; no edge is proven.",
+    "fail": "The +1 USDT target is too scarce under the frozen horizon/cost/account constraints.",
+    "forbidden": "No V4 candidate, order, Shadow mirror or capital action may be derived from this card."
+  },
+  "operator_seal": {
+    "verdict_authority": "OFFLINE_BASE_RATE_ONLY",
+    "planned_notional_usdt": 200.0,
+    "target_net_usdt": 1.0,
+    "loss_barrier_net_usdt": -1.0,
+    "cohorts": ["15m_to_1h", "1h_to_4h"],
+    "funding_rule": "rule_A_exclude_FIXED_HORIZON",
+    "stamp": "NOT_PROMOTION_ELIGIBLE"
+  },
+  "codex_pre_run": {
+    "status": "PASS_PRE_RUN_ROUND_3",
+    "status_note": "Round-1/2/3 blockers closed; first invocation failed before results on live parquet append drift, then immutable pre-run input snapshot was frozen; Claude read-only review PASS.",
+    "contract_sha256": "f4c1e91cf5e1f0900b4dfff2e041f80dbc8a784be7f794b38ee9c924cf663fb8",
+    "notes": "Verdict is per-cohort conjunctive and uses conservative pair denominator; excluded attempts are row-level failures; oracle cycle is diagnostic only; implementation and input snapshot seals are mandatory.",
+    "signature": "Codex-2026-07-27-pre-run"
+  },
+  "post_run": {
+    "status": "PENDING",
+    "report_sha256": null,
+    "independent_recalculation": null,
+    "signature": null
+  }
+}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Execution V3 UI{% endblock %}
+{% block content %}
+<section class="section">
+  <div class="section-head">
+    <h1>Execution V3</h1>
+    <button class="btn" onclick="loadExecution()">Yenile</button>
+  </div>
+  <div class="grid" id="executionCards"></div>
+</section>
+<section class="section">
+  <div class="section-head">
+    <h2>Son Kapananlar</h2>
+    <span class="mini" id="closedInfo"></span>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Symbol</th><th>Engine</th><th>TF</th><th>Outcome</th><th>Entry</th><th>Last</th><th>Realized USDT</th><th>R</th><th>Closed</th></tr></thead>
+      <tbody id="closedRows"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="/static/app.js"></script>
+<script>loadExecution(); setInterval(loadExecution, 5000);</script>
+{% endblock %}

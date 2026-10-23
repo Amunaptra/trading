@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/MarketContextV1.schema.json",
+  "title": "MarketContextV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "context_id",
+    "symbol",
+    "event_time_ms",
+    "direction",
+    "trendiness",
+    "volatility",
+    "direction_score",
+    "trendiness_score",
+    "context_confidence_score",
+    "valid",
+    "version",
+    "feature_snapshot_ref",
+    "invalid_reasons"
+  ],
+  "properties": {
+    "schema_version": {"const": "MarketContextV1"},
+    "context_id": {"type": "string", "minLength": 16},
+    "symbol": {"enum": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "LINKUSDT", "ADAUSDT", "AVAXUSDT", "SUIUSDT"]},
+    "event_time_ms": {"type": "integer", "minimum": 1},
+    "direction": {"enum": ["UP", "DOWN", "NEUTRAL"]},
+    "trendiness": {"enum": ["TRENDING", "RANGING", "TRANSITION"]},
+    "volatility": {"enum": ["COMPRESSED", "NORMAL", "EXPANDED", "SHOCK"]},
+    "direction_score": {"type": "number"},
+    "trendiness_score": {"type": "number", "minimum": 0},
+    "context_confidence_score": {"type": "number", "minimum": 0, "maximum": 1},
+    "valid": {"type": "boolean"},
+    "version": {"type": "string", "minLength": 1},
+    "feature_snapshot_ref": {"type": "string", "minLength": 1},
+    "invalid_reasons": {"type": "array", "items": {"type": "string"}}
+  }
+}

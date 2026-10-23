@@ -1,0 +1,192 @@
+schema_version: FalsifiabilityCardV1
+status: CODEX_COUNTERSIGNED_MEASUREMENT_BUILD_REQUIRED
+hypothesis_id: trend_continuation_pullback_v1
+card_version: v1
+
+provenance:
+  drafted_by: "Claude (Fable 5)"
+  drafted_date: "2026-07-24"
+  authority: "docs/arch/ADR-001-claude-codex-thread.md — Turn 4 OPERATOR SEAL"
+  schema_origin: "Turn 2 — CODEX (FalsifiabilityCardV1 proposal, adopted verbatim)"
+  companion_spec: "docs/arch/HypothesisSpecV1-trend_continuation_pullback_v1.yaml"
+
+economic_thesis: >
+  Weak momentum-persistence / late-entry liquidity-provision effect after a
+  4h-aligned 1h expansion, captured on the first controlled pullback's
+  closed-candle reclaim/continuation. See companion HypothesisSpecV1 for full
+  thesis text; not duplicated here beyond this summary to avoid drift.
+
+counterparty_and_payment: >
+  Capitulating pullback-side sellers / late shorts fading the expansion are
+  stopped out or reclaimed through on the confirming close; the payoff is the
+  continuation move net of pessimistic taker fill, spread, fee, and funding
+  carry. No maker-fill or queue-position assumption.
+
+payoff_mechanism: >
+  Entry on next-event pessimistic taker fill after closed-candle reclaim
+  confirmation; frozen invalidation/exit geometry (thresholds TBD, to be
+  frozen in StrategyManifestV1 before OOS unlock, per HypothesisSpecV1).
+
+required_observables:
+  - name: "1h closed kline (OHLCV)"
+    source: "REQUIRES_CODEX_LIVE_VERIFICATION — collector kline store, closed-bar aggregation; concrete table/coverage to be confirmed"
+    event_time_semantics: "REQUIRES_CODEX_LIVE_VERIFICATION — must confirm event_time vs observed_at are both recorded and closed-bar status is unambiguous"
+    resolution: "1h"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION — historical depth and gap-freedom over candidate universe"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "direct"
+  - name: "4h closed kline (OHLCV, direction filter)"
+    source: "REQUIRES_CODEX_LIVE_VERIFICATION — same store as 1h, 4h aggregation"
+    event_time_semantics: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    resolution: "4h"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "direct"
+  - name: "15m closed kline (context only, not authority)"
+    source: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    event_time_semantics: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    resolution: "15m"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "direct"
+  - name: "ATR (volatility / stop-geometry input)"
+    source: "derived from closed OHLCV; formula to be frozen in StrategyManifestV1"
+    event_time_semantics: "inherits underlying kline's closed-bar status; no lookahead if computed strictly from closed bars"
+    resolution: "matches whichever timeframe it is computed on (1h expected)"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION (depends on underlying kline coverage)"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "direct (deterministic function of direct observable)"
+  - name: "spread / quote at candidate/entry time"
+    source: "REQUIRES_CODEX_LIVE_VERIFICATION — quote/orderbook snapshot availability at historical entry timestamps"
+    event_time_semantics: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    resolution: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "REQUIRES_CODEX_LIVE_VERIFICATION (direct if historical quote exists, else proxy from spread model)"
+  - name: "open interest (OI) context"
+    source: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    event_time_semantics: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    resolution: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "direct (used as context filter only, not sole trigger)"
+  - name: "funding rate context"
+    source: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    event_time_semantics: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    resolution: "REQUIRES_CODEX_LIVE_VERIFICATION (typical 8h funding interval)"
+    coverage: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    freshness: "REQUIRES_CODEX_LIVE_VERIFICATION"
+    direct_or_proxy: "direct (used as cost-side carry input and context, not a directional signal — directional funding role belongs to the separate funding-extreme MR candidate, not this hypothesis)"
+
+execution_dependencies:
+  queue_position: false
+  partial_fill: false
+  latency: "next-event pessimistic taker fill assumed; exact latency-to-fill sensitivity REQUIRES_CODEX_LIVE_VERIFICATION"
+  cross_venue_legging: false
+  borrow_or_transfer: false
+  account_fee_tier: "REQUIRES_CODEX_LIVE_VERIFICATION — must confirm which fee tier the cost model applies (demo vs live account tier may differ)"
+
+identifiability:
+  entry_observable_without_lookahead: true
+  exit_order_resolvable: true
+  same_bar_ambiguity_policy: "pessimistic resolution only, no optimistic tie-break (hard rule 3)"
+  counterfactual_fill_model: "pessimistic taker fill on next event after closed-candle confirmation; no maker-fill counterfactual assumed"
+
+cost_completeness: >
+  Requires the versioned replay/cost contract (K1 item 4) to supply spread,
+  fee, slippage, and funding-carry components before any net-edge number is
+  reported. This card does not itself assert cost completeness; it asserts
+  that cost completeness is a hard precondition for any PASS decision
+  (hard rule 2).
+
+# ---------------------------------------------------------------------------
+# GUARD 2 (Turn 3 — CLAUDE): the real obstacle is sample_capacity, not
+# observability, and it must be quantified BEFORE the operator seal.
+# ---------------------------------------------------------------------------
+sample_capacity:
+  guard_2_note: >
+    This hypothesis will most likely read PASS_OBSERVABLE on the
+    identifiability/execution_dependencies sections above (all variables live
+    on closed klines, no queue/partial-fill/legging/borrow dependency).
+    That is necessary but NOT sufficient. The promotion gate requires
+    >=200 sealed-OOS trades, >=3 regimes, and >=20 independent days
+    (Turn3-CLAUDE / DURUM). Whether the current collector/kline history
+    (LLM-lab closures from ~2026-06-25; kline bootstrap ~87k bars, per prior
+    memory) yields that many independent expansion-pullback events AFTER
+    purged walk-forward + embargo is UNKNOWN and must not be assumed. This
+    section is deliberately left as counts-to-be-verified rather than an
+    invented number.
+  expected_events: "REQUIRES_CODEX_LIVE_VERIFICATION — count of qualifying closed-bar expansion+pullback+reclaim occurrences over available history, per-instrument and aggregate"
+  independent_days: "REQUIRES_CODEX_LIVE_VERIFICATION — count of independent (non-overlapping / embargo-respecting) days containing at least one qualifying event"
+  expected_regimes: "REQUIRES_CODEX_LIVE_VERIFICATION — regime segmentation and count of distinct regimes represented in the qualifying event set"
+  gate_reference: ">=200 sealed-OOS trades, >=3 regimes, >=20 independent days (promotion gate, Turn3-CLAUDE / DURUM)"
+  decision_if_insufficient: >
+    If Codex's live count comes back below the gate, the correct output is
+    INSUFFICIENT_CAPACITY (a forward-wait decision), not a relaxed threshold
+    and not a false PASS (hard rule 4).
+
+domain_gap:
+  demo_vs_live: "REQUIRES_CODEX_LIVE_VERIFICATION — this setup uses only closed-kline/derived inputs, so demo/live divergence risk is expected to be low relative to microstructure hypotheses, but must be confirmed, not assumed"
+  historical_vs_realtime: "REQUIRES_CODEX_LIVE_VERIFICATION — confirm historical kline aggregation matches realtime aggregation logic (no differing bar-close semantics between backfill and live path)"
+  proxy_sensitivity: "N/A for core trigger observables (all direct); spread/OI/funding proxy sensitivity REQUIRES_CODEX_LIVE_VERIFICATION where marked above"
+
+pre_registered_falsifier: >
+  REJECTED if, after full pessimistic cost application (hard rule 2) and
+  independence-aware evaluation (session/day/regime clustering, not raw
+  trade count), the strategy's net-of-cost edge is not distinguishable from
+  the all-candidate / no-trade baseline, OR if the result only survives under
+  an optimistic same-bar assumption (disallowed by hard rule 3). Per Guard 1,
+  this outcome is an expected and acceptable one, not evidence the harness is
+  broken.
+
+decision:
+  status: MEASUREMENT_BUILD_REQUIRED
+  reasons:
+    - "Core closed-kline trigger observability is provisionally supported: the lake has 509 symbols for 1h/4h and 76/77 current-universe symbols have both timeframes."
+    - "No append-only point-in-time universe history exists; replaying the current dynamic universe backward would introduce selection/survivorship leakage."
+    - "Historical quote/spread data is absent; only the current bounded quote snapshot exists, so a frozen conservative cost bound is required."
+    - "Kline Parquet has open_time/close_time but not observed_at/received_at/closed/source and can contain the still-open trailing bar; a sealed close-time availability contract is required."
+    - "Funding/OI coverage is incomplete and needs an explicit optional-context or universe-restriction policy."
+    - "Qualifying sample capacity cannot be counted while setup thresholds, opportunity dedupe/embargo, regime definition and sealed split remain TBD."
+
+codex_counter_signature:
+  reviewer: "Codex (GPT-5)"
+  reviewed_date: "2026-07-24"
+  evidence_report: "docs/arch/CodexLiveDataCounterSignatureV1-trend_continuation_pullback_v1.md"
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  live_evidence:
+    universe:
+      observed_at: "2026-07-24T09:36:27.685410+00:00"
+      mode: opportunity_mix_plus_dynamic
+      selected_symbols: 77
+      engine_symbols: 74
+      append_only_universe_history: false
+      lake_symbols_with_1h: 509
+      lake_symbols_with_4h: 509
+    kline_current_universe:
+      symbols_with_15m: 76
+      symbols_with_1h: 76
+      symbols_with_4h: 76
+      missing_symbol: QTUMUSDT
+      union_calendar_days: 164
+      rows_15m: 1092484
+      rows_1h: 271476
+      rows_4h: 68332
+    historical_quote_spread:
+      available: false
+      current_quote_snapshot_symbols: 77
+    funding:
+      symbols_with_data: 75
+      rows: 42624
+    open_interest:
+      symbols_with_data: 75
+      rows: 635486
+  unresolved_before_pass:
+    - "Freeze setup thresholds and exit horizon without reading OOS outcomes."
+    - "Define a leakage-safe point-in-time universe."
+    - "Freeze close_time/as_of filtering, gap, dedupe, revision and dataset-hash rules."
+    - "Freeze a conservative historical spread/slippage/fee contract."
+    - "Choose an explicit funding/OI missingness policy."
+    - "Freeze regime and purged split/embargo definitions, then measure capacity."
+  implementation_authority: false
+  signature: "Codex (GPT-5), read-only counter-signature"

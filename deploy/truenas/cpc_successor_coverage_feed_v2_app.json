@@ -1,0 +1,80 @@
+{
+  "app_name": "trading-entry-v2",
+  "custom_app": true,
+  "custom_compose_config": {
+    "services": {
+      "feed": {
+        "image": "trading-runtime:20260902",
+        "pull_policy": "never",
+        "restart": "on-failure:3",
+        "working_dir": "/srv/ai-server/trading",
+        "command": [
+          "python3",
+          "-m",
+          "research_lab.cpc_successor_v1.run_coverage_feed_v2",
+          "--root",
+          "/srv/ai-server/trading",
+          "--membership",
+          "/srv/ai-server/trading/research_lab/config/cpc_successor_coverage_membership_v2.json",
+          "--run-coverage"
+        ],
+        "environment": {
+          "PYTHONDONTWRITEBYTECODE": "1",
+          "PYTHONUNBUFFERED": "1",
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1"
+        },
+        "mem_limit": "512m",
+        "cpus": 1,
+        "pids_limit": 64,
+        "read_only": true,
+        "tmpfs": [
+          "/tmp:rw,noexec,nosuid,size=32m,mode=1777"
+        ],
+        "volumes": [
+          "/mnt/SlotEng/Project/trading/research_lab/cpc_successor_v1:/srv/ai-server/trading/research_lab/cpc_successor_v1:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/alpha_program_v1:/srv/ai-server/trading/research_lab/alpha_program_v1:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/config/cpc_successor_entry_feed_pilot_v2.json:/srv/ai-server/trading/research_lab/config/cpc_successor_entry_feed_pilot_v2.json:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/config/cpc_successor_entry_window_v2.json:/srv/ai-server/trading/research_lab/config/cpc_successor_entry_window_v2.json:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/config/cpc_successor_market_scheduler_v2.json:/srv/ai-server/trading/research_lab/config/cpc_successor_market_scheduler_v2.json:ro",
+          "/mnt/SlotEng/Project/trading/data_lake/cache:/srv/ai-server/trading/data_lake/cache:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/runtime:/srv/ai-server/trading/research_lab/runtime:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/runtime/entry_v2_coverage:/srv/ai-server/trading/research_lab/runtime/entry_v2_coverage:rw",
+          "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/entry_v2_coverage:/srv/ai-server/trading/data_lake/cpc_successor/entry_v2_coverage:rw",
+          "/mnt/SlotEng/Project/trading/research_lab/runtime/entry_v2_pilot/empty-v4:/srv/ai-server/trading/execution_layer_v4:ro",
+          "/mnt/SlotEng/Project/trading/execution_layer_v4/src:/srv/ai-server/trading/execution_layer_v4/src:ro",
+          "/mnt/SlotEng/Project/trading/execution_layer_v4/config/settings.json:/srv/ai-server/trading/execution_layer_v4/config/settings.json:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/config/cpc_successor_coverage_resources_v2.json:/srv/ai-server/trading/research_lab/config/cpc_successor_coverage_resources_v2.json:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/config/cpc_successor_coverage_feed_v2.json:/srv/ai-server/trading/research_lab/config/cpc_successor_coverage_feed_v2.json:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/config/cpc_successor_coverage_membership_v2.json:/srv/ai-server/trading/research_lab/config/cpc_successor_coverage_membership_v2.json:ro"
+        ],
+        "logging": {
+          "driver": "json-file",
+          "options": {
+            "max-size": "5m",
+            "max-file": "2"
+          }
+        },
+        "security_opt": [
+          "no-new-privileges:true"
+        ],
+        "cap_drop": [
+          "ALL"
+        ],
+        "healthcheck": {
+          "test": [
+            "CMD",
+            "python3",
+            "-c",
+            "import json,time; p=json.load(open('/srv/ai-server/trading/research_lab/runtime/entry_v2_coverage/status.json')); assert p['schema_version']=='CPCSuccessorCoverageStatusV2' and p['orders_enabled'] is False and p['execution_authority']=='NONE' and p['health_state']!='STOPPED' and 0<=time.time()*1000-p['generated_at_ms']<20000"
+          ],
+          "interval": "10s",
+          "timeout": "3s",
+          "start_period": "30s",
+          "retries": 3
+        },
+        "stop_grace_period": "25s"
+      }
+    }
+  }
+}

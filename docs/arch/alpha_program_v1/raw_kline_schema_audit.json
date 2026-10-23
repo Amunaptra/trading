@@ -1,0 +1,27 @@
+{
+  "schema_version": "raw_kline_schema_audit_v1",
+  "audited_at": "2026-08-17",
+  "scope": "research-only core-10 monthly USD-M 1h kline archive",
+  "runtime_authority": "NONE",
+  "result": "FIELDS_PRESENT_IN_LIVE_ARCHIVE_AND_CANONICAL_READER",
+  "canonical_columns": [
+    "open_time", "open", "high", "low", "close", "volume", "close_time",
+    "quote_volume", "count", "taker_buy_volume",
+    "taker_buy_quote_volume", "ignore"
+  ],
+  "order_flow_proxy_fields": [
+    "count", "taker_buy_volume", "taker_buy_quote_volume", "quote_volume"
+  ],
+  "live_sample": {
+    "host": "192.168.8.61",
+    "path": "/srv/ai-server/trading/data_lake/raw/binance_um/monthly/klines/BTCUSDT/1h/BTCUSDT-1h-2025-02.zip",
+    "header_verified": true,
+    "first_row_open_time": 1738368000000
+  },
+  "canonical_reader": "research_lab/alpha_program_v1/historical_dataset.py",
+  "limitations": [
+    "This audit proves the raw schema, not predictive edge.",
+    "The sealed archive is 1h; a pre-registered 15m order-flow study needs 15m kline or aggTrades data.",
+    "Aggressor side derived from kline taker-buy fields is a coarse bucket proxy, not order-level flow."
+  ]
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh CPC EXPLOSION V2 cohort evidence every five minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/5:45
+Persistent=true
+RandomizedDelaySec=0
+Unit=cpc-explosion-v2-cohort.service
+
+[Install]
+WantedBy=timers.target

@@ -1,0 +1,76 @@
+{
+  "schema_version": "ProductionPublicCoverageRepairSealV2_1_1",
+  "status": "OPERATOR_SEALED",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "sealed_at_utc": "2026-07-28T06:18:43Z",
+  "operator_instruction": {
+    "text": "neredeyiz simdi ne yaptik ne yapicaz sorularini cevapla ve devam et",
+    "interpretation": "Authorize the reviewed V2.1.1 exact-header and bounded-partial-resume addendum, followed by the remaining offline validation run only.",
+    "received_at": "2026-07-28"
+  },
+  "scope": {
+    "purpose": "Accept only the two sealed exact Binance Vision headers at all three V2.1.1 parser call sites and resume only the remaining keys in the frozen AERGO completion plan.",
+    "remaining_aergo_units": 94,
+    "fresh_funding_symbols_after_kline_completion": 464,
+    "capital_connection": "FORBIDDEN",
+    "v4_connection": "FORBIDDEN",
+    "shadow_connection": "FORBIDDEN",
+    "collector_or_chronos_change": "FORBIDDEN",
+    "runtime_or_service_change": "FORBIDDEN"
+  },
+  "sealed_artifacts": {
+    "addendum": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairAddendumV2_1_1.yaml",
+      "sha256": "63b1f401506d5acb7d9505976d7ed36bbcd0aa6c3a5063830254c929afe5189e"
+    },
+    "card_preseal": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairCardV2_1_1.yaml",
+      "sha256": "74f94a0ce0da99422efbd611e653bce279098df0f7f1e188850c641a3cec0c60"
+    },
+    "vision_header_evidence": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicVisionHeaderEvidenceV2_1_1.json",
+      "sha256": "b4afee89bca6584f3980079ca63bbfd678f26056a0e3dcf078d09180c60c0170"
+    }
+  },
+  "inherited_seals": {
+    "v2_1_operator_seal_sha256": "94231dbba5f2d835e76d1f72e2eaaf229192bdb9cc0b221e29ee8353a9e11ae5",
+    "v2_1_implementation_seal_sha256": "66e56c3453d6d755bd061b3e381e0232379647c7025f9157411742dfcd701d19",
+    "frozen_v2_fetch_sha256": "ea674d7247be85a115dd3a9f23f11b571dc5e979c0d8dd8f6b7d1e8481253fb1",
+    "frozen_v2_merge_sha256": "2e0c9b7a8566e9d61913c1c9a34e0ff0e723b56da30008dcf3ea3103fbf364cd"
+  },
+  "partial_state": {
+    "marker_state": "BOUNDED_PARTIAL",
+    "selection_units_present": 18612,
+    "sealed_completion_units_remaining": 94,
+    "remaining_http_200_parse_pending": 92,
+    "remaining_unfetched": 2,
+    "funding_fetch_started": false,
+    "merge_started": false,
+    "run2_started": false
+  },
+  "countersigns": {
+    "codex": {
+      "verdict": "PASS_PRE_SEAL",
+      "basis": "Live raw ZIP/header evidence, USB restore-point marker decomposition, exact hash chain, YAML/JSON parse and bounded-resume review."
+    },
+    "claude": {
+      "verdict": "PASS_PRE_SEAL",
+      "session_id": "86d1d7cf-4feb-4d64-b471-3bcae776563f",
+      "findings": {
+        "blocker": 0,
+        "high": 0,
+        "medium": 0
+      }
+    }
+  },
+  "restore_point": {
+    "path": "/mnt/usbbackup/trading_restore_points/20260728T055500Z_production_public_v2_1_1_preseal",
+    "restore_tar_sha256_verified": true,
+    "restore_tar_size": "52M"
+  },
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "seal_payload_sha256": "30bdb7d42cd61ab7d83361e88f23f0348df3ca87f51ad7ecde012f1674e18607"
+  }
+}

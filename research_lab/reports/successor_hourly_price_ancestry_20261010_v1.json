@@ -1,0 +1,5104 @@
+{
+  "rows": [
+    {
+      "candidate": "69cbf6a5561ad5e8709aba563dfea5e8490d00f1db4c214cbdc4fbd023e4e6e7",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "1.38696071",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791568799999,
+      "current_signal": 1791569399999,
+      "current_first_cross": 1791569399999,
+      "current_level": "0.01738",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791565199999,
+          "old_level": "0.0172290",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791561599999,
+          "old_level": "0.0169050",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.0171610",
+          "first_cross_time": 1791559499999,
+          "closed_failure_time": 1791560099999,
+          "age_at_signal_minutes": 165.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.0174780",
+          "first_cross_time": 1791554699999,
+          "closed_failure_time": 1791556499999,
+          "age_at_signal_minutes": 245.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "ea243f70f4c505ca6069a5b7b2a1c76d0ea3cd965cff1e908f09c4bf0a47b350",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.60342064",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791565199999,
+      "current_signal": 1791566699999,
+      "current_first_cross": 1791566699999,
+      "current_level": "0.5534",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791561599999,
+          "old_level": "0.5508000",
+          "first_cross_time": 1791564899999,
+          "closed_failure_time": 1791565499999,
+          "age_at_signal_minutes": 30.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.5469000",
+          "first_cross_time": 1791560399999,
+          "closed_failure_time": 1791560999999,
+          "age_at_signal_minutes": 105.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.5477000",
+          "first_cross_time": 1791561599999,
+          "closed_failure_time": 1791561899999,
+          "age_at_signal_minutes": 85.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.5488000",
+          "first_cross_time": 1791561599999,
+          "closed_failure_time": 1791561899999,
+          "age_at_signal_minutes": 85.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "aa05c111cd05fdadd3b4a770efc579263a793cd9d3d0a0ba4d2027b487e6e892",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.94770000",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791565199999,
+      "current_signal": 1791565499999,
+      "current_first_cross": 1791565499999,
+      "current_level": "0.406",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791561599999,
+          "old_level": "0.4131000",
+          "first_cross_time": 1791562199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 55.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.4197000",
+          "first_cross_time": 1791559799999,
+          "closed_failure_time": 1791560399999,
+          "age_at_signal_minutes": 95.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.4228000",
+          "first_cross_time": 1791556199999,
+          "closed_failure_time": 1791556499999,
+          "age_at_signal_minutes": 155.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.4217000",
+          "first_cross_time": 1791559199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 105.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 105.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "fe8d398130f7a1e7585925fbe61eedbdb623bc675ab867e46a1251cc8fa7755f",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.50297771",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791561599999,
+      "current_signal": 1791563999999,
+      "current_first_cross": 1791563999999,
+      "current_level": "0.05543",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.0558500",
+          "first_cross_time": 1791558599999,
+          "closed_failure_time": 1791560699999,
+          "age_at_signal_minutes": 90.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.0566000",
+          "first_cross_time": 1791554699999,
+          "closed_failure_time": 1791560999999,
+          "age_at_signal_minutes": 155.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.0581300",
+          "first_cross_time": 1791551699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 205.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.0589100",
+          "first_cross_time": 1791547799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 270.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 270.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "a4e237329882f6df75b5a2ff939a699371a3c9c195b509590f0b27c2d7d28077",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.77436857",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791565199999,
+      "current_signal": 1791566399999,
+      "current_first_cross": 1791566399999,
+      "current_level": "0.18455",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791561599999,
+          "old_level": "0.188570",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.188870",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.191220",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.197250",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "b70e33f1c54b347a2c9d181e8b5d83e4df0b1ecc580a99a9f6b865dc2f962ab4",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-3.26693960",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791565199999,
+      "current_signal": 1791565499999,
+      "current_first_cross": 1791565499999,
+      "current_level": "0.05275",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791561599999,
+          "old_level": "0.0532200",
+          "first_cross_time": 1791565499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.0536000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.0548500",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.0549200",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "b918bf5d23dc242c32c7b224cf30438effa61619617895a80893612d5e664616",
+      "symbol": "USUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-5.02856038",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791561599999,
+      "current_signal": 1791562799999,
+      "current_first_cross": 1791562199999,
+      "current_level": "0.031413",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791557999999,
+          "old_level": "0.0318270",
+          "first_cross_time": 1791562199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 10.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.0310530",
+          "first_cross_time": 1791562199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 10.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.0271250",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.0282300",
+          "first_cross_time": 1791548699999,
+          "closed_failure_time": 1791549299999,
+          "age_at_signal_minutes": 235.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "a9c4882b41f274c564999e34de689b24b83a3a387bd93ad4f379ce8b80f3d8af",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.03400000",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791557999999,
+      "current_signal": 1791559799999,
+      "current_first_cross": 1791559799999,
+      "current_level": "0.4197",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.4228000",
+          "first_cross_time": 1791556199999,
+          "closed_failure_time": 1791556499999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.4217000",
+          "first_cross_time": 1791559199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 10.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.4165000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.4150000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "205fe9b8b304e3dafb4e92e0be5f5e12785247a05b542897779137a4de8314ea",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.05800649",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791557999999,
+      "current_signal": 1791558899999,
+      "current_first_cross": 1791558599999,
+      "current_level": "0.05585",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791554399999,
+          "old_level": "0.0566000",
+          "first_cross_time": 1791554699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 70.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.0581300",
+          "first_cross_time": 1791551699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 120.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.0589100",
+          "first_cross_time": 1791547799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 185.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.0595100",
+          "first_cross_time": 1791546299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 210.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 210.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "c487fc58355ad345b5f0ec8725abeffbcc0dce9ec55fefdac90cce9b14de17ba",
+      "symbol": "INJUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.71301888",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791557999999,
+      "current_signal": 1791558899999,
+      "current_first_cross": 1791558599999,
+      "current_level": "6.885",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791554399999,
+          "old_level": "6.912000",
+          "first_cross_time": 1791557099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 30.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791550799999,
+          "old_level": "6.985000",
+          "first_cross_time": 1791552299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 110.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791547199999,
+          "old_level": "6.988000",
+          "first_cross_time": 1791552299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 110.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791543599999,
+          "old_level": "6.982000",
+          "first_cross_time": 1791552299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 110.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 110.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "07da8a01f5ac15284caf5308161d3b3dceca7fb566d10be930739704b4125fcd",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-3.09105599",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791550799999,
+      "current_signal": 1791551999999,
+      "current_first_cross": 1791551999999,
+      "current_level": "0.07159",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.0722200",
+          "first_cross_time": 1791549299999,
+          "closed_failure_time": 1791549899999,
+          "age_at_signal_minutes": 45.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.0728700",
+          "first_cross_time": 1791547199999,
+          "closed_failure_time": 1791550199999,
+          "age_at_signal_minutes": 80.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.0725400",
+          "first_cross_time": 1791547199999,
+          "closed_failure_time": 1791547499999,
+          "age_at_signal_minutes": 80.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.0706500",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "8d1ef3aa1e3c3e9d5f8022bfb45f542cc02c2a116dab8a58a474a1c8f9e3d911",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "0.75207283",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791554399999,
+      "current_signal": 1791556499999,
+      "current_first_cross": 1791556499999,
+      "current_level": "0.03472",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791550799999,
+          "old_level": "0.0345200",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.0340800",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.0336100",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.0335200",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "d81a7f463b86cafa4cb66fd46195edb93eb7e6f3d8f909acf2916a8157e85000",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "2.56867828",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791550799999,
+      "current_signal": 1791551699999,
+      "current_first_cross": 1791551699999,
+      "current_level": "0.05813",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791547199999,
+          "old_level": "0.0589100",
+          "first_cross_time": 1791547799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 65.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.0595100",
+          "first_cross_time": 1791546299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 90.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.0601300",
+          "first_cross_time": 1791542399999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 155.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.0600500",
+          "first_cross_time": 1791542399999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 155.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 155.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "f637e19ba697f6b9f1c137c94a001f4bef66e09c53894bce51026d1229754447",
+      "symbol": "MAGICUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-4.86380279",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791547199999,
+      "current_signal": 1791547499999,
+      "current_first_cross": 1791547499999,
+      "current_level": "0.07577",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.077190",
+          "first_cross_time": 1791544499999,
+          "closed_failure_time": 1791545099999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.073680",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.073610",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791532799999,
+          "old_level": "0.073130",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "afcbdc5837a46eb7ab806afc475d2889794116de0be9ed5b1c2990b496e75906",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-2.83307529",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791547199999,
+      "current_signal": 1791547499999,
+      "current_first_cross": 1791547499999,
+      "current_level": "0.017427",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.0171880",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.0175500",
+          "first_cross_time": 1791540599999,
+          "closed_failure_time": 1791542699999,
+          "age_at_signal_minutes": 115.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.0171500",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791532799999,
+          "old_level": "0.0172340",
+          "first_cross_time": 1791541499999,
+          "closed_failure_time": 1791541799999,
+          "age_at_signal_minutes": 100.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "3768eea61fbb51142d6ea840d25f02d6784262dd88c9a7d46ca3c0d743645d56",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.46918800",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791547199999,
+      "current_signal": 1791549299999,
+      "current_first_cross": 1791549299999,
+      "current_level": "0.07222",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791543599999,
+          "old_level": "0.0728700",
+          "first_cross_time": 1791547199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 35.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.0725400",
+          "first_cross_time": 1791547199999,
+          "closed_failure_time": 1791547499999,
+          "age_at_signal_minutes": 35.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.0706500",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791532799999,
+          "old_level": "0.0681300",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 35.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "ab97788197013072552395767b8cbc1f22af25a1e92b22812da5f750ba09512d",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.97791848",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791543599999,
+      "current_signal": 1791545699999,
+      "current_first_cross": 1791545699999,
+      "current_level": "0.04597",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.0456100",
+          "first_cross_time": 1791545099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 10.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.0461000",
+          "first_cross_time": 1791545699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791532799999,
+          "old_level": "0.0477500",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791529199999,
+          "old_level": "0.0456100",
+          "first_cross_time": 1791531899999,
+          "closed_failure_time": 1791532499999,
+          "age_at_signal_minutes": 230.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "1757e6f46ac2e061a67c18af6c96457920bd11e8581fb395d70e198dea28776a",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.92468735",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791543599999,
+      "current_signal": 1791545999999,
+      "current_first_cross": 1791545699999,
+      "current_level": "0.5369",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791539999999,
+          "old_level": "0.5437000",
+          "first_cross_time": 1791540299999,
+          "closed_failure_time": 1791541799999,
+          "age_at_signal_minutes": 95.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.5361000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791532799999,
+          "old_level": "0.5289000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791529199999,
+          "old_level": "0.5324000",
+          "first_cross_time": 1791529799999,
+          "closed_failure_time": 1791530399999,
+          "age_at_signal_minutes": 270.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "a717315a1d8e4d80d9088930ea1109a1c4fd074da3e720f977f5c4c3f2958202",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.02629200",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791539999999,
+      "current_signal": 1791542099999,
+      "current_first_cross": 1791542099999,
+      "current_level": "0.19275",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791536399999,
+          "old_level": "0.1919300",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791532799999,
+          "old_level": "0.1946800",
+          "first_cross_time": 1791534299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 130.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791529199999,
+          "old_level": "0.1947700",
+          "first_cross_time": 1791534299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 130.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791525599999,
+          "old_level": "0.1935900",
+          "first_cross_time": 1791534899999,
+          "closed_failure_time": 1791536099999,
+          "age_at_signal_minutes": 120.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 130.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "44ec8b5cc7bae8d3e4d988c6d108ff5ae7371721f9acee18669e847c562cc06a",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.51523451",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791532799999,
+      "current_signal": 1791534599999,
+      "current_first_cross": 1791534599999,
+      "current_level": "0.5435",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791529199999,
+          "old_level": "0.5461000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791525599999,
+          "old_level": "0.5427000",
+          "first_cross_time": 1791525899999,
+          "closed_failure_time": 1791526199999,
+          "age_at_signal_minutes": 145.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791521999999,
+          "old_level": "0.5123000",
+          "first_cross_time": 1791525299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 155.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791518399999,
+          "old_level": "0.5147000",
+          "first_cross_time": 1791525299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 155.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 155.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "dcfa5af0d27d4bb574c27ed360c050d88c22d8f45cfd5532886494b9c72b16a4",
+      "symbol": "ATOMUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.69630175",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791543599999,
+      "current_signal": 1791545099999,
+      "current_first_cross": 1791545099999,
+      "current_level": "1.937",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791539999999,
+          "old_level": "1.922",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "state": "UNKNOWN_PRICE_CONFLICT"
+        },
+        {
+          "hours_back": 3,
+          "state": "UNKNOWN_PRICE_CONFLICT"
+        },
+        {
+          "hours_back": 4,
+          "state": "UNKNOWN_PRICE_CONFLICT"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "UNKNOWN_INCOMPLETE_HISTORY",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "9548f289a1f35178873543582a1aae0f5315a021d648664bf4425c99002cd997",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.93738955",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791539999999,
+      "current_signal": 1791541499999,
+      "current_first_cross": 1791541499999,
+      "current_level": "2.3871",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791536399999,
+          "old_level": "2.4341000",
+          "first_cross_time": 1791536999999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 75.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791532799999,
+          "old_level": "2.4616000",
+          "first_cross_time": 1791533099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 140.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791529199999,
+          "old_level": "2.4619000",
+          "first_cross_time": 1791532799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 145.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791525599999,
+          "old_level": "2.4435000",
+          "first_cross_time": 1791535199999,
+          "closed_failure_time": 1791535499999,
+          "age_at_signal_minutes": 105.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 145.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "342f7703ca333a56788b090ff257a3fa4f276115b014db002bfe18819c5ebf6f",
+      "symbol": "RLCUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-6.09764760",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791536399999,
+      "current_signal": 1791537599999,
+      "current_first_cross": 1791537599999,
+      "current_level": "1.1174",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791532799999,
+          "old_level": "1.3198",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791529199999,
+          "old_level": "1.4887",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791525599999,
+          "old_level": "1.1580",
+          "first_cross_time": 1791525899999,
+          "closed_failure_time": 1791531899999,
+          "age_at_signal_minutes": 195.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791521999999,
+          "old_level": "0.9232",
+          "first_cross_time": 1791525599999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 200.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 200.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "af0c5653801fd58696ef3529b99d9ce966684cb64ada6098f07955750bc0ce72",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.96999794",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791529199999,
+      "current_signal": 1791530699999,
+      "current_first_cross": 1791530699999,
+      "current_level": "0.17894",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791525599999,
+          "old_level": "0.179350",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791521999999,
+          "old_level": "0.177540",
+          "first_cross_time": 1791522299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 140.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791518399999,
+          "old_level": "0.177130",
+          "first_cross_time": 1791518699999,
+          "closed_failure_time": 1791518999999,
+          "age_at_signal_minutes": 200.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791514799999,
+          "old_level": "0.175900",
+          "first_cross_time": 1791516899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 230.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 230.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "1910dc312fc565c463dbe2a825302c695e50939d963196fb5bbf85fb03c87ef0",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.05173639",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791521999999,
+      "current_signal": 1791523199999,
+      "current_first_cross": 1791523199999,
+      "current_level": "7.387",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791518399999,
+          "old_level": "7.3660",
+          "first_cross_time": 1791518699999,
+          "closed_failure_time": 1791518999999,
+          "age_at_signal_minutes": 75.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791514799999,
+          "old_level": "7.3700",
+          "first_cross_time": 1791518699999,
+          "closed_failure_time": 1791518999999,
+          "age_at_signal_minutes": 75.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791511199999,
+          "old_level": "7.3290",
+          "first_cross_time": 1791514499999,
+          "closed_failure_time": 1791514799999,
+          "age_at_signal_minutes": 145.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791507599999,
+          "old_level": "7.2110",
+          "first_cross_time": 1791508199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 250.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 250.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "6ff99fe70121a8a697f79c8aa1b00d2119b29b9846acb97916e781f6158b1e7c",
+      "symbol": "TAOUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.77260212",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791521999999,
+      "current_signal": 1791523199999,
+      "current_first_cross": 1791523199999,
+      "current_level": "274.72",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791518399999,
+          "old_level": "275.26",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791514799999,
+          "old_level": "275.22",
+          "first_cross_time": 1791523199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791511199999,
+          "old_level": "271.69",
+          "first_cross_time": 1791511499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 195.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791507599999,
+          "old_level": "271.61",
+          "first_cross_time": 1791511499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 195.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 195.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "dbfb108c32649729d9a949469e181da5465a5dbaaa57f818c5fbccc4e15811a6",
+      "symbol": "JUPUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.16532880",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791529199999,
+      "current_signal": 1791530699999,
+      "current_first_cross": 1791530699999,
+      "current_level": "0.3622",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791525599999,
+          "old_level": "0.3641000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791521999999,
+          "old_level": "0.3530000",
+          "first_cross_time": 1791522299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 140.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791518399999,
+          "old_level": "0.3542000",
+          "first_cross_time": 1791522299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 140.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791514799999,
+          "old_level": "0.3516000",
+          "first_cross_time": 1791515999999,
+          "closed_failure_time": 1791516299999,
+          "age_at_signal_minutes": 245.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 140.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "e7a6e7a126a1545e47e90cb5a2ee1327cfd78bb683cf6f9465c428d8330028d2",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.47741194",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791532799999,
+      "current_signal": 1791533099999,
+      "current_first_cross": 1791533099999,
+      "current_level": "2.4616",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791529199999,
+          "old_level": "2.4619000",
+          "first_cross_time": 1791532799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791525599999,
+          "old_level": "2.4435000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791521999999,
+          "old_level": "2.4271000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791518399999,
+          "old_level": "2.4406000",
+          "first_cross_time": 1791520799999,
+          "closed_failure_time": 1791521099999,
+          "age_at_signal_minutes": 205.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 5.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "f63a097ace92f0661948e43d71804f93539239d9eb2ed35fe10005c5169025fc",
+      "symbol": "BRUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.75020398",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791532799999,
+      "current_signal": 1791533099999,
+      "current_first_cross": 1791533099999,
+      "current_level": "0.50858",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791529199999,
+          "old_level": "0.5105900",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791525599999,
+          "old_level": "0.5207400",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791521999999,
+          "old_level": "0.5334100",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791518399999,
+          "old_level": "0.5325700",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "92c07a80f5017e5a13ed0605fdae1d8d620cfef7888ff2ad3c64962d38ae19a4",
+      "symbol": "MANAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.83779206",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791521999999,
+      "current_signal": 1791525299999,
+      "current_first_cross": 1791525299999,
+      "current_level": "0.09437",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791518399999,
+          "old_level": "0.0944700",
+          "first_cross_time": 1791521999999,
+          "closed_failure_time": 1791522299999,
+          "age_at_signal_minutes": 55.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791514799999,
+          "old_level": "0.0939400",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791511199999,
+          "old_level": "0.0929700",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.0920500",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "962fe3e27890f40353697071af4e77156c22118b586ab25613678f9468ce0e06",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.66593310",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791518399999,
+      "current_signal": 1791518999999,
+      "current_first_cross": 1791518999999,
+      "current_level": "2.45",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791514799999,
+          "old_level": "2.3980000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791511199999,
+          "old_level": "2.3330000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791507599999,
+          "old_level": "2.3100000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791503999999,
+          "old_level": "2.3310000",
+          "first_cross_time": 1791505199999,
+          "closed_failure_time": 1791505499999,
+          "age_at_signal_minutes": 230.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "9c3322e5e614be85e566ce386db02051d967079acbc84967bc253ad4e06e21b0",
+      "symbol": "1000BONKUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.64543082",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791521999999,
+      "current_signal": 1791522299999,
+      "current_first_cross": 1791522299999,
+      "current_level": "0.003341",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791518399999,
+          "old_level": "0.0033290",
+          "first_cross_time": 1791518699999,
+          "closed_failure_time": 1791520799999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791514799999,
+          "old_level": "0.0033130",
+          "first_cross_time": 1791517199999,
+          "closed_failure_time": 1791517499999,
+          "age_at_signal_minutes": 85.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791511199999,
+          "old_level": "0.0032920",
+          "first_cross_time": 1791514499999,
+          "closed_failure_time": 1791514799999,
+          "age_at_signal_minutes": 130.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.0032630",
+          "first_cross_time": 1791509099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 220.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 220.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "4bc4cdc5b70456f7bfbdbe839d887f73e7ee7cd18f2a3dbaa74c0af428c6850f",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-3.75389748",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791518399999,
+      "current_signal": 1791520499999,
+      "current_first_cross": 1791518999999,
+      "current_level": "0.0457",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791514799999,
+          "old_level": "0.0446700",
+          "first_cross_time": 1791517499999,
+          "closed_failure_time": 1791517799999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791511199999,
+          "old_level": "0.0438600",
+          "first_cross_time": 1791517199999,
+          "closed_failure_time": 1791518099999,
+          "age_at_signal_minutes": 55.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.0464100",
+          "first_cross_time": 1791518999999,
+          "closed_failure_time": 1791519299999,
+          "age_at_signal_minutes": 25.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791503999999,
+          "old_level": "0.0487900",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "91772d307d8c38352e8b8f768dcf6340a5b8ecf063334b47ee9107d6d2339b41",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.66002571",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791511199999,
+      "current_signal": 1791514499999,
+      "current_first_cross": 1791514499999,
+      "current_level": "0.17474",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.173760",
+          "first_cross_time": 1791510299999,
+          "closed_failure_time": 1791510599999,
+          "age_at_signal_minutes": 70.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791503999999,
+          "old_level": "0.174430",
+          "first_cross_time": 1791514199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.174620",
+          "first_cross_time": 1791514499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.173390",
+          "first_cross_time": 1791497099999,
+          "closed_failure_time": 1791503699999,
+          "age_at_signal_minutes": 290.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "d059ec784186947d8c4843ce38d3129f5ff0236834a907da3e8c1da1feadf115",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-2.61792730",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791511199999,
+      "current_signal": 1791512099999,
+      "current_first_cross": 1791511799999,
+      "current_level": "0.04511",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.0449900",
+          "first_cross_time": 1791511799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791503999999,
+          "old_level": "0.0444300",
+          "first_cross_time": 1791504599999,
+          "closed_failure_time": 1791505499999,
+          "age_at_signal_minutes": 125.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.0441400",
+          "first_cross_time": 1791501899999,
+          "closed_failure_time": 1791502499999,
+          "age_at_signal_minutes": 170.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0441400",
+          "first_cross_time": 1791501899999,
+          "closed_failure_time": 1791502499999,
+          "age_at_signal_minutes": 170.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "73a16190b3c20109af1edfa7bedb6c3e4772421c4786d1499112ba6411681665",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "2.23752256",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791507599999,
+      "current_signal": 1791509099999,
+      "current_first_cross": 1791509099999,
+      "current_level": "2.3671",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791503999999,
+          "old_level": "2.3640000",
+          "first_cross_time": 1791508499999,
+          "closed_failure_time": 1791508799999,
+          "age_at_signal_minutes": 10.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791500399999,
+          "old_level": "2.3644000",
+          "first_cross_time": 1791508499999,
+          "closed_failure_time": 1791508799999,
+          "age_at_signal_minutes": 10.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791496799999,
+          "old_level": "2.3328000",
+          "first_cross_time": 1791497099999,
+          "closed_failure_time": 1791503699999,
+          "age_at_signal_minutes": 200.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791493199999,
+          "old_level": "2.3039000",
+          "first_cross_time": 1791493799999,
+          "closed_failure_time": 1791495299999,
+          "age_at_signal_minutes": 255.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "58c17e0164708da1a7f8c0b27119b5a5a602d36e184e9822ae7e254c226112fb",
+      "symbol": "USELESSUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.67841085",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791511199999,
+      "current_signal": 1791513899999,
+      "current_first_cross": 1791513899999,
+      "current_level": "0.19196",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.1907300",
+          "first_cross_time": 1791509399999,
+          "closed_failure_time": 1791509999999,
+          "age_at_signal_minutes": 75.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791503999999,
+          "old_level": "0.1906900",
+          "first_cross_time": 1791509399999,
+          "closed_failure_time": 1791509999999,
+          "age_at_signal_minutes": 75.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.1893000",
+          "first_cross_time": 1791500999999,
+          "closed_failure_time": 1791503099999,
+          "age_at_signal_minutes": 215.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.1911800",
+          "first_cross_time": 1791510299999,
+          "closed_failure_time": 1791511799999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "37a37ebc141961e421dece73d55ad24ec24512f0a03dc98f9ab3633dd585e77c",
+      "symbol": "SPXUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.94273840",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791511199999,
+      "current_signal": 1791512999999,
+      "current_first_cross": 1791512999999,
+      "current_level": "0.3653",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.3656000",
+          "first_cross_time": 1791512699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791503999999,
+          "old_level": "0.3662000",
+          "first_cross_time": 1791508799999,
+          "closed_failure_time": 1791509099999,
+          "age_at_signal_minutes": 70.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.3660000",
+          "first_cross_time": 1791512699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.3658000",
+          "first_cross_time": 1791512699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "383bdae77be1cca5451e3fd0731ddf5ec55f0828d911221d9a5a88ca400e1532",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.88584192",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791511199999,
+      "current_signal": 1791512999999,
+      "current_first_cross": 1791511799999,
+      "current_level": "0.03436",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791507599999,
+          "old_level": "0.0335500",
+          "first_cross_time": 1791508799999,
+          "closed_failure_time": 1791509099999,
+          "age_at_signal_minutes": 70.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791503999999,
+          "old_level": "0.0337000",
+          "first_cross_time": 1791509699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 55.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.0340000",
+          "first_cross_time": 1791510299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 45.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0354200",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 55.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "2d0d405d77b063ada598b124065cb833d509b2e99682bffdcbe216e548eb117c",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.70937460",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791500399999,
+      "current_signal": 1791503699999,
+      "current_first_cross": 1791503699999,
+      "current_level": "0.011402",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0113880",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.0112260",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.0110790",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.0107710",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "7a64c85edb654fb6d7e709d93299af784ef80f3eae03ec49d9211d62ed47a63d",
+      "symbol": "GALAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.67039117",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791500399999,
+      "current_signal": 1791503099999,
+      "current_first_cross": 1791503099999,
+      "current_level": "0.002194",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0021980",
+          "first_cross_time": 1791500399999,
+          "closed_failure_time": 1791500699999,
+          "age_at_signal_minutes": 45.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.0021750",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.0021530",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.0020940",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "a887b49810ce57af5e448c296730d15fc24c63e67eab6780d471f0edb12783fa",
+      "symbol": "STRKUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.12311315",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791503999999,
+      "current_signal": 1791506999999,
+      "current_first_cross": 1791506999999,
+      "current_level": "0.05661",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.0569100",
+          "first_cross_time": 1791506999999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0558800",
+          "first_cross_time": 1791497399999,
+          "closed_failure_time": 1791497999999,
+          "age_at_signal_minutes": 160.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.0565400",
+          "first_cross_time": 1791498899999,
+          "closed_failure_time": 1791499499999,
+          "age_at_signal_minutes": 135.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.0589900",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "8fd4517121ccd73ff3ca5c1f33d394f2237541a503f2f8ce0a6b60edbe4dde65",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.65522116",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791503999999,
+      "current_signal": 1791506399999,
+      "current_first_cross": 1791505199999,
+      "current_level": "0.03284",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791500399999,
+          "old_level": "0.0331600",
+          "first_cross_time": 1791502799999,
+          "closed_failure_time": 1791503399999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0334000",
+          "first_cross_time": 1791499799999,
+          "closed_failure_time": 1791501599999,
+          "age_at_signal_minutes": 110.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.0338600",
+          "first_cross_time": 1791496799999,
+          "closed_failure_time": 1791498299999,
+          "age_at_signal_minutes": 160.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.0334600",
+          "first_cross_time": 1791499799999,
+          "closed_failure_time": 1791501599999,
+          "age_at_signal_minutes": 110.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "64c6f11b4c35f5c14621c162878eb28ae6f9a2997a7ab02273dfdf83c63ca1ef",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.77471823",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791496799999,
+      "current_signal": 1791499799999,
+      "current_first_cross": 1791499799999,
+      "current_level": "0.0334",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.0338600",
+          "first_cross_time": 1791496799999,
+          "closed_failure_time": 1791498299999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.0334600",
+          "first_cross_time": 1791499799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.0330900",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.0314700",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "ca2762babfac6c4087693ae8977dd0c3b3c5f6e0719f0ece18c42405f79a45c5",
+      "symbol": "INJUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.66340062",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791496799999,
+      "current_signal": 1791497399999,
+      "current_first_cross": 1791497399999,
+      "current_level": "6.814",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791493199999,
+          "old_level": "6.821000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791489599999,
+          "old_level": "6.776000",
+          "first_cross_time": 1791489899999,
+          "closed_failure_time": 1791491099999,
+          "age_at_signal_minutes": 125.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791485999999,
+          "old_level": "6.623000",
+          "first_cross_time": 1791486299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 185.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791482399999,
+          "old_level": "6.647000",
+          "first_cross_time": 1791486299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 185.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 185.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "74459974854cc73496dfc991656773df7e582f4cbbf04202fbfd33a8f85bfcad",
+      "symbol": "WUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.87689779",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791500399999,
+      "current_signal": 1791501599999,
+      "current_first_cross": 1791501599999,
+      "current_level": "0.015315",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.0152690",
+          "first_cross_time": 1791500699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 15.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.0154020",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.0154140",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.0154940",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "1d4a25e2c9688839fd0e0049e6cad49b60ac35f83513d2e54248ab3bb294dd03",
+      "symbol": "SANDUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.05490179",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791500399999,
+      "current_signal": 1791500699999,
+      "current_first_cross": 1791500699999,
+      "current_level": "0.06734",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791496799999,
+          "old_level": "0.06735",
+          "first_cross_time": 1791500699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791493199999,
+          "old_level": "0.06739",
+          "first_cross_time": 1791500699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791489599999,
+          "old_level": "0.06699",
+          "first_cross_time": 1791491399999,
+          "closed_failure_time": 1791491999999,
+          "age_at_signal_minutes": 155.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.06679",
+          "first_cross_time": 1791489899999,
+          "closed_failure_time": 1791490799999,
+          "age_at_signal_minutes": 180.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "aec2f8abe9442cebe3ff5f9ce6caf7503747521881cd10d3044e7970c8354678",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.75399660",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791496799999,
+      "current_signal": 1791497099999,
+      "current_first_cross": 1791497099999,
+      "current_level": "2.323",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791493199999,
+          "old_level": "2.3320000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791489599999,
+          "old_level": "2.3210000",
+          "first_cross_time": 1791492899999,
+          "closed_failure_time": 1791493199999,
+          "age_at_signal_minutes": 70.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791485999999,
+          "old_level": "2.3460000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791482399999,
+          "old_level": "2.4140000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "5f9891c7311016925172e71cc46159eae09f2be9a05cda3529c2966e82e46a3f",
+      "symbol": "MINAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-2.21911339",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791489599999,
+      "current_signal": 1791493199999,
+      "current_first_cross": 1791493199999,
+      "current_level": "0.07887",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.0772400",
+          "first_cross_time": 1791486299999,
+          "closed_failure_time": 1791487499999,
+          "age_at_signal_minutes": 115.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.0796300",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.0802700",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "state": "UNKNOWN_HISTORY_GAP"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "UNKNOWN_INCOMPLETE_HISTORY",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "54ad74a2d56b94dad74a71e1d7b79abaaff80807e17aaa0dfc1855c3d58cbd4c",
+      "symbol": "0GUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.60210540",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791489599999,
+      "current_signal": 1791489899999,
+      "current_first_cross": 1791489899999,
+      "current_level": "0.2827",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.2808000",
+          "first_cross_time": 1791486299999,
+          "closed_failure_time": 1791486899999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.2836000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.2836000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.2956000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "14fd124296c87bb733b9f30abd944765e84d7e1f902b46558ec69f6ee9aafb54",
+      "symbol": "SEIUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.13412817",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791482399999,
+      "current_signal": 1791484499999,
+      "current_first_cross": 1791483899999,
+      "current_level": "0.06546",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.0662600",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.0694400",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791471599999,
+          "old_level": "0.0698900",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791467999999,
+          "old_level": "0.0691500",
+          "first_cross_time": 1791468299999,
+          "closed_failure_time": 1791471899999,
+          "age_at_signal_minutes": 270.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "63c61b3730ee5fc87c2c6f33e21afbe3e9c37f268a46027e7bfe631c48aec6d2",
+      "symbol": "QNTUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.31209440",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791489599999,
+      "current_signal": 1791491999999,
+      "current_first_cross": 1791491999999,
+      "current_level": "235.34",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791485999999,
+          "old_level": "238.350000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791482399999,
+          "old_level": "228.500000",
+          "first_cross_time": 1791483899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 135.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791478799999,
+          "old_level": "233.960000",
+          "first_cross_time": 1791485399999,
+          "closed_failure_time": 1791486299999,
+          "age_at_signal_minutes": 110.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791475199999,
+          "old_level": "243.880000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 135.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "a7932dcc8a473a2bb498836a7117c76737fd9c2e4fbd3b0a7e123c0d156e3c53",
+      "symbol": "OPUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.42421716",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791489599999,
+      "current_signal": 1791490199999,
+      "current_first_cross": 1791490199999,
+      "current_level": "0.11863",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791485999999,
+          "old_level": "0.1159200",
+          "first_cross_time": 1791486299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 65.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.1148300",
+          "first_cross_time": 1791483899999,
+          "closed_failure_time": 1791484199999,
+          "age_at_signal_minutes": 105.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.1164100",
+          "first_cross_time": 1791486299999,
+          "closed_failure_time": 1791486599999,
+          "age_at_signal_minutes": 65.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.1242300",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 65.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "66d801c046bad2478354af0e29fe41ca2b6b22ea62ab1373e44534c35dc42ea6",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.03837860",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791489599999,
+      "current_signal": 1791492899999,
+      "current_first_cross": 1791492899999,
+      "current_level": "2.321",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791485999999,
+          "old_level": "2.3460000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791482399999,
+          "old_level": "2.4140000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791478799999,
+          "old_level": "2.4840000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791475199999,
+          "old_level": "2.6290000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "8763d2070ae828f53d3288debae9012923abe54d0b06b5865257e657a7d9f4e6",
+      "symbol": "ONEUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.27925214",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791485999999,
+      "current_signal": 1791489299999,
+      "current_first_cross": 1791489299999,
+      "current_level": "0.0020547",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.0020622",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.0020683",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.0021421",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791471599999,
+          "old_level": "0.0021307",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "34a726655e58fa9a9e4f60c09fdd4eeb9d7ddcb4708650d994a19860d987c7e9",
+      "symbol": "1000BONKUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.38380426",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791485999999,
+      "current_signal": 1791486299999,
+      "current_first_cross": 1791486299999,
+      "current_level": "0.003216",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.0031880",
+          "first_cross_time": 1791483899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 40.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.0032690",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.0034040",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791471599999,
+          "old_level": "0.0034320",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 40.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "b5e0ce6bc0f54079f35a2030651b5c7401d89ca30d47b0055be038160e760884",
+      "symbol": "LDOUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.67954181",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791485999999,
+      "current_signal": 1791487499999,
+      "current_first_cross": 1791487499999,
+      "current_level": "0.4058",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791482399999,
+          "old_level": "0.404000",
+          "first_cross_time": 1791484499999,
+          "closed_failure_time": 1791484799999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791478799999,
+          "old_level": "0.408700",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.442700",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791471599999,
+          "old_level": "0.449000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "d40e3560be5cb85d3f05219196513b1b1769ff86e907887537e71df5cd847d8b",
+      "symbol": "LABUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "3.93051000",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791482399999,
+      "current_signal": 1791484499999,
+      "current_first_cross": 1791484499999,
+      "current_level": "0.04669",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "state": "UNKNOWN_HISTORY_GAP"
+        },
+        {
+          "hours_back": 2,
+          "state": "UNKNOWN_HISTORY_GAP"
+        },
+        {
+          "hours_back": 3,
+          "state": "UNKNOWN_HISTORY_GAP"
+        },
+        {
+          "hours_back": 4,
+          "state": "UNKNOWN_HISTORY_GAP"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "UNKNOWN_INCOMPLETE_HISTORY",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "cea153e33ea1dae187e7f4e0878d11a8256e8a51b5c41ee6c87133612810f3e2",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.18661475",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791482399999,
+      "current_signal": 1791482999999,
+      "current_first_cross": 1791482699999,
+      "current_level": "2.274",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791478799999,
+          "old_level": "2.4050000",
+          "first_cross_time": 1791479099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 65.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791475199999,
+          "old_level": "2.4690000",
+          "first_cross_time": 1791475499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 125.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791471599999,
+          "old_level": "2.6070000",
+          "first_cross_time": 1791471899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 185.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791467999999,
+          "old_level": "2.5610000",
+          "first_cross_time": 1791472799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 170.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 185.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "fd37e06e96fa12fed4f6d87d75f0b5dadb2359e2864f19006beb826a82ccb59f",
+      "symbol": "1000BONKUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.71423690",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791478799999,
+      "current_signal": 1791479099999,
+      "current_first_cross": 1791479099999,
+      "current_level": "0.003167",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791475199999,
+          "old_level": "0.0031630",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791471599999,
+          "old_level": "0.0033920",
+          "first_cross_time": 1791471899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 120.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791467999999,
+          "old_level": "0.0033520",
+          "first_cross_time": 1791472499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 110.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791464399999,
+          "old_level": "0.0033580",
+          "first_cross_time": 1791472499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 110.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 120.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "cd73d89b3ee80711bd897fa5e184222f594412fdb0ed00c801a6c5f30734a45e",
+      "symbol": "WIFUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "1.29927322",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791471599999,
+      "current_signal": 1791471899999,
+      "current_first_cross": 1791471899999,
+      "current_level": "0.2202",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791467999999,
+          "old_level": "0.2179000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791464399999,
+          "old_level": "0.2194000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791460799999,
+          "old_level": "0.2221000",
+          "first_cross_time": 1791461399999,
+          "closed_failure_time": 1791461999999,
+          "age_at_signal_minutes": 175.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791457199999,
+          "old_level": "0.2229000",
+          "first_cross_time": 1791459299999,
+          "closed_failure_time": 1791459899999,
+          "age_at_signal_minutes": 210.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "252d9c3bf3b8007f5e1b77336b066ee015968c8673aaac5a6a59d1d6f1862840",
+      "symbol": "UNIUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "1.66422240",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791367199999,
+      "current_signal": 1791369899999,
+      "current_first_cross": 1791369899999,
+      "current_level": "7.979",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791363599999,
+          "old_level": "8.0910",
+          "first_cross_time": 1791364199999,
+          "closed_failure_time": 1791365099999,
+          "age_at_signal_minutes": 95.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791359999999,
+          "old_level": "8.1800",
+          "first_cross_time": 1791360899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 150.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791356399999,
+          "old_level": "8.1500",
+          "first_cross_time": 1791361499999,
+          "closed_failure_time": 1791361799999,
+          "age_at_signal_minutes": 140.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791352799999,
+          "old_level": "8.1030",
+          "first_cross_time": 1791363599999,
+          "closed_failure_time": 1791363899999,
+          "age_at_signal_minutes": 105.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 150.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "ce67e5ef6ba9cddab96095ad509cf2bc5e697af4afc633cdc9d73363441bdca0",
+      "symbol": "RLCUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.88155890",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791377999999,
+      "current_signal": 1791380699999,
+      "current_first_cross": 1791380699999,
+      "current_level": "0.7123",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791374399999,
+          "old_level": "0.7235",
+          "first_cross_time": 1791374699999,
+          "closed_failure_time": 1791375599999,
+          "age_at_signal_minutes": 100.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791370799999,
+          "old_level": "0.7208",
+          "first_cross_time": 1791375299999,
+          "closed_failure_time": 1791375599999,
+          "age_at_signal_minutes": 90.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791367199999,
+          "old_level": "0.7135",
+          "first_cross_time": 1791380699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791363599999,
+          "old_level": "0.7548",
+          "first_cross_time": 1791365399999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 255.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 255.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "201cde818771f4eca5b361f6991751b086944779ec8968bddc9f2473d240f930",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "3.00430650",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791367199999,
+      "current_signal": 1791369899999,
+      "current_first_cross": 1791369899999,
+      "current_level": "0.3167",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791363599999,
+          "old_level": "0.3205",
+          "first_cross_time": 1791364199999,
+          "closed_failure_time": 1791365099999,
+          "age_at_signal_minutes": 95.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791359999999,
+          "old_level": "0.3190",
+          "first_cross_time": 1791366899999,
+          "closed_failure_time": 1791368699999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791356399999,
+          "old_level": "0.3183",
+          "first_cross_time": 1791367799999,
+          "closed_failure_time": 1791368099999,
+          "age_at_signal_minutes": 35.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791352799999,
+          "old_level": "0.3172",
+          "first_cross_time": 1791369899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "f06d8150c156c9d6f9b8fcd420fa15621c09c70d1b0945d3cae12fad6f32f087",
+      "symbol": "AKEUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.58287807",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791367199999,
+      "current_signal": 1791368399999,
+      "current_first_cross": 1791368399999,
+      "current_level": "0.028044",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791363599999,
+          "old_level": "0.0280270",
+          "first_cross_time": 1791368399999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791359999999,
+          "old_level": "0.0280480",
+          "first_cross_time": 1791368399999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791356399999,
+          "old_level": "0.0280970",
+          "first_cross_time": 1791359399999,
+          "closed_failure_time": 1791359699999,
+          "age_at_signal_minutes": 150.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791352799999,
+          "old_level": "0.0282560",
+          "first_cross_time": 1791353999999,
+          "closed_failure_time": 1791354899999,
+          "age_at_signal_minutes": 240.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "494d44bdff419019e4022fd8607a6eee32f5e90882766ea748805eb485478da5",
+      "symbol": "LSKUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.20342115",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791367199999,
+      "current_signal": 1791367799999,
+      "current_first_cross": 1791367799999,
+      "current_level": "0.24356",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791363599999,
+          "old_level": "0.243110",
+          "first_cross_time": 1791367199999,
+          "closed_failure_time": 1791367499999,
+          "age_at_signal_minutes": 10.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791359999999,
+          "old_level": "0.242910",
+          "first_cross_time": 1791366899999,
+          "closed_failure_time": 1791367499999,
+          "age_at_signal_minutes": 15.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791356399999,
+          "old_level": "0.238170",
+          "first_cross_time": 1791358499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 155.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791352799999,
+          "old_level": "0.238940",
+          "first_cross_time": 1791358499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 155.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 155.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "6a14aa1bfa79c3b54207aebc3169cd28fa8af3e8d40a1aec87900fca4f2555b5",
+      "symbol": "USELESSUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.25679035",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791356399999,
+      "current_signal": 1791359999999,
+      "current_first_cross": 1791359699999,
+      "current_level": "0.21437",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791352799999,
+          "old_level": "0.2137800",
+          "first_cross_time": 1791353399999,
+          "closed_failure_time": 1791353699999,
+          "age_at_signal_minutes": 110.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791349199999,
+          "old_level": "0.2172800",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791345599999,
+          "old_level": "0.2185700",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791341999999,
+          "old_level": "0.2177700",
+          "first_cross_time": 1791344999999,
+          "closed_failure_time": 1791345299999,
+          "age_at_signal_minutes": 250.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "f7c3c40195ffa56c5dd5e89314fe6002d3a4938834d9173562109f02f5cf5dfe",
+      "symbol": "SPXUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.12376640",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791356399999,
+      "current_signal": 1791359099999,
+      "current_first_cross": 1791359099999,
+      "current_level": "0.4072",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791352799999,
+          "old_level": "0.4080000",
+          "first_cross_time": 1791359099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791349199999,
+          "old_level": "0.4070000",
+          "first_cross_time": 1791352199999,
+          "closed_failure_time": 1791353099999,
+          "age_at_signal_minutes": 115.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791345599999,
+          "old_level": "0.4096000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791341999999,
+          "old_level": "0.4134000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "3f49f1a7637456b62c49413c148b791941298ba84db616f5a882f1c6bd66896c",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.82403473",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791352799999,
+      "current_signal": 1791355199999,
+      "current_first_cross": 1791355199999,
+      "current_level": "0.18753",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791349199999,
+          "old_level": "0.186060",
+          "first_cross_time": 1791350699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 75.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791345599999,
+          "old_level": "0.186740",
+          "first_cross_time": 1791351599999,
+          "closed_failure_time": 1791353099999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791341999999,
+          "old_level": "0.191870",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791338399999,
+          "old_level": "0.200060",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 75.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "9c40aa34c8a3c4f8de82f687d16995c0f999e1ad8edee79ea5e1507be24ad7a7",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.96154962",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791359999999,
+      "current_signal": 1791361799999,
+      "current_first_cross": 1791361799999,
+      "current_level": "0.20176",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791356399999,
+          "old_level": "0.204360",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791352799999,
+          "old_level": "0.187920",
+          "first_cross_time": 1791354299999,
+          "closed_failure_time": 1791356999999,
+          "age_at_signal_minutes": 125.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791349199999,
+          "old_level": "0.166810",
+          "first_cross_time": 1791349499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 205.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791345599999,
+          "old_level": "0.159650",
+          "first_cross_time": 1791348899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 215.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 215.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "4dc14ab69ae33f48a898db8d7b09bd89eb769d5a4ded46bcf23469fe19e4653c",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.53942328",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791356399999,
+      "current_signal": 1791356699999,
+      "current_first_cross": 1791356699999,
+      "current_level": "2.274",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791352799999,
+          "old_level": "2.2291000",
+          "first_cross_time": 1791353699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 50.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791349199999,
+          "old_level": "2.2196000",
+          "first_cross_time": 1791353099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 60.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791345599999,
+          "old_level": "2.2152000",
+          "first_cross_time": 1791346499999,
+          "closed_failure_time": 1791346799999,
+          "age_at_signal_minutes": 170.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791341999999,
+          "old_level": "2.1714000",
+          "first_cross_time": 1791342299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 240.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 240.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "df04e7857e672a847b443f5fa0c23a16bfa553f51ff62624ceb9ba3bc19594ce",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.45007730",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791352799999,
+      "current_signal": 1791356099999,
+      "current_first_cross": 1791355799999,
+      "current_level": "2.935",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791349199999,
+          "old_level": "2.9670000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791345599999,
+          "old_level": "3.0280000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791341999999,
+          "old_level": "3.0780000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791338399999,
+          "old_level": "3.1780000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "e0366e22468934793f5b44decb39fbc661c8d47054181566baf94dc85e8f4a0e",
+      "symbol": "NMRUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.77337820",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791352799999,
+      "current_signal": 1791354599999,
+      "current_first_cross": 1791354599999,
+      "current_level": "16.78",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791349199999,
+          "old_level": "16.259000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791345599999,
+          "old_level": "16.026000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791341999999,
+          "old_level": "15.376000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791338399999,
+          "old_level": "15.957000",
+          "first_cross_time": 1791341699999,
+          "closed_failure_time": 1791341999999,
+          "age_at_signal_minutes": 215.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "14e1f255c1dc281e9372a4c1fe23f4c0114eedca078d16b84ef48310071b6cb0",
+      "symbol": "FLUIDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.11025740",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791345599999,
+      "current_signal": 1791347699999,
+      "current_first_cross": 1791347699999,
+      "current_level": "1.862",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791341999999,
+          "old_level": "1.829000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791338399999,
+          "old_level": "1.878000",
+          "first_cross_time": 1791338699999,
+          "closed_failure_time": 1791342599999,
+          "age_at_signal_minutes": 150.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791334799999,
+          "old_level": "1.913000",
+          "first_cross_time": 1791336599999,
+          "closed_failure_time": 1791337199999,
+          "age_at_signal_minutes": 185.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791331199999,
+          "old_level": "1.914000",
+          "first_cross_time": 1791335999999,
+          "closed_failure_time": 1791337199999,
+          "age_at_signal_minutes": 195.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "61276f41a54da6b546a38002a2cb1a1cec7be9df7d50e1c5616e48cc17c0940c",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.58287832",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791334799999,
+      "current_signal": 1791335699999,
+      "current_first_cross": 1791335699999,
+      "current_level": "0.11001",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791331199999,
+          "old_level": "0.1133900",
+          "first_cross_time": 1791331499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 70.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791327599999,
+          "old_level": "0.1141200",
+          "first_cross_time": 1791330599999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 85.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791323999999,
+          "old_level": "0.1145500",
+          "first_cross_time": 1791330599999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 85.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791320399999,
+          "old_level": "0.1114100",
+          "first_cross_time": 1791332399999,
+          "closed_failure_time": 1791332699999,
+          "age_at_signal_minutes": 55.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 85.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "455180a7187a0b33ea332b6630aa1c590f07fbfcc949a542289c5d3dab02ccfe",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "2.14323200",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791334799999,
+      "current_signal": 1791337199999,
+      "current_first_cross": 1791337199999,
+      "current_level": "3.07",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791331199999,
+          "old_level": "3.1120000",
+          "first_cross_time": 1791331799999,
+          "closed_failure_time": 1791332099999,
+          "age_at_signal_minutes": 90.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791327599999,
+          "old_level": "3.0200000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791323999999,
+          "old_level": "2.9590000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791320399999,
+          "old_level": "2.7700000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "37494d9cbcd763ebcfc83fd154b71161229d606d7edd4f005b37d01006d64d2f",
+      "symbol": "ZROUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "0.73036216",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791334799999,
+      "current_signal": 1791336599999,
+      "current_first_cross": 1791336599999,
+      "current_level": "2.2501",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791331199999,
+          "old_level": "2.2462000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791327599999,
+          "old_level": "2.2411000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791323999999,
+          "old_level": "2.2326000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791320399999,
+          "old_level": "2.2512000",
+          "first_cross_time": 1791320699999,
+          "closed_failure_time": 1791322199999,
+          "age_at_signal_minutes": 265.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "61e423e6f954d4e3a989a069c41793eeb03025d42061bea230e595f0b8585bcb",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.48235956",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791331199999,
+      "current_signal": 1791333299999,
+      "current_first_cross": 1791333299999,
+      "current_level": "0.06332",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791327599999,
+          "old_level": "0.0638100",
+          "first_cross_time": 1791329699999,
+          "closed_failure_time": 1791329999999,
+          "age_at_signal_minutes": 60.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791323999999,
+          "old_level": "0.0662500",
+          "first_cross_time": 1791324299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 150.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791320399999,
+          "old_level": "0.0644700",
+          "first_cross_time": 1791326099999,
+          "closed_failure_time": 1791326999999,
+          "age_at_signal_minutes": 120.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791316799999,
+          "old_level": "0.0651500",
+          "first_cross_time": 1791317099999,
+          "closed_failure_time": 1791317399999,
+          "age_at_signal_minutes": 270.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 150.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "3d63aabb45e05ab99b61929bf48c18aa72d152746af533a6dc644e21cfc034e7",
+      "symbol": "AXSUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.71093680",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791313199999,
+      "current_signal": 1791314699999,
+      "current_first_cross": 1791314699999,
+      "current_level": "1.2451",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791309599999,
+          "old_level": "1.24630",
+          "first_cross_time": 1791314699999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791305999999,
+          "old_level": "1.25270",
+          "first_cross_time": 1791307499999,
+          "closed_failure_time": 1791308399999,
+          "age_at_signal_minutes": 120.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791302399999,
+          "old_level": "1.27180",
+          "first_cross_time": 1791302999999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 195.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791298799999,
+          "old_level": "1.26870",
+          "first_cross_time": 1791304199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 175.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 195.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "bd080c73ad17dbf5012125089c2e0b297e1ba43ac565aa1f477cefc93f92bf62",
+      "symbol": "GRIFFAINUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-2.79881693",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791323999999,
+      "current_signal": 1791324899999,
+      "current_first_cross": 1791324899999,
+      "current_level": "0.025521",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791320399999,
+          "old_level": "0.0255910",
+          "first_cross_time": 1791324899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791316799999,
+          "old_level": "0.0253000",
+          "first_cross_time": 1791319799999,
+          "closed_failure_time": 1791320399999,
+          "age_at_signal_minutes": 85.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791313199999,
+          "old_level": "0.0258900",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791309599999,
+          "old_level": "0.0290900",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "41602df13ac1b5c2d4d14cdcd5398d64fc275de1d8192fb8878fcbb9e069009a",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.01410891",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791327599999,
+      "current_signal": 1791329399999,
+      "current_first_cross": 1791329399999,
+      "current_level": "0.04796",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791323999999,
+          "old_level": "0.0500000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791320399999,
+          "old_level": "0.0465000",
+          "first_cross_time": 1791322499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 115.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791316799999,
+          "old_level": "0.0481400",
+          "first_cross_time": 1791329399999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791313199999,
+          "old_level": "0.0493400",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 115.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "2f2cd3edba80a0a73cbea257db9843b4d96daec27ec9bb15a82ce3a4b81c00e5",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.39059864",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791323999999,
+      "current_signal": 1791324299999,
+      "current_first_cross": 1791324299999,
+      "current_level": "0.06625",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791320399999,
+          "old_level": "0.0644700",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791316799999,
+          "old_level": "0.0651500",
+          "first_cross_time": 1791317099999,
+          "closed_failure_time": 1791317399999,
+          "age_at_signal_minutes": 120.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791313199999,
+          "old_level": "0.0673300",
+          "first_cross_time": 1791314699999,
+          "closed_failure_time": 1791319199999,
+          "age_at_signal_minutes": 160.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791309599999,
+          "old_level": "0.0653300",
+          "first_cross_time": 1791317099999,
+          "closed_failure_time": 1791317399999,
+          "age_at_signal_minutes": 120.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "21ce8b369db2845ae606b4a50e015aa7499ccb9be35132decce8cad80c0bf98b",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "2.63793200",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791316799999,
+      "current_signal": 1791319499999,
+      "current_first_cross": 1791319499999,
+      "current_level": "2.961",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791313199999,
+          "old_level": "3.1790000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791309599999,
+          "old_level": "3.1980000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791305999999,
+          "old_level": "2.7230000",
+          "first_cross_time": 1791307199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 205.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791302399999,
+          "old_level": "2.7450000",
+          "first_cross_time": 1791307499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 200.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 205.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "8ef809dd1be0c5080de290d4014573f4bcbf580f42471fa34b709192293e307d",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-3.72485695",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791316799999,
+      "current_signal": 1791317099999,
+      "current_first_cross": 1791317099999,
+      "current_level": "0.11545",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791313199999,
+          "old_level": "0.1201100",
+          "first_cross_time": 1791313799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 55.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791309599999,
+          "old_level": "0.1216100",
+          "first_cross_time": 1791311399999,
+          "closed_failure_time": 1791311699999,
+          "age_at_signal_minutes": 95.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791305999999,
+          "old_level": "0.1221200",
+          "first_cross_time": 1791310799999,
+          "closed_failure_time": 1791311099999,
+          "age_at_signal_minutes": 105.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791302399999,
+          "old_level": "0.1228200",
+          "first_cross_time": 1791308699999,
+          "closed_failure_time": 1791308999999,
+          "age_at_signal_minutes": 140.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 55.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "c6b5710ffda8ee27b73f2cc83a44f3ef4050013d1e42033419599de984751d4a",
+      "symbol": "C98USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.39322213",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791309599999,
+      "current_signal": 1791312899999,
+      "current_first_cross": 1791312899999,
+      "current_level": "0.01817",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791305999999,
+          "old_level": "0.0191500",
+          "first_cross_time": 1791307199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 95.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791302399999,
+          "old_level": "0.0189300",
+          "first_cross_time": 1791307199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 95.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.0191800",
+          "first_cross_time": 1791307199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 95.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791295199999,
+          "old_level": "0.0184900",
+          "first_cross_time": 1791308999999,
+          "closed_failure_time": 1791309899999,
+          "age_at_signal_minutes": 65.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 95.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "ec618864eed94ab14dec461e4d77d40c687b8b18eceb60ea77acae522382eca6",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.21448328",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791313199999,
+      "current_signal": 1791314699999,
+      "current_first_cross": 1791314699999,
+      "current_level": "0.06733",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791309599999,
+          "old_level": "0.0653300",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791305999999,
+          "old_level": "0.0648500",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791302399999,
+          "old_level": "0.0626800",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.0615300",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "5bed3d8d54db82a0a98a3494250679d6215ae3f4e3e01d8bc49c81223c0063fe",
+      "symbol": "BANDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.94992082",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791313199999,
+      "current_signal": 1791315599999,
+      "current_first_cross": 1791315599999,
+      "current_level": "0.2402",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791309599999,
+          "old_level": "0.2416",
+          "first_cross_time": 1791312599999,
+          "closed_failure_time": 1791313199999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791305999999,
+          "old_level": "0.2403",
+          "first_cross_time": 1791315299999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791302399999,
+          "old_level": "0.2412",
+          "first_cross_time": 1791312599999,
+          "closed_failure_time": 1791312899999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.2418",
+          "first_cross_time": 1791302399999,
+          "closed_failure_time": 1791302699999,
+          "age_at_signal_minutes": 220.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "16217a6b8927a17065cf305f5c4f303184f2925b20a16cef003171e417c940d6",
+      "symbol": "AINUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "2.02892374",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791309599999,
+      "current_signal": 1791311099999,
+      "current_first_cross": 1791311099999,
+      "current_level": "0.04821",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791305999999,
+          "old_level": "0.0484800",
+          "first_cross_time": 1791310799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 5.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791302399999,
+          "old_level": "0.0520000",
+          "first_cross_time": 1791305099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 100.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.0525500",
+          "first_cross_time": 1791301499999,
+          "closed_failure_time": 1791301799999,
+          "age_at_signal_minutes": 160.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791295199999,
+          "old_level": "0.0533700",
+          "first_cross_time": 1791297899999,
+          "closed_failure_time": 1791298499999,
+          "age_at_signal_minutes": 220.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 100.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "be90391ad2e1b8a4583ca2f5526cf2cadd1a0a567fabaf9dd1287a9f5f607041",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.80204960",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791309599999,
+      "current_signal": 1791309899999,
+      "current_first_cross": 1791309899999,
+      "current_level": "8.652",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791305999999,
+          "old_level": "8.7190",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791302399999,
+          "old_level": "8.8640",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791298799999,
+          "old_level": "8.8850",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791295199999,
+          "old_level": "8.9380",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "a7b764999abffd42338f31632ed6d2a86e8931fa2128ac9967c83fa3dde4cc5b",
+      "symbol": "NMRUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "2.25351568",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791302399999,
+      "current_signal": 1791304799999,
+      "current_first_cross": 1791304799999,
+      "current_level": "16.001",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791298799999,
+          "old_level": "16.058000",
+          "first_cross_time": 1791304799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791295199999,
+          "old_level": "15.660000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791291599999,
+          "old_level": "14.850000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791287999999,
+          "old_level": "11.942000",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "8b564797908deceda76f44f0e0fcfdabc393bf76da660d4ea199cc98b81650af",
+      "symbol": "API3USDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.48405707",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791309599999,
+      "current_signal": 1791310499999,
+      "current_first_cross": 1791310499999,
+      "current_level": "0.3317",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791305999999,
+          "old_level": "0.3355",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791302399999,
+          "old_level": "0.3398",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.3409",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791295199999,
+          "old_level": "0.3515",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "5710e05924fc5e37a448b0c478091aed2d3463bb698da0c7bca2c2e49d1dac2b",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.21492079",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791302399999,
+      "current_signal": 1791305399999,
+      "current_first_cross": 1791305399999,
+      "current_level": "0.331",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.3331",
+          "first_cross_time": 1791302399999,
+          "closed_failure_time": 1791302699999,
+          "age_at_signal_minutes": 50.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791295199999,
+          "old_level": "0.3355",
+          "first_cross_time": 1791296999999,
+          "closed_failure_time": 1791298199999,
+          "age_at_signal_minutes": 140.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791291599999,
+          "old_level": "0.3405",
+          "first_cross_time": 1791295199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 170.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791287999999,
+          "old_level": "0.3457",
+          "first_cross_time": 1791288299999,
+          "closed_failure_time": 1791290999999,
+          "age_at_signal_minutes": 285.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 170.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "321446e1341c9e8ff01ad3fd757bf4b94ddd386cef81daca38fd10e9e6fc1d83",
+      "symbol": "AVAXUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.61756800",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791302399999,
+      "current_signal": 1791303299999,
+      "current_first_cross": 1791302699999,
+      "current_level": "11.477",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791298799999,
+          "old_level": "11.3800",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791295199999,
+          "old_level": "11.3740",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791291599999,
+          "old_level": "11.4310",
+          "first_cross_time": 1791292199999,
+          "closed_failure_time": 1791293699999,
+          "age_at_signal_minutes": 185.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791287999999,
+          "old_level": "11.3220",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "447c51a9ac21edc9da8f7ab3a1065ad73abed3fcab5e4695cb969e498e262e71",
+      "symbol": "JUPUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.93608200",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791302399999,
+      "current_signal": 1791305099999,
+      "current_first_cross": 1791305099999,
+      "current_level": "0.3549",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791298799999,
+          "old_level": "0.3467000",
+          "first_cross_time": 1791299099999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 100.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791295199999,
+          "old_level": "0.3443000",
+          "first_cross_time": 1791298199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 115.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791291599999,
+          "old_level": "0.3490000",
+          "first_cross_time": 1791299999999,
+          "closed_failure_time": 1791302399999,
+          "age_at_signal_minutes": 85.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791287999999,
+          "old_level": "0.3493000",
+          "first_cross_time": 1791299999999,
+          "closed_failure_time": 1791302399999,
+          "age_at_signal_minutes": 85.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 115.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "11e8d670d4a954e78086f17388b2e3f7152e8f1a2b0196fbafe8ec1825ea1e2d",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.74340028",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791295199999,
+      "current_signal": 1791296999999,
+      "current_first_cross": 1791296999999,
+      "current_level": "0.3355",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791291599999,
+          "old_level": "0.3405",
+          "first_cross_time": 1791295199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 30.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791287999999,
+          "old_level": "0.3457",
+          "first_cross_time": 1791288299999,
+          "closed_failure_time": 1791290999999,
+          "age_at_signal_minutes": 145.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791284399999,
+          "old_level": "0.3611",
+          "first_cross_time": 1791286799999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 170.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791280799999,
+          "old_level": "0.3655",
+          "first_cross_time": 1791283799999,
+          "closed_failure_time": 1791284699999,
+          "age_at_signal_minutes": 220.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 170.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "816e4eb35f15ef88475b72107cab6d88eb5467ae0ff20baf72e15dfdbb46e8dc",
+      "symbol": "FILUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.91063105",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791298799999,
+      "current_signal": 1791300899999,
+      "current_first_cross": 1791300899999,
+      "current_level": "1.1619",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791295199999,
+          "old_level": "1.160800",
+          "first_cross_time": 1791298499999,
+          "closed_failure_time": 1791298799999,
+          "age_at_signal_minutes": 40.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791291599999,
+          "old_level": "1.169600",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791287999999,
+          "old_level": "1.175200",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791284399999,
+          "old_level": "1.182200",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "bcfe301b6c8d3ba632c67b581dbd1f21e4166940ca4d707aa5d4598d015833ed",
+      "symbol": "ALICEUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.95709673",
+      "current_route": "CLOSED_5M_RETEST_RECLAIM",
+      "current_decision": 1791298799999,
+      "current_signal": 1791300299999,
+      "current_first_cross": 1791299999999,
+      "current_level": "0.1921",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791295199999,
+          "old_level": "0.189100",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791291599999,
+          "old_level": "0.187000",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791287999999,
+          "old_level": "0.183900",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791284399999,
+          "old_level": "0.183300",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "03ef343177e292e3e7f159ee7f0d5e5ca8004f76640ab7b32ba9d095450715f4",
+      "symbol": "SANDUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.14224093",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791291599999,
+      "current_signal": 1791292499999,
+      "current_first_cross": 1791292499999,
+      "current_level": "0.06657",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791287999999,
+          "old_level": "0.06652",
+          "first_cross_time": 1791292499999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 0.0,
+          "state": "CROSS_ONLY_IN_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791284399999,
+          "old_level": "0.06661",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791280799999,
+          "old_level": "0.06583",
+          "first_cross_time": 1791281399999,
+          "closed_failure_time": 1791284399999,
+          "age_at_signal_minutes": 185.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791277199999,
+          "old_level": "0.06611",
+          "first_cross_time": 1791281999999,
+          "closed_failure_time": 1791283199999,
+          "age_at_signal_minutes": 175.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "0bcb858d48fea371f5fb963fdc77c244c34447227986b6ff6009feeb2e851daf",
+      "symbol": "FILUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "0.05465101",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791277199999,
+      "current_signal": 1791277799999,
+      "current_first_cross": 1791277799999,
+      "current_level": "1.1878",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791273599999,
+          "old_level": "1.188900",
+          "first_cross_time": 1791276899999,
+          "closed_failure_time": 1791277199999,
+          "age_at_signal_minutes": 15.0,
+          "state": "OLD_LEVEL_FAILED"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791269999999,
+          "old_level": "1.173600",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791266399999,
+          "old_level": "1.170600",
+          "state": "NO_EARLIER_CROSS"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791262799999,
+          "old_level": "1.158900",
+          "state": "NO_EARLIER_CROSS"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": false,
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "max_observed_earlier_cross_age_minutes": null,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    },
+    {
+      "candidate": "166168cc207904ac7d6029ae96cd2fb276eae85176ef8e2023e6bc99c785f8ee",
+      "symbol": "SANDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.18782130",
+      "current_route": "CLOSED_5M_BREAKOUT",
+      "current_decision": 1791215999999,
+      "current_signal": 1791216299999,
+      "current_first_cross": 1791216299999,
+      "current_level": "0.06701",
+      "earlier_hourly_crossings": [
+        {
+          "hours_back": 1,
+          "old_decision_time": 1791212399999,
+          "old_level": "0.06820",
+          "first_cross_time": 1791214199999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 35.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 2,
+          "old_decision_time": 1791208799999,
+          "old_level": "0.07100",
+          "first_cross_time": 1791210899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 90.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 3,
+          "old_decision_time": 1791205199999,
+          "old_level": "0.07122",
+          "first_cross_time": 1791210899999,
+          "closed_failure_time": null,
+          "age_at_signal_minutes": 90.0,
+          "state": "SURVIVING_CROSS_BEFORE_CURRENT_HOUR"
+        },
+        {
+          "hours_back": 4,
+          "old_decision_time": 1791201599999,
+          "old_level": "0.07136",
+          "first_cross_time": 1791205199999,
+          "closed_failure_time": 1791205499999,
+          "age_at_signal_minutes": 185.0,
+          "state": "OLD_LEVEL_FAILED"
+        }
+      ],
+      "observed_surviving_earlier_hour_cross": true,
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "max_observed_earlier_cross_age_minutes": 90.0,
+      "older_price_cross_is_not_proven_tradeable_signal": true,
+      "distinct_new_economic_base_or_same_impulse": "NOT_ESTABLISHED_BY_HOURLY_OHLC"
+    }
+  ],
+  "unavailable": [],
+  "groups": [
+    {
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "route": "all",
+      "n": 56,
+      "outcomes": {
+        "tp1": 9,
+        "profit_lock": 21,
+        "stop": 26
+      },
+      "actual_net": "-11.58627390"
+    },
+    {
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "route": "CLOSED_5M_BREAKOUT",
+      "n": 46,
+      "outcomes": {
+        "tp1": 9,
+        "profit_lock": 19,
+        "stop": 18
+      },
+      "actual_net": "1.64126938"
+    },
+    {
+      "classification": "NONE_IN_FOUR_OBSERVED_HOURS",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "n": 10,
+      "outcomes": {
+        "stop": 8,
+        "profit_lock": 2
+      },
+      "actual_net": "-13.22754328"
+    },
+    {
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "route": "all",
+      "n": 41,
+      "outcomes": {
+        "stop": 24,
+        "tp1": 6,
+        "profit_lock": 11
+      },
+      "actual_net": "-12.16527102"
+    },
+    {
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "route": "CLOSED_5M_BREAKOUT",
+      "n": 37,
+      "outcomes": {
+        "stop": 20,
+        "tp1": 6,
+        "profit_lock": 11
+      },
+      "actual_net": "-8.32178898"
+    },
+    {
+      "classification": "SURVIVING_EARLIER_PRICE_CROSS",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "n": 4,
+      "outcomes": {
+        "stop": 4
+      },
+      "actual_net": "-3.84348204"
+    },
+    {
+      "classification": "UNKNOWN_INCOMPLETE_HISTORY",
+      "route": "all",
+      "n": 3,
+      "outcomes": {
+        "stop": 2,
+        "tp1": 1
+      },
+      "actual_net": "1.01509486"
+    },
+    {
+      "classification": "UNKNOWN_INCOMPLETE_HISTORY",
+      "route": "CLOSED_5M_BREAKOUT",
+      "n": 3,
+      "outcomes": {
+        "stop": 2,
+        "tp1": 1
+      },
+      "actual_net": "1.01509486"
+    }
+  ],
+  "financial_writes": 0,
+  "exchange_requests": 0,
+  "threshold_search": false,
+  "economic_validation": false,
+  "entry_rejection_rule": false,
+  "role": "CAUSAL_PRICE_ANCESTRY_NOT_FULL_ECONOMIC_SIGNAL_REPLAY",
+  "source_sha256": "18a0a76aeafd3695041ee2f1a6f8031dfb78b042801fe0005eb286913aa61bfc"
+}

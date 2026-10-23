@@ -1,0 +1,21 @@
+{
+  "schema_version": "CPCSuccessorEntryFeedPilotPolicyV2",
+  "policy_id": "cpc_successor_entry_feed_pilot_12_market_join_v2_20261002",
+  "operator_scope": "operator_continue_to_proposed_limited_public_5m_service_20261002",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false,
+  "pilot_symbols": 12,
+  "selection": "BTC_ETH_PLUS_LEXICOGRAPHIC_QUANTILES_NOT_V1_SHORTLIST",
+  "max_close_delay_ms": 15000,
+  "rest_request_interval_seconds": 5.1,
+  "rest_requests_per_rolling_minute": 12,
+  "host_weight_headroom_fraction": 0.7,
+  "context_retry_seconds": 5,
+  "publish_seconds": 5,
+  "ws_idle_seconds": 30,
+  "max_audit_queue": 128,
+  "max_audit_file_bytes": 67108864,
+  "market_reads_enabled": true,
+  "orders_enabled": false
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "V2 conditional current market scheduler six read pairs two candidates fixed stop target 181 tests no orders",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 3,
+  "index_size": 2299,
+  "matches": [
+    {
+      "score": 0.5190932750701904,
+      "source_path": "docs/arch/cpc_successor_v1/ENTRY_MARKET_SCHEDULER_V2_IMPLEMENTATION.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-01T23:31:40.672539+00:00",
+      "text": "# V2 pilot — conditional current-market scheduling\n\nDate: 2026-10-02 local / 2026-10-01 UTC. Host: TrueNAS192.168.100.197,\n`/mnt/SlotEng/Project/trading`. App: `trading-entry-v2` ONLY.\nPreparation/research, authorityNONE, ordersfalse. This is not an executable motor.\n\n## Implemented map and ownership\n\n| Stage | Owner / evidence | Current status |\n|---|---|---|\n| Public universe membership | Existing shared-Public cached universe | 12-symbol pilot independent of V1 gates |\n| Public actual closed5"
+    },
+    {
+      "score": 0.4969210922718048,
+      "source_path": "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md",
+      "chunk_index": 1,
+      "updated_at": "2026-10-01T23:31:40.218960+00:00",
+      "text": "r inert-only/no-private paragraphs below are\nchronological history. Exact current scope, source ownership, commands, observed\nshared-IP pressure, failure modes and rollback:\n`ENTRY_MARKET_SCHEDULER_V2_IMPLEMENTATION.md`.\n\n### Current limited Public-5m pilot (2026-10-02 local)\n\nNew separate `trading-entry-v2` app: 12 Public symbols independent of V1 shortlist\n-> actual closed 5m -> bounded cache/admission -> off-hot frozen context -> both\nLong/Short V2 patterns -> bounded status/cold audit. 512Mi"
+    },
+    {
+      "score": 0.4909607768058777,
+      "source_path": "docs/arch/cpc_successor_v1/ENTRY_MARKET_SCHEDULER_V2_IMPLEMENTATION.md",
+      "chunk_index": 1,
+      "updated_at": "2026-10-01T23:31:40.672539+00:00",
+      "text": "ted from V1 outcomes |\n| Economic outcomes | Causal future observations with stop/target ordering | Not completed by this change |\n| V4 Demo signal adapter | V4 remains sole lifecycle/order owner | NOT authorized/wired |\n\nStop, target and all original geometry/cost thresholds remain fixed. A worse\ncurrent price cannot move the target outward to manufacture2R. Pattern waits,\ninvalidations and missing-data states do not trigger new book/fee requests.\n1h/4h regime confidence cannot veto the early p"
+    }
+  ]
+}

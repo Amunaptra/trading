@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "candidate": "568d6faa6999e2127e6d1307fc1af5cc615227478fc71edfd35c45983b286bee",
+      "symbol": "AEROUSDT",
+      "mark_interior_peak_r": "1.077489156626506024096385542",
+      "peak_cash_profit": "0.984641916",
+      "peak_bar": {
+        "open_time": 1791657360000,
+        "open": "0.89056477",
+        "high": "0.89132335",
+        "low": "0.89025684",
+        "close": "0.89128056",
+        "close_time": 1791657419999
+      },
+      "current_policy_candidates": {
+        "usdt": {
+          "active": false,
+          "reason": "below_usdt_threshold",
+          "open_profit_usdt": "0.984641916",
+          "open_profit_net_usdt": "0.984641916",
+          "fee_buffer_usdt": "0",
+          "first_trigger_profit_usdt": "1.20",
+          "profile": "5m"
+        },
+        "hard": {
+          "active": false,
+          "reason": "below_timeframe_threshold",
+          "unrealized_r": 1.0774891566265061,
+          "is_4h": false
+        },
+        "staged": {
+          "active": false,
+          "reason": "missing_tiers",
+          "profile": "5m"
+        }
+      },
+      "historical_policy_ancestry": "NOT_INDEPENDENTLY_PROVEN_CURRENT_POLICY_DIAGNOSTIC_ONLY"
+    },
+    {
+      "candidate": "80a03a419558c1d8569eddefa2b85678a0099bbd3a19d33a5ddb066d5c93f941",
+      "symbol": "KAIAUSDT",
+      "mark_interior_peak_r": "0.9438833333333333333333333333",
+      "peak_cash_profit": "0.99900612",
+      "peak_bar": {
+        "open_time": 1791658020000,
+        "open": "0.05711730",
+        "high": "0.05716633",
+        "low": "0.05700000",
+        "close": "0.05700000",
+        "close_time": 1791658079999
+      },
+      "current_policy_candidates": {
+        "usdt": {
+          "active": false,
+          "reason": "below_usdt_threshold",
+          "open_profit_usdt": "0.99900612",
+          "open_profit_net_usdt": "0.99900612",
+          "fee_buffer_usdt": "0",
+          "first_trigger_profit_usdt": "1.20",
+          "profile": "5m"
+        },
+        "hard": {
+          "active": false,
+          "reason": "below_timeframe_threshold",
+          "unrealized_r": 0.9438833333333333,
+          "is_4h": false
+        },
+        "staged": {
+          "active": false,
+          "reason": "missing_tiers",
+          "profile": "5m"
+        }
+      },
+      "historical_policy_ancestry": "NOT_INDEPENDENTLY_PROVEN_CURRENT_POLICY_DIAGNOSTIC_ONLY"
+    }
+  ],
+  "settings_sha256": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+  "code_sha256": "bafbb3b9ac6cd21c204cc0d38428e8ed908ac9d551fbf16062335f497f082ae4",
+  "mark_source_sha256": "88e6a424e32886c5dfbcc203059c95f7cc584ead6793730cd483516c3dc71a3b",
+  "exchange_requests": 0,
+  "financial_writes": 0
+}

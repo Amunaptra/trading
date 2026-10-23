@@ -1,0 +1,16 @@
+{
+  "schema_version": "ProductionPublicFinalityLedgerSealIndependentReviewV2_2_2",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "PASS_LEDGER_SEAL",
+  "finding_counts": {
+    "blocker": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "notes": "Round-1 found one missing local failed-seal artifact, two high verification gaps and one low label issue. Round-2 confirmed all closed: failed V2.2.1 seal SHA is present; every direct/import-time local module is pinned; completed fetch fields and actual marker counts are enforced; finalized fetch explicitly forbids refetch; V2.2.2 labels and schema are exact.",
+  "reviewer": "OpenAI Codex subagent Godel",
+  "reviewer_agent_id": "019fa920-ed08-76f3-871c-0b9c88663457",
+  "rounds": 2
+}

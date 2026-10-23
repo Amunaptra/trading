@@ -1,0 +1,67 @@
+{
+  "schema_version": "data_provenance_manifest_v2",
+  "generated_at": "2026-08-17",
+  "runtime_authority": "NONE",
+  "datasets": [
+    {
+      "dataset_id": "core10_um_1h_klines_18m",
+      "source": "Binance official public-data monthly archive",
+      "window": "[2025-02-01, 2026-08-01)",
+      "artifacts": 180,
+      "official_checksum_pass": "180/180",
+      "schema_status": "12_FIELDS_CONFIRMED",
+      "order_flow_proxy_fields": ["count", "taker_buy_volume", "taker_buy_quote_volume"],
+      "evidence": ["CHANGELOG_AFTER_FULL_BACKUP.md", "research_lab/alpha_program_v1/historical_dataset.py", "docs/arch/alpha_program_v1/raw_kline_schema_audit.json"]
+    },
+    {
+      "dataset_id": "core10_um_funding_18m",
+      "source": "Binance official public-data monthly fundingRate archive",
+      "window": "[2025-02-01, 2026-08-01)",
+      "artifacts": 180,
+      "official_checksum_pass": "180/180",
+      "evidence": ["CHANGELOG_AFTER_FULL_BACKUP.md"]
+    },
+    {
+      "dataset_id": "um_open_interest_limited_history",
+      "source": "Binance openInterestHist-derived parquet archive",
+      "window": "[2026-04-16, 2026-07-26]",
+      "live_path": "/srv/ai-server/trading/data_lake/parquet/binance_um/open_interest",
+      "live_file_count": 1814,
+      "live_size_mib_approx": 128,
+      "rows_documented": 2997922,
+      "usable_symbols_documented": 506,
+      "acquisition_provenance": "PARTIAL",
+      "seal_sha256": "3ee170b51e0840ae4f1d38a1e95bf642a82e6e5cdbe2fcaab43751c41340b12b",
+      "evidence": ["docs/arch/alpha_program_v1/oi_provenance_audit.md", "docs/arch/hypotheses/oi_positioning_fade_v1/FalsifiabilityCardV1.yaml"]
+    },
+    {
+      "dataset_id": "core10_um_15m_klines_development",
+      "source": "Binance official public-data monthly archive",
+      "window": "[2025-02-01, 2026-01-01)",
+      "artifacts": 110,
+      "official_checksum_pass": "110/110",
+      "calendar_cadence_schema_pass": "110/110",
+      "checksum_sidecars_written": 110,
+      "flow_proxy_semantics": "aggressive_buy_quote=taker_buy_quote_volume; aggressive_sell_quote=quote_volume-taker_buy_quote_volume",
+      "manifest": "research_lab/reports/order_flow_15m_archive_audit_v1_20260817.json",
+      "manifest_file_sha256": "5f548884f8e991637223749e3afb2ba95c3a50fdb4f0381e8d115e294f726a39"
+    },
+    {
+      "dataset_id": "core10_spot_perp_bbo_depth_forward",
+      "source": "Binance live public Spot and USD-M Futures WebSocket streams",
+      "window": "FORWARD_FROM_2026-08-17",
+      "status": "ACCUMULATING_NOT_DEVELOPMENT_READY",
+      "observation_bucket": "5m_closed",
+      "streams": ["bookTicker", "depth20@100ms"],
+      "durable_path": "/srv/ai-server/trading/data_lake/research/alpha_program_v1/perp_spot_basis_forward",
+      "service": "alpha-basis-forward-capture.service",
+      "runtime_authority": "NONE",
+      "integrity": "cross-file SHA-256 record chain",
+      "evidence": [
+        "docs/arch/alpha_program_v1/BasisForwardCaptureContractV1.md",
+        "research_lab/alpha_program_v1/basis_forward_capture.py",
+        "research_lab/alpha_program_v1/verify_basis_forward_capture.py"
+      ]
+    }
+  ]
+}

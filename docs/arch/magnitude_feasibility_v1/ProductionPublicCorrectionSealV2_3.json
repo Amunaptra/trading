@@ -1,0 +1,52 @@
+{
+  "schema_version": "ProductionPublicCorrectionSealV2_3",
+  "status": "OPERATOR_SEALED_FOR_ONE_OFFLINE_CORRECTED_RUN1_REDERIVATION",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "operator_authorization": {
+    "utterance": "evet devam edebiliriz sanirim claude da burda",
+    "interpretation": "Proceed with the countersigned V2.3 isolated implementation and one complete corrected run1 re-derivation only.",
+    "authorized_at_utc": "2026-07-28T17:36:00Z"
+  },
+  "sealed_artifacts": {
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionPlanV2_3.md": "78e052fc3270cddb1556f32a24453f6c7c29dc040f6dbc8694dc524d6f311070",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionContractV2_3.yaml": "f136e0120ff132a35298a0de3b79ec559970dc8c5765b261c9dde13eaed35c2d",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionCardV2_3.yaml": "5fb50b9d677b24d23832018c51efd93037f2724d83cf1d7734508e5ddf8c3456",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionIndependentReviewV2_3.json": "e3e356af8cea838c1131f78a9f97cc4b28a502ffc06417a885259062bc9ecc59",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionClaudeReviewV2_3.json": "b2eb652d727f40091d990464ddab30dc1ddd19aba4b0aeaa5435d41bf910dce0",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionDeltaReviewV2_3.json": "1b1b60ed7d0995026040a8f75442c071cfb76180ee83487ff1e81a87006fefb9"
+  },
+  "authorized_sequence": [
+    "isolated V2.3 implementation",
+    "golden leakage mutation identity and parity tests",
+    "adversarial pre-run code review",
+    "implementation seal",
+    "one complete corrected run1 re-derivation",
+    "independent recalculation",
+    "preliminary correction-package signed report",
+    "post-run independent review",
+    "authoritative closure seal"
+  ],
+  "forbidden": [
+    "network fetch",
+    "old snapshot run1 V2 V2.1 V2.1.1 or V2.2 mutation",
+    "partial replay or result patching",
+    "run2",
+    "V4 or Shadow connection",
+    "collector or Chronos change",
+    "service timer or runtime config change",
+    "exchange account order or position access",
+    "capital connection",
+    "promotion claim before a separate operator decision"
+  ],
+  "implementation_gate": {
+    "pre_run_review_required": true,
+    "implementation_seal_required": true,
+    "corrected_compute_before_implementation_seal": "FORBIDDEN"
+  },
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "signer": "Operator via OpenAI Codex",
+    "value": "354f02e4462f8ca441253cb0b1d4232085fb44c10c8d715daceed027028cc493"
+  }
+}

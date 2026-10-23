@@ -1,0 +1,9 @@
+[Unit]
+Description=Watch V4 submitted entries for post-submit protection
+
+[Path]
+PathChanged=/srv/ai-server/trading/execution_layer_v4/runtime/post_submit_protect_ready_at.txt
+Unit=execution-layer-v4-post-submit-protect.service
+
+[Install]
+WantedBy=default.target

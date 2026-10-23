@@ -1,0 +1,97 @@
+{
+  "status": "ACTUAL_INCIDENT_PAYLOAD_REPLAY_PASSED",
+  "outcomes": [
+    {
+      "symbol": "VELVETUSDT",
+      "result": {
+        "status": "PROTECTED_OPEN",
+        "symbol": "VELVETUSDT",
+        "candidate_id": "d72f36bb5561baedc8b874d576625717e47f46ed04f97b2852cf9c9bc28b8528",
+        "entry_order_id": 321336722,
+        "quantity": "1419",
+        "entry_price": "0.0697200",
+        "stop": "0.07046",
+        "target": "0.06842"
+      },
+      "protection": [
+        {
+          "symbol": "VELVETUSDT",
+          "side": "BUY",
+          "type": "STOP_MARKET",
+          "triggerPrice": "0.07046",
+          "workingType": "MARK_PRICE",
+          "clientAlgoId": "v4stop_VELVETUSDT_0c21d16ec45d",
+          "positionSide": "BOTH",
+          "quantity": "1419",
+          "reduceOnly": "true",
+          "closePosition": "false",
+          "orderType": "STOP_MARKET",
+          "algoStatus": "NEW",
+          "algoId": 1
+        },
+        {
+          "symbol": "VELVETUSDT",
+          "side": "BUY",
+          "type": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.06842",
+          "workingType": "MARK_PRICE",
+          "clientAlgoId": "v4tp1_VELVETUSDT_0c21d16ec45d",
+          "positionSide": "BOTH",
+          "quantity": "1419",
+          "reduceOnly": "true",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "algoStatus": "NEW",
+          "algoId": 2
+        }
+      ],
+      "repeat_did_not_duplicate": true,
+      "exchange_writes": 0
+    },
+    {
+      "symbol": "BRUSDT",
+      "result": {
+        "status": "PROTECTED_OPEN",
+        "symbol": "BRUSDT",
+        "candidate_id": "f0943976f69ab37c55c95bd8ae20ca47aaf258c09ecd7f58d9b63a8d26a5e360",
+        "entry_order_id": 312460812,
+        "quantity": "222",
+        "entry_price": "0.4448686",
+        "stop": "0.43113",
+        "target": "0.47087999999999997"
+      },
+      "protection": [
+        {
+          "symbol": "BRUSDT",
+          "side": "SELL",
+          "type": "STOP_MARKET",
+          "triggerPrice": "0.43113",
+          "workingType": "MARK_PRICE",
+          "clientAlgoId": "v4stop_BRUSDT_a2f9a87b8bd2",
+          "positionSide": "BOTH",
+          "quantity": "222",
+          "reduceOnly": "true",
+          "closePosition": "false",
+          "orderType": "STOP_MARKET",
+          "algoStatus": "NEW",
+          "algoId": 1
+        },
+        {
+          "symbol": "BRUSDT",
+          "side": "SELL",
+          "type": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.47088",
+          "workingType": "MARK_PRICE",
+          "clientAlgoId": "v4tp1_BRUSDT_a2f9a87b8bd2",
+          "positionSide": "BOTH",
+          "quantity": "222",
+          "reduceOnly": "true",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "algoStatus": "NEW",
+          "algoId": 2
+        }
+      ],
+      "repeat_did_not_duplicate": true,
+      "exchange_writes": 0
+    }
+  ]
+}

@@ -1,0 +1,482 @@
+schema_version: ProductionPublicCorrectionContractV2_3
+status: COUNTERSIGNED_AWAITING_OPERATOR_SEAL
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+capital_connection: FORBIDDEN
+
+objective: >-
+  Construct a deterministic corrected composite snapshot from the frozen run1
+  snapshot and the sealed V2.2 monotonic-final overlay, then completely
+  re-derive run1 without changing its population, rules or live systems.
+
+frozen_inputs:
+  run1_attempt_ledger:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/attempt_ledger.parquet
+    sha256: 30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f
+    rows: 727201
+    included_rows: 469460
+    identity_key: [cohort, symbol, decision_time]
+  run1_paired_outcomes:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/paired_outcomes.parquet
+    sha256: 1c89cb14645bf15594bb7fc35e44731b151c1594acda71dbb919420017db0b10
+    use: post_compute_delta_and_unaffected_parity_only
+  run1_signed_report:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1/signed_report.json
+    sha256: 2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299
+  run1_implementation_seal_sha256: b5505e01ab4c07b1206916fdd3c84b66dc27eb71296c6613ba50c12496dafb5c
+  input_snapshot_manifest:
+    path: docs/arch/magnitude_feasibility_v1/InputSnapshotManifestV1.json
+    sha256: 956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3
+    file_count: 12963
+    total_bytes: 1972725072
+  magnitude_contract:
+    path: docs/arch/magnitude_feasibility_v1/MagnitudeFeasibilityContractV1.yaml
+    sha256: f4c1e91cf5e1f0900b4dfff2e041f80dbc8a784be7f794b38ee9c924cf663fb8
+  market_regime_contract_sha256: 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af
+  cost_model_contract_sha256: 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359
+  finality_audit_contract_sha256: 863085a7273f3cfea39a9359bbb19b6fbb2c16b0844016ffb756eea4e81b9366
+  finality_audit_operator_seal_sha256: fa3dbce6a08a20f40db20d7502e8a2d501a9ec85def7bf7d3b8b48b62670ad0e
+  finality_ledger_implementation_seal_sha256: 406e6e604c3617208a743b7f8413f14d8ad93eaf33c8bb2e3971a8839e8092cf
+  finality_ledger:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/finality_ledger.parquet
+    sha256: 61fc16e820981a67f13415e00cc33541817811e32e52cbc076f4473580d989e4
+    rows: 1878461
+  finality_summary:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/finality_summary.json
+    sha256: 5a54bb9a7e7b90ef2d0626f60a1380095c8760a89336c756510edc9fb336c284
+    verdict: PASS_FINALITY_MEASURED
+  finality_signed_report:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/signed_report.json
+    sha256: 83929664623eb020192ac7e45ee054d9420d245f252d8f9eaeeaf6a047917a8e
+  included_attempt_exposure:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/included_attempt_exposure.parquet
+    sha256: 655ce5c67fcc9a08251108c543e12112b5058575a27d93cc82cac1cb472c4beb
+    rows: 469460
+    exposed_attempts: 5050
+  independent_recalc:
+    path: research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/independent_recalc.json
+    sha256: 8352539ba2d8cbfd8ef7b905a20e022971b77ddc42af2cfa41c3a206fb253b5d
+    verdict: PASS_INDEPENDENT_RECALC
+  preseal_independent_review:
+    path: docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionIndependentReviewV2_3.json
+    sha256: e3e356af8cea838c1131f78a9f97cc4b28a502ffc06417a885259062bc9ecc59
+    verdict: PASS_PRE_SEAL
+  claude_preseal_review:
+    path: docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionClaudeReviewV2_3.json
+    sha256: b2eb652d727f40091d990464ddab30dc1ddd19aba4b0aeaa5435d41bf910dce0
+    verdict: PASS_PRE_SEAL
+    reviewed_version_scope: exact pre-amendment hashes recorded in the review artifact
+  post_claude_delta_review:
+    path: docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionDeltaReviewV2_3.json
+    sha256: 1b1b60ed7d0995026040a8f75442c071cfb76180ee83487ff1e81a87006fefb9
+    verdict: PASS_PRE_SEAL_DELTA
+
+correction_population:
+  source: finality_ledger where classification equals PROVISIONAL_MONOTONIC
+  identity_key: [symbol, timeframe, open_time]
+  exact_overlay_keys: 452
+  sealed_role_counts:
+    path_only: 206
+    funding_mark_only: 243
+    both: 3
+  prohibited_classes:
+    - FINAL_EXACT
+    - SOURCE_CONFLICT_NON_MONOTONIC
+    - PUBLIC_SOURCE_PATH_GAP
+    - UNRESOLVED_SOURCE_FAILURE
+  source_field_rule: >-
+    Every corrected field is copied from the sealed final-side row and
+    provenance in the V2.2 finality ledger. Economic outcomes and old run1
+    success labels may not select or alter an overlay key.
+  ledger_serialization:
+    old_ohlcv: canonical JSON object with open high low close volume strings
+    final_ohlcv: canonical JSON object with open high low close volume strings
+    scalar_columns:
+      - old_close_time
+      - final_close_time
+      - old_quote_volume
+      - final_quote_volume
+      - old_trade_count
+      - final_trade_count
+      - old_taker_buy_base
+      - final_taker_buy_base
+      - old_taker_buy_quote
+      - final_taker_buy_quote
+    parse_rule: strict JSON and exact named-field mapping; unknown or missing field is fatal
+  fields:
+    - open
+    - high
+    - low
+    - close
+    - volume
+    - close_time
+    - quote_volume
+    - trade_count
+    - taker_buy_base
+    - taker_buy_quote
+  canonical_decimal_quantum: "0.000000000001"
+  duplicate_policy: exact_duplicate_may_dedupe_conflicting_duplicate_fatal
+  key_expansion: FORBIDDEN
+  key_removal: FORBIDDEN
+  network_fetch: FORBIDDEN
+
+composite_snapshot:
+  type: immutable_base_plus_exact_key_overlay
+  base_root: research_lab/validation_harness/magnitude_feasibility_v1/input_snapshot
+  base_mutation: FORBIDDEN
+  physical_full_copy_required: false
+  lookup_rule: >-
+    For frozen outcome-path and funding mark-price reads only, replace a base
+    row if and only if its exact [symbol,timeframe,open_time] key is present in
+    the 452-key overlay.
+  role_scoped_reads:
+    base_only:
+      - symbol_enumeration
+      - first_membership_decision_time
+      - anchor_generation
+      - anchor_symbol_membership
+      - BTCUSDT_4h_regime_features_and_labels
+    composite:
+      - eligible_four_bar_outcome_path
+      - cost_horizon_adapter_last_closed_price_for_funding_event
+    any_other_composite_use: FATAL
+  missing_base_key: FATAL
+  overlay_key_not_in_sealed_audit_population: FATAL
+  base_old_side_mismatch_with_finality_ledger: FATAL
+  funding_data: byte_identical_to_base
+  btc_4h_regime_input: byte_identical_to_base
+  non_overlay_kline_rows: byte_identical_to_base
+  live_data_lake_read: FORBIDDEN
+  manifest_binds:
+    - base_manifest_file_sha256
+    - base_manifest_payload_sha256
+    - overlay_file_sha256
+    - overlay_ordered_content_sha256
+    - overlay_key_count
+    - finality_ledger_sha256
+    - composite_reader_source_sha256
+
+pre_compute_exposure:
+  source: sealed 469460-row V2.2 included_attempt_exposure
+  filter: >-
+    path__provisional_monotonic_count > 0 OR
+    funding_mark__provisional_monotonic_count > 0
+  identity_key: [cohort, symbol, decision_time]
+  exact_included_attempts: 5050
+  sealed_role_counts:
+    path_only: 105
+    funding_mark_only: 4842
+    both: 103
+  role_rule: >-
+    path role is positive path__provisional_monotonic_count; funding_mark role
+    is positive funding_mark__provisional_monotonic_count.
+  recompute_from_attempts_and_overlay_required: true
+  recomputed_set_must_equal_sealed_set: true
+  result_fields_may_not_define_exposure: true
+
+rederivation:
+  mode: complete_run1_from_scratch
+  old_attempt_ledger_precompute_use:
+    allowed_fields:
+      - cohort
+      - symbol
+      - decision_time
+      - included
+      - market_regime
+    purpose: frozen population and label invariants only
+    compute_input_use: FORBIDDEN
+    sequencing: >-
+      Fresh membership, anchors, inclusion, exclusion reason and MarketRegime
+      values are computed first from the frozen base and role-scoped composite.
+      Old attempt-ledger fields are joined only afterward for equality checks.
+    prohibited:
+      - passing old included into cohort computation
+      - passing old exclusion_reason into cohort computation
+      - passing old market_regime into regime or outcome computation
+      - seeding an output row from old attempt state
+  old_paired_outcomes_before_corrected_compute: FORBIDDEN
+  old_outcome_cache_use: FORBIDDEN
+  partial_replay: FORBIDDEN
+  old_output_mutation: FORBIDDEN
+  output_dir: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1_corrected_v2_3
+  existing_output: refuse
+  write_policy: atomic_temp_then_rename
+  population:
+    attempt_identity_rows: 727201
+    included_identity_rows: 469460
+    attempt_identity_set: exact_equality_with_frozen_run1
+    attempt_identity_ordered_digest:
+      algorithm: sha256_newline_delimited_canonical_json_arrays
+      fields: [cohort, symbol, decision_time]
+      sort: cohort_utf8_ascending_then_symbol_utf8_ascending_then_decision_time_int64_ascending
+      json: UTF-8 ensure_ascii=false separators=comma_colon allow_nan=false
+      row_terminator_hex: 0a
+      null: JSON_null
+      decision_time: signed_base10_integer
+      expected_sha256: dcbb08ff52d4c5945be973dacee1a11f59c56d19418447eb7ed65a1e0932f9e0
+    included_identity_set: exact_equality_with_frozen_run1
+    included_identity_ordered_digest:
+      algorithm: sha256_newline_delimited_canonical_json_arrays
+      fields: [cohort, symbol, decision_time]
+      filter: included equals true
+      sort: cohort_utf8_ascending_then_symbol_utf8_ascending_then_decision_time_int64_ascending
+      json: UTF-8 ensure_ascii=false separators=comma_colon allow_nan=false
+      row_terminator_hex: 0a
+      null: JSON_null
+      decision_time: signed_base10_integer
+      expected_sha256: c961cdf320436ad0bfca39e387b9d9b0c7c4cc4dfb20172fddb289ea9110e0de
+    attempt_state_ordered_digest:
+      algorithm: sha256_newline_delimited_canonical_json_arrays
+      fields: [cohort, symbol, decision_time, included, exclusion_reason, market_regime]
+      sort: cohort_utf8_ascending_then_symbol_utf8_ascending_then_decision_time_int64_ascending
+      json: UTF-8 ensure_ascii=false separators=comma_colon allow_nan=false
+      row_terminator_hex: 0a
+      expected_sha256: f4d85a8cfb0a9296ffab974148e0ff12dbe63bdd070d29fc98109de72843b544
+    membership_decision_times: exact_equality_with_frozen_run1
+    eligible_anchor_set: exact_equality_with_frozen_run1
+    anchor_symbol_membership: exact_equality_with_frozen_run1
+    exclusion_reason_by_attempt: exact_equality_with_frozen_run1
+    market_regime_by_identity: exact_equality_with_frozen_run1
+  frozen_logic:
+    - decision_clocks
+    - anchor_independence
+    - symbol_membership_rule
+    - minimum_symbols_per_anchor
+    - stable_base_and_non_usdt_exclusion
+    - path_horizons
+    - entry_reference
+    - paired_long_short_sides
+    - same_bar_loss_first
+    - target_and_loss_barriers
+    - planned_notional
+    - cost_model
+    - funding_events_and_rule
+    - MarketRegimeV1_thresholds_and_join
+    - bootstrap_seed_draws_unit_and_quantiles
+    - capacity_gates
+    - report_verdict_logic
+  sealed_compute_reuse:
+    requirement: >-
+      Import and execute the frozen run1 compute functions directly. Do not
+      copy, translate or reimplement economic, replay, cohort-summary or regime
+      formulas. New V2.3 code is limited to role-scoped data composition,
+      orchestration, immutable output writing and verification.
+    exact_source_sha256:
+      research_lab/validation_harness/magnitude_feasibility_v1/__init__.py: 9e546e53e225f62362be9ed39cab229dc73d6c0d1152768632b8e20f8c207046
+      research_lab/validation_harness/magnitude_feasibility_v1/run_feasibility.py: f5914f0e00076ec786c997d6d49bcbd410beb0e1117f25906e4afdf09cd5b9df
+      research_lab/validation_harness/magnitude_feasibility_v1/path_replay.py: 94305b454f6c301a47592733452c5088efbc181ecfd0d31dc2d408d2b135984f
+      research_lab/validation_harness/magnitude_feasibility_v1/report.py: 9ba1f5a80fad2ca47e43fe2203a37db0cc91129eea62a09bfda064e3cd624986
+      research_lab/validation_harness/alpha_discovery_v1/__init__.py: b416e1bb9250722c5da17bf8d15a1d1dd8d08eecf6f6896516855e7bb6a4945b
+      research_lab/validation_harness/alpha_discovery_v1/cost_horizon_adapter.py: 4200d0aa9646b0290d51ede76bb3556297c2a4d791123337db8ea5bb35ea929f
+      research_lab/validation_harness/alpha_discovery_v1/dataset_panel.py: d3649d73a1748be095bd929089504368821335417089a07dfb5d4ef2ae1ecdc1
+      research_lab/validation_harness/alpha_discovery_v1/metrics_core.py: 326a2d068f00b617fda8bf4aa80d7222793637039db959a68b3d5c28235e7c7e
+      research_lab/validation_harness/alpha_discovery_v1/regime_panel.py: 03d890a0ec9b81817776d18ca9cf37f06ec48ae15d62c707893735d057d3ceb8
+    required_imported_functions:
+      - run_feasibility._run_cohort
+      - run_feasibility._pair_flat
+      - path_replay.replay_side
+      - report.cohort_summary
+      - cost_horizon_adapter functions used by path_replay
+      - metrics_core cluster bootstrap functions used by report
+      - regime_panel functions used by frozen run1
+    formula_duplication: FORBIDDEN
+  post_result_rule_change: FORBIDDEN
+
+parity_and_delta:
+  unaffected_population: included identities outside sealed 5050 exposure set
+  unaffected_required: >-
+    Field-level bit-exact equality for every paired outcome and attempt-ledger
+    result field after conversion to the frozen old-run Parquet schema.
+  frozen_schema_rule:
+    column_names_and_order: exact_equality_with_old_run_artifact
+    pyarrow_logical_types: exact_equality_with_old_run_artifact
+    identity_alignment: canonical identity sort defined under rederivation.population
+    integer_boolean_and_string: exact_scalar_equality
+    float64: IEEE_754_binary64_bit_pattern_equality
+    positive_and_negative_zero: distinct
+    null: equal_only_to_null
+    nan_and_infinity: FORBIDDEN
+    rounding_or_decimal_quantization: FORBIDDEN
+    pandas_inferred_dtype_comparison: FORBIDDEN
+  changed_outcome_outside_exposure: FATAL
+  changed_inclusion_outside_exposure: FATAL
+  exposed_subset_reporting_required: true
+  report_by: [cohort, side, outcome, utc_day, market_regime, symbol]
+  verdict_bearing_metrics:
+    - target_rate
+    - net_expectancy_usdt
+    - profit_factor
+    - stress_1_5x_expectancy_usdt
+    - conservative_oracle_pair_success_rate
+    - conservative_oracle_pair_cluster_95ci
+    - exclusions
+    - cohort_verdict
+    - overall_verdict
+  old_run1_reliability_label: SUPERSEDED_FOR_ECONOMIC_INTERPRETATION
+  old_run1_preservation: byte_exact
+
+required_outputs:
+  isolated_root: research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3
+  files:
+    - correction_overlay.parquet
+    - correction_overlay_manifest.json
+    - composite_snapshot_manifest.json
+    - exposed_attempt_identities.parquet
+    - precompute_verification.json
+    - corrected_run_delta.json
+    - corrected_run_result_summary.json
+    - independent_recalc.json
+    - post_run_independent_review.json
+    - correction_package_preliminary_signed_report.json
+    - closure_seal.json
+  corrected_run_files:
+    - outputs/run1_corrected_v2_3/attempt_ledger.parquet
+    - outputs/run1_corrected_v2_3/paired_outcomes.parquet
+    - outputs/run1_corrected_v2_3/dataset_manifest.json
+    - outputs/run1_corrected_v2_3/signed_report.json
+  every_output_stamp: NOT_PROMOTION_ELIGIBLE
+  canonical_signatures_required: true
+  artifact_roles:
+    corrected_run_compute_report:
+      path: research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1_corrected_v2_3/signed_report.json
+      role: frozen magnitude metric and cohort verdict report from complete corrected compute
+      authoritative_correction_verdict: false
+    corrected_run_result_summary:
+      path: research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/corrected_run_result_summary.json
+      schema_version: ProductionPublicCorrectedRunResultSummaryV2_3
+      binds:
+        - corrected_run_compute_report_file_sha256
+        - corrected_attempt_ledger_file_sha256
+        - corrected_paired_outcomes_file_sha256
+        - corrected_run_delta_file_sha256
+    correction_package_preliminary_signed_report:
+      path: research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/correction_package_preliminary_signed_report.json
+      schema_version: ProductionPublicCorrectionPreliminarySignedReportV2_3
+      authoritative_correction_verdict: false
+  report_sequence:
+    corrected_run_compute_report: produced_by_complete_corrected_compute
+    corrected_run_result_summary: produced_after_corrected_compute_and_delta
+    independent_recalc: binds raw corrected outputs and corrected_run_result_summary
+    correction_package_preliminary_signed_report:
+      status: PRELIMINARY_AWAITING_POST_RUN_REVIEW
+      binds:
+        - corrected outputs
+        - corrected_run_compute_report
+        - corrected_run_result_summary
+        - independent_recalc
+    post_run_independent_review:
+      produced_after_signed_report: true
+      required_verdict: PASS_POST_RUN
+    closure_seal:
+      produced_after_passing_post_run_review: true
+      binds:
+        - correction_package_preliminary_signed_report_file_sha256
+        - correction_package_preliminary_signed_report_canonical_signature
+        - post_run_independent_review_file_sha256
+        - implementation_seal_sha256
+      authoritative_verdict: PASS_CORRECTED_RUN1_REDERIVED
+
+tests:
+  golden:
+    - one exact monotonic overlay replacement
+    - one path-role exposure
+    - one funding-mark-role exposure
+    - one both-role exposure
+    - same-bar LOSS_FIRST parity
+    - unaffected outcome exact parity
+  negative:
+    - overlay contains non-monotonic or FINAL_EXACT key
+    - overlay key count is not 452
+    - base old-side row differs from finality ledger
+    - outcome label influences overlay or exposure membership
+    - overlay is visible to membership anchor or regime computation
+    - any live data-lake read
+    - old included exclusion_reason or market_regime is used as a compute input
+    - any frozen compute formula is copied reimplemented or hash-drifted
+    - funding or regime input mutation
+    - identity or included-set drift
+    - changed outcome outside sealed exposure
+    - old output overwrite
+    - network access attempt
+  leakage:
+    - overlay construction reads no run1 economic result fields
+    - pre-compute exposure reads keys and timestamps only
+    - symbol membership anchor and regime construction read base snapshot only
+    - evaluator reads no data after each frozen policy exit
+    - old paired outcomes are unavailable until corrected compute completes
+
+independent_verification:
+  required: true
+  implementation: no_import_of_corrected_report_or_evaluator
+  minimum:
+    - overlay key and field equality against finality ledger
+    - exact attempt and included identity sets
+    - unaffected paired-outcome parity
+    - at least one verdict-bearing cohort-side metric
+  final_report_review:
+    performed_after_correction_package_preliminary_signed_report: true
+    verifies:
+      - independent_recalc_file_hash_is_bound_by_correction_package_preliminary_signed_report
+      - correction_package_preliminary_signed_report_canonical_signature
+      - stamp_and_authority
+      - no_live_connection
+  authoritative_pass:
+    source: closure_seal_only
+    preliminary_signed_report_alone: NOT_AUTHORITATIVE
+    post_run_review_not_pass: PASS_FORBIDDEN
+
+verdicts:
+  PASS_CORRECTED_RUN1_REDERIVED:
+    requires:
+      - all frozen input hashes pass
+      - exact overlay and exposure sets pass
+      - complete re-derivation passes
+      - all population and unaffected-parity invariants pass
+      - independent verification passes
+      - correction package preliminary signed report status is PRELIMINARY_AWAITING_POST_RUN_REVIEW
+      - post-run independent review verdict is PASS_POST_RUN
+      - closure seal binds both artifacts and carries the authoritative verdict
+  CORRECTION_CONTRACT_VIOLATION:
+    when: any lineage overlay population rule parity or mutation invariant fails
+  MEASUREMENT_BUILD_INCOMPLETE:
+    when: implementation or complete re-derivation does not finish
+  REJECT:
+    when: any live boundary seal authority or prohibited network rule fails
+
+post_result:
+  promotion_authority: NONE
+  run2_authority: NONE
+  v4_shadow_capital_authority: NONE
+  next_step: architecture decision from corrected run1 evidence under a separate operator decision
+
+live_boundaries:
+  unchanged:
+    - V4
+    - Shadow
+    - collector
+    - Chronos
+    - services_and_timers
+    - runtime_config
+    - exchange_account_orders_positions
+    - capital
+
+implementation_before_operator_seal: FORBIDDEN
+
+countersign:
+  codex:
+    verdict: PASS_PRE_SEAL
+    basis: live measurements plus initial and post-Claude delta adversarial reviews
+    signature: sha256:1b1b60ed7d0995026040a8f75442c071cfb76180ee83487ff1e81a87006fefb9
+  independent_codex:
+    verdict: PASS_PRE_SEAL_DELTA
+    agent_id: 019fa93a-9885-7e30-a6b3-a3ffa39bc0ad
+    blocker_high_medium: [0, 0, 0]
+  claude:
+    verdict: PASS_PRE_SEAL
+    session_id: 6153f999-06bc-49d1-89fd-27583ea2d357
+    reviewed_version_scope: exact pre-amendment hashes in ProductionPublicCorrectionClaudeReviewV2_3.json
+    low_findings: 2
+    low_findings_patched: true
+    patch_review: independent Codex PASS_PRE_SEAL_DELTA
+    signature: sha256:b2eb652d727f40091d990464ddab30dc1ddd19aba4b0aeaa5435d41bf910dce0
+  operator: PENDING

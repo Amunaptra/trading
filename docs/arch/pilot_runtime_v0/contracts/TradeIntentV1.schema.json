@@ -1,0 +1,126 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/TradeIntentV1.schema.json",
+  "title": "TradeIntentV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "intent_id",
+    "intent_revision",
+    "symbol",
+    "side",
+    "strategy",
+    "versions",
+    "created_at",
+    "valid_until",
+    "alpha_plan",
+    "provenance"
+  ],
+  "properties": {
+    "schema_version": {"const": "TradeIntentV1"},
+    "intent_id": {"type": "string", "minLength": 16, "maxLength": 128},
+    "intent_revision": {"type": "integer", "minimum": 1},
+    "symbol": {"enum": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "LINKUSDT", "ADAUSDT", "AVAXUSDT", "SUIUSDT"]},
+    "side": {"enum": ["LONG", "SHORT"]},
+    "strategy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["strategy_id", "strategy_version", "setup_id"],
+      "properties": {
+        "strategy_id": {"const": "TREND_PULLBACK_V0"},
+        "strategy_version": {"type": "string", "minLength": 1},
+        "setup_id": {"type": "string", "minLength": 16, "maxLength": 128}
+      }
+    },
+    "versions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["feature", "context", "config", "risk", "exit", "release"],
+      "properties": {
+        "feature": {"type": "string", "minLength": 1},
+        "context": {"type": "string", "minLength": 1},
+        "config": {"type": "string", "minLength": 1},
+        "risk": {"type": "string", "minLength": 1},
+        "exit": {"type": "string", "minLength": 1},
+        "release": {"type": "string", "minLength": 1}
+      }
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "valid_until": {"type": "string", "format": "date-time"},
+    "alpha_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "desired_entry_zone",
+        "trigger",
+        "max_acceptable_execution_cost_bps",
+        "urgency_class",
+        "invalidation_price",
+        "risk_budget",
+        "exit_objective",
+        "exit_profile"
+      ],
+      "properties": {
+        "desired_entry_zone": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["min_price", "max_price"],
+          "properties": {
+            "min_price": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+            "max_price": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"}
+          }
+        },
+        "trigger": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["trigger_id", "event_time", "spec"],
+          "properties": {
+            "trigger_id": {"type": "string", "minLength": 16},
+            "event_time": {"type": "string", "format": "date-time"},
+            "spec": {"type": "object"}
+          }
+        },
+        "max_acceptable_execution_cost_bps": {"type": "number", "exclusiveMinimum": 0},
+        "urgency_class": {"enum": ["PASSIVE", "BOUNDED", "URGENT_BOUNDED"]},
+        "invalidation_price": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+        "risk_budget": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["reservation_id", "max_loss_usdt", "max_notional_usdt"],
+          "properties": {
+            "reservation_id": {"type": "string", "minLength": 16},
+            "max_loss_usdt": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+            "max_notional_usdt": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"}
+          }
+        },
+        "exit_objective": {"type": "string", "minLength": 1},
+        "exit_profile": {"enum": ["FIXED_OR_STRUCTURAL", "TRAILING", "HYBRID"]}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["feature_snapshot_ref", "context_snapshot_ref", "armed_snapshot_ref", "market_watermark"],
+      "properties": {
+        "feature_snapshot_ref": {"type": "string", "minLength": 1},
+        "context_snapshot_ref": {"type": "string", "minLength": 1},
+        "armed_snapshot_ref": {"type": "string", "minLength": 1},
+        "market_watermark": {"type": "string", "format": "date-time"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "not": {
+        "anyOf": [
+          {"required": ["order_type"]},
+          {"required": ["time_in_force"]},
+          {"required": ["limit_price"]},
+          {"required": ["client_order_id"]},
+          {"required": ["reprice_policy"]}
+        ]
+      }
+    }
+  ]
+}

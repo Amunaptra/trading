@@ -1,0 +1,25 @@
+{
+  "schema_version": "SuccessorVolumeRetentionStageProofV1",
+  "generated_at": "2026-10-10T00:12:28.346871+00:00",
+  "passed": true,
+  "tests": 125,
+  "skips": 0,
+  "candidate_hashes": {
+    "research_lab/cpc_successor_v1/public_5m_feed_v2.py": "05e80004e7b9f074f939a65d7486bd4bd0a771828b18357259b44e213284f63a",
+    "research_lab/cpc_successor_v1/entry_admission_v2.py": "7436fa0ede9797145c870e6b72c22a244e3812ef06fd38cf4d26e0cacc80e4e0",
+    "research_lab/cpc_successor_v1/bar_volume_v3.py": "8a05179f3d3780e1a693eeb42bf0d9fb9ac07a48a4ef3085355b513d184126d8"
+  },
+  "native_preimages": {
+    "research_lab/cpc_successor_v1/public_5m_feed_v2.py": "cd07c186b2171c7823fb6c4434dee7f3a8a1e31457ebb814a1477876fa96be4c",
+    "research_lab/cpc_successor_v1/entry_admission_v2.py": "dc9c2aed721e8632c8c43c9b819ac9a011698a61d5d68fff832b0ae8e0c3ef62"
+  },
+  "tests_hashes": {
+    "tools/test_successor_volume_worker.py": "4387ce2942f3435f1ae1dec9f62bd63dfd2e82b596f70f5d2936327816546d9f",
+    "tools/test_successor_volume_ingestion.py": "3f75bdfe1875a591ff261e21cc90710027c858f95e6bf837ad28628ad4e60a6c",
+    "tools/test_successor_bar_volume_v3.py": "63c0e4be7e18aeb18a5c79f56bc98d527439d0e07e911d7ee4e9e7c59465085b",
+    "tools/test_staged_successor_volume_worker.py": "b7f9ac3d11ef0dafbf11101f20bb21fc153e92427a72474ea212f6ccd2641193"
+  },
+  "deployment_state": "STAGING_ONLY",
+  "financial_rules_changed": false,
+  "evidence_scope": "Mocked regression and temporary worker checkpoint; not exchange fill or economic performance"
+}

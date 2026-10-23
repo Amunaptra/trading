@@ -1,0 +1,31 @@
+{
+  "schema_version": "ProductionPublicFinalityPostRunIndependentReviewV2_2",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "PASS_POST_RUN",
+  "finding_counts": {
+    "blocker": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "findings": [],
+  "verified": {
+    "additional_fetch_units": 29747,
+    "rest_units": 29745,
+    "vision_units": 2,
+    "total_unique_audit_keys": 1878461,
+    "final_exact": 1878009,
+    "provisional_monotonic": 452,
+    "source_conflict_non_monotonic": 0,
+    "public_source_path_gap": 0,
+    "unresolved_source_failure": 0,
+    "independent_recalc_agrees": true,
+    "canonical_signature_chain_pass": true,
+    "corrected_snapshot_created": false,
+    "economic_outcome_calculated": false,
+    "promotion_eligible": false
+  },
+  "next_gate": "A separate countersigned and operator-sealed correction contract is required before any corrected snapshot or complete run1 re-derivation. Run2, V4, Shadow and capital remain unauthorized.",
+  "reviewer": "OpenAI Codex subagent Godel",
+  "reviewer_agent_id": "019fa920-ed08-76f3-871c-0b9c88663457"
+}

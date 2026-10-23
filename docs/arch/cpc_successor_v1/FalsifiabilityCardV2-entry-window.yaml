@@ -1,0 +1,40 @@
+schema_version: CPCSuccessorEntryWindowFalsifiabilityCardV2
+experiment_id: cpc_successor_closed_5m_entry_window_v2_20261001
+status: AUTHORIZED_PROTOTYPE_PREPARATION_AND_TEST
+authority: BOUNDED_PATTERN_REPLAY_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+companion_spec: docs/arch/cpc_successor_v1/ENTRY_WINDOW_V2_CONTRACT.md
+original_v1_card_changed: false
+claim:
+  mechanism: >-
+    Frozen closed-1h/4h regime is context, not a standalone rejection condition.
+    A closed 5m range breakout or current closed retest/reclaim determines the
+    observable entry window, with explicit structural stop/target/room. Original
+    V1 evaluator and thresholds are not modified or silently reclassified.
+  functional_outcome: >-
+    A valid current closed-5m transition must not disappear solely because
+    the old hourly regime confidence is low. An old breakout must not be
+    retrospectively relabeled into a new entry. Missing geometry/cost is not a pass.
+  economic_outcome: >-
+    Unproven. Economic promotion requires chronological, side/regime-separated
+    observed-cost outcome evidence under ADR-001, not this prototype's OHLC labels.
+adversarial_boundaries:
+  - The USUSDT case was already visible before V2. This is not pre-registered economic validation.
+  - The 12-bar base and 3-bar structural stop are hypotheses, not optimized winning parameters.
+  - No concurrent historical depth, fee receipts or Demo fills are reconstructed from candles.
+  - No live all-universe 5m feed, execution adapter or V4 admission is activated.
+  - Remaining target space stays explicit; missing room is never infinite or normalized to zero.
+falsified_when_any:
+  - Unclosed or future bars, late pivot confirmation or stale breakouts enter current entry evidence.
+  - Original V1 eligibility/thresholds or archived records are changed under the same identity.
+  - Functionally valid early patterns still disappear solely due to low hourly regime confidence.
+  - Independent chronological observed-cost validation later fails ADR-001's expectancy/risk contract.
+operator_seal:
+  status: PREPARATION_AND_TEST_ONLY
+  signed_at: 2026-10-01
+  signature: Yeni giriş sözleşmesini hazırlayıp test et
+  approval_context: >-
+    Direct answer to the proposal that early breakout/retest treats 1h/4h
+    confidence as context and uses closed 5m structure, costs, liquidity and
+    stop/target geometry. Separate version and seal; V4 authority does not open.
+  scope_note: This is not a promotion seal or a claim of ex-ante economic registration.

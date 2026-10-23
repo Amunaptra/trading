@@ -1,0 +1,60 @@
+{
+  "schema_version": "CPCEntryQualityPolicyV1",
+  "approval_status": "APPROVED",
+  "approval_ref": "operator_requested_cpc_short_quality_repair_20260929",
+  "approved_by": "operator: investigate and repair CPC short selections while preserving winning paths",
+  "approved_at": "2026-09-29",
+  "authority_scope": "Binance Futures Demo CPC entry-quality validation only; no mainnet authority",
+  "enabled": true,
+  "directional_alignment": {
+    "short_only": true,
+    "require_negative_return_4": true,
+    "require_negative_return_12": true,
+    "require_negative_multi_horizon_momentum": true,
+    "require_nonpositive_implied_btc_return_12": true,
+    "require_nonpositive_implied_universe_return_12": true
+  },
+  "continuation_entry": {
+    "enabled": true,
+    "confirmation_timeframe": "5m",
+    "trigger_model": "early_or_closed_5m_retest_resume_v7",
+    "signal_reference": "closed_1h_close",
+    "early_window": "before_first_closed_5m_after_decision",
+    "max_early_extension_r": "0.25",
+    "original_invalidation_r": "1",
+    "max_resume_extension_r": "0.25",
+    "pre_signal_leg_guard": {
+      "enabled": true,
+      "action": "require_deep_retest_resume",
+      "lookback_bars": 4,
+      "min_directional_extension_r": "1.5",
+      "min_retrace_r": "0.25"
+    },
+    "decision_impulse_guard": {
+      "enabled": true,
+      "action": "require_retest_resume",
+      "baseline": "pre_decision_atr14",
+      "min_directional_body_pre_atr": "1.5",
+      "min_range_pre_atr": "1.75",
+      "min_directional_close_location": "0.75"
+    },
+    "long_mature_impulse_guard": {
+      "enabled": true,
+      "action": "require_retest_resume",
+      "min_rsi14": "80",
+      "min_ema20_atr_extension": "2.4",
+      "max_momentum_acceleration": "0.02",
+      "min_trend_age": "8",
+      "extreme_min_rsi14": "90",
+      "extreme_min_ema20_atr_extension": "5.0"
+    },
+    "long_weak_close_guard": {
+      "enabled": true,
+      "action": "require_retest_resume",
+      "min_directional_close_location": "0.60",
+      "max_return_4": "0",
+      "max_momentum_acceleration": "0"
+    }
+  },
+  "notes": "Relative weakness alone cannot authorize Short. A directional decision candle with body at least 1.5 and range at least 1.75 times the ATR14 computed strictly before that candle, closing in the directional top/bottom quartile, cannot use EARLY_CONTINUATION and must prove RETEST_RESUME. Long candidates whose decision bar is simultaneously overbought, extended and decelerating or old are demoted in the same way. A parabolic extreme cannot use the strong/young acceleration exception. A Long whose decision candle closes below the directional 0.60 level and whose 4h return or 1h acceleration is nonpositive must prove RETEST_RESUME. A historical resume close grants execution only while the current executable touch still holds the breakout level; a failed long/short resume remains WATCHING_RESUME. These are route demotions, not rejections. All other early, invalidation, resume-chase, risk and protection rules remain unchanged."
+}

@@ -1,0 +1,168 @@
+{
+  "all_saved_oi_fields_reproduced": true,
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "implementation_sha256": "96f531e7de11558bf5e3672ddbc2c875b840b9e26edf0d98872402d118f0cfd0",
+  "input_sha256": {
+    "oi": "12bea43cabce4bc112e299389b47dfdef88812a7b64942edacead7c502bf497d",
+    "policy": "5567657975b32079730088fe1fa197fbf97dc74dbddfcf65c546d59c75a8362c",
+    "source": "88683800de9ccb69165f30273b5313c5405dad2325298d72a089900be4c5872e"
+  },
+  "native_unchanged": 6,
+  "raw_oi_journal_independent_replay": false,
+  "role": "COLD_FEATURE_AVAILABILITY_AND_CONSUMPTION_NOT_DIRECTIONAL_EDGE_OR_FULL_PIPELINE_ACCEPTANCE",
+  "rows": [
+    {
+      "baseline": {
+        "entry_extension_r": 0.5499999999999983,
+        "first_breakout_close_time": 1791771599999,
+        "frozen_breakout_level": 0.07488,
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "remaining_target_space_r": 4.325000000000032,
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close_time": 1791771599999,
+        "signal_reference": 0.07532,
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.07452,
+        "target_price": 0.07691999999999999
+      },
+      "candidate": "b58a7c4fdb7256490b2e9621003dab7ac8e771985a8d4fd4de208d6d98728204",
+      "native_decision_unchanged_with_positioning": true,
+      "new_field_is_not_live_ingestion_contract": true,
+      "quantity_delta": "-0.0016178436226162161053645737",
+      "source_receipt_clock_verified": true,
+      "state": "VERIFIED",
+      "symbol": "ERAUSDT",
+      "value_delta": "0.008149699987184656289776828"
+    },
+    {
+      "baseline": {
+        "entry_extension_r": 0.29378531073447123,
+        "first_breakout_close_time": 1791771599999,
+        "frozen_breakout_level": 0.22415,
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "remaining_target_space_r": 4.706214689265482,
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close_time": 1791771599999,
+        "signal_reference": 0.22467,
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.2229,
+        "target_price": 0.22821000000000005
+      },
+      "candidate": "8f2985ebf66ea3e95c7478e435b0e2c44e824c1dc5c634cf4cb4f4667c1dbcd0",
+      "native_decision_unchanged_with_positioning": true,
+      "new_field_is_not_live_ingestion_contract": true,
+      "quantity_delta": "0.001984948873791484363968678",
+      "source_receipt_clock_verified": true,
+      "state": "VERIFIED",
+      "symbol": "LSKUSDT",
+      "value_delta": "0.008150906045477114103836275"
+    },
+    {
+      "baseline": {
+        "entry_extension_r": 0.033039647577092185,
+        "first_breakout_close_time": 1791767699999,
+        "frozen_breakout_level": 0.0018433,
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "remaining_target_space_r": 8.464757709251117,
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close_time": 1791767699999,
+        "signal_reference": 0.0018418,
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.0018872,
+        "target_price": 0.0017510000000000002
+      },
+      "candidate": "8297099edaa485298e81f93893b87f5253161ed905e93ac3ae7b91f0073374cb",
+      "native_decision_unchanged_with_positioning": true,
+      "new_field_is_not_live_ingestion_contract": true,
+      "quantity_delta": "0.001259367505983772514975917",
+      "source_receipt_clock_verified": true,
+      "state": "VERIFIED",
+      "symbol": "CKBUSDT",
+      "value_delta": "-0.0165885791054540701932551769"
+    },
+    {
+      "baseline": {
+        "entry_extension_r": 0.10526315789473845,
+        "first_breakout_close_time": 1791768599999,
+        "frozen_breakout_level": 0.02245,
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "remaining_target_space_r": 6.070175438596483,
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close_time": 1791768599999,
+        "signal_reference": 0.02239,
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.02296,
+        "target_price": 0.021249999999999998
+      },
+      "candidate": "3e0ae3f512da3b82e026ee02fbfeee71d223de94e2b6726eaf5b4d6837ff4aa5",
+      "native_decision_unchanged_with_positioning": true,
+      "new_field_is_not_live_ingestion_contract": true,
+      "quantity_delta": "0.017867184547071694020339906",
+      "source_receipt_clock_verified": true,
+      "state": "VERIFIED",
+      "symbol": "PLUMEUSDT",
+      "value_delta": "-0.0026511622749090765379423980"
+    },
+    {
+      "baseline": {
+        "entry_extension_r": 0.6750572082379862,
+        "first_breakout_close_time": 1791767099999,
+        "frozen_breakout_level": 0.1593,
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "remaining_target_space_r": 2.3661327231121185,
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close_time": 1791767099999,
+        "signal_reference": 0.15635,
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.16072,
+        "target_price": 0.14760999999999996
+      },
+      "candidate": "dc0af2d116eed3009f5ff4d93cd2d43f2481112b80d69d652c4913973342ddd4",
+      "native_decision_unchanged_with_positioning": true,
+      "new_field_is_not_live_ingestion_contract": true,
+      "quantity_delta": "0.003111891500703690618077226",
+      "source_receipt_clock_verified": true,
+      "state": "VERIFIED",
+      "symbol": "BATUSDT",
+      "value_delta": "0.003549822350180111089221453"
+    },
+    {
+      "baseline": {
+        "entry_extension_r": 0.3492063492063475,
+        "first_breakout_close_time": 1791758399999,
+        "frozen_breakout_level": 0.5767,
+        "reason_codes": [
+          "closed_5m_structure_window"
+        ],
+        "remaining_target_space_r": 2.3492063492063653,
+        "route": "CLOSED_5M_BREAKOUT",
+        "signal_close_time": 1791758399999,
+        "signal_reference": 0.5789,
+        "status": "ENTRY_WINDOW_OBSERVED",
+        "stop_price": 0.5726,
+        "target_price": 0.5914999999999999
+      },
+      "candidate": "8cdcc243737fabcb6beb1cd177b39f4e4010800d5dffd5af7fbe6a556fa15041",
+      "native_decision_unchanged_with_positioning": true,
+      "new_field_is_not_live_ingestion_contract": true,
+      "quantity_delta": "-0.0055140270620975787340574823",
+      "source_receipt_clock_verified": true,
+      "state": "VERIFIED",
+      "symbol": "TIAUSDT",
+      "value_delta": "-0.0001346752629220465303854847"
+    }
+  ],
+  "runtime_authority": "NONE"
+}

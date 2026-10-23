@@ -1,0 +1,67 @@
+schema_version: CostModelV1
+contract_id: cost_model_v1_conservative
+purpose: >
+  Tekil, yeniden üretilebilir muhafazakâr maliyet sözleşmesi. (Codex round-1 cost_model
+  FAIL_SPEC_INCOMPLETE düzeltmesi.) Tarihsel bid/ask YOK -> spread/slippage muhafazakâr sabit sınır.
+author: Claude (Fable 5)
+date: 2026-07-25
+status: DRAFT  # Codex karşı-imza + operatör mührü gerekli
+
+units:
+  all_rates: fraction_of_notional   # 0.0005 = %0.05; pct DEĞİL, kesir
+  price: quote_ccy (USDT)
+  pnl: USDT
+
+notional_definition: notional = fill_price * qty   # her bacakta
+
+fees:
+  taker_fee_rate_per_side: 0.0005
+  applied: both_sides (entry + exit)
+  fee_usdt_per_side: notional_at_that_side * taker_fee_rate_per_side
+
+fill_prices:  # (Codex round-2 düzeltmesi) TÜM exitler taker-adverse; passive/limit varsayımı YOK
+  adverse_formula:   # tek genel kural, tüm bacaklar taker
+    entry_long:  "open  * (1 + spread_bound_per_side + slippage_bound_per_side)"
+    entry_short: "open  * (1 - spread_bound_per_side - slippage_bound_per_side)"
+    exit_long:   "ref   * (1 - spread_bound_per_side - slippage_bound_per_side)"   # long satış -> daha DÜŞÜK fill (aleyhte)
+    exit_short:  "ref   * (1 + spread_bound_per_side + slippage_bound_per_side)"   # short alış -> daha YÜKSEK fill (aleyhte)
+  entry:
+    ref: next_1h_bar_open   # reclaim kapanışından sonraki 1h bar open
+  exit_stop:
+    trigger: "long: intrabar low<=stop ; short: intrabar high>=stop"
+    ref: stop_price
+    same_bar_policy: SL_first   # TP ve SL aynı barda -> SL gerçekleşti say
+  exit_target:
+    trigger: "long: intrabar high>=target ; short: intrabar low<=target"
+    ref: target_price
+    note: "taker-adverse (round-2: 'limit slippage yok' KALDIRILDI); queue/touch belirsizliği muhafazakâr sınırla kapatılır"
+  exit_horizon_timeout:
+    when: "horizon (24x1h) içinde ne stop ne target"
+    ref: horizon_bar_close
+
+bounds:  # tarihsel spread yok -> sabit muhafazakâr
+  spread_bound_per_side: 0.0003    # %0.03
+  slippage_bound_per_side: 0.0005  # %0.05
+
+funding_cashflow:  # (Codex round-2) side/sign/notional + mark kaynağı açık
+  side_convention: "perp long funding_rate>0 iken ÖDER (cashflow negatif); short funding_rate>0 iken ALIR"
+  formula: "funding_usdt = - position_sign * funding_rate * notional_at_funding_time"
+  position_sign: "long=+1, short=-1"
+  mark_price_source: "PROXY (DONDURULDU, LOOKAHEAD'SIZ - Codex round-3 fix): SON KAPANMIŞ 1h barın close'u, close_time <= funding_timestamp (as-of; funding olayından SONRA kapanan barı KULLANMA). Ayrı mark feed yok; kline mark_price taşımıyor. notional_at_funding_time = last_closed_1h_close(as_of=funding_timestamp) * qty"
+  applied_when: "entry_time < funding_timestamp <= actual_exit_time (net PnL'de gerçek tutma)"
+  coverage_decision: "bkz. HypothesisSpecV2.funding_handling — beklenen 8h UTC takvimine göre [entry, entry+24h] maskesi; eksikse funding_uncovered"
+
+net_pnl_formula: >
+  net_usdt = directional_pnl(entry_fill, exit_fill, qty, side)
+            - fee_entry - fee_exit + sum(funding_usdt over covered funding times)
+  # directional_pnl long = (exit_fill - entry_fill)*qty ; short = (entry_fill - exit_fill)*qty
+
+cost_stress:
+  multiplier: 1.5   # fee+spread+slippage 1.5x -> promotion (validation-only'de yalnız raporlanır)
+
+invariants:
+  - tüm oranlar kesir; birim tutarlı
+  - fill fiyatları muhafazakâr/aleyhte (iyimser seçim yasak)
+  - same-bar SL-first
+  - horizon-timeout fill fiyatı tanımlı (horizon_bar_close adverse)
+  - funding side/sign/notional tekil formül

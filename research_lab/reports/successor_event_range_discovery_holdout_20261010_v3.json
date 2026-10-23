@@ -1,0 +1,1015 @@
+{
+  "rows": [
+    {
+      "candidate": "a2f8442fccb95b9db68898e0cac504812ae45f51e6941888f8a1258432904ebf",
+      "symbol": "WUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791583799999,
+      "current_event": "FIRST_CLOSED_RANGE_CROSS_NOT_QUALIFIED_ENTRY",
+      "formed_range_count": 4,
+      "observed_crosses": [
+        {
+          "setup_id": "c0941580a45c912c1b843611ad259b6ddaa8d05c053100b206d7efa930537d11",
+          "side": "long",
+          "formed_at": 1791563399999,
+          "cross_at": 1791563999999,
+          "upper": 0.017507,
+          "lower": 0.017229,
+          "upper_confirmed_at": 1791563399999,
+          "lower_confirmed_at": 1791563099999
+        },
+        {
+          "setup_id": "6fb5061b41291f746374f93a207dcba076b3f2c5992ca854f62a6099cf524473",
+          "side": "short",
+          "formed_at": 1791566699999,
+          "cross_at": 1791569399999,
+          "upper": 0.017921,
+          "lower": 0.017403,
+          "upper_confirmed_at": 1791566099999,
+          "lower_confirmed_at": 1791566699999
+        },
+        {
+          "setup_id": "ce98817d174fc0b2ad150eeec0002360fbec104a604a9a05adfc98cc514a161f",
+          "side": "short",
+          "formed_at": 1791572099999,
+          "cross_at": 1791574199999,
+          "upper": 0.01745,
+          "lower": 0.017086,
+          "upper_confirmed_at": 1791570899999,
+          "lower_confirmed_at": 1791572099999
+        },
+        {
+          "setup_id": "9b1f91a1f4f5c0c2309ea84bfc20f3c4e4ea419af61ce4f30c235410d381c55f",
+          "side": "short",
+          "formed_at": 1791578099999,
+          "cross_at": 1791583799999,
+          "upper": 0.017434,
+          "lower": 0.016941,
+          "upper_confirmed_at": 1791578099999,
+          "lower_confirmed_at": 1791575699999
+        }
+      ],
+      "current_range": {
+        "setup_id": "9b1f91a1f4f5c0c2309ea84bfc20f3c4e4ea419af61ce4f30c235410d381c55f",
+        "upper": {
+          "price": 0.017434,
+          "pivot_at": 1791577499999,
+          "confirmed_at": 1791578099999
+        },
+        "lower": {
+          "price": 0.016941,
+          "pivot_at": 1791575099999,
+          "confirmed_at": 1791575699999
+        },
+        "formed_at": 1791578099999,
+        "first_cross": 1791583799999,
+        "side": "short",
+        "failed_at": null,
+        "parent_setup_id": "ce98817d174fc0b2ad150eeec0002360fbec104a604a9a05adfc98cc514a161f"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 0,
+      "cross_at_original_signal": true,
+      "same_side_cross_at_original_signal": true,
+      "source_first_close": 1791561599999,
+      "source_bar_count": 75,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "97227d9878960919bc08188ead5ca803307e667e060d8e72d418397cf94d18b3",
+      "symbol": "STRKUSDT",
+      "original_side": "long",
+      "signal_close_time": 1791585299999,
+      "current_event": "INSIDE_FROZEN_OBSERVED_RANGE",
+      "formed_range_count": 3,
+      "observed_crosses": [
+        {
+          "setup_id": "224b0bed3077cf5346aa2d96acb097894ca2dd182a9d84f16be797ded6af3970",
+          "side": "short",
+          "formed_at": 1791566099999,
+          "cross_at": 1791571199999,
+          "upper": 0.07548,
+          "lower": 0.07249,
+          "upper_confirmed_at": 1791566099999,
+          "lower_confirmed_at": 1791563999999
+        },
+        {
+          "setup_id": "e4690bf41c22f135176c111a7330c80ddaa41054cc8ec9cc175a96e806fcccbf",
+          "side": "short",
+          "formed_at": 1791573599999,
+          "cross_at": 1791577799999,
+          "upper": 0.07169,
+          "lower": 0.06969,
+          "upper_confirmed_at": 1791573599999,
+          "lower_confirmed_at": 1791572399999
+        }
+      ],
+      "current_range": {
+        "setup_id": "69465cf3dd18749c98f94964b3d3074bcbd5d38df00cac0e9775e279b9733bbb",
+        "upper": {
+          "price": 0.06987,
+          "pivot_at": 1791579599999,
+          "confirmed_at": 1791580199999
+        },
+        "lower": {
+          "price": 0.06862,
+          "pivot_at": 1791578099999,
+          "confirmed_at": 1791578699999
+        },
+        "formed_at": 1791580199999,
+        "first_cross": null,
+        "side": null,
+        "failed_at": null,
+        "parent_setup_id": "e4690bf41c22f135176c111a7330c80ddaa41054cc8ec9cc175a96e806fcccbf"
+      },
+      "current_cross_side_matches_original": null,
+      "current_cross_age_bars": null,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791561599999,
+      "source_bar_count": 80,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "4021227e79f3e4d49c2b313a45d3d161e57e91b49bf397dec3bffcb6cbb8f0ea",
+      "symbol": "MAGICUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791584399999,
+      "current_event": "CONTINUING_OLD_RANGE_CROSS",
+      "formed_range_count": 3,
+      "observed_crosses": [
+        {
+          "setup_id": "a84f66f62ae4286b0473c57c174210fcd53309379702730914e0106fcf803c45",
+          "side": "long",
+          "formed_at": 1791563699999,
+          "cross_at": 1791565199999,
+          "upper": 0.10369,
+          "lower": 0.09558,
+          "upper_confirmed_at": 1791563099999,
+          "lower_confirmed_at": 1791563699999
+        },
+        {
+          "setup_id": "4ec5c424bd3594960b654bbc672cf34a0d9bb829198e8e47f7b3d7c3e33dcae8",
+          "side": "long",
+          "formed_at": 1791570299999,
+          "cross_at": 1791578999999,
+          "upper": 0.12124,
+          "lower": 0.10935,
+          "upper_confirmed_at": 1791570299999,
+          "lower_confirmed_at": 1791569399999
+        },
+        {
+          "setup_id": "ba04401e4779bcbc5ad202af92f37bbf36b1a0ea6130e0ebb7ea2210bc019497",
+          "side": "short",
+          "formed_at": 1791581999999,
+          "cross_at": 1791582899999,
+          "upper": 0.12839,
+          "lower": 0.12126,
+          "upper_confirmed_at": 1791581399999,
+          "lower_confirmed_at": 1791581999999
+        }
+      ],
+      "current_range": {
+        "setup_id": "ba04401e4779bcbc5ad202af92f37bbf36b1a0ea6130e0ebb7ea2210bc019497",
+        "upper": {
+          "price": 0.12839,
+          "pivot_at": 1791580799999,
+          "confirmed_at": 1791581399999
+        },
+        "lower": {
+          "price": 0.12126,
+          "pivot_at": 1791581399999,
+          "confirmed_at": 1791581999999
+        },
+        "formed_at": 1791581999999,
+        "first_cross": 1791582899999,
+        "side": "short",
+        "failed_at": null,
+        "parent_setup_id": "4ec5c424bd3594960b654bbc672cf34a0d9bb829198e8e47f7b3d7c3e33dcae8"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 5,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791561599999,
+      "source_bar_count": 77,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "58815f26b6739d1a717828dfece040770add79a2909c2dabe34588d0f5431d20",
+      "symbol": "ZKUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791584099999,
+      "current_event": "FIRST_CLOSED_RANGE_CROSS_NOT_QUALIFIED_ENTRY",
+      "formed_range_count": 3,
+      "observed_crosses": [
+        {
+          "setup_id": "3662434d68bd6118bf31ffecce0207aeaabcdcf435ee6a71c7938be6f02494a4",
+          "side": "short",
+          "formed_at": 1791564899999,
+          "cross_at": 1791566399999,
+          "upper": 0.014595,
+          "lower": 0.013923,
+          "upper_confirmed_at": 1791564299999,
+          "lower_confirmed_at": 1791564899999
+        },
+        {
+          "setup_id": "4cc8481e5c99d0e9d848406678457d67d2fbe3f9e10803457d71193ac9091aeb",
+          "side": "short",
+          "formed_at": 1791569399999,
+          "cross_at": 1791577199999,
+          "upper": 0.014499,
+          "lower": 0.013826,
+          "upper_confirmed_at": 1791567599999,
+          "lower_confirmed_at": 1791569399999
+        },
+        {
+          "setup_id": "dd581b72ebba71936112df94ba149bd37691dcf62d8002794fccc9a1c4b0f375",
+          "side": "short",
+          "formed_at": 1791581999999,
+          "cross_at": 1791584099999,
+          "upper": 0.014052,
+          "lower": 0.013706,
+          "upper_confirmed_at": 1791581399999,
+          "lower_confirmed_at": 1791581999999
+        }
+      ],
+      "current_range": {
+        "setup_id": "dd581b72ebba71936112df94ba149bd37691dcf62d8002794fccc9a1c4b0f375",
+        "upper": {
+          "price": 0.014052,
+          "pivot_at": 1791580799999,
+          "confirmed_at": 1791581399999
+        },
+        "lower": {
+          "price": 0.013706,
+          "pivot_at": 1791581399999,
+          "confirmed_at": 1791581999999
+        },
+        "formed_at": 1791581999999,
+        "first_cross": 1791584099999,
+        "side": "short",
+        "failed_at": null,
+        "parent_setup_id": "4cc8481e5c99d0e9d848406678457d67d2fbe3f9e10803457d71193ac9091aeb"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 0,
+      "cross_at_original_signal": true,
+      "same_side_cross_at_original_signal": true,
+      "source_first_close": 1791561599999,
+      "source_bar_count": 76,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "9b392c50b305465700addb9407930aa6387115d666abdb5bff7d845c2b1730eb",
+      "symbol": "BATUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791580799999,
+      "current_event": "FIRST_CLOSED_RANGE_CROSS_NOT_QUALIFIED_ENTRY",
+      "formed_range_count": 4,
+      "observed_crosses": [
+        {
+          "setup_id": "be5dc8d1950de6d4f835c45d083c68ce2b3ce8e8d38a57ce8881c2a4dcac8460",
+          "side": "long",
+          "formed_at": 1791562799999,
+          "cross_at": 1791563399999,
+          "upper": 0.126,
+          "lower": 0.11878,
+          "upper_confirmed_at": 1791562799999,
+          "lower_confirmed_at": 1791562199999
+        },
+        {
+          "setup_id": "1a6cd4b4c8a385a98da5c9662cb29e4c7655b1008800b81854fb73927778f29b",
+          "side": "long",
+          "formed_at": 1791565799999,
+          "cross_at": 1791566399999,
+          "upper": 0.1329,
+          "lower": 0.1272,
+          "upper_confirmed_at": 1791564899999,
+          "lower_confirmed_at": 1791565799999
+        },
+        {
+          "setup_id": "8928a68700c8ad9f0ff4140a9b379924bc258365de1bb38c8e2e8e79800df21d",
+          "side": "short",
+          "formed_at": 1791569999999,
+          "cross_at": 1791571199999,
+          "upper": 0.13568,
+          "lower": 0.13016,
+          "upper_confirmed_at": 1791569699999,
+          "lower_confirmed_at": 1791569999999
+        },
+        {
+          "setup_id": "9023d4bd7dc7a369655150b8f3279a73eb1b1ce64fee98f82a4d44969c3415d6",
+          "side": "short",
+          "formed_at": 1791576899999,
+          "cross_at": 1791580799999,
+          "upper": 0.13887,
+          "lower": 0.13381,
+          "upper_confirmed_at": 1791575699999,
+          "lower_confirmed_at": 1791576899999
+        }
+      ],
+      "current_range": {
+        "setup_id": "9023d4bd7dc7a369655150b8f3279a73eb1b1ce64fee98f82a4d44969c3415d6",
+        "upper": {
+          "price": 0.13887,
+          "pivot_at": 1791575099999,
+          "confirmed_at": 1791575699999
+        },
+        "lower": {
+          "price": 0.13381,
+          "pivot_at": 1791576299999,
+          "confirmed_at": 1791576899999
+        },
+        "formed_at": 1791576899999,
+        "first_cross": 1791580799999,
+        "side": "short",
+        "failed_at": null,
+        "parent_setup_id": "8928a68700c8ad9f0ff4140a9b379924bc258365de1bb38c8e2e8e79800df21d"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 0,
+      "cross_at_original_signal": true,
+      "same_side_cross_at_original_signal": true,
+      "source_first_close": 1791557999999,
+      "source_bar_count": 77,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "d09b6d87b5de2484273d520cd7ff7a54876756cb9ad930b24c1744eb72d5184c",
+      "symbol": "KAIAUSDT",
+      "original_side": "long",
+      "signal_close_time": 1791583499999,
+      "current_event": "CONTINUING_OLD_RANGE_CROSS",
+      "formed_range_count": 5,
+      "observed_crosses": [
+        {
+          "setup_id": "efa761eeada1d209ae0dd79c95c0b8c6d6a5e93e281a47d6939bf4f1b8194a7b",
+          "side": "long",
+          "formed_at": 1791565199999,
+          "cross_at": 1791565499999,
+          "upper": 0.05275,
+          "lower": 0.04969,
+          "upper_confirmed_at": 1791565199999,
+          "lower_confirmed_at": 1791562799999
+        },
+        {
+          "setup_id": "93e3f2a3f46c5ffb01a08eb5f10f18889750b9c476ea8a74d97b3f385b2f2861",
+          "side": "long",
+          "formed_at": 1791568199999,
+          "cross_at": 1791569399999,
+          "upper": 0.05284,
+          "lower": 0.05103,
+          "upper_confirmed_at": 1791568199999,
+          "lower_confirmed_at": 1791567299999
+        },
+        {
+          "setup_id": "03ec2db1739dec15e66b6843ed75a2644833e382901387e65bbce49af578a752",
+          "side": "long",
+          "formed_at": 1791571799999,
+          "cross_at": 1791572399999,
+          "upper": 0.05449,
+          "lower": 0.05269,
+          "upper_confirmed_at": 1791571799999,
+          "lower_confirmed_at": 1791571499999
+        },
+        {
+          "setup_id": "3a8291540deb5676f52018addf44bbc8a7726317ca822f101dba583af7f4602a",
+          "side": "long",
+          "formed_at": 1791577799999,
+          "cross_at": 1791578099999,
+          "upper": 0.05438,
+          "lower": 0.05235,
+          "upper_confirmed_at": 1791577799999,
+          "lower_confirmed_at": 1791575099999
+        },
+        {
+          "setup_id": "5b5d450b33fb9c3b76fb1c7eaf9707c9499da0368a7388f8aa407bf09d54d925",
+          "side": "long",
+          "formed_at": 1791580799999,
+          "cross_at": 1791582599999,
+          "upper": 0.05511,
+          "lower": 0.05372,
+          "upper_confirmed_at": 1791580799999,
+          "lower_confirmed_at": 1791579899999
+        }
+      ],
+      "current_range": {
+        "setup_id": "5b5d450b33fb9c3b76fb1c7eaf9707c9499da0368a7388f8aa407bf09d54d925",
+        "upper": {
+          "price": 0.05511,
+          "pivot_at": 1791580199999,
+          "confirmed_at": 1791580799999
+        },
+        "lower": {
+          "price": 0.05372,
+          "pivot_at": 1791579299999,
+          "confirmed_at": 1791579899999
+        },
+        "formed_at": 1791580799999,
+        "first_cross": 1791582599999,
+        "side": "long",
+        "failed_at": null,
+        "parent_setup_id": "3a8291540deb5676f52018addf44bbc8a7726317ca822f101dba583af7f4602a"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 3,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791561599999,
+      "source_bar_count": 74,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "db5be57e995120a5a80fd8b8725bff4b136b2c95c09c9c39b4bc581b66ab1c86",
+      "symbol": "JCTUSDT",
+      "original_side": "long",
+      "signal_close_time": 1791581699999,
+      "current_event": "CONTINUING_OLD_RANGE_CROSS",
+      "formed_range_count": 4,
+      "observed_crosses": [
+        {
+          "setup_id": "d985bac85c14f0800a8b0b81b111ba34a1d5be5dc6858aa76dd58de0775b3742",
+          "side": "long",
+          "formed_at": 1791559799999,
+          "cross_at": 1791560399999,
+          "upper": 0.002635,
+          "lower": 0.002482,
+          "upper_confirmed_at": 1791559499999,
+          "lower_confirmed_at": 1791559799999
+        },
+        {
+          "setup_id": "c864a44bc4cc67e6fb5b8d1c5187b7f666e5e09f6de64eaa5d7d7f6306060559",
+          "side": "short",
+          "formed_at": 1791562799999,
+          "cross_at": 1791567599999,
+          "upper": 0.002679,
+          "lower": 0.00238,
+          "upper_confirmed_at": 1791562199999,
+          "lower_confirmed_at": 1791562799999
+        },
+        {
+          "setup_id": "224403a14d6f3cd496d7ba00fd4ed37a143b7d2f563b196d6aad28f18d107449",
+          "side": "short",
+          "formed_at": 1791570599999,
+          "cross_at": 1791574799999,
+          "upper": 0.002416,
+          "lower": 0.002318,
+          "upper_confirmed_at": 1791570599999,
+          "lower_confirmed_at": 1791570299999
+        },
+        {
+          "setup_id": "adaec4a22a3700203e393b66357a0f7bfd6078f521691deef0e21933112fc66a",
+          "side": "long",
+          "formed_at": 1791579299999,
+          "cross_at": 1791580799999,
+          "upper": 0.002397,
+          "lower": 0.002306,
+          "upper_confirmed_at": 1791578099999,
+          "lower_confirmed_at": 1791579299999
+        }
+      ],
+      "current_range": {
+        "setup_id": "adaec4a22a3700203e393b66357a0f7bfd6078f521691deef0e21933112fc66a",
+        "upper": {
+          "price": 0.002397,
+          "pivot_at": 1791577499999,
+          "confirmed_at": 1791578099999
+        },
+        "lower": {
+          "price": 0.002306,
+          "pivot_at": 1791578699999,
+          "confirmed_at": 1791579299999
+        },
+        "formed_at": 1791579299999,
+        "first_cross": 1791580799999,
+        "side": "long",
+        "failed_at": null,
+        "parent_setup_id": "224403a14d6f3cd496d7ba00fd4ed37a143b7d2f563b196d6aad28f18d107449"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 3,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791557999999,
+      "source_bar_count": 80,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "18af92f9fee46712ca8d53d2518eb9fbaf9ad21e5dbabda661e65238c8eb06fa",
+      "symbol": "USELESSUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791574199999,
+      "current_event": "FIRST_CLOSED_RANGE_CROSS_NOT_QUALIFIED_ENTRY",
+      "formed_range_count": 5,
+      "observed_crosses": [
+        {
+          "setup_id": "934c34a393310d279857e366582d3db7c0ce709994b06df88802d9be1b09e211",
+          "side": "long",
+          "formed_at": 1791553799999,
+          "cross_at": 1791556199999,
+          "upper": 0.19483,
+          "lower": 0.18959,
+          "upper_confirmed_at": 1791551999999,
+          "lower_confirmed_at": 1791553799999
+        },
+        {
+          "setup_id": "5976a4424cc46005f4acd89c3724b35302bdb258e041cc42c779f69153bf2363",
+          "side": "short",
+          "formed_at": 1791560099999,
+          "cross_at": 1791563399999,
+          "upper": 0.19314,
+          "lower": 0.19026,
+          "upper_confirmed_at": 1791558599999,
+          "lower_confirmed_at": 1791560099999
+        },
+        {
+          "setup_id": "1362a9a28bb69d8f39e5725fc2af89eec669eefc6bcd1f9fa07ceb8bf3f10526",
+          "side": "short",
+          "formed_at": 1791565499999,
+          "cross_at": 1791565799999,
+          "upper": 0.19036,
+          "lower": 0.18843,
+          "upper_confirmed_at": 1791565499999,
+          "lower_confirmed_at": 1791564899999
+        },
+        {
+          "setup_id": "3a7007315ab48056a88fae6359535d31ee5d525053f058485fd479e2ceeb8de5",
+          "side": "short",
+          "formed_at": 1791568199999,
+          "cross_at": 1791570599999,
+          "upper": 0.18863,
+          "lower": 0.18718,
+          "upper_confirmed_at": 1791568199999,
+          "lower_confirmed_at": 1791567299999
+        },
+        {
+          "setup_id": "364caf20fa70fb51b7d7b38f9e390677b7d05b4b0d8bc1bf50520ea6de7f2851",
+          "side": "short",
+          "formed_at": 1791572699999,
+          "cross_at": 1791574199999,
+          "upper": 0.18785,
+          "lower": 0.18501,
+          "upper_confirmed_at": 1791572699999,
+          "lower_confirmed_at": 1791571799999
+        }
+      ],
+      "current_range": {
+        "setup_id": "364caf20fa70fb51b7d7b38f9e390677b7d05b4b0d8bc1bf50520ea6de7f2851",
+        "upper": {
+          "price": 0.18785,
+          "pivot_at": 1791572099999,
+          "confirmed_at": 1791572699999
+        },
+        "lower": {
+          "price": 0.18501,
+          "pivot_at": 1791571199999,
+          "confirmed_at": 1791571799999
+        },
+        "formed_at": 1791572699999,
+        "first_cross": 1791574199999,
+        "side": "short",
+        "failed_at": null,
+        "parent_setup_id": "3a7007315ab48056a88fae6359535d31ee5d525053f058485fd479e2ceeb8de5"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 0,
+      "cross_at_original_signal": true,
+      "same_side_cross_at_original_signal": true,
+      "source_first_close": 1791550799999,
+      "source_bar_count": 79,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "a88e1e90aef650056aca262325fd6b413240ca9aced9f58bcc59efea99bfe852",
+      "symbol": "STRKUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791577499999,
+      "current_event": "INSIDE_FROZEN_OBSERVED_RANGE",
+      "formed_range_count": 3,
+      "observed_crosses": [
+        {
+          "setup_id": "9ad3c03cb37288019c7d7ebdd584fc1e62928c336adfe6d07f892eb3ee0775ac",
+          "side": "long",
+          "formed_at": 1791557999999,
+          "cross_at": 1791560999999,
+          "upper": 0.07479,
+          "lower": 0.07108,
+          "upper_confirmed_at": 1791557999999,
+          "lower_confirmed_at": 1791557399999
+        },
+        {
+          "setup_id": "515dd81035f824a3ba4c93779de21ca751cfe67a2c6cf5dab25231160a9da189",
+          "side": "short",
+          "formed_at": 1791566099999,
+          "cross_at": 1791571199999,
+          "upper": 0.07548,
+          "lower": 0.07249,
+          "upper_confirmed_at": 1791566099999,
+          "lower_confirmed_at": 1791563999999
+        }
+      ],
+      "current_range": {
+        "setup_id": "da43f6da04c4669f5c31af4a983ada111634b382d19533240166d41063d1b20a",
+        "upper": {
+          "price": 0.07169,
+          "pivot_at": 1791572999999,
+          "confirmed_at": 1791573599999
+        },
+        "lower": {
+          "price": 0.06969,
+          "pivot_at": 1791571799999,
+          "confirmed_at": 1791572399999
+        },
+        "formed_at": 1791573599999,
+        "first_cross": null,
+        "side": null,
+        "failed_at": null,
+        "parent_setup_id": "515dd81035f824a3ba4c93779de21ca751cfe67a2c6cf5dab25231160a9da189"
+      },
+      "current_cross_side_matches_original": null,
+      "current_cross_age_bars": null,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791554399999,
+      "source_bar_count": 78,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "51ff53e1cc6804ec25f7ecfc307d1b5b9925612211fcb0626138ed9c645afb57",
+      "symbol": "VVVUSDT",
+      "original_side": "long",
+      "signal_close_time": 1791576599999,
+      "current_event": "WAIT_SEPARATE_POST_FAILURE_STRUCTURE",
+      "formed_range_count": 2,
+      "observed_crosses": [
+        {
+          "setup_id": "5bb69b2d317367b8ae1ebc85a51a5704567110b7c7b8837f6aff475f53d3688c",
+          "side": "short",
+          "formed_at": 1791557699999,
+          "cross_at": 1791570899999,
+          "upper": 22.15,
+          "lower": 21.725,
+          "upper_confirmed_at": 1791557399999,
+          "lower_confirmed_at": 1791557699999
+        },
+        {
+          "setup_id": "98d2a8ec8f9df630fb5f86acff9e29d15ac29a5d18ed28b8e7b7e3bce0d0745d",
+          "side": "short",
+          "formed_at": 1791573299999,
+          "cross_at": 1791573599999,
+          "upper": 21.905,
+          "lower": 21.68,
+          "upper_confirmed_at": 1791572699999,
+          "lower_confirmed_at": 1791573299999
+        }
+      ],
+      "current_range": {
+        "setup_id": "98d2a8ec8f9df630fb5f86acff9e29d15ac29a5d18ed28b8e7b7e3bce0d0745d",
+        "upper": {
+          "price": 21.905,
+          "pivot_at": 1791572099999,
+          "confirmed_at": 1791572699999
+        },
+        "lower": {
+          "price": 21.68,
+          "pivot_at": 1791572699999,
+          "confirmed_at": 1791573299999
+        },
+        "formed_at": 1791573299999,
+        "first_cross": 1791573599999,
+        "side": "short",
+        "failed_at": 1791573899999,
+        "parent_setup_id": "5bb69b2d317367b8ae1ebc85a51a5704567110b7c7b8837f6aff475f53d3688c"
+      },
+      "current_cross_side_matches_original": false,
+      "current_cross_age_bars": 10,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791554399999,
+      "source_bar_count": 75,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "094b2b82113302452ca4ebfc879c63aa522d538535b71d7b3305745c8303e571",
+      "symbol": "ZKUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791576299999,
+      "current_event": "INSIDE_FROZEN_OBSERVED_RANGE",
+      "formed_range_count": 3,
+      "observed_crosses": [
+        {
+          "setup_id": "28dfdcc59869f42da7266dbef4084a5e6e77332fb53463f7aa0b28c1be224685",
+          "side": "long",
+          "formed_at": 1791557699999,
+          "cross_at": 1791561299999,
+          "upper": 0.013537,
+          "lower": 0.013268,
+          "upper_confirmed_at": 1791557099999,
+          "lower_confirmed_at": 1791557699999
+        },
+        {
+          "setup_id": "dd55d671da28eb8b1ef56e15a85d987a47b01b0f447aa3b9ba792b6a5a663c51",
+          "side": "short",
+          "formed_at": 1791564899999,
+          "cross_at": 1791566399999,
+          "upper": 0.014595,
+          "lower": 0.013923,
+          "upper_confirmed_at": 1791564299999,
+          "lower_confirmed_at": 1791564899999
+        }
+      ],
+      "current_range": {
+        "setup_id": "9631fb124e2c23888ea9d445d8606c693b76dc62fb306218e00954bb08b1a86a",
+        "upper": {
+          "price": 0.014499,
+          "pivot_at": 1791566999999,
+          "confirmed_at": 1791567599999
+        },
+        "lower": {
+          "price": 0.013826,
+          "pivot_at": 1791568799999,
+          "confirmed_at": 1791569399999
+        },
+        "formed_at": 1791569399999,
+        "first_cross": null,
+        "side": null,
+        "failed_at": null,
+        "parent_setup_id": "dd55d671da28eb8b1ef56e15a85d987a47b01b0f447aa3b9ba792b6a5a663c51"
+      },
+      "current_cross_side_matches_original": null,
+      "current_cross_age_bars": null,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791554399999,
+      "source_bar_count": 74,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "39c35044f31d0a01450f4f358b55775186bed1526e6d945ee15a3a3af1bb5eae",
+      "symbol": "MORPHOUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791575099999,
+      "current_event": "CONTINUING_OLD_RANGE_CROSS",
+      "formed_range_count": 5,
+      "observed_crosses": [
+        {
+          "setup_id": "63597ff6c75fff0fe1011c86a4f8c95a2af8c588db20c848f194935ecd558de5",
+          "side": "long",
+          "formed_at": 1791554099999,
+          "cross_at": 1791556199999,
+          "upper": 2.4011,
+          "lower": 2.3777,
+          "upper_confirmed_at": 1791553499999,
+          "lower_confirmed_at": 1791554099999
+        },
+        {
+          "setup_id": "60e622b07f534057bd705ef6bedf482fb969563e1ca48400931db391b98cb0cb",
+          "side": "short",
+          "formed_at": 1791558299999,
+          "cross_at": 1791558599999,
+          "upper": 2.4274,
+          "lower": 2.4021,
+          "upper_confirmed_at": 1791558299999,
+          "lower_confirmed_at": 1791557999999
+        },
+        {
+          "setup_id": "2c9e39762530ab1d04f3134b8f621e2c96859b78bcbdd20a9201f331d913d752",
+          "side": "short",
+          "formed_at": 1791561599999,
+          "cross_at": 1791565799999,
+          "upper": 2.3987,
+          "lower": 2.3841,
+          "upper_confirmed_at": 1791561599999,
+          "lower_confirmed_at": 1791560399999
+        },
+        {
+          "setup_id": "9e9fd8d139a3372d0ee2f513d90bab0d89f71ff8be68ecccce79bb2ee10f00eb",
+          "side": "short",
+          "formed_at": 1791568199999,
+          "cross_at": 1791570899999,
+          "upper": 2.3862,
+          "lower": 2.3765,
+          "upper_confirmed_at": 1791568199999,
+          "lower_confirmed_at": 1791567299999
+        },
+        {
+          "setup_id": "8b0e2737d91611cd7f1f39a7dffe6cc418265b4cf33b8c4a805cfa23b44bf434",
+          "side": "short",
+          "formed_at": 1791572999999,
+          "cross_at": 1791574799999,
+          "upper": 2.3819,
+          "lower": 2.3658,
+          "upper_confirmed_at": 1791572699999,
+          "lower_confirmed_at": 1791572999999
+        }
+      ],
+      "current_range": {
+        "setup_id": "8b0e2737d91611cd7f1f39a7dffe6cc418265b4cf33b8c4a805cfa23b44bf434",
+        "upper": {
+          "price": 2.3819,
+          "pivot_at": 1791572099999,
+          "confirmed_at": 1791572699999
+        },
+        "lower": {
+          "price": 2.3658,
+          "pivot_at": 1791572399999,
+          "confirmed_at": 1791572999999
+        },
+        "formed_at": 1791572999999,
+        "first_cross": 1791574799999,
+        "side": "short",
+        "failed_at": null,
+        "parent_setup_id": "9e9fd8d139a3372d0ee2f513d90bab0d89f71ff8be68ecccce79bb2ee10f00eb"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 1,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791550799999,
+      "source_bar_count": 82,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "0e2fd5f6ccf3a8829966f51380ff6b1f4c3c9cdefc6c9138ea61e2fca7a243e5",
+      "symbol": "QUSDT",
+      "original_side": "short",
+      "signal_close_time": 1791575699999,
+      "current_event": "INSIDE_FROZEN_OBSERVED_RANGE",
+      "formed_range_count": 3,
+      "observed_crosses": [
+        {
+          "setup_id": "9e3303607ef1d39a6d8618a21173dd456059b023d8a0de3c6205ea48c7b213c5",
+          "side": "long",
+          "formed_at": 1791552899999,
+          "cross_at": 1791555599999,
+          "upper": 0.0281,
+          "lower": 0.027565,
+          "upper_confirmed_at": 1791552899999,
+          "lower_confirmed_at": 1791551999999
+        },
+        {
+          "setup_id": "8d6e4e80d6568266b31bfa4326e2713d14adb4f698a8f8ec322e15e5ad9c0879",
+          "side": "long",
+          "formed_at": 1791558899999,
+          "cross_at": 1791560099999,
+          "upper": 0.028105,
+          "lower": 0.027264,
+          "upper_confirmed_at": 1791558299999,
+          "lower_confirmed_at": 1791558899999
+        }
+      ],
+      "current_range": {
+        "setup_id": "8ed8d28dc891ff8d78c14827874febb1a29646cf7eb6218014553f2ae08f71e2",
+        "upper": {
+          "price": 0.0304,
+          "pivot_at": 1791563399999,
+          "confirmed_at": 1791563999999
+        },
+        "lower": {
+          "price": 0.029026,
+          "pivot_at": 1791562499999,
+          "confirmed_at": 1791563099999
+        },
+        "formed_at": 1791563999999,
+        "first_cross": null,
+        "side": null,
+        "failed_at": null,
+        "parent_setup_id": "8d6e4e80d6568266b31bfa4326e2713d14adb4f698a8f8ec322e15e5ad9c0879"
+      },
+      "current_cross_side_matches_original": null,
+      "current_cross_age_bars": null,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791550799999,
+      "source_bar_count": 84,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "b29f388f6abf43fef6303bac9d62a5d69ca101b486e6f54c3a2d6618a55aba14",
+      "symbol": "API3USDT",
+      "original_side": "short",
+      "signal_close_time": 1791572399999,
+      "current_event": "INSIDE_FROZEN_OBSERVED_RANGE",
+      "formed_range_count": 1,
+      "observed_crosses": [],
+      "current_range": {
+        "setup_id": "d67130c5fd02d00c37a07bd09ff00778ba82179169b3a56277b4dade73e3623e",
+        "upper": {
+          "price": 0.3368,
+          "pivot_at": 1791555899999,
+          "confirmed_at": 1791556499999
+        },
+        "lower": {
+          "price": 0.3121,
+          "pivot_at": 1791553499999,
+          "confirmed_at": 1791554099999
+        },
+        "formed_at": 1791556499999,
+        "first_cross": null,
+        "side": null,
+        "failed_at": null,
+        "parent_setup_id": null
+      },
+      "current_cross_side_matches_original": null,
+      "current_cross_age_bars": null,
+      "cross_at_original_signal": false,
+      "same_side_cross_at_original_signal": false,
+      "source_first_close": 1791547199999,
+      "source_bar_count": 85,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    },
+    {
+      "candidate": "651b06b68e4bd199e0759b8c88aca5ed1e8b00b77cf3f2567b526ffa24a11a52",
+      "symbol": "OGNUSDT",
+      "original_side": "long",
+      "signal_close_time": 1791572699999,
+      "current_event": "FIRST_CLOSED_RANGE_CROSS_NOT_QUALIFIED_ENTRY",
+      "formed_range_count": 2,
+      "observed_crosses": [
+        {
+          "setup_id": "a143e343d80c3d772eb94cab677b397d6672b526462f2fdd011922d05d0080ac",
+          "side": "long",
+          "formed_at": 1791555899999,
+          "cross_at": 1791570599999,
+          "upper": 0.03846,
+          "lower": 0.03532,
+          "upper_confirmed_at": 1791555299999,
+          "lower_confirmed_at": 1791555899999
+        },
+        {
+          "setup_id": "272d65e88824fea7cfd2a144882c753f9a3679ba67b5e90adf6a6e18865b051a",
+          "side": "long",
+          "formed_at": 1791572399999,
+          "cross_at": 1791572699999,
+          "upper": 0.03919,
+          "lower": 0.0379,
+          "upper_confirmed_at": 1791572399999,
+          "lower_confirmed_at": 1791571799999
+        }
+      ],
+      "current_range": {
+        "setup_id": "272d65e88824fea7cfd2a144882c753f9a3679ba67b5e90adf6a6e18865b051a",
+        "upper": {
+          "price": 0.03919,
+          "pivot_at": 1791571799999,
+          "confirmed_at": 1791572399999
+        },
+        "lower": {
+          "price": 0.0379,
+          "pivot_at": 1791571199999,
+          "confirmed_at": 1791571799999
+        },
+        "formed_at": 1791572399999,
+        "first_cross": 1791572699999,
+        "side": "long",
+        "failed_at": null,
+        "parent_setup_id": "a143e343d80c3d772eb94cab677b397d6672b526462f2fdd011922d05d0080ac"
+      },
+      "current_cross_side_matches_original": true,
+      "current_cross_age_bars": 0,
+      "cross_at_original_signal": true,
+      "same_side_cross_at_original_signal": true,
+      "source_first_close": 1791550799999,
+      "source_bar_count": 74,
+      "restart_equivalent": true,
+      "source_scope": "SELECTED_CANDIDATE_PRICE_PREFIX_NOT_FULL_UNIVERSE_OR_FIRST_KNOWN_RECEIPTS"
+    }
+  ],
+  "unavailable": [],
+  "comparables": 15,
+  "current_events": {
+    "FIRST_CLOSED_RANGE_CROSS_NOT_QUALIFIED_ENTRY": 5,
+    "INSIDE_FROZEN_OBSERVED_RANGE": 5,
+    "CONTINUING_OLD_RANGE_CROSS": 4,
+    "WAIT_SEPARATE_POST_FAILURE_STRUCTURE": 1
+  },
+  "same_side_first_cross_at_original_signal": 5,
+  "old_cross_at_entry": 4,
+  "old_cross_opposite_original_side": 0,
+  "version": "CPCSuccessorEventRangeV3.0.1-discovery-research",
+  "discovery_source_sha256": "fd7a9381192f08f25651e52e16f991fcb38c92fc57de2e41c2be939a8848afe9",
+  "scope": "SELECTED_PRICE_PREFIX_STRUCTURE_DISCOVERY_NOT_PNL_OR_UNIVERSE_BACKTEST",
+  "outcome_labels_used": false,
+  "threshold_search": false,
+  "financial_writes": 0,
+  "exchange_requests": 0,
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "economic_validation": false,
+  "source_sha256": "353c76d7bda21f5e80126c2dfd43875a3dc169027ec170381b6a090d7de8d86c"
+}

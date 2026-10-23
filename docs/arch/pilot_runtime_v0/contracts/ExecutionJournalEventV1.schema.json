@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/ExecutionJournalEventV1.schema.json",
+  "title": "ExecutionJournalEventV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "event_id",
+    "sequence",
+    "recorded_at",
+    "execution_id",
+    "intent_id",
+    "client_order_id",
+    "event_type",
+    "environment",
+    "release_version",
+    "payload"
+  ],
+  "properties": {
+    "schema_version": {"const": "ExecutionJournalEventV1"},
+    "event_id": {"type": "string", "minLength": 16, "maxLength": 128},
+    "sequence": {"type": "integer", "minimum": 1},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "execution_id": {"type": "string", "minLength": 16, "maxLength": 128},
+    "intent_id": {"type": "string", "minLength": 16, "maxLength": 128},
+    "client_order_id": {"type": "string", "pattern": "^p0_[A-Za-z0-9_-]{8,32}$"},
+    "event_type": {
+      "enum": [
+        "INTENT_PREPARED",
+        "EXCHANGE_LOOKUP_STARTED",
+        "EXCHANGE_ORDER_FOUND",
+        "EXCHANGE_ORDER_NOT_FOUND",
+        "SUBMIT_STARTED",
+        "SUBMIT_ACKNOWLEDGED",
+        "SUBMIT_REJECTED",
+        "SUBMIT_OUTCOME_UNKNOWN",
+        "PARTIAL_FILL_OBSERVED",
+        "FULL_FILL_OBSERVED",
+        "ENTRY_CANCELED",
+        "PROTECTION_SUBMIT_STARTED",
+        "PROTECTION_ACKNOWLEDGED",
+        "PROTECTION_VERIFIED",
+        "PROTECTION_FAILED",
+        "PROTECTION_REPAIR_STARTED",
+        "PROTECTION_REPLACEMENT_VERIFIED",
+        "PROTECTION_OLD_CANCEL_STARTED",
+        "PROTECTION_OLD_CANCELED",
+        "PROTECTION_OLD_CANCEL_FAILED",
+        "RECONCILIATION_STARTED",
+        "RECONCILIATION_COMPLETED",
+        "POSITION_CLOSED",
+        "EXECUTION_EXPIRED"
+      ]
+    },
+    "environment": {"const": "binance_futures_demo"},
+    "release_version": {"type": "string", "minLength": 1},
+    "payload": {"type": "object"}
+  }
+}

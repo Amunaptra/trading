@@ -1,0 +1,13 @@
+{
+  "schema_version": "CPCExplosionV2CohortConfigV1",
+  "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "enabled": true,
+  "activation_cutoff_ms": 1790555639610,
+  "source_geometry": "ATR1_STOP_2R_TARGET_4H_V1",
+  "cost_stress_total_bps": 10.0,
+  "minimum_risk_bps": 40.0,
+  "summary_window_days": 7,
+  "note": "Local-only V2 cohort evaluator. It reuses immutable V1 hypotheses and outcomes, makes zero Binance requests, gives no trade permission, treats FRESH as detection, EXTENDED as confirmation evidence, and MATURE as a negative control only. Pre-activation rows are historical diagnostics; only later rows are forward-frozen evidence."
+}

@@ -1,0 +1,7 @@
+[Unit]
+Description=Execution Layer V4 post-submit protection chain
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading/execution_layer_v4
+ExecStart=/srv/ai-server/trading/execution_layer_v4/run_post_submit_protect_once.sh

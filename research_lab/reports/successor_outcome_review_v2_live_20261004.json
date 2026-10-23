@@ -1,0 +1,100 @@
+{
+  "verified_at": "2026-10-04T10:44:45.745914+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_outcome_review_v2_20261004T103959Z",
+  "test_count": 31,
+  "state": "COLD_REVIEW_INSTALLED_NOT_EXECUTION",
+  "installed_hashes": {
+    "research_lab/cpc_successor_v1/outcome_review_v2.py": "5ab109bdab9676eafc5ab184ae914aed536fe8f5173c54ef16f66a155b3fa75d",
+    "research_lab/cpc_successor_v1/tests/test_outcome_review_v2.py": "074f03a0f4fb1a67eac98a673b3ae2645997681d8bf8d3674d8e265aac8d5153",
+    "tools/deploy_successor_outcome_review_v2_20261004.py": "1419dedc7c298e9a6525fe02f19e71dfa7da65079905668b09a45a9a0ef4e076",
+    "research_lab/reports/successor_public_path_review_v2_20261004.json": "70b7a61c916290a57c3938fa175f190b3ebafcc96ffbdd6bf9fa95b084a46f8c",
+    "research_lab/reports/successor_telemetry_readonly_review_20261003.json": "cdfc1ca2f3a296d4780864ad9dd3667aa60da665ed74ac540c761a4fd9efa8ef",
+    "docs/arch/cpc_successor_v1/SUCCESSOR_PUBLIC_PATH_REVIEW_V2_20261004.md": "6c968bc07330b06691aa3af4e059dbd0681f475fba05062b5fd37d866c4f4d03",
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "818488e37607e65707b4c1438558b031b8fd54a5f8e004b1007b27990adee8f5",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "9f79a42539ad65ffa467e898b7de0e527f0d37ebec651f21e91b146f1df0f84c",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "8acaefd881a489954a46c5a5b9c1ad6f5bca7d987921bb36462fb48543701578"
+  },
+  "source_health": "HEALTHY_SOURCE",
+  "context_ready": 32,
+  "orders_enabled": false,
+  "execution_authority": "NONE",
+  "protected_unchanged": true,
+  "sealed_unchanged": true,
+  "protected_count": 7,
+  "sealed_count": 26,
+  "audit_prefixes_verified": 5,
+  "original": {
+    "observations": 26,
+    "states": {
+      "TARGET_TOUCH_FIRST": 8,
+      "STOP_TOUCH_FIRST": 16,
+      "FIRST_PARTIAL_BAR_TOUCH_AMBIGUOUS": 2
+    },
+    "resolved_public_paths": 24,
+    "diagnostic_gross_r_sum": 1.0720143539364724,
+    "frozen_estimated_cost_r_sum": 2.9033015257406016,
+    "diagnostic_net_r_ex_funding_sum": -1.8312871718041293,
+    "diagnostic_net_r_mean_ex_funding": -0.07630363215850539,
+    "economic_label": "HYPOTHETICAL_BARRIER_R_MINUS_FROZEN_COST_NOT_REALIZED",
+    "by_side": {
+      "long": {
+        "TARGET_TOUCH_FIRST": 8,
+        "STOP_TOUCH_FIRST": 8,
+        "FIRST_PARTIAL_BAR_TOUCH_AMBIGUOUS": 1
+      },
+      "short": {
+        "STOP_TOUCH_FIRST": 8,
+        "FIRST_PARTIAL_BAR_TOUCH_AMBIGUOUS": 1
+      }
+    },
+    "distinct_symbols": [
+      "0GUSDT",
+      "BRUSDT",
+      "FETUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "SANDUSDT"
+    ],
+    "warning": "Repeated and overlapping observations, NOT independent fills or PnL"
+  },
+  "all": {
+    "observations": 46,
+    "states": {
+      "TARGET_TOUCH_FIRST": 14,
+      "STOP_TOUCH_FIRST": 28,
+      "FIRST_PARTIAL_BAR_TOUCH_AMBIGUOUS": 2,
+      "PENDING_CLOSED_BAR": 2
+    },
+    "resolved_public_paths": 42,
+    "diagnostic_gross_r_sum": 0.6052515124633564,
+    "frozen_estimated_cost_r_sum": 5.035838172784968,
+    "diagnostic_net_r_ex_funding_sum": -4.4305866603216115,
+    "diagnostic_net_r_mean_ex_funding": -0.10549015857908599,
+    "economic_label": "HYPOTHETICAL_BARRIER_R_MINUS_FROZEN_COST_NOT_REALIZED",
+    "by_side": {
+      "long": {
+        "TARGET_TOUCH_FIRST": 9,
+        "STOP_TOUCH_FIRST": 12,
+        "FIRST_PARTIAL_BAR_TOUCH_AMBIGUOUS": 1,
+        "PENDING_CLOSED_BAR": 1
+      },
+      "short": {
+        "STOP_TOUCH_FIRST": 16,
+        "FIRST_PARTIAL_BAR_TOUCH_AMBIGUOUS": 1,
+        "TARGET_TOUCH_FIRST": 5,
+        "PENDING_CLOSED_BAR": 1
+      }
+    },
+    "distinct_symbols": [
+      "0GUSDT",
+      "BRUSDT",
+      "DOTUSDT",
+      "FETUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "SANDUSDT",
+      "SPORTFUNUSDT"
+    ],
+    "warning": "Repeated and overlapping observations, NOT independent fills or PnL"
+  }
+}

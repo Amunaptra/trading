@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/MarketEnvelopeV1.schema.json",
+  "title": "MarketEnvelopeV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "source",
+    "market_environment",
+    "symbol",
+    "timeframe",
+    "stream_id",
+    "event_key",
+    "exchange_event_time_ms",
+    "local_receive_time_ms",
+    "bar_state",
+    "payload",
+    "data_quality_flags"
+  ],
+  "properties": {
+    "schema_version": {"const": "MarketEnvelopeV1"},
+    "source": {"type": "string", "minLength": 1},
+    "market_environment": {"const": "binance_futures_demo"},
+    "symbol": {"enum": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "LINKUSDT", "ADAUSDT", "AVAXUSDT", "SUIUSDT"]},
+    "timeframe": {"enum": ["5m", "15m", "1h"]},
+    "stream_id": {"type": "string", "minLength": 1},
+    "event_key": {"type": "string", "minLength": 8},
+    "source_sequence": {"type": ["integer", "null"], "minimum": 0},
+    "exchange_event_time_ms": {"type": "integer", "minimum": 1},
+    "local_receive_time_ms": {"type": "integer", "minimum": 1},
+    "bar_state": {"enum": ["CLOSED", "LIVE_PARTIAL"]},
+    "payload": {"type": "object"},
+    "data_quality_flags": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "DUPLICATE",
+          "SEQUENCE_GAP",
+          "TIME_GAP",
+          "OUT_OF_ORDER",
+          "STALE_EVENT",
+          "FUTURE_EVENT_TIME",
+          "QUEUE_AGE_EXCEEDED",
+          "PROCESSING_DEADLINE_EXCEEDED",
+          "INVALID_TIMESTAMP",
+          "UNSUPPORTED_SYMBOL",
+          "UNSUPPORTED_TIMEFRAME"
+        ]
+      }
+    }
+  }
+}

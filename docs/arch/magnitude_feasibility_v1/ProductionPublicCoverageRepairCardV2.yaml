@@ -1,0 +1,66 @@
+schema_version: ProductionPublicCoverageRepairCardV2
+status: OPERATOR_SEALED_FOR_ONE_OFFLINE_VALIDATION_RUN
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+
+question: >-
+  Can source-compatible production-public REST plus Binance Vision archives
+  reduce MagnitudeFeasibilityV1 path missingness below the frozen one-percent
+  gate without source conflicts or population drift?
+
+falsifiers:
+  - any authenticated, account, order, position or capital endpoint
+  - any source host outside fapi.binance.com or data.binance.vision
+  - any existing-row, REST/archive overlap or duplicate conflict
+  - any unresolved fetch or archive series failure
+  - path-gap rate greater than or equal to 0.01 in either cohort
+  - funding exclusion greater than or equal to 0.10
+  - run2 identity-key set differs from the 727201 run1 attempts
+  - membership, regime, target, stop, horizon, cost or verdict gate changes
+  - run1 or any live collector, Chronos, Shadow, V4 or runtime mutation
+
+pre_build_evidence:
+  source_lineage_audit: docs/arch/magnitude_feasibility_v1/SourceLineageAuditV1.json
+  production_value_reconciliation: 120_of_120_exact_plus_20_cross_date_exact
+  production_exchange_info: 443_TRADING_20_SETTLING_1_ABSENT
+  demo_rejected_cohort_production_kline: 29_of_30
+  demo_rejected_cohort_production_funding: 30_of_30
+  aergo_vision_archive: HTTP_200
+  aergo_only_conditioned_gap_lower_bound_both_cohorts: approximately_0.002255
+  capacity_note: >-
+    This is a lower bound conditioned on AERGO being the only irreparable
+    symbol. Genuine pre-listing and post-delisting path bars across all frozen
+    attempts remain exclusions and are adjudicated by the unchanged gate.
+  funding_archive_fallback: FORBIDDEN
+  funding_rest_gap_result: MEASUREMENT_BUILD_INCOMPLETE
+  vision_absent_day_rule: >-
+    REST HTTP 200 empty or REST HTTP 400 code -1121/-1122, plus Vision HTTP
+    404 for the same UTC-day unit, is a provenance-logged path-gap exclusion,
+    not an unresolved archive failure.
+
+verdicts:
+  - PASS_PRE_BUILD
+  - PASS_COVERAGE_REPAIRED
+  - MEASUREMENT_BUILD_INCOMPLETE
+  - SOURCE_CONFLICT
+  - SOURCE_AUTHORITY_VIOLATION
+  - REJECT
+
+countersign:
+  codex: PASS_PRE_SEAL_ROUND_4
+  claude: PASS_PRE_SEAL_ROUND_4
+  adversarial_rounds: 4
+  closed_findings: [B1, B2, B3, B4, B5, B6, B6a, B7, B8]
+  operator:
+    status: SEALED
+    received_at: "2026-07-28"
+    authority: VALIDATION_ONLY
+    stamp: NOT_PROMOTION_ELIGIBLE
+    scope: one offline coverage repair and run2
+
+post_build:
+  status: NOT_RUN
+  implementation_seal_sha256: null
+  overlay_manifest_sha256: null
+  merged_manifest_sha256: null
+  signed_report_sha256: null

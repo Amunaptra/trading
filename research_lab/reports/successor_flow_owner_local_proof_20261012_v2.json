@@ -1,0 +1,30 @@
+{
+  "candidate_hashes": {
+    "aggressor_flow_observations_v2.py": "1f359d62e60490b402ba95656a0887d450f9a6e6d4e369fa5028b7a2faea00c1",
+    "aggressor_flow_v1.py": "a078f884b79a14f4e24ca024fe2ca7ef5c98f649378981d80a1fa260a8fba4ea",
+    "bar_volume_v3.py": "816b6bd961499e648a959c11ec9574ebaf381cb8fb592dae931eb3245731845d",
+    "entry_admission_v2.py": "840f25a8935ed75322ad0f631b7e9f20f1c51bdd2729697ec7a9c2591d337f5a",
+    "public_5m_feed_v2.py": "5d29cd15773b6ceb171b505bdc246ef4d69041adfa9d21e8771e248a5bc0be64",
+    "run_coverage_feed_v2.py": "41cb7df289710b31cb73505fe2fd03bb0bcbcc6dd7654d3a8d5319f8bf3d4e0b"
+  },
+  "economic_validation": false,
+  "failures": 0,
+  "financial_writes": 0,
+  "live_deployment": false,
+  "native_sha256": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224",
+  "network_attempts": 0,
+  "resource_rehearsal": {
+    "ancillary_queue_bytes": 1630334,
+    "bars_per_symbol": 24,
+    "cache_json_bytes": 23653386,
+    "checkpoint_flow_persistence": "NONE_PRICE_ONLY_CACHE_COLD_AUDIT_OWNS_FLOW",
+    "maximum_archive_bytes": 2815,
+    "measured_seconds": 0.837238600011915,
+    "note": "synthetic522max-observationburst; not live latency/RSS/disk headroom proof",
+    "observations_per_bar": 3,
+    "price_checkpoint_json_bytes": 5725818,
+    "queue_max_bytes": 33554432,
+    "symbols": 522
+  },
+  "tests": 108
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": "CPCSuccessorCoverageFeedPolicyV2",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "orders_enabled": false,
+  "eligible_for_execution": false,
+  "rest_request_interval_seconds": 5.1,
+  "rest_requests_per_rolling_minute": 12,
+  "host_weight_headroom_fraction": 0.7,
+  "context_retry_seconds": 5,
+  "publish_seconds": 5,
+  "ws_idle_seconds": 30
+}

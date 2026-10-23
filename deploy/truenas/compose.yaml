@@ -1,0 +1,146 @@
+name: trading
+
+x-runtime: &runtime
+  image: trading-runtime:20260902
+  build:
+    context: .
+    dockerfile: Dockerfile
+  user: "1000:1000"
+  working_dir: /srv/ai-server/trading
+  volumes:
+    - /mnt/SENG/trading:/srv/ai-server/trading
+  environment:
+    HOME: /srv/ai-server/trading
+    PYTHONPATH: /srv/ai-server/trading
+    PYTHONUNBUFFERED: "1"
+    TZ: Europe/Bucharest
+  network_mode: host
+  restart: unless-stopped
+  stop_grace_period: 45s
+
+services:
+  collector:
+    <<: *runtime
+    container_name: trading-collector
+    working_dir: /srv/ai-server/trading/ws_collector
+    environment:
+      HOME: /srv/ai-server/trading
+      PYTHONPATH: /srv/ai-server/trading
+      PYTHONUNBUFFERED: "1"
+      TZ: Europe/Bucharest
+      CRYPTO_STACK_ROOT: /srv/ai-server/trading/crypto
+      WS_COLLECTOR_MAX_SYMBOLS: "150"
+      WS_COLLECTOR_TOP_VOLUME_SYMBOLS: "150"
+      WS_COLLECTOR_TOP_VOLUME_CORE_SYMBOLS: "60"
+      WS_COLLECTOR_TOP_GAINER_SYMBOLS: "35"
+      WS_COLLECTOR_TOP_LOSER_SYMBOLS: "35"
+      WS_COLLECTOR_TOP_ABS_MOVER_SYMBOLS: "20"
+      WS_COLLECTOR_TIMEFRAMES: 5m,15m,1h,4h
+      WS_COLLECTOR_MAX_BARS: "500"
+      WS_COLLECTOR_UNIVERSE_REFRESH_SECONDS: "60"
+      WS_COLLECTOR_MARKET_ENVIRONMENT: binance_futures_demo
+      WS_COLLECTOR_TRANSPORT: demo_rest_polling
+      WS_COLLECTOR_BINANCE_FUTURES_REST: https://demo-fapi.binance.com
+      WS_COLLECTOR_DATA_NAMESPACE: klines
+      WS_COLLECTOR_REST_POLL_SECONDS: "15"
+      WS_COLLECTOR_REST_QUOTE_POLL_SECONDS: "2"
+      WS_COLLECTOR_REST_CONCURRENCY: "16"
+      WS_COLLECTOR_CHUNK_MESSAGE_TIMEOUT_SECONDS: "45"
+      WS_COLLECTOR_API_HOST: 0.0.0.0
+      WS_COLLECTOR_API_PORT: "8000"
+      WS_COLLECTOR_BOOTSTRAP_ENABLED: "1"
+      WS_COLLECTOR_BOOTSTRAP_LIMIT: "240"
+      WS_COLLECTOR_BOOTSTRAP_CONCURRENCY: "4"
+      WS_COLLECTOR_BOOTSTRAP_TIMEOUT: "20"
+      WS_COLLECTOR_INCLUDE_LLM_PAPER_ACTIVE: "0"
+      WS_COLLECTOR_MIN_VOLUME_LIMIT: "20000000.0"
+      WS_COLLECTOR_MOVER_MIN_VOLUME_LIMIT: "5000000.0"
+      WS_COLLECTOR_MOVER_MIN_ABS_CHANGE_PCT: "5.0"
+      WS_COLLECTOR_QUOTE_CHUNK_SIZE: "15"
+    command:
+      - python
+      - /srv/ai-server/trading/ws_collector/scripts/run_ws_collector.py
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=5)); raise SystemExit(0 if d.get('ok') else 1)"]
+      interval: 20s
+      timeout: 8s
+      retries: 5
+      start_period: 90s
+
+  v4-ui:
+    <<: *runtime
+    container_name: trading-v4-ui
+    working_dir: /srv/ai-server/trading/execution_layer_v4/ui
+    environment:
+      HOME: /srv/ai-server/trading
+      PYTHONPATH: /srv/ai-server/trading
+      PYTHONUNBUFFERED: "1"
+      TZ: Europe/Bucharest
+      EXECUTION_V4_ROOT: /srv/ai-server/trading/execution_layer_v4
+      UI_HOST: 0.0.0.0
+      UI_PORT: "8094"
+    command: ["python", "-m", "gunicorn", "--bind", "0.0.0.0:8094", "--workers", "4", "--timeout", "90", "--keep-alive", "2", "--graceful-timeout", "30", "app:app"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; d=json.load(urllib.request.urlopen('http://127.0.0.1:8094/api/health', timeout=5)); raise SystemExit(0 if d.get('ok') else 1)"]
+      interval: 20s
+      timeout: 8s
+      retries: 5
+      start_period: 45s
+
+  v4-manager:
+    <<: *runtime
+    container_name: trading-v4-manager
+    working_dir: /srv/ai-server/trading/execution_layer_v4
+    command: ["bash", "-lc", "while true; do ./run_manage_once.sh; sleep 10; done"]
+
+  v4-position-margin:
+    <<: *runtime
+    container_name: trading-v4-position-margin
+    working_dir: /srv/ai-server/trading/execution_layer_v4
+    command: ["bash", "-lc", "while true; do timeout 20s python position_margin_reconcile_once.py || true; sleep 15; done"]
+
+  v4-symbol-settings:
+    <<: *runtime
+    container_name: trading-v4-symbol-settings
+    working_dir: /srv/ai-server/trading/execution_layer_v4
+    command: ["bash", "-lc", "while true; do timeout 35s python symbol_settings_reconcile_once.py || true; sleep 60; done"]
+
+  v4-sync:
+    <<: *runtime
+    container_name: trading-v4-sync
+    working_dir: /srv/ai-server/trading/execution_layer_v4
+    command: ["bash", "-lc", "while true; do ./run_sync_once.sh; sleep 30; done"]
+
+  v4-post-submit-protect:
+    <<: *runtime
+    container_name: trading-v4-post-submit-protect
+    working_dir: /srv/ai-server/trading/execution_layer_v4
+    command: ["bash", "/srv/ai-server/trading/deploy/truenas/run_post_submit_watch_loop.sh"]
+
+  maintenance:
+    <<: *runtime
+    container_name: trading-maintenance
+    command: ["bash", "-lc", "while true; do python maintenance/scripts/rotate_large_logs.py || true; sleep 3600; done"]
+
+  basis-forward-capture:
+    <<: *runtime
+    container_name: trading-basis-forward-capture
+    command: ["python", "-m", "research_lab.alpha_program_v1.basis_forward_capture"]
+
+  runtime-health-telegram:
+    <<: *runtime
+    container_name: trading-runtime-health-telegram
+    command: ["bash", "-lc", "while true; do python maintenance/scripts/send_runtime_health_telegram_once.py || true; sleep 30; done"]
+
+  liquidation-collector:
+    <<: *runtime
+    profiles: ["optional-liquidation"]
+    container_name: trading-liquidation-collector
+    command: ["python", "-m", "research_lab.alpha_program_v1.liquidation_stabilization_forward_capture"]
+    healthcheck:
+      test: ["CMD", "python", "-m", "research_lab.alpha_program_v1.liquidation_stabilization_forward_capture", "--healthcheck"]
+      interval: 30s
+      timeout: 8s
+      retries: 4
+      start_period: 90s
+

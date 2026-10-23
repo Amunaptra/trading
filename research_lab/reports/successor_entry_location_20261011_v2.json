@@ -1,0 +1,4948 @@
+{
+  "denominator": 158,
+  "measured": 154,
+  "unknown": [
+    {
+      "candidate": "dcfa5af0d27d4bb574c27ed360c050d88c22d8f45cfd5532886494b9c72b16a4",
+      "reason": "prefix_price_conflict"
+    },
+    {
+      "candidate": "5f9891c7311016925172e71cc46159eae09f2be9a05cda3529c2966e82e46a3f",
+      "reason": "bar_gap_or_reorder"
+    },
+    {
+      "candidate": "d40e3560be5cb85d3f05219196513b1b1769ff86e907887537e71df5cd847d8b",
+      "reason": "bar_gap_or_reorder"
+    },
+    {
+      "candidate": "b7fafe75b9effe8b93f2f527cf94ca558ad126a756ee65019cb26fc19f548ed2",
+      "reason": "prefix_price_conflict"
+    }
+  ],
+  "rows": [
+    {
+      "candidate": "69cbf6a5561ad5e8709aba563dfea5e8490d00f1db4c214cbdc4fbd023e4e6e7",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791569399999,
+      "signal_reference": 0.017367,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4bd58046dce0aac8a49e334cb52d5cf06346b36b4effccbc7311dc97ff8472d0",
+          "consumed_fraction": "1.100840336134453781512605042",
+          "beyond_boundary_fraction": "0.100840336134453781512605042",
+          "directional_span": "0.000357",
+          "reference": "0.017367"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "ea243f70f4c505ca6069a5b7b2a1c76d0ea3cd965cff1e908f09c4bf0a47b350",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791566699999,
+      "signal_reference": 0.5566,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "984df913fd626e08de6686e59702753658bfbedc247a60af3aa9462ffe268338",
+          "consumed_fraction": "3.097222222222222222222222222",
+          "beyond_boundary_fraction": "2.097222222222222222222222222",
+          "directional_span": "0.0072",
+          "reference": "0.5566"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cd4e85ee3698ba3792feeb78d10e3060852447a0cbbcba8b319cf53906d57a59",
+          "consumed_fraction": "1.852941176470588235294117647",
+          "beyond_boundary_fraction": "0.852941176470588235294117647",
+          "directional_span": "0.0068",
+          "reference": "0.5566"
+        }
+      }
+    },
+    {
+      "candidate": "aa05c111cd05fdadd3b4a770efc579263a793cd9d3d0a0ba4d2027b487e6e892",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791565499999,
+      "signal_reference": 0.4048,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "dbb88ad9268828e4898b078bfd9c249d4c04ea426b35a1a4b6feec3b53e5c5a7",
+          "consumed_fraction": "3.808823529411764705882352941",
+          "beyond_boundary_fraction": "2.808823529411764705882352941",
+          "directional_span": "0.0068",
+          "reference": "0.4048"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4fe89f539222e7325aebdd2656baea43cce6743f983ba14f43a2c76f273b8f89",
+          "consumed_fraction": "2.773809523809523809523809524",
+          "beyond_boundary_fraction": "1.773809523809523809523809524",
+          "directional_span": "0.0084",
+          "reference": "0.4048"
+        }
+      }
+    },
+    {
+      "candidate": "fe8d398130f7a1e7585925fbe61eedbdb623bc675ab867e46a1251cc8fa7755f",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791563999999,
+      "signal_reference": 0.05539,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cc212ac59ff8a8f72e9a1fc50b568c8675f384e2a7be5ab0f86f1d6fc8a7b9b0",
+          "consumed_fraction": "5.523255813953488372093023256",
+          "beyond_boundary_fraction": "4.523255813953488372093023256",
+          "directional_span": "0.00086",
+          "reference": "0.05539"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "928b757162429ed8816461c118165041b18a99d5dc79f9952f69124a7e6bb014",
+          "consumed_fraction": "1.017857142857142857142857143",
+          "beyond_boundary_fraction": "0.017857142857142857142857143",
+          "directional_span": "0.00224",
+          "reference": "0.05539"
+        }
+      }
+    },
+    {
+      "candidate": "a4e237329882f6df75b5a2ff939a699371a3c9c195b509590f0b27c2d7d28077",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791566399999,
+      "signal_reference": 0.18645,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "1fae4481cc5d2b6e1ea56fb3a5db8011e9fa0966b00e8ad7cbb06b8eb9dbc9dd",
+          "consumed_fraction": "1.836363636363636363636363636",
+          "beyond_boundary_fraction": "0.836363636363636363636363636",
+          "directional_span": "0.00330",
+          "reference": "0.18645"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ff32f0b4b1eeb46cdedf9fa0bd8b028073b69c932ded20ca84ed4208b20b4d8a",
+          "consumed_fraction": "1.710437710437710437710437710",
+          "beyond_boundary_fraction": "0.710437710437710437710437710",
+          "directional_span": "0.00297",
+          "reference": "0.18645"
+        }
+      }
+    },
+    {
+      "candidate": "b70e33f1c54b347a2c9d181e8b5d83e4df0b1ecc580a99a9f6b865dc2f962ab4",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791565499999,
+      "signal_reference": 0.05336,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2f187ffa30237eb2124f1a84dacd68de9fba4840bbb28944182bac899ab1fce2",
+          "consumed_fraction": "1.456349206349206349206349206",
+          "beyond_boundary_fraction": "0.456349206349206349206349206",
+          "directional_span": "0.00252",
+          "reference": "0.05336"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "b918bf5d23dc242c32c7b224cf30438effa61619617895a80893612d5e664616",
+      "symbol": "USUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791562799999,
+      "signal_reference": 0.03093,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d3cd7c5593f1aeb7b1cfc5bf5ae8b697ef337eca6544a86102ad90ead4371c30",
+          "consumed_fraction": "1.170671378091872791519434629",
+          "beyond_boundary_fraction": "0.170671378091872791519434629",
+          "directional_span": "0.002830",
+          "reference": "0.03093"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "a9c4882b41f274c564999e34de689b24b83a3a387bd93ad4f379ce8b80f3d8af",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791559799999,
+      "signal_reference": 0.4192,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "dbb88ad9268828e4898b078bfd9c249d4c04ea426b35a1a4b6feec3b53e5c5a7",
+          "consumed_fraction": "1.691176470588235294117647059",
+          "beyond_boundary_fraction": "0.691176470588235294117647059",
+          "directional_span": "0.0068",
+          "reference": "0.4192"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4fe89f539222e7325aebdd2656baea43cce6743f983ba14f43a2c76f273b8f89",
+          "consumed_fraction": "1.059523809523809523809523810",
+          "beyond_boundary_fraction": "0.059523809523809523809523810",
+          "directional_span": "0.0084",
+          "reference": "0.4192"
+        }
+      }
+    },
+    {
+      "candidate": "205fe9b8b304e3dafb4e92e0be5f5e12785247a05b542897779137a4de8314ea",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791558899999,
+      "signal_reference": 0.05574,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "88eca8629e79091342baec4dee9456d06b5c4dca5a340cd2d6331e255f7b555a",
+          "consumed_fraction": "9.961538461538461538461538462",
+          "beyond_boundary_fraction": "8.961538461538461538461538462",
+          "directional_span": "0.00052",
+          "reference": "0.05574"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e91f533911a07c6e09e4a03faf17ffb9cb1920bb690d794dbe815cc1055cc500",
+          "consumed_fraction": "1.196428571428571428571428571",
+          "beyond_boundary_fraction": "0.196428571428571428571428571",
+          "directional_span": "0.00056",
+          "reference": "0.05574"
+        }
+      }
+    },
+    {
+      "candidate": "c487fc58355ad345b5f0ec8725abeffbcc0dce9ec55fefdac90cce9b14de17ba",
+      "symbol": "INJUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791558899999,
+      "signal_reference": 6.872,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4787aaa41892c77ba64289c23fd151d8cc33261cef2f317b2abbd8ff5c81619d",
+          "consumed_fraction": "2.915254237288135593220338983",
+          "beyond_boundary_fraction": "1.915254237288135593220338983",
+          "directional_span": "0.059",
+          "reference": "6.872"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3fed0187b537561b71f33ff64aadf7ee995ad45a0b93f3a2103eb273722c6bc3",
+          "consumed_fraction": "1.185714285714285714285714286",
+          "beyond_boundary_fraction": "0.185714285714285714285714286",
+          "directional_span": "0.070",
+          "reference": "6.872"
+        }
+      }
+    },
+    {
+      "candidate": "07da8a01f5ac15284caf5308161d3b3dceca7fb566d10be930739704b4125fcd",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791551999999,
+      "signal_reference": 0.07086,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "6ab674254d3cf3026ec9a45ea79d40db33cefc6b744e69cf7be5f15bffccc01c",
+          "consumed_fraction": "2.598540145985401459854014599",
+          "beyond_boundary_fraction": "1.598540145985401459854014599",
+          "directional_span": "0.00137",
+          "reference": "0.07086"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2b5afae4140c0e4db7c3e9b116060b04285b6c3b14e2a01c8788191aef6aa387",
+          "consumed_fraction": "1.527472527472527472527472527",
+          "beyond_boundary_fraction": "0.527472527472527472527472527",
+          "directional_span": "0.00182",
+          "reference": "0.07086"
+        }
+      }
+    },
+    {
+      "candidate": "8d1ef3aa1e3c3e9d5f8022bfb45f542cc02c2a116dab8a58a474a1c8f9e3d911",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791556499999,
+      "signal_reference": 0.03464,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4e68d5bb1691e94f09a574f278da4799d49c80b8d65259bd57a374b693cf2ce9",
+          "consumed_fraction": "1.424528301886792452830188679",
+          "beyond_boundary_fraction": "0.424528301886792452830188679",
+          "directional_span": "0.00106",
+          "reference": "0.03464"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "d81a7f463b86cafa4cb66fd46195edb93eb7e6f3d8f909acf2916a8157e85000",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791551699999,
+      "signal_reference": 0.05774,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "88eca8629e79091342baec4dee9456d06b5c4dca5a340cd2d6331e255f7b555a",
+          "consumed_fraction": "6.115384615384615384615384615",
+          "beyond_boundary_fraction": "5.115384615384615384615384615",
+          "directional_span": "0.00052",
+          "reference": "0.05774"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cecee9ad7cb2f1017774844f0c491b99a1bd637056d3933031d7bbeae36d9403",
+          "consumed_fraction": "2.790697674418604651162790698",
+          "beyond_boundary_fraction": "1.790697674418604651162790698",
+          "directional_span": "0.00086",
+          "reference": "0.05774"
+        }
+      }
+    },
+    {
+      "candidate": "f637e19ba697f6b9f1c137c94a001f4bef66e09c53894bce51026d1229754447",
+      "symbol": "MAGICUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791547499999,
+      "signal_reference": 0.07561,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "194cb25ed0b088958644a605e02a68d7211a1de1b4b181c97522b980b7456d50",
+          "consumed_fraction": "1.268229166666666666666666667",
+          "beyond_boundary_fraction": "0.268229166666666666666666667",
+          "directional_span": "0.00384",
+          "reference": "0.07561"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3afcd3d1da0f8c9289092e88365d2624664e5166213f562dc9e33597f4f3446a",
+          "consumed_fraction": "1.517985611510791366906474820",
+          "beyond_boundary_fraction": "0.517985611510791366906474820",
+          "directional_span": "0.00139",
+          "reference": "0.07561"
+        }
+      }
+    },
+    {
+      "candidate": "afcbdc5837a46eb7ab806afc475d2889794116de0be9ed5b1c2990b496e75906",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791547499999,
+      "signal_reference": 0.017425,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a7daa0ccde5600059776a14e91f8b323a8f55dd6a10967a29ac44b282e1ae573",
+          "consumed_fraction": "1.277777777777777777777777778",
+          "beyond_boundary_fraction": "0.277777777777777777777777778",
+          "directional_span": "0.00045",
+          "reference": "0.017425"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c3d6447f8f8773e79e6b5752ab90c63b7e45d862ee90f4cde08006a91806360a",
+          "consumed_fraction": "1.234615384615384615384615385",
+          "beyond_boundary_fraction": "0.234615384615384615384615385",
+          "directional_span": "0.000520",
+          "reference": "0.017425"
+        }
+      }
+    },
+    {
+      "candidate": "3768eea61fbb51142d6ea840d25f02d6784262dd88c9a7d46ca3c0d743645d56",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791549299999,
+      "signal_reference": 0.07201,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "6ab674254d3cf3026ec9a45ea79d40db33cefc6b744e69cf7be5f15bffccc01c",
+          "consumed_fraction": "1.759124087591240875912408759",
+          "beyond_boundary_fraction": "0.759124087591240875912408759",
+          "directional_span": "0.00137",
+          "reference": "0.07201"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "ab97788197013072552395767b8cbc1f22af25a1e92b22812da5f750ba09512d",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791545699999,
+      "signal_reference": 0.04614,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3635389c8fda398ad9d52baa1c17fb04f3e4ac2db4a108dfbb8a443e95979a15",
+          "consumed_fraction": "1.899082568807339449541284404",
+          "beyond_boundary_fraction": "0.899082568807339449541284404",
+          "directional_span": "0.00109",
+          "reference": "0.04614"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "71cd41c83960e8883f1f63990b7d5a829e79b77a06c00d3d9f76c0a4dd3e0549",
+          "consumed_fraction": "1.140495867768595041322314050",
+          "beyond_boundary_fraction": "0.140495867768595041322314050",
+          "directional_span": "0.00121",
+          "reference": "0.04614"
+        }
+      }
+    },
+    {
+      "candidate": "1757e6f46ac2e061a67c18af6c96457920bd11e8581fb395d70e198dea28776a",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791545999999,
+      "signal_reference": 0.5361,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fa1d6e549195827ebd18d2dba5c3dce23bb1e70cdec157d26623ae4bce3bc76f",
+          "consumed_fraction": "1.912280701754385964912280702",
+          "beyond_boundary_fraction": "0.912280701754385964912280702",
+          "directional_span": "0.0057",
+          "reference": "0.5361"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "a717315a1d8e4d80d9088930ea1109a1c4fd074da3e720f977f5c4c3f2958202",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791542099999,
+      "signal_reference": 0.192,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "385944a4702ec3d94aa1ef11d7fd5b236a603a2ed4f94b81d48dd7a2b22ca01d",
+          "consumed_fraction": "2.715517241379310344827586207",
+          "beyond_boundary_fraction": "1.715517241379310344827586207",
+          "directional_span": "0.00232",
+          "reference": "0.192"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "48a21c91d58c424f8b733720e0cca6e1c91cebff6ea1040bb9a27e36fe71057a",
+          "consumed_fraction": "2.774834437086092715231788079",
+          "beyond_boundary_fraction": "1.774834437086092715231788079",
+          "directional_span": "0.00151",
+          "reference": "0.192"
+        }
+      }
+    },
+    {
+      "candidate": "44ec8b5cc7bae8d3e4d988c6d108ff5ae7371721f9acee18669e847c562cc06a",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791534599999,
+      "signal_reference": 0.5438,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ac82260bdfcac4cfbcde1083676c97b116c48e807dbe14a2fe2162bf90ba92db",
+          "consumed_fraction": "6.736842105263157894736842105",
+          "beyond_boundary_fraction": "5.736842105263157894736842105",
+          "directional_span": "0.0057",
+          "reference": "0.5438"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d962ee315dac45c2e712064c55bb598844b201ca6b1bb87f4cd7736265dbd8e5",
+          "consumed_fraction": "1.026666666666666666666666667",
+          "beyond_boundary_fraction": "0.026666666666666666666666667",
+          "directional_span": "0.0075",
+          "reference": "0.5438"
+        }
+      }
+    },
+    {
+      "candidate": "9548f289a1f35178873543582a1aae0f5315a021d648664bf4425c99002cd997",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791541499999,
+      "signal_reference": 2.3782,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "390eb2cea934e1091d07609c79f2a77e48ec77ae63214747351683ace4d7e325",
+          "consumed_fraction": "4.575757575757575757575757576",
+          "beyond_boundary_fraction": "3.575757575757575757575757576",
+          "directional_span": "0.0264",
+          "reference": "2.3782"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "60662507db38594995c5c39513dc79d688bbf06ef827c55531554dbce3379490",
+          "consumed_fraction": "1.408256880733944954128440367",
+          "beyond_boundary_fraction": "0.408256880733944954128440367",
+          "directional_span": "0.0218",
+          "reference": "2.3782"
+        }
+      }
+    },
+    {
+      "candidate": "342f7703ca333a56788b090ff257a3fa4f276115b014db002bfe18819c5ebf6f",
+      "symbol": "RLCUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791537599999,
+      "signal_reference": 1.122,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "706e86f1e6b214dfa810da4c1e2a91939f36ce05795e913f715fb7017920afda",
+          "consumed_fraction": "4.068362480127186009538950715",
+          "beyond_boundary_fraction": "3.068362480127186009538950715",
+          "directional_span": "0.0629",
+          "reference": "1.122"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8665aecea9b0af1b704cc69544786ea8e794e783c08b40081521dc98441aebc9",
+          "consumed_fraction": "1.059354838709677419354838710",
+          "beyond_boundary_fraction": "0.059354838709677419354838710",
+          "directional_span": "0.0775",
+          "reference": "1.122"
+        }
+      }
+    },
+    {
+      "candidate": "af0c5653801fd58696ef3529b99d9ce966684cb64ada6098f07955750bc0ce72",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791530699999,
+      "signal_reference": 0.17926,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "29bb680f48c5ddd651e00e95d0c18038d2e31e2417ba56d4707ce05e2850a1f7",
+          "consumed_fraction": "3.469945355191256830601092896",
+          "beyond_boundary_fraction": "2.469945355191256830601092896",
+          "directional_span": "0.00183",
+          "reference": "0.17926"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d2f47667fcc25d9867843e8bea489c673680c4627499bc45048c6b6dc23c9783",
+          "consumed_fraction": "1.235294117647058823529411765",
+          "beyond_boundary_fraction": "0.235294117647058823529411765",
+          "directional_span": "0.00136",
+          "reference": "0.17926"
+        }
+      }
+    },
+    {
+      "candidate": "1910dc312fc565c463dbe2a825302c695e50939d963196fb5bbf85fb03c87ef0",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791523199999,
+      "signal_reference": 7.416,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d3d736704c9e0af1f5720ffa8aa708a148a8ffaf22d58c5bb622835314eb5495",
+          "consumed_fraction": "4.772727272727272727272727273",
+          "beyond_boundary_fraction": "3.772727272727272727272727273",
+          "directional_span": "0.066",
+          "reference": "7.416"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8ed266f9cde7ea61a67a76de3c6f7daabd741321f1c6ea151fe35232d6680b6b",
+          "consumed_fraction": "1.844827586206896551724137931",
+          "beyond_boundary_fraction": "0.844827586206896551724137931",
+          "directional_span": "0.058",
+          "reference": "7.416"
+        }
+      }
+    },
+    {
+      "candidate": "6ff99fe70121a8a697f79c8aa1b00d2119b29b9846acb97916e781f6158b1e7c",
+      "symbol": "TAOUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791523199999,
+      "signal_reference": 275.24,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "7fc4855c2a2e22fdeac6d042e8c0242c4d1ae67efdbae09130ee94b2dec4aa16",
+          "consumed_fraction": "4.963768115942028985507246377",
+          "beyond_boundary_fraction": "3.963768115942028985507246377",
+          "directional_span": "1.38",
+          "reference": "275.24"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c23e4c8da57d2a8b8f46d57623980c2e2ab938cd3c68e3eef34be0686c75f4f5",
+          "consumed_fraction": "1.192592592592592592592592593",
+          "beyond_boundary_fraction": "0.192592592592592592592592593",
+          "directional_span": "2.70",
+          "reference": "275.24"
+        }
+      }
+    },
+    {
+      "candidate": "dbfb108c32649729d9a949469e181da5465a5dbaaa57f818c5fbccc4e15811a6",
+      "symbol": "JUPUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791530699999,
+      "signal_reference": 0.363,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "95a5c122b3f51a8fc8ba432a7a28ff1463ed5e5a7d5f09abe77c23a0e719f168",
+          "consumed_fraction": "5.045454545454545454545454545",
+          "beyond_boundary_fraction": "4.045454545454545454545454545",
+          "directional_span": "0.0044",
+          "reference": "0.363"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "bd57253c6c92153fc85d6040d176bba1aef3d76e74c20a88c7c2f1e3486b5da1",
+          "consumed_fraction": "1.075",
+          "beyond_boundary_fraction": "0.075",
+          "directional_span": "0.0040",
+          "reference": "0.363"
+        }
+      }
+    },
+    {
+      "candidate": "e7a6e7a126a1545e47e90cb5a2ee1327cfd78bb683cf6f9465c428d8330028d2",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791533099999,
+      "signal_reference": 2.4571,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f9775545719df1c73e5ad2a273c1853f1f330fd5dae952add9062149970e0ad1",
+          "consumed_fraction": "0.925",
+          "beyond_boundary_fraction": "-0.075",
+          "directional_span": "0.0760",
+          "reference": "2.4571"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "649716e6372870aad500394175b66b9fc27a9e8c737c5d29cb3907bcad8f1334",
+          "consumed_fraction": "1.142011834319526627218934911",
+          "beyond_boundary_fraction": "0.142011834319526627218934911",
+          "directional_span": "0.0338",
+          "reference": "2.4571"
+        }
+      }
+    },
+    {
+      "candidate": "f63a097ace92f0661948e43d71804f93539239d9eb2ed35fe10005c5169025fc",
+      "symbol": "BRUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791533099999,
+      "signal_reference": 0.50965,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2ac76129e03e38a4ed746c47cbf121c6776ba9efb571fc3a835b83943e34ea13",
+          "consumed_fraction": "1.624125874125874125874125874",
+          "beyond_boundary_fraction": "0.624125874125874125874125874",
+          "directional_span": "0.00572",
+          "reference": "0.50965"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "92c07a80f5017e5a13ed0605fdae1d8d620cfef7888ff2ad3c64962d38ae19a4",
+      "symbol": "MANAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791525299999,
+      "signal_reference": 0.09421,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8f8b6af98892dad22e6ec7a987e1b39850635e5f44b27b6328a22fb91a344903",
+          "consumed_fraction": "1.492537313432835820895522388",
+          "beyond_boundary_fraction": "0.492537313432835820895522388",
+          "directional_span": "0.00067",
+          "reference": "0.09421"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "962fe3e27890f40353697071af4e77156c22118b586ab25613678f9468ce0e06",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791518999999,
+      "signal_reference": 2.445,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "260304295264ca216b467cff12b6af13b4ae72cebbce2ca48c3564a040e03675",
+          "consumed_fraction": "-0.9827586206896551724137931034",
+          "beyond_boundary_fraction": "-1.982758620689655172413793103",
+          "directional_span": "0.058",
+          "reference": "2.445"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "9c3322e5e614be85e566ce386db02051d967079acbc84967bc253ad4e06e21b0",
+      "symbol": "1000BONKUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791522299999,
+      "signal_reference": 0.003346,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8d96df1e95307a6362c18c1970d78598d19fdb2a24e8860e9144f825f6f528c2",
+          "consumed_fraction": "4.192307692307692307692307692",
+          "beyond_boundary_fraction": "3.192307692307692307692307692",
+          "directional_span": "0.000026",
+          "reference": "0.003346"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "47ce1e5b3403d608f01da185dfd17dbb857d3f1a47b74b3194ba5a661cb5b085",
+          "consumed_fraction": "1.217391304347826086956521739",
+          "beyond_boundary_fraction": "0.217391304347826086956521739",
+          "directional_span": "0.000023",
+          "reference": "0.003346"
+        }
+      }
+    },
+    {
+      "candidate": "4bc4cdc5b70456f7bfbdbe839d887f73e7ee7cd18f2a3dbaa74c0af428c6850f",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791520499999,
+      "signal_reference": 0.04655,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "befbab59cfec72ed1956bc803d40455d137fcfe1dd0034acb868eb93712aa81b",
+          "consumed_fraction": "5.901234567901234567901234568",
+          "beyond_boundary_fraction": "4.901234567901234567901234568",
+          "directional_span": "0.00081",
+          "reference": "0.04655"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e6221686dcd9c6cb2cc8e40da3e99a7fd938c7251e7bf44ec3187fefcecee984",
+          "consumed_fraction": "1.404761904761904761904761905",
+          "beyond_boundary_fraction": "0.404761904761904761904761905",
+          "directional_span": "0.0021",
+          "reference": "0.04655"
+        }
+      }
+    },
+    {
+      "candidate": "91772d307d8c38352e8b8f768dcf6340a5b8ecf063334b47ee9107d6d2339b41",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791514499999,
+      "signal_reference": 0.17526,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ec501c4e3542b1181e1037d55f939bc583468f0a20cc5138cdc5fa49e309f056",
+          "consumed_fraction": "2.434482758620689655172413793",
+          "beyond_boundary_fraction": "1.434482758620689655172413793",
+          "directional_span": "0.00145",
+          "reference": "0.17526"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "989d5c19bce23c744352e1d06a1698e1499f1e3b0a71f0fb2e125bd5f06d9a90",
+          "consumed_fraction": "1.284153005464480874316939891",
+          "beyond_boundary_fraction": "0.284153005464480874316939891",
+          "directional_span": "0.00183",
+          "reference": "0.17526"
+        }
+      }
+    },
+    {
+      "candidate": "d059ec784186947d8c4843ce38d3129f5ff0236834a907da3e8c1da1feadf115",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791512099999,
+      "signal_reference": 0.04536,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cc588c334b85da5679c58c5958b7c6b45d5afef194cda61802593c80b6a14574",
+          "consumed_fraction": "6.380952380952380952380952381",
+          "beyond_boundary_fraction": "5.380952380952380952380952381",
+          "directional_span": "0.00042",
+          "reference": "0.04536"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "7907fe6128425738ee1840e75eb061438f5ee91aeb3bfdc2ba9de0260b8dfb7e",
+          "consumed_fraction": "1.168918918918918918918918919",
+          "beyond_boundary_fraction": "0.168918918918918918918918919",
+          "directional_span": "0.00148",
+          "reference": "0.04536"
+        }
+      }
+    },
+    {
+      "candidate": "73a16190b3c20109af1edfa7bedb6c3e4772421c4786d1499112ba6411681665",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791509099999,
+      "signal_reference": 2.3895,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e883e286a8e246cae912f4c45180810ad59a96b07a42b99b9adbc797c7c3cd8d",
+          "consumed_fraction": "5.947976878612716763005780347",
+          "beyond_boundary_fraction": "4.947976878612716763005780347",
+          "directional_span": "0.0173",
+          "reference": "2.3895"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "7fc70ceb80916e02d91a56d22d25b185ee008866f0f785d46510c401b691c97b",
+          "consumed_fraction": "1.469613259668508287292817680",
+          "beyond_boundary_fraction": "0.469613259668508287292817680",
+          "directional_span": "0.0543",
+          "reference": "2.3895"
+        }
+      }
+    },
+    {
+      "candidate": "58c17e0164708da1a7f8c0b27119b5a5a602d36e184e9822ae7e254c226112fb",
+      "symbol": "USELESSUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791513899999,
+      "signal_reference": 0.19204,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "55664552aa0a6b458226301ee9aa932cefd6e99bca69d0551758854fc952c4d6",
+          "consumed_fraction": "2.336585365853658536585365854",
+          "beyond_boundary_fraction": "1.336585365853658536585365854",
+          "directional_span": "0.00205",
+          "reference": "0.19204"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "aac6e95ba051b65774b09b293812292edb07bb5269bd33f5cc25294fb247b3fc",
+          "consumed_fraction": "1.832258064516129032258064516",
+          "beyond_boundary_fraction": "0.832258064516129032258064516",
+          "directional_span": "0.00155",
+          "reference": "0.19204"
+        }
+      }
+    },
+    {
+      "candidate": "37a37ebc141961e421dece73d55ad24ec24512f0a03dc98f9ab3633dd585e77c",
+      "symbol": "SPXUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791512999999,
+      "signal_reference": 0.3642,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "06fcda58748fa88e616c113328d1ff386e52517b979194a533592c933582c057",
+          "consumed_fraction": "2.894736842105263157894736842",
+          "beyond_boundary_fraction": "1.894736842105263157894736842",
+          "directional_span": "0.0019",
+          "reference": "0.3642"
+        },
+        "child": {
+          "status": "FAILED_OWNER",
+          "owner_id": "2e9ecf93de2bfdf4ee6da4b2d1cdaf0efbeded3a42c96623abebb492ac100db5",
+          "consumed_fraction": "1.645161290322580645161290323",
+          "beyond_boundary_fraction": "0.645161290322580645161290323",
+          "directional_span": "0.0031",
+          "reference": "0.3642"
+        }
+      }
+    },
+    {
+      "candidate": "383bdae77be1cca5451e3fd0731ddf5ec55f0828d911221d9a5a88ca400e1532",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791512999999,
+      "signal_reference": 0.03463,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d2d935f822571d0788a0fe7641a328bdef0292ed4de808378f1b7c752b3f9a07",
+          "consumed_fraction": "2.138888888888888888888888889",
+          "beyond_boundary_fraction": "1.138888888888888888888888889",
+          "directional_span": "0.00108",
+          "reference": "0.03463"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "dcd8500bb213504d50adedad945a91e9c5b3235c2727065219fb56917816190e",
+          "consumed_fraction": "1.904761904761904761904761905",
+          "beyond_boundary_fraction": "0.904761904761904761904761905",
+          "directional_span": "0.00084",
+          "reference": "0.03463"
+        }
+      }
+    },
+    {
+      "candidate": "2d0d405d77b063ada598b124065cb833d509b2e99682bffdcbe216e548eb117c",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791503699999,
+      "signal_reference": 0.011394,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "0ff81f7d66b7118af112ac1c4f1a5f58e36e9693d472e75fa68f68c2d0aec103",
+          "consumed_fraction": "-2.541899441340782122905027933",
+          "beyond_boundary_fraction": "-3.541899441340782122905027933",
+          "directional_span": "0.000179",
+          "reference": "0.011394"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "7a64c85edb654fb6d7e709d93299af784ef80f3eae03ec49d9211d62ed47a63d",
+      "symbol": "GALAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791503099999,
+      "signal_reference": 0.002187,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3410abc31e31cd7fc9231e2efa12a03dbe66ba942ae68f8a1b3437e0bc7ab9db",
+          "consumed_fraction": "1.5",
+          "beyond_boundary_fraction": "0.5",
+          "directional_span": "0.000014",
+          "reference": "0.002187"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "a887b49810ce57af5e448c296730d15fc24c63e67eab6780d471f0edb12783fa",
+      "symbol": "STRKUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791506999999,
+      "signal_reference": 0.05702,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "9871d84556717e61aef5dcedf55206b32224b7db742f48c5c85151c3aba3aa1b",
+          "consumed_fraction": "3.253521126760563380281690141",
+          "beyond_boundary_fraction": "2.253521126760563380281690141",
+          "directional_span": "0.00071",
+          "reference": "0.05702"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "8fd4517121ccd73ff3ca5c1f33d394f2237541a503f2f8ce0a6b60edbe4dde65",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791506399999,
+      "signal_reference": 0.03279,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "807fb1fee5ceef9213635326b903413ff4ed0e2d6e89a7e6539967f826786e47",
+          "consumed_fraction": "2.692307692307692307692307692",
+          "beyond_boundary_fraction": "1.692307692307692307692307692",
+          "directional_span": "0.00091",
+          "reference": "0.03279"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "0fefb6f393681c83015db35da80aebf6f124be8ab1c4d8dd6f88f3959f64038b",
+          "consumed_fraction": "0.8591549295774647887323943662",
+          "beyond_boundary_fraction": "-0.1408450704225352112676056338",
+          "directional_span": "0.00071",
+          "reference": "0.03279"
+        }
+      }
+    },
+    {
+      "candidate": "64c6f11b4c35f5c14621c162878eb28ae6f9a2997a7ab02273dfdf83c63ca1ef",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791499799999,
+      "signal_reference": 0.03334,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "807fb1fee5ceef9213635326b903413ff4ed0e2d6e89a7e6539967f826786e47",
+          "consumed_fraction": "2.087912087912087912087912088",
+          "beyond_boundary_fraction": "1.087912087912087912087912088",
+          "directional_span": "0.00091",
+          "reference": "0.03334"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8f2475bd48cc79c42e28fee2c8ddfbc22153686416f6b3708ae1447ba7b7a18d",
+          "consumed_fraction": "2.076923076923076923076923077",
+          "beyond_boundary_fraction": "1.076923076923076923076923077",
+          "directional_span": "0.00091",
+          "reference": "0.03334"
+        }
+      }
+    },
+    {
+      "candidate": "ca2762babfac6c4087693ae8977dd0c3b3c5f6e0719f0ece18c42405f79a45c5",
+      "symbol": "INJUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791497399999,
+      "signal_reference": 6.819,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e408ed157465d0aa3921af40f204ea071a33529c952e0e0da32cc0b1bfd75315",
+          "consumed_fraction": "3.578947368421052631578947368",
+          "beyond_boundary_fraction": "2.578947368421052631578947368",
+          "directional_span": "0.114",
+          "reference": "6.819"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b4d2b39f0bd870071229e80815e08507c67991f4e3336175e127ade28ea142a0",
+          "consumed_fraction": "1.098360655737704918032786885",
+          "beyond_boundary_fraction": "0.098360655737704918032786885",
+          "directional_span": "0.061",
+          "reference": "6.819"
+        }
+      }
+    },
+    {
+      "candidate": "74459974854cc73496dfc991656773df7e582f4cbbf04202fbfd33a8f85bfcad",
+      "symbol": "WUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791501599999,
+      "signal_reference": 0.015398,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "485a07cd574ea74230f45bd68d45206498718affc9a67cc9391e7415f1f766b7",
+          "consumed_fraction": "1.725888324873096446700507614",
+          "beyond_boundary_fraction": "0.725888324873096446700507614",
+          "directional_span": "0.000394",
+          "reference": "0.015398"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "99edfcf5ca0e6cf80b4009c3da77770f7925763110b7dd537a201a2bd65a4289",
+          "consumed_fraction": "1.855670103092783505154639175",
+          "beyond_boundary_fraction": "0.855670103092783505154639175",
+          "directional_span": "0.000097",
+          "reference": "0.015398"
+        }
+      }
+    },
+    {
+      "candidate": "1d4a25e2c9688839fd0e0049e6cad49b60ac35f83513d2e54248ab3bb294dd03",
+      "symbol": "SANDUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791500699999,
+      "signal_reference": 0.0675,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "8cc11a879d7680798ec82b5cc36a9b0da637643939e122c7cfbd73a670b3acf9",
+          "consumed_fraction": "2.133333333333333333333333333",
+          "beyond_boundary_fraction": "1.133333333333333333333333333",
+          "directional_span": "0.00060",
+          "reference": "0.0675"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "aec2f8abe9442cebe3ff5f9ce6caf7503747521881cd10d3044e7970c8354678",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791497099999,
+      "signal_reference": 2.332,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "7ffe99772fb258341252b15c82cfa70ca7844a1462a5ed158c6aa20097daff89",
+          "consumed_fraction": "2.038461538461538461538461538",
+          "beyond_boundary_fraction": "1.038461538461538461538461538",
+          "directional_span": "0.026",
+          "reference": "2.332"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "54ad74a2d56b94dad74a71e1d7b79abaaff80807e17aaa0dfc1855c3d58cbd4c",
+      "symbol": "0GUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791489899999,
+      "signal_reference": 0.2836,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "1ca8271aef7b256158853b27515cd307e40aa724776da23404955ae84a3581df",
+          "consumed_fraction": "4.583333333333333333333333333",
+          "beyond_boundary_fraction": "3.583333333333333333333333333",
+          "directional_span": "0.0012",
+          "reference": "0.2836"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3646838db71f91b4984b8ca5733a98a0344323dd8fbf66516931ebbfd6f5803f",
+          "consumed_fraction": "1.28125",
+          "beyond_boundary_fraction": "0.28125",
+          "directional_span": "0.0032",
+          "reference": "0.2836"
+        }
+      }
+    },
+    {
+      "candidate": "14fd124296c87bb733b9f30abd944765e84d7e1f902b46558ec69f6ee9aafb54",
+      "symbol": "SEIUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791484499999,
+      "signal_reference": 0.06565,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "fdb8289830a93329a3daef65fd26e6fd4f5d40df067646310de354ff6b62e8bc",
+          "consumed_fraction": "-1.810218978102189781021897810",
+          "beyond_boundary_fraction": "-2.810218978102189781021897810",
+          "directional_span": "0.00137",
+          "reference": "0.06565"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "63c61b3730ee5fc87c2c6f33e21afbe3e9c37f268a46027e7bfe631c48aec6d2",
+      "symbol": "QNTUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791491999999,
+      "signal_reference": 235.65,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "578b8fa70479c8d337f35535f1ec0845ad5e5a06e5c407ebe05c2f5eb4959b97",
+          "consumed_fraction": "2.359497645211930926216640502",
+          "beyond_boundary_fraction": "1.359497645211930926216640502",
+          "directional_span": "6.37",
+          "reference": "235.65"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "a7932dcc8a473a2bb498836a7117c76737fd9c2e4fbd3b0a7e123c0d156e3c53",
+      "symbol": "OPUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791490199999,
+      "signal_reference": 0.11876,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "52b2f38c3efe2003338b9bc8b8b816be0354178436edb18a4830c8ca3083f41c",
+          "consumed_fraction": "1.987437185929648241206030151",
+          "beyond_boundary_fraction": "0.987437185929648241206030151",
+          "directional_span": "0.00398",
+          "reference": "0.11876"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "66d801c046bad2478354af0e29fe41ca2b6b22ea62ab1373e44534c35dc42ea6",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791492899999,
+      "signal_reference": 2.33,
+      "price_location": {
+        "parent": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "8763d2070ae828f53d3288debae9012923abe54d0b06b5865257e657a7d9f4e6",
+      "symbol": "ONEUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791489299999,
+      "signal_reference": 0.0020567,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c5c99c9a7b23bdbec8776b74e9217b393bbf668dcc1979002d60e720feb15902",
+          "consumed_fraction": "1.174013921113689095127610209",
+          "beyond_boundary_fraction": "0.174013921113689095127610209",
+          "directional_span": "0.0000431",
+          "reference": "0.0020567"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fbe9e5cc54d090c47fadfbadad67397e274981b98e625ac792759059e8198045",
+          "consumed_fraction": "1.265895953757225433526011561",
+          "beyond_boundary_fraction": "0.265895953757225433526011561",
+          "directional_span": "0.0000173",
+          "reference": "0.0020567"
+        }
+      }
+    },
+    {
+      "candidate": "34a726655e58fa9a9e4f60c09fdd4eeb9d7ddcb4708650d994a19860d987c7e9",
+      "symbol": "1000BONKUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791486299999,
+      "signal_reference": 0.003227,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c27000f5ce70aa2da7d349bfaa2cb4a6283e8a8451cfb508d7201a063d58bc15",
+          "consumed_fraction": "1.527027027027027027027027027",
+          "beyond_boundary_fraction": "0.527027027027027027027027027",
+          "directional_span": "0.000074",
+          "reference": "0.003227"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "b5e0ce6bc0f54079f35a2030651b5c7401d89ca30d47b0055be038160e760884",
+      "symbol": "LDOUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791487499999,
+      "signal_reference": 0.4063,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "6cf7a16929511aa634235adeec1504d117528b2710d9b54fb2985c892e287e87",
+          "consumed_fraction": "1.564356435643564356435643564",
+          "beyond_boundary_fraction": "0.564356435643564356435643564",
+          "directional_span": "0.0101",
+          "reference": "0.4063"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "404184f81d1653a2e3c1c121ee8f9215483661d359d1d11b84e4fe748dd20ac2",
+          "consumed_fraction": "1.098039215686274509803921569",
+          "beyond_boundary_fraction": "0.098039215686274509803921569",
+          "directional_span": "0.0051",
+          "reference": "0.4063"
+        }
+      }
+    },
+    {
+      "candidate": "cea153e33ea1dae187e7f4e0878d11a8256e8a51b5c41ee6c87133612810f3e2",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791482999999,
+      "signal_reference": 2.262,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "1ccfc7125b7b81fd38601349ee0597f6f620cb764767a65edc07636cbb0fb4fe",
+          "consumed_fraction": "3.622807017543859649122807018",
+          "beyond_boundary_fraction": "2.622807017543859649122807018",
+          "directional_span": "0.114",
+          "reference": "2.262"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3de1dd1e1c9fb9317b61baae37ab244f04a827e1ab9542eb98851b79db0b5be4",
+          "consumed_fraction": "5.631578947368421052631578947",
+          "beyond_boundary_fraction": "4.631578947368421052631578947",
+          "directional_span": "0.038",
+          "reference": "2.262"
+        }
+      }
+    },
+    {
+      "candidate": "fd37e06e96fa12fed4f6d87d75f0b5dadb2359e2864f19006beb826a82ccb59f",
+      "symbol": "1000BONKUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791479099999,
+      "signal_reference": 0.003164,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "9ff4e5239dd5f1af7e856cfbe2fd89b4fa79f32f63ebe030c7c8ffc5a28b9239",
+          "consumed_fraction": "10.55555555555555555555555556",
+          "beyond_boundary_fraction": "9.55555555555555555555555556",
+          "directional_span": "0.000027",
+          "reference": "0.003164"
+        },
+        "child": {
+          "status": "FAILED_OWNER",
+          "owner_id": "20be94a8163531dc0d80bff1859bad1374629538e0f6ae794aaa0b1cf2d0949f",
+          "consumed_fraction": "12.75",
+          "beyond_boundary_fraction": "11.75",
+          "directional_span": "0.000020",
+          "reference": "0.003164"
+        }
+      }
+    },
+    {
+      "candidate": "cd73d89b3ee80711bd897fa5e184222f594412fdb0ed00c801a6c5f30734a45e",
+      "symbol": "WIFUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791471899999,
+      "signal_reference": 0.2194,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fc56a5756837995d0b2950019fa2aed044ca22731ed79f8837d24ac43133c19e",
+          "consumed_fraction": "2.75",
+          "beyond_boundary_fraction": "1.75",
+          "directional_span": "0.0028",
+          "reference": "0.2194"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b282a3279c79386d283d68c5967a3638285482a0017a529c382b96ddf3becbfa",
+          "consumed_fraction": "2",
+          "beyond_boundary_fraction": "1",
+          "directional_span": "0.0018",
+          "reference": "0.2194"
+        }
+      }
+    },
+    {
+      "candidate": "252d9c3bf3b8007f5e1b77336b066ee015968c8673aaac5a6a59d1d6f1862840",
+      "symbol": "UNIUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791369899999,
+      "signal_reference": 7.966,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "721874786c595651e4059eda8d571397b7c6b7a26e4db11d24bd8d73af322a6e",
+          "consumed_fraction": "5.804347826086956521739130435",
+          "beyond_boundary_fraction": "4.804347826086956521739130435",
+          "directional_span": "0.046",
+          "reference": "7.966"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f85284e4e10c7ffa8907e01893277e646d8e5b275284b50645d9125495069827",
+          "consumed_fraction": "1.144444444444444444444444444",
+          "beyond_boundary_fraction": "0.144444444444444444444444444",
+          "directional_span": "0.090",
+          "reference": "7.966"
+        }
+      }
+    },
+    {
+      "candidate": "ce67e5ef6ba9cddab96095ad509cf2bc5e697af4afc633cdc9d73363441bdca0",
+      "symbol": "RLCUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791380699999,
+      "signal_reference": 0.7119,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "7686f4ecb6032e624a0dc8e19b36ddbab600396db0f9ccb11f2e50b69e14ade6",
+          "consumed_fraction": "3.166666666666666666666666667",
+          "beyond_boundary_fraction": "2.166666666666666666666666667",
+          "directional_span": "0.0198",
+          "reference": "0.7119"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "349e7f0aca76c02da36416573a9ebe70dee12a0b3710c20b6d08354056016db8",
+          "consumed_fraction": "1.011627906976744186046511628",
+          "beyond_boundary_fraction": "0.011627906976744186046511628",
+          "directional_span": "0.0344",
+          "reference": "0.7119"
+        }
+      }
+    },
+    {
+      "candidate": "201cde818771f4eca5b361f6991751b086944779ec8968bddc9f2473d240f930",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791369899999,
+      "signal_reference": 0.3163,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "334406fb3b67d65fdce9ffd86e4ac8ba49a1d1061ed94f3c2e0f244eeec861df",
+          "consumed_fraction": "2.296875",
+          "beyond_boundary_fraction": "1.296875",
+          "directional_span": "0.0064",
+          "reference": "0.3163"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c22786793522ea0da658086beb82c8c64a3bd45590efac218d14b412e8a99562",
+          "consumed_fraction": "1.289473684210526315789473684",
+          "beyond_boundary_fraction": "0.289473684210526315789473684",
+          "directional_span": "0.0076",
+          "reference": "0.3163"
+        }
+      }
+    },
+    {
+      "candidate": "f06d8150c156c9d6f9b8fcd420fa15621c09c70d1b0945d3cae12fad6f32f087",
+      "symbol": "AKEUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791368399999,
+      "signal_reference": 0.027984,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "34abd89c5938dc8a97c9fec35fc26160255d75027c3a7ae32c974ea03782b1b7",
+          "consumed_fraction": "3.418250950570342205323193916",
+          "beyond_boundary_fraction": "2.418250950570342205323193916",
+          "directional_span": "0.000263",
+          "reference": "0.027984"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8fb1e98d4b4db402eb39a33b172890bd42b1b5e53604bf3351bc3235e85b128b",
+          "consumed_fraction": "1.538235294117647058823529412",
+          "beyond_boundary_fraction": "0.538235294117647058823529412",
+          "directional_span": "0.000340",
+          "reference": "0.027984"
+        }
+      }
+    },
+    {
+      "candidate": "494d44bdff419019e4022fd8607a6eee32f5e90882766ea748805eb485478da5",
+      "symbol": "LSKUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791367799999,
+      "signal_reference": 0.24382,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "853470d90acb19563a954d7e6a18ae58008530f02579d7b3774cc8d5eca8a16c",
+          "consumed_fraction": "2.426900584795321637426900585",
+          "beyond_boundary_fraction": "1.426900584795321637426900585",
+          "directional_span": "0.00342",
+          "reference": "0.24382"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d47ff0b60c2134851777bf6c873406820773dfaa72d0442058e18482a4f940ea",
+          "consumed_fraction": "1.306818181818181818181818182",
+          "beyond_boundary_fraction": "0.306818181818181818181818182",
+          "directional_span": "0.00264",
+          "reference": "0.24382"
+        }
+      }
+    },
+    {
+      "candidate": "6a14aa1bfa79c3b54207aebc3169cd28fa8af3e8d40a1aec87900fca4f2555b5",
+      "symbol": "USELESSUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791359999999,
+      "signal_reference": 0.21539,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f449b5cc4f7cab807de56fbddd0fa4e701d0e874d573fc465f4f60ff650113ca",
+          "consumed_fraction": "1.689440993788819875776397516",
+          "beyond_boundary_fraction": "0.689440993788819875776397516",
+          "directional_span": "0.00161",
+          "reference": "0.21539"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "f7c3c40195ffa56c5dd5e89314fe6002d3a4938834d9173562109f02f5cf5dfe",
+      "symbol": "SPXUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791359099999,
+      "signal_reference": 0.4082,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "236fde531d07946c3ce7293be9f53dd4f4437641757e69ef6baa6e6ea7e6f3d0",
+          "consumed_fraction": "2.625",
+          "beyond_boundary_fraction": "1.625",
+          "directional_span": "0.0016",
+          "reference": "0.4082"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "3f49f1a7637456b62c49413c148b791941298ba84db616f5a882f1c6bd66896c",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791355199999,
+      "signal_reference": 0.18769,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "440a74aa25d35c15d1f95bdd460a7191f7646cebcada3d70f2e1e5c164f1898e",
+          "consumed_fraction": "1.113475177304964539007092199",
+          "beyond_boundary_fraction": "0.113475177304964539007092199",
+          "directional_span": "0.00141",
+          "reference": "0.18769"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "9c40aa34c8a3c4f8de82f687d16995c0f999e1ad8edee79ea5e1507be24ad7a7",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791361799999,
+      "signal_reference": 0.20374,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "70fee185aa33ebe41e0015986c23f028117bf8de2e4042f7005180077f689730",
+          "consumed_fraction": "20.23076923076923076923076923",
+          "beyond_boundary_fraction": "19.23076923076923076923076923",
+          "directional_span": "0.00273",
+          "reference": "0.20374"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b19c56d622658106543b4365ab179969d34525a748290fb3a6904aee23c6eabf",
+          "consumed_fraction": "1.202947845804988662131519274",
+          "beyond_boundary_fraction": "0.202947845804988662131519274",
+          "directional_span": "0.00882",
+          "reference": "0.20374"
+        }
+      }
+    },
+    {
+      "candidate": "4dc14ab69ae33f48a898db8d7b09bd89eb769d5a4ded46bcf23469fe19e4653c",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791356699999,
+      "signal_reference": 2.2772,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "0ef97e563e21c346c5ffa0b96ff0feee165d0f6dacca70edee541343b17e1041",
+          "consumed_fraction": "5.489539748953974895397489540",
+          "beyond_boundary_fraction": "4.489539748953974895397489540",
+          "directional_span": "0.0239",
+          "reference": "2.2772"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "1116576fb5e282b460af1bc85261468bd0c77ae872301306768021e0fbb20d2d",
+          "consumed_fraction": "3.604255319148936170212765957",
+          "beyond_boundary_fraction": "2.604255319148936170212765957",
+          "directional_span": "0.0235",
+          "reference": "2.2772"
+        }
+      }
+    },
+    {
+      "candidate": "df04e7857e672a847b443f5fa0c23a16bfa553f51ff62624ceb9ba3bc19594ce",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791356099999,
+      "signal_reference": 2.948,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cab481b21b681b0dff02dd3f48d5e65727db2c2b123ebbfae9184ef50394d421",
+          "consumed_fraction": "1.455696202531645569620253165",
+          "beyond_boundary_fraction": "0.455696202531645569620253165",
+          "directional_span": "0.079",
+          "reference": "2.948"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "e0366e22468934793f5b44decb39fbc661c8d47054181566baf94dc85e8f4a0e",
+      "symbol": "NMRUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791354599999,
+      "signal_reference": 16.605,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3b3169638ce2995d0494afbe80c7626460c2561d3ae4a70232f07f9ae8173ad3",
+          "consumed_fraction": "1.358711566617862371888726208",
+          "beyond_boundary_fraction": "0.358711566617862371888726208",
+          "directional_span": "0.683",
+          "reference": "16.605"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "14e1f255c1dc281e9372a4c1fe23f4c0114eedca078d16b84ef48310071b6cb0",
+      "symbol": "FLUIDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791347699999,
+      "signal_reference": 1.861,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "89b11bce5923e2f9a9b22595e9c767b7e0079bc350a59996ac77e47118886c38",
+          "consumed_fraction": "4.117647058823529411764705882",
+          "beyond_boundary_fraction": "3.117647058823529411764705882",
+          "directional_span": "0.017",
+          "reference": "1.861"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2a70330881aa9becbfbc8cadada84019a1ba6d1ee7710a2b87f535a4d004f395",
+          "consumed_fraction": "4.142857142857142857142857143",
+          "beyond_boundary_fraction": "3.142857142857142857142857143",
+          "directional_span": "0.014",
+          "reference": "1.861"
+        }
+      }
+    },
+    {
+      "candidate": "61276f41a54da6b546a38002a2cb1a1cec7be9df7d50e1c5616e48cc17c0940c",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791335699999,
+      "signal_reference": 0.10965,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4bdf9d2b3d43415369137e90f5c3047d216c9a22e871210fd3741a79143d6c93",
+          "consumed_fraction": "2.528846153846153846153846154",
+          "beyond_boundary_fraction": "1.528846153846153846153846154",
+          "directional_span": "0.00312",
+          "reference": "0.10965"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a12bb99cb66c6a62a8d5c924a0c71414f2b35888d78fbf7f668a3045aa6a103d",
+          "consumed_fraction": "1.236641221374045801526717557",
+          "beyond_boundary_fraction": "0.236641221374045801526717557",
+          "directional_span": "0.00262",
+          "reference": "0.10965"
+        }
+      }
+    },
+    {
+      "candidate": "455180a7187a0b33ea332b6630aa1c590f07fbfcc949a542289c5d3dab02ccfe",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791337199999,
+      "signal_reference": 3.065,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8adce7098d36ee67a35331cf1b3e772c4b61853439df100a98028cf04a01ab8c",
+          "consumed_fraction": "1.216589861751152073732718894",
+          "beyond_boundary_fraction": "0.216589861751152073732718894",
+          "directional_span": "0.217",
+          "reference": "3.065"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fcaa3a88ceeab7d6aa91b53755425afdf199d605bdaf92b80a008f50a9741ee2",
+          "consumed_fraction": "1.395061728395061728395061728",
+          "beyond_boundary_fraction": "0.395061728395061728395061728",
+          "directional_span": "0.081",
+          "reference": "3.065"
+        }
+      }
+    },
+    {
+      "candidate": "37494d9cbcd763ebcfc83fd154b71161229d606d7edd4f005b37d01006d64d2f",
+      "symbol": "ZROUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791336599999,
+      "signal_reference": 2.247,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ba55de4d6d5bf64ba12f5c5fc38bd4dec695788a2b542a0e57824631f918647f",
+          "consumed_fraction": "1.880341880341880341880341880",
+          "beyond_boundary_fraction": "0.880341880341880341880341880",
+          "directional_span": "0.0234",
+          "reference": "2.247"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3cfd23f61226f2548b7d471f5e39b3baa72dae755a830f6b8165c9afb8dbb4bb",
+          "consumed_fraction": "1.533742331288343558282208589",
+          "beyond_boundary_fraction": "0.533742331288343558282208589",
+          "directional_span": "0.0163",
+          "reference": "2.247"
+        }
+      }
+    },
+    {
+      "candidate": "61e423e6f954d4e3a989a069c41793eeb03025d42061bea230e595f0b8585bcb",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791333299999,
+      "signal_reference": 0.06303,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "abb1d29873e7ff698c75f6f099880bd1dd8303b6803b40c685ffc64adcda84bb",
+          "consumed_fraction": "2.503496503496503496503496503",
+          "beyond_boundary_fraction": "1.503496503496503496503496503",
+          "directional_span": "0.00286",
+          "reference": "0.06303"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d6ab18a65a74ea46ca542f2615028b280a6a772213aeb91fb384eb028b5f1935",
+          "consumed_fraction": "1.722222222222222222222222222",
+          "beyond_boundary_fraction": "0.722222222222222222222222222",
+          "directional_span": "0.00090",
+          "reference": "0.06303"
+        }
+      }
+    },
+    {
+      "candidate": "3d63aabb45e05ab99b61929bf48c18aa72d152746af533a6dc644e21cfc034e7",
+      "symbol": "AXSUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791314699999,
+      "signal_reference": 1.2444,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "06ff0896684f9e7ff4ab346adb81948b6c9e24fce0e7ebc848168d2d650992fb",
+          "consumed_fraction": "5.53125",
+          "beyond_boundary_fraction": "4.53125",
+          "directional_span": "0.0064",
+          "reference": "1.2444"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c07a48885266b8d1d9689c3edaa72377081909c066cddf579ebab5b22b791637",
+          "consumed_fraction": "1.073684210526315789473684211",
+          "beyond_boundary_fraction": "0.073684210526315789473684211",
+          "directional_span": "0.0095",
+          "reference": "1.2444"
+        }
+      }
+    },
+    {
+      "candidate": "bd080c73ad17dbf5012125089c2e0b297e1ba43ac565aa1f477cefc93f92bf62",
+      "symbol": "GRIFFAINUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791324899999,
+      "signal_reference": 0.025721,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a290ac94dff62a983f97ce45395b393798ede8a42cf6aa6f5d7baca37b240b28",
+          "consumed_fraction": "5.245827010622154779969650986",
+          "beyond_boundary_fraction": "4.245827010622154779969650986",
+          "directional_span": "0.000659",
+          "reference": "0.025721"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "bdad7d0e68df668d28994f52ace2c43950050b09290bf695fa8e071f36aa2657",
+          "consumed_fraction": "1.128078817733990147783251232",
+          "beyond_boundary_fraction": "0.128078817733990147783251232",
+          "directional_span": "0.001015",
+          "reference": "0.025721"
+        }
+      }
+    },
+    {
+      "candidate": "41602df13ac1b5c2d4d14cdcd5398d64fc275de1d8192fb8878fcbb9e069009a",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791329399999,
+      "signal_reference": 0.04815,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8b210651b6e91ba9e5c90202b3ad40856fe6cfbfc642e70f2348d406c9fc09e9",
+          "consumed_fraction": "1.125827814569536423841059603",
+          "beyond_boundary_fraction": "0.125827814569536423841059603",
+          "directional_span": "0.00151",
+          "reference": "0.04815"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "2f2cd3edba80a0a73cbea257db9843b4d96daec27ec9bb15a82ce3a4b81c00e5",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791324299999,
+      "signal_reference": 0.06557,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "abb1d29873e7ff698c75f6f099880bd1dd8303b6803b40c685ffc64adcda84bb",
+          "consumed_fraction": "1.615384615384615384615384615",
+          "beyond_boundary_fraction": "0.615384615384615384615384615",
+          "directional_span": "0.00286",
+          "reference": "0.06557"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "47f303523a89152b350a29f6d6eb935fd435d399ed86b59c3e3f11ea97463021",
+          "consumed_fraction": "1.328502415458937198067632850",
+          "beyond_boundary_fraction": "0.328502415458937198067632850",
+          "directional_span": "0.00207",
+          "reference": "0.06557"
+        }
+      }
+    },
+    {
+      "candidate": "21ce8b369db2845ae606b4a50e015aa7499ccb9be35132decce8cad80c0bf98b",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791319499999,
+      "signal_reference": 2.978,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2c11d11ff1d48d1cba92d01cd42b3eebf38d65341d366c9f43cb468b6d8472b9",
+          "consumed_fraction": "4.813725490196078431372549020",
+          "beyond_boundary_fraction": "3.813725490196078431372549020",
+          "directional_span": "0.102",
+          "reference": "2.978"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d9877bbf437a53e5daee4a56979009cf3760da454e62070209b26d77546feef8",
+          "consumed_fraction": "1.089005235602094240837696335",
+          "beyond_boundary_fraction": "0.089005235602094240837696335",
+          "directional_span": "0.191",
+          "reference": "2.978"
+        }
+      }
+    },
+    {
+      "candidate": "8ef809dd1be0c5080de290d4014573f4bcbf580f42471fa34b709192293e307d",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791317099999,
+      "signal_reference": 0.11383,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "9421e829ae804e00cebcfd58f1a0fb3ad791e8b97a8b08c2fe3f44687a501f84",
+          "consumed_fraction": "5.603550295857988165680473373",
+          "beyond_boundary_fraction": "4.603550295857988165680473373",
+          "directional_span": "0.00169",
+          "reference": "0.11383"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "c6b5710ffda8ee27b73f2cc83a44f3ef4050013d1e42033419599de984751d4a",
+      "symbol": "C98USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791312899999,
+      "signal_reference": 0.01807,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2cda5abc038bea562f4101a5c9a9eb6e1867396bc743ca77f90b6b7cb4a713ed",
+          "consumed_fraction": "1.472727272727272727272727273",
+          "beyond_boundary_fraction": "0.472727272727272727272727273",
+          "directional_span": "0.00055",
+          "reference": "0.01807"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "09a6bcc0e1feaef0fee0da34271d0d21dd78d679e4fc26c14eac106f1c508bee",
+          "consumed_fraction": "1.071428571428571428571428571",
+          "beyond_boundary_fraction": "0.071428571428571428571428571",
+          "directional_span": "0.00042",
+          "reference": "0.01807"
+        }
+      }
+    },
+    {
+      "candidate": "ec618864eed94ab14dec461e4d77d40c687b8b18eceb60ea77acae522382eca6",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791314699999,
+      "signal_reference": 0.06672,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "abb1d29873e7ff698c75f6f099880bd1dd8303b6803b40c685ffc64adcda84bb",
+          "consumed_fraction": "1.213286713286713286713286713",
+          "beyond_boundary_fraction": "0.213286713286713286713286713",
+          "directional_span": "0.00286",
+          "reference": "0.06672"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "5bed3d8d54db82a0a98a3494250679d6215ae3f4e3e01d8bc49c81223c0063fe",
+      "symbol": "BANDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791315599999,
+      "signal_reference": 0.2395,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "29a7cd83105757a3c0c56fc159fe6552f6ae8bcd1b31bf57d733c4d6d2e3a737",
+          "consumed_fraction": "2.409090909090909090909090909",
+          "beyond_boundary_fraction": "1.409090909090909090909090909",
+          "directional_span": "0.0022",
+          "reference": "0.2395"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "16217a6b8927a17065cf305f5c4f303184f2925b20a16cef003171e417c940d6",
+      "symbol": "AINUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791311099999,
+      "signal_reference": 0.04749,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c2161d1520a60cabd8616d8378b9c79ea3ed559408e1d1aef03c819ce5d225e2",
+          "consumed_fraction": "7.549450549450549450549450549",
+          "beyond_boundary_fraction": "6.549450549450549450549450549",
+          "directional_span": "0.00091",
+          "reference": "0.04749"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8a5d9fb25bae98013b5619032056cd66754a8bb7c788f67336e65c2a55d62021",
+          "consumed_fraction": "1.712962962962962962962962963",
+          "beyond_boundary_fraction": "0.712962962962962962962962963",
+          "directional_span": "0.00108",
+          "reference": "0.04749"
+        }
+      }
+    },
+    {
+      "candidate": "be90391ad2e1b8a4583ca2f5526cf2cadd1a0a567fabaf9dd1287a9f5f607041",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791309899999,
+      "signal_reference": 8.675,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "751cd5501aa68dc1ec1533e7a030e48d498e01b6aa6eaccdf6d723f3dec3b128",
+          "consumed_fraction": "1.674418604651162790697674419",
+          "beyond_boundary_fraction": "0.674418604651162790697674419",
+          "directional_span": "0.043",
+          "reference": "8.675"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "a7b764999abffd42338f31632ed6d2a86e8931fa2128ac9967c83fa3dde4cc5b",
+      "symbol": "NMRUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791304799999,
+      "signal_reference": 15.874,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "5f22f0ee4c1728fbfba88a0eb8d0fe133df6d01c86297817ccad01b8bc92d46d",
+          "consumed_fraction": "1.775486827033218785796105384",
+          "beyond_boundary_fraction": "0.775486827033218785796105384",
+          "directional_span": "0.873",
+          "reference": "15.874"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "8b564797908deceda76f44f0e0fcfdabc393bf76da660d4ea199cc98b81650af",
+      "symbol": "API3USDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791310499999,
+      "signal_reference": 0.3354,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "51a2b7d159452c85a106305a5573f531e7c69ff9ac2e7b5dffbaf752fcf98716",
+          "consumed_fraction": "1.74",
+          "beyond_boundary_fraction": "0.74",
+          "directional_span": "0.0050",
+          "reference": "0.3354"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "5710e05924fc5e37a448b0c478091aed2d3463bb698da0c7bca2c2e49d1dac2b",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791305399999,
+      "signal_reference": 0.3305,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b94307f9c7885be8dd6f65607340426ad2de64366d2a2db0bf9e08408986611d",
+          "consumed_fraction": "1.890909090909090909090909091",
+          "beyond_boundary_fraction": "0.890909090909090909090909091",
+          "directional_span": "0.0055",
+          "reference": "0.3305"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b59f23a5e3d534ce160589e67fd331ec9a0bb72fe472612a7c3a45828eb9fa38",
+          "consumed_fraction": "1.028571428571428571428571429",
+          "beyond_boundary_fraction": "0.028571428571428571428571429",
+          "directional_span": "0.0035",
+          "reference": "0.3305"
+        }
+      }
+    },
+    {
+      "candidate": "321446e1341c9e8ff01ad3fd757bf4b94ddd386cef81daca38fd10e9e6fc1d83",
+      "symbol": "AVAXUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791303299999,
+      "signal_reference": 11.462,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a3ac22046a34d2aa05d63a0e863479674169f773c12fc0012191e0b5ec7cfdee",
+          "consumed_fraction": "2",
+          "beyond_boundary_fraction": "1",
+          "directional_span": "0.057",
+          "reference": "11.462"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "447c51a9ac21edc9da8f7ab3a1065ad73abed3fcab5e4695cb969e498e262e71",
+      "symbol": "JUPUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791305099999,
+      "signal_reference": 0.3562,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cd877dd3ede8d994f91c253cef7e6087224a6353f3c3774e16acc8932882319e",
+          "consumed_fraction": "9",
+          "beyond_boundary_fraction": "8",
+          "directional_span": "0.0019",
+          "reference": "0.3562"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fbf5dcb583085ed993d3dfc1ef2051adbae2d0ef8b0daf8b23d61f0c68e384b5",
+          "consumed_fraction": "1.152941176470588235294117647",
+          "beyond_boundary_fraction": "0.152941176470588235294117647",
+          "directional_span": "0.0085",
+          "reference": "0.3562"
+        }
+      }
+    },
+    {
+      "candidate": "11e8d670d4a954e78086f17388b2e3f7152e8f1a2b0196fbafe8ec1825ea1e2d",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791296999999,
+      "signal_reference": 0.3352,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b94307f9c7885be8dd6f65607340426ad2de64366d2a2db0bf9e08408986611d",
+          "consumed_fraction": "1.036363636363636363636363636",
+          "beyond_boundary_fraction": "0.036363636363636363636363636",
+          "directional_span": "0.0055",
+          "reference": "0.3352"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "816e4eb35f15ef88475b72107cab6d88eb5467ae0ff20baf72e15dfdbb46e8dc",
+      "symbol": "FILUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791300899999,
+      "signal_reference": 1.1637,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "93d77d946adf3f52ef3cc598c197691f59b8d43482ef78b44921f24e17d34b30",
+          "consumed_fraction": "1.169590643274853801169590643",
+          "beyond_boundary_fraction": "0.169590643274853801169590643",
+          "directional_span": "0.0171",
+          "reference": "1.1637"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "bcfe301b6c8d3ba632c67b581dbd1f21e4166940ca4d707aa5d4598d015833ed",
+      "symbol": "ALICEUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791300299999,
+      "signal_reference": 0.1915,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4a788b792b13aec81a60972a79b2782f2397e3f327c2b426ddf2b33c7d0ca4d9",
+          "consumed_fraction": "1.487804878048780487804878049",
+          "beyond_boundary_fraction": "0.487804878048780487804878049",
+          "directional_span": "0.0041",
+          "reference": "0.1915"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "03ef343177e292e3e7f159ee7f0d5e5ca8004f76640ab7b32ba9d095450715f4",
+      "symbol": "SANDUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791292499999,
+      "signal_reference": 0.06661,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f4672b8f6db2b0b4aa86401873b35cbd9bd0124c31f6872358f96dba446baabf",
+          "consumed_fraction": "1.802083333333333333333333333",
+          "beyond_boundary_fraction": "0.802083333333333333333333333",
+          "directional_span": "0.00096",
+          "reference": "0.06661"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e3eb61c76dd982bc988b9dfc0e1a5af9bb37fe46733a526f0dace0c821dfaba0",
+          "consumed_fraction": "1.041237113402061855670103093",
+          "beyond_boundary_fraction": "0.041237113402061855670103093",
+          "directional_span": "0.00097",
+          "reference": "0.06661"
+        }
+      }
+    },
+    {
+      "candidate": "0bcb858d48fea371f5fb963fdc77c244c34447227986b6ff6009feeb2e851daf",
+      "symbol": "FILUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791277799999,
+      "signal_reference": 1.1859,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "bd0e03a52832289dc6bab6a18c1a739cf4231c292c8638d88ef3b5885cc1f0ed",
+          "consumed_fraction": "1.394444444444444444444444444",
+          "beyond_boundary_fraction": "0.394444444444444444444444444",
+          "directional_span": "0.018",
+          "reference": "1.1859"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "166168cc207904ac7d6029ae96cd2fb276eae85176ef8e2023e6bc99c785f8ee",
+      "symbol": "SANDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_1",
+      "signal_close": 1791216299999,
+      "signal_reference": 0.0668,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "878ab67a5fa592b3c43fa608a0e473f03f6b17e4cc6b9b52d6c414b69101c802",
+          "consumed_fraction": "11.90196078431372549019607843",
+          "beyond_boundary_fraction": "10.90196078431372549019607843",
+          "directional_span": "0.00051",
+          "reference": "0.0668"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e7b67950332e8e6a5f418f68d1b63bf3b024cccfac30af149fe93cb1f05d5602",
+          "consumed_fraction": "4.634146341463414634146341463",
+          "beyond_boundary_fraction": "3.634146341463414634146341463",
+          "directional_span": "0.00123",
+          "reference": "0.0668"
+        }
+      }
+    },
+    {
+      "candidate": "a2f8442fccb95b9db68898e0cac504812ae45f51e6941888f8a1258432904ebf",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791583799999,
+      "signal_reference": 0.016864,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4bd58046dce0aac8a49e334cb52d5cf06346b36b4effccbc7311dc97ff8472d0",
+          "consumed_fraction": "2.509803921568627450980392157",
+          "beyond_boundary_fraction": "1.509803921568627450980392157",
+          "directional_span": "0.000357",
+          "reference": "0.016864"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4250ba062f54c6fe9cd9dacd687460739a1623c70c14ff30c842cc7bbbab6869",
+          "consumed_fraction": "1.541666666666666666666666667",
+          "beyond_boundary_fraction": "0.541666666666666666666666667",
+          "directional_span": "0.000144",
+          "reference": "0.016864"
+        }
+      }
+    },
+    {
+      "candidate": "97227d9878960919bc08188ead5ca803307e667e060d8e72d418397cf94d18b3",
+      "symbol": "STRKUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791585299999,
+      "signal_reference": 0.06976,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2b1d4631fdd2e01cbd816f95a1c490d16727d973b3078620202232cbb571a2ca",
+          "consumed_fraction": "1.186915887850467289719626168",
+          "beyond_boundary_fraction": "0.186915887850467289719626168",
+          "directional_span": "0.00107",
+          "reference": "0.06976"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "4021227e79f3e4d49c2b313a45d3d161e57e91b49bf397dec3bffcb6cbb8f0ea",
+      "symbol": "MAGICUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791584399999,
+      "signal_reference": 0.11664,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c4c5626872a9b62220380ebcfa26a46c720478a8943cfccb47a7a73aadb1f49c",
+          "consumed_fraction": "2.066974595842956120092378753",
+          "beyond_boundary_fraction": "1.066974595842956120092378753",
+          "directional_span": "0.00433",
+          "reference": "0.11664"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "58815f26b6739d1a717828dfece040770add79a2909c2dabe34588d0f5431d20",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791584099999,
+      "signal_reference": 0.013611,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3434b1f9e8c530e03d0012f3567ee70346facd43306a8237de327ce3c28ae3a4",
+          "consumed_fraction": "2.8125",
+          "beyond_boundary_fraction": "1.8125",
+          "directional_span": "0.000272",
+          "reference": "0.013611"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d1030eeefc0ed3de57dd30c2df20733ff383ee42d47dfea5515f65447043cc29",
+          "consumed_fraction": "1.336879432624113475177304965",
+          "beyond_boundary_fraction": "0.336879432624113475177304965",
+          "directional_span": "0.000282",
+          "reference": "0.013611"
+        }
+      }
+    },
+    {
+      "candidate": "9b392c50b305465700addb9407930aa6387115d666abdb5bff7d845c2b1730eb",
+      "symbol": "BATUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791580799999,
+      "signal_reference": 0.12889,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "1eff50ad890ed83c2c836552e2771ad34f38c14a3ff973500e722e8b811fb6a7",
+          "consumed_fraction": "1.963824289405684754521963824",
+          "beyond_boundary_fraction": "0.963824289405684754521963824",
+          "directional_span": "0.00387",
+          "reference": "0.12889"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "d09b6d87b5de2484273d520cd7ff7a54876756cb9ad930b24c1744eb72d5184c",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791583499999,
+      "signal_reference": 0.05608,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8b4245fb40252d3f9c771c029c5b3c2817ca578958c1bdaa75d511f107d3725f",
+          "consumed_fraction": "5.05",
+          "beyond_boundary_fraction": "4.05",
+          "directional_span": "0.00080",
+          "reference": "0.05608"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b3e97cf8c98d11fecaee0ef02b87b8f197855ea471bbaa75fc90aaa6c4fdf9c9",
+          "consumed_fraction": "1.533783783783783783783783784",
+          "beyond_boundary_fraction": "0.533783783783783783783783784",
+          "directional_span": "0.00148",
+          "reference": "0.05608"
+        }
+      }
+    },
+    {
+      "candidate": "db5be57e995120a5a80fd8b8725bff4b136b2c95c09c9c39b4bc581b66ab1c86",
+      "symbol": "JCTUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791581699999,
+      "signal_reference": 0.002411,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ddea1d48447a06e569f3560fe9e2e14a843c5aee33605ff1487da30f99d07699",
+          "consumed_fraction": "1.6",
+          "beyond_boundary_fraction": "0.6",
+          "directional_span": "0.000085",
+          "reference": "0.002411"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "88958a1115f1a5597b6c0508dc511ba9e8129b3468297f2c37a9512191f0c06c",
+          "consumed_fraction": "1.153846153846153846153846154",
+          "beyond_boundary_fraction": "0.153846153846153846153846154",
+          "directional_span": "0.000091",
+          "reference": "0.002411"
+        }
+      }
+    },
+    {
+      "candidate": "18af92f9fee46712ca8d53d2518eb9fbaf9ad21e5dbabda661e65238c8eb06fa",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791574199999,
+      "signal_reference": 0.1845,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b9ed912852de333b4e968d37b3215f185b170e5713e32e6337fb2d7580c5fcb5",
+          "consumed_fraction": "5.574193548387096774193548387",
+          "beyond_boundary_fraction": "4.574193548387096774193548387",
+          "directional_span": "0.00155",
+          "reference": "0.1845"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f2a5f572bda91b4d39482b790fc7fbf2f540f3ceb19d26564add2085f395b77c",
+          "consumed_fraction": "2.019867549668874172185430464",
+          "beyond_boundary_fraction": "1.019867549668874172185430464",
+          "directional_span": "0.00151",
+          "reference": "0.1845"
+        }
+      }
+    },
+    {
+      "candidate": "a88e1e90aef650056aca262325fd6b413240ca9aced9f58bcc59efea99bfe852",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791577499999,
+      "signal_reference": 0.06991,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "b64c029fb4536c7f9f7334838d0b9dba4b977d3331f62345a87ec475d877a843",
+          "consumed_fraction": "2.061797752808988764044943820",
+          "beyond_boundary_fraction": "1.061797752808988764044943820",
+          "directional_span": "0.00356",
+          "reference": "0.06991"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "87d80db3add404f71f6d40062db002caf2758a9888f123bdee80195c1569971d",
+          "consumed_fraction": "4.114583333333333333333333333",
+          "beyond_boundary_fraction": "3.114583333333333333333333333",
+          "directional_span": "0.00096",
+          "reference": "0.06991"
+        }
+      }
+    },
+    {
+      "candidate": "51ff53e1cc6804ec25f7ecfc307d1b5b9925612211fcb0626138ed9c645afb57",
+      "symbol": "VVVUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791576599999,
+      "signal_reference": 21.906,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e19cdb56cdc37e9a94717551e2195aee15a87c6dcf7735b97a4b19097c37e97c",
+          "consumed_fraction": "1.228155339805825242718446602",
+          "beyond_boundary_fraction": "0.228155339805825242718446602",
+          "directional_span": "0.206",
+          "reference": "21.906"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "094b2b82113302452ca4ebfc879c63aa522d538535b71d7b3305745c8303e571",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791576299999,
+      "signal_reference": 0.013961,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3434b1f9e8c530e03d0012f3567ee70346facd43306a8237de327ce3c28ae3a4",
+          "consumed_fraction": "1.525735294117647058823529412",
+          "beyond_boundary_fraction": "0.525735294117647058823529412",
+          "directional_span": "0.000272",
+          "reference": "0.013961"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "39c35044f31d0a01450f4f358b55775186bed1526e6d945ee15a3a3af1bb5eae",
+      "symbol": "MORPHOUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791575099999,
+      "signal_reference": 2.3529,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d51108ca57da54673a0af96cc6cecdcdf286f2de30058e966f9079765a735450",
+          "consumed_fraction": "3.369565217391304347826086957",
+          "beyond_boundary_fraction": "2.369565217391304347826086957",
+          "directional_span": "0.0138",
+          "reference": "2.3529"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f258a9c4d20f498971982a6d8926a9cc2b442f86ed7ab9c1f202897a547f6509",
+          "consumed_fraction": "2.048780487804878048780487805",
+          "beyond_boundary_fraction": "1.048780487804878048780487805",
+          "directional_span": "0.0123",
+          "reference": "2.3529"
+        }
+      }
+    },
+    {
+      "candidate": "0e2fd5f6ccf3a8829966f51380ff6b1f4c3c9cdefc6c9138ea61e2fca7a243e5",
+      "symbol": "QUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791575699999,
+      "signal_reference": 0.029338,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "bdecc3d13e239c3cf04b19a981ea4e4ce8279dd11feaf0ae380e9cc9e98a0a6b",
+          "consumed_fraction": "1.466248037676609105180533752",
+          "beyond_boundary_fraction": "0.466248037676609105180533752",
+          "directional_span": "0.000637",
+          "reference": "0.029338"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "b29f388f6abf43fef6303bac9d62a5d69ca101b486e6f54c3a2d6618a55aba14",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791572399999,
+      "signal_reference": 0.315,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "1cfdaa13925413e0217d1bc5816437e9baf5a68a1e7346a6109c60140214d9b4",
+          "consumed_fraction": "2.033707865168539325842696629",
+          "beyond_boundary_fraction": "1.033707865168539325842696629",
+          "directional_span": "0.0089",
+          "reference": "0.315"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f4ec3653959f007bf0df942a7067657ed871d9ee5f898f88548e6002142c7bf1",
+          "consumed_fraction": "2.12",
+          "beyond_boundary_fraction": "1.12",
+          "directional_span": "0.0025",
+          "reference": "0.315"
+        }
+      }
+    },
+    {
+      "candidate": "651b06b68e4bd199e0759b8c88aca5ed1e8b00b77cf3f2567b526ffa24a11a52",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": null,
+      "source_dataset": "FROZEN_SOURCE_2",
+      "signal_close": 1791572699999,
+      "signal_reference": 0.0398,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "0e76a0c9e40ba8b7b6b79e8af6133c51b4a5efc277017855c21f182baa4a5a89",
+          "consumed_fraction": "5.607594936708860759493670886",
+          "beyond_boundary_fraction": "4.607594936708860759493670886",
+          "directional_span": "0.00079",
+          "reference": "0.0398"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "df1cc0a547f5164709292a61a7cdbd9669ba7531b0c42ff6596572273d9f72c8",
+          "consumed_fraction": "1.969230769230769230769230769",
+          "beyond_boundary_fraction": "0.969230769230769230769230769",
+          "directional_span": "0.00130",
+          "reference": "0.0398"
+        }
+      }
+    },
+    {
+      "candidate": "2f9d0fbaaed40481f8917a484de48d405a87bb90ffd597db33867ab5053f9cd4",
+      "symbol": "JUPUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791570599999,
+      "signal_reference": 0.3739,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f647a41776356cd4b4e10778c78bd984f14d6aedb02ddf04e74e7618a1a2d04c",
+          "consumed_fraction": "1.122641509433962264150943396",
+          "beyond_boundary_fraction": "0.122641509433962264150943396",
+          "directional_span": "0.0106",
+          "reference": "0.3739"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "deb442cfe9681952b1350331fa28c3ff192393351bf61cef9179296382bfd29c",
+      "symbol": "PHAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791568799999,
+      "signal_reference": 0.05781,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ce4dc6c304226ed99ae407a6bad07b3c7c14406fad3c3584e1916e4f01ca10df",
+          "consumed_fraction": "3.318840579710144927536231884",
+          "beyond_boundary_fraction": "2.318840579710144927536231884",
+          "directional_span": "0.00069",
+          "reference": "0.05781"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "3766edd4c41895a7fe126a62ab41aaf7ec9b912819389cb4ddb003f70f5b4900",
+      "symbol": "ZKUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791588299999,
+      "signal_reference": 0.014006,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "87ad8964f9f0e0ae22e1a6c20f23a959241ab25fa7a57cd24ff4fe4c9aad0f80",
+          "consumed_fraction": "1.294871794871794871794871795",
+          "beyond_boundary_fraction": "0.294871794871794871794871795",
+          "directional_span": "0.000156",
+          "reference": "0.014006"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "3c7f6c8ad7079f35275abfec721a1cf294c4ac3a0a389ea9f7e13926b2aeb92a",
+      "symbol": "QUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791581099999,
+      "signal_reference": 0.028895,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "bdecc3d13e239c3cf04b19a981ea4e4ce8279dd11feaf0ae380e9cc9e98a0a6b",
+          "consumed_fraction": "2.161695447409733124018838305",
+          "beyond_boundary_fraction": "1.161695447409733124018838305",
+          "directional_span": "0.000637",
+          "reference": "0.028895"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "6e6dccb95b62ad7a72dddf93090e660ab798e4e8a48cd0b9812401d0f8ed8ccb",
+          "consumed_fraction": "1.716763005780346820809248555",
+          "beyond_boundary_fraction": "0.716763005780346820809248555",
+          "directional_span": "0.000519",
+          "reference": "0.028895"
+        }
+      }
+    },
+    {
+      "candidate": "2063293f952f1c8ac4c7e0a944ade76d7daa2029e074b3ee43d82cdcbb437297",
+      "symbol": "NMRUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791592199999,
+      "signal_reference": 13.588,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "d90d3297de48637f336bb858e79a8f337699cfd54c217c25012b9a121812ef42",
+          "consumed_fraction": "3.767123287671232876712328767",
+          "beyond_boundary_fraction": "2.767123287671232876712328767",
+          "directional_span": "0.073",
+          "reference": "13.588"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "ccd2bc4750ef1800158c2023cc6dd6834def21369ffab88a7225a3f99101cd1e",
+          "consumed_fraction": "1.315789473684210526315789474",
+          "beyond_boundary_fraction": "0.315789473684210526315789474",
+          "directional_span": "0.152",
+          "reference": "13.588"
+        }
+      }
+    },
+    {
+      "candidate": "8f31f9e58dd6c883940f5ef2c794706f3bd5a464eb7f7987eabcd101a66ba668",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791592799999,
+      "signal_reference": 0.013767,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3434b1f9e8c530e03d0012f3567ee70346facd43306a8237de327ce3c28ae3a4",
+          "consumed_fraction": "2.238970588235294117647058824",
+          "beyond_boundary_fraction": "1.238970588235294117647058824",
+          "directional_span": "0.000272",
+          "reference": "0.013767"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "796bd8ee2d030275739c435cceadd50a1306385246333791f5d0b912d4921f41",
+          "consumed_fraction": "2.153374233128834355828220859",
+          "beyond_boundary_fraction": "1.153374233128834355828220859",
+          "directional_span": "0.000163",
+          "reference": "0.013767"
+        }
+      }
+    },
+    {
+      "candidate": "6b6379a198156540151119fc2b14bc5aaec4f8fe84c988542ee60c802cdcf9af",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791586499999,
+      "signal_reference": 2.2837,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "85d6fa71d75320255b3ab58c84a312a6fc0a65a9d80616bb9d76b2c9074842f7",
+          "consumed_fraction": "3.737373737373737373737373737",
+          "beyond_boundary_fraction": "2.737373737373737373737373737",
+          "directional_span": "0.0198",
+          "reference": "2.2837"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "bc0a577a9f37c2af9fd4fc2e571f93661df8958db392dff5ac8692726f400fb1",
+          "consumed_fraction": "1.710227272727272727272727273",
+          "beyond_boundary_fraction": "0.710227272727272727272727273",
+          "directional_span": "0.0176",
+          "reference": "2.2837"
+        }
+      }
+    },
+    {
+      "candidate": "21a3b79ef720ffdb09450d8e53edfe7a199b12123daed3ad33fb03997e0f7c86",
+      "symbol": "MAGICUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791594899999,
+      "signal_reference": 0.12074,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "c4c5626872a9b62220380ebcfa26a46c720478a8943cfccb47a7a73aadb1f49c",
+          "consumed_fraction": "1.120092378752886836027713626",
+          "beyond_boundary_fraction": "0.120092378752886836027713626",
+          "directional_span": "0.00433",
+          "reference": "0.12074"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "16329c9c069717521732328298acf8450ef5f6948c51c9a69bae8bb7716e6186",
+      "symbol": "OGNUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791598799999,
+      "signal_reference": 0.03928,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e8cc860d76cfc3aeed0d2aad1ea84d2700ace08ca1bd1c83c4843cfce3d1c59d",
+          "consumed_fraction": "0.8787878787878787878787878788",
+          "beyond_boundary_fraction": "-0.1212121212121212121212121212",
+          "directional_span": "0.00132",
+          "reference": "0.03928"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "0e91920eb5e9184480bca5ed6b7f67db94e68b864b1f410a346fe936bdc711d4",
+          "consumed_fraction": "1.640625",
+          "beyond_boundary_fraction": "0.640625",
+          "directional_span": "0.00064",
+          "reference": "0.03928"
+        }
+      }
+    },
+    {
+      "candidate": "3b4fc97fc208e6efdd6615cab028ee6063bc96807951e9a05f38805639330353",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791596699999,
+      "signal_reference": 2.306,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "04eeda77beeb53ff0ca1cf64f09f650dc3d5bd34f8adf4d40566e07170f2d2a1",
+          "consumed_fraction": "3.9",
+          "beyond_boundary_fraction": "2.9",
+          "directional_span": "0.020",
+          "reference": "2.306"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "000e4853f399b881ab94f29a6405d5cf4e5f46ae544cb14c5cc7f63f75fb03d6",
+          "consumed_fraction": "2.913043478260869565217391304",
+          "beyond_boundary_fraction": "1.913043478260869565217391304",
+          "directional_span": "0.023",
+          "reference": "2.306"
+        }
+      }
+    },
+    {
+      "candidate": "64f1e83ea0116cde14bd08660b068499a0fef09c4189d95e9164a54f0b515c23",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791599699999,
+      "signal_reference": 0.06893,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a8cdd613ab001e3bc3d9502c1bf0931f371612083d5cd8b9951b1903bc97499d",
+          "consumed_fraction": "1.787878787878787878787878788",
+          "beyond_boundary_fraction": "0.787878787878787878787878788",
+          "directional_span": "0.00033",
+          "reference": "0.06893"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "619d2a835f86fd498a30a0de1b8fb8306df367bcc75b72bbfd0e869aaf4e78da",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791599699999,
+      "signal_reference": 0.03475,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "10b9918af961b12281902a7c61b2fdfd6febe35c27215efd875c246ac8a1dbc1",
+          "consumed_fraction": "3.321428571428571428571428571",
+          "beyond_boundary_fraction": "2.321428571428571428571428571",
+          "directional_span": "0.00028",
+          "reference": "0.03475"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e82930503f0571a49652b50df967ebaa876f60a3065f95ac8a288d44fef7230e",
+          "consumed_fraction": "1.431818181818181818181818182",
+          "beyond_boundary_fraction": "0.431818181818181818181818182",
+          "directional_span": "0.00044",
+          "reference": "0.03475"
+        }
+      }
+    },
+    {
+      "candidate": "c0684bfa82a2d892de7d0dd0a7121f279e01f67c81c2b226d00b529cab0388db",
+      "symbol": "KAIAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791601799999,
+      "signal_reference": 0.05799,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "af8e55eebb808e04cf005a1926d32548efb3b25b78e71fb77099402e8a7d6964",
+          "consumed_fraction": "1.071955719557195571955719557",
+          "beyond_boundary_fraction": "0.071955719557195571955719557",
+          "directional_span": "0.00542",
+          "reference": "0.05799"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "48ed8a2cf14fd278de0c968ee9ec28f7952f5d6b614237fedc2d6442d8e22557",
+          "consumed_fraction": "1.626666666666666666666666667",
+          "beyond_boundary_fraction": "0.626666666666666666666666667",
+          "directional_span": "0.00225",
+          "reference": "0.05799"
+        }
+      }
+    },
+    {
+      "candidate": "0f2a52809d91af76135cffd5606bc3eb36b1c8c676dc0d9eee0eb59df232ffb0",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791601799999,
+      "signal_reference": 0.03557,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "10b9918af961b12281902a7c61b2fdfd6febe35c27215efd875c246ac8a1dbc1",
+          "consumed_fraction": "6.25",
+          "beyond_boundary_fraction": "5.25",
+          "directional_span": "0.00028",
+          "reference": "0.03557"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "826474980e75dae7ee4d29bf89d4c1134a5e9443345ce6243f86ca95d504cbe9",
+          "consumed_fraction": "2.3125",
+          "beyond_boundary_fraction": "1.3125",
+          "directional_span": "0.00048",
+          "reference": "0.03557"
+        }
+      }
+    },
+    {
+      "candidate": "3b1242c372a1f5a5e7a145138498556d24ced3e84869841185174df8c85c7c82",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791602999999,
+      "signal_reference": 0.016778,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "3cb702e7c03d02a313eaa15db30b131105f7d99a29cd1af692846ade11f26f66",
+          "consumed_fraction": "1.313333333333333333333333333",
+          "beyond_boundary_fraction": "0.313333333333333333333333333",
+          "directional_span": "0.000600",
+          "reference": "0.016778"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "c312e8b8b0aed4a6bee4978751aab7291943045ac16c7953b13bdb5892526e9c",
+      "symbol": "GRIFFAINUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791608999999,
+      "signal_reference": 0.020586,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fa1963251a6efd3aa9c7d95ac36ab86fa9fdea11f5b5cb6cca5918b518c612cd",
+          "consumed_fraction": "1.135164835164835164835164835",
+          "beyond_boundary_fraction": "0.135164835164835164835164835",
+          "directional_span": "0.000910",
+          "reference": "0.020586"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "aef05aca881fdabc4201e1a55de0a2d15eac64a198956dd87bc8f41640973101",
+          "consumed_fraction": "1.877227722772277227722772277",
+          "beyond_boundary_fraction": "0.877227722772277227722772277",
+          "directional_span": "0.000505",
+          "reference": "0.020586"
+        }
+      }
+    },
+    {
+      "candidate": "18e00272349932076c6bcddc08f7c6598815962d6225d64b84327e1f40a48ac9",
+      "symbol": "INJUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791605099999,
+      "signal_reference": 7.051,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "6e05ea19bc341348580ae5ad42b0b0a4c48f19b63a7d95f7f7f8de35e89e326a",
+          "consumed_fraction": "2.826086956521739130434782609",
+          "beyond_boundary_fraction": "1.826086956521739130434782609",
+          "directional_span": "0.046",
+          "reference": "7.051"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "7d9cb0d6ec1afc4927b924863e15933e083b6465d151ae4e723c2df176432044",
+          "consumed_fraction": "1.413793103448275862068965517",
+          "beyond_boundary_fraction": "0.413793103448275862068965517",
+          "directional_span": "0.058",
+          "reference": "7.051"
+        }
+      }
+    },
+    {
+      "candidate": "1928e9ad163156d51d646a3be99b4d356e4e334e8b9d0f6dde3542373b603ec2",
+      "symbol": "MOVRUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791609899999,
+      "signal_reference": 1.8066,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8c618114a7ebbf59713f5d7f30c54ceca2335a8d2dda209dc33602e2f52a99b1",
+          "consumed_fraction": "2.255319148936170212765957447",
+          "beyond_boundary_fraction": "1.255319148936170212765957447",
+          "directional_span": "0.0094",
+          "reference": "1.8066"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "8e15ad87823bbef5e0a7335027cd7ccd806af0ec38be4cb56303ee19b6041342",
+          "consumed_fraction": "1.588709677419354838709677419",
+          "beyond_boundary_fraction": "0.588709677419354838709677419",
+          "directional_span": "0.0124",
+          "reference": "1.8066"
+        }
+      }
+    },
+    {
+      "candidate": "e0eb5dddfb4de17b204a48a89273b3370984ebb7d4444d6eed4b1d0bac2ecfac",
+      "symbol": "WUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791612899999,
+      "signal_reference": 0.017017,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4ddc60f973fce3b9cf3e3e263f4366ee273a73360423eb276813dbe3e3501099",
+          "consumed_fraction": "1.383333333333333333333333333",
+          "beyond_boundary_fraction": "0.383333333333333333333333333",
+          "directional_span": "0.000120",
+          "reference": "0.017017"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "75b73e3844c72df02d4ff3f82a48866c0eee421a8376dca47692aefeb18160fb",
+      "symbol": "BOMEUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791612299999,
+      "signal_reference": 0.0010793,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "5a6c4a59055db376c9ee48b142e3ae0910fa406d75b064cf9ca632738e5e417a",
+          "consumed_fraction": "2.45",
+          "beyond_boundary_fraction": "1.45",
+          "directional_span": "0.0000080",
+          "reference": "0.0010793"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "fc6e72bbfee767bafee62a9ebcf3fd771c4216914debe7244dd7143160a31ab8",
+          "consumed_fraction": "1.125",
+          "beyond_boundary_fraction": "0.125",
+          "directional_span": "0.0000104",
+          "reference": "0.0010793"
+        }
+      }
+    },
+    {
+      "candidate": "e32f356ba8c190d21327e9797a14de01ed7f22956b8010e1275ea3a0e2f3020c",
+      "symbol": "PIXELUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791613499999,
+      "signal_reference": 0.007294,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a405eb0af21e57f125f536e2043f251d60332f673a776936e39a9750827e3d7a",
+          "consumed_fraction": "1.621301775147928994082840237",
+          "beyond_boundary_fraction": "0.621301775147928994082840237",
+          "directional_span": "0.000676",
+          "reference": "0.007294"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "17787b2df8466fe8e2bf9b7cfc45958ba617a406bcf614023f74772f249a75b5",
+          "consumed_fraction": "1.959731543624161073825503356",
+          "beyond_boundary_fraction": "0.959731543624161073825503356",
+          "directional_span": "0.000298",
+          "reference": "0.007294"
+        }
+      }
+    },
+    {
+      "candidate": "01aca786ea2f8a109b3a28e43cd617fd32a26b875e4b0db8801ebc67c504e607",
+      "symbol": "PIXELUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791616799999,
+      "signal_reference": 0.007033,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a405eb0af21e57f125f536e2043f251d60332f673a776936e39a9750827e3d7a",
+          "consumed_fraction": "2.007396449704142011834319527",
+          "beyond_boundary_fraction": "1.007396449704142011834319527",
+          "directional_span": "0.000676",
+          "reference": "0.007033"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "17787b2df8466fe8e2bf9b7cfc45958ba617a406bcf614023f74772f249a75b5",
+          "consumed_fraction": "2.835570469798657718120805369",
+          "beyond_boundary_fraction": "1.835570469798657718120805369",
+          "directional_span": "0.000298",
+          "reference": "0.007033"
+        }
+      }
+    },
+    {
+      "candidate": "55f328f721454c31eec200382080cc3b6ffcc06f3635b2f7caab12e2388a80f6",
+      "symbol": "STRKUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791616199999,
+      "signal_reference": 0.07229,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "cb33aee57aba612552db7d1580e822d80f9098307b1ef0ad43d1347d8e312e65",
+          "consumed_fraction": "2.471428571428571428571428571",
+          "beyond_boundary_fraction": "1.471428571428571428571428571",
+          "directional_span": "0.00070",
+          "reference": "0.07229"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "2dfcae3690e6ff502fe4b6c5fc6ddbe1ed3fc8539b3a710e62f789e4610433a6",
+          "consumed_fraction": "1.566666666666666666666666667",
+          "beyond_boundary_fraction": "0.566666666666666666666666667",
+          "directional_span": "0.00090",
+          "reference": "0.07229"
+        }
+      }
+    },
+    {
+      "candidate": "5f9cf0977366d999b71925a13c3c953741269de5e44d60e76fb2deb46ce8bf1c",
+      "symbol": "SUIUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791605099999,
+      "signal_reference": 1.0913,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "94066f51073f2c7f7204659b74a01b916742ac55fcdf1957ac40aaf67a57a755",
+          "consumed_fraction": "3.428571428571428571428571429",
+          "beyond_boundary_fraction": "2.428571428571428571428571429",
+          "directional_span": "0.0077",
+          "reference": "1.0913"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "85a5048d4ebb6e2527fd2d8edcf347e06fd33c4caed7281caf144f7decb612bb",
+          "consumed_fraction": "3.966666666666666666666666667",
+          "beyond_boundary_fraction": "2.966666666666666666666666667",
+          "directional_span": "0.0030",
+          "reference": "1.0913"
+        }
+      }
+    },
+    {
+      "candidate": "cc7c95f956d58e91911ca1eb05e6af741d9e748c057ff152cc074623a2e7b0f9",
+      "symbol": "DOTUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791602099999,
+      "signal_reference": 1.2693,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "958bdb8aba77a2122c5715d9107489fd537ee12fc4b33e33368fbd26821a565c",
+          "consumed_fraction": "1.309352517985611510791366906",
+          "beyond_boundary_fraction": "0.309352517985611510791366906",
+          "directional_span": "0.0139",
+          "reference": "1.2693"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "aa6ceff5e15c1528276d56995c877fb165cf0718aae8e57ba9282b7d5b04f2a5",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791623699999,
+      "signal_reference": 0.17627,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a33ca76cac3ce0826972dcd41d98114c756ea4a18becb0249b301ffe32831a6a",
+          "consumed_fraction": "2.931034482758620689655172414",
+          "beyond_boundary_fraction": "1.931034482758620689655172414",
+          "directional_span": "0.00203",
+          "reference": "0.17627"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "18fe33e795ec2f8f3a918bea8b7f9b1a52e86361b3ef9c2556cf52a9f45a6d7c",
+          "consumed_fraction": "1.219512195121951219512195122",
+          "beyond_boundary_fraction": "0.219512195121951219512195122",
+          "directional_span": "0.00410",
+          "reference": "0.17627"
+        }
+      }
+    },
+    {
+      "candidate": "823d80521230574d31a2053d831fc1d78116db295d784bf331b299999494db65",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791628499999,
+      "signal_reference": 0.4194,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "dc9086e7cb0b060174100a2deefe595effe70e5e4c953ae4a354c61de0c34eb1",
+          "consumed_fraction": "1.128205128205128205128205128",
+          "beyond_boundary_fraction": "0.128205128205128205128205128",
+          "directional_span": "0.0039",
+          "reference": "0.4194"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "10cfbda0939ef6667b71dd51ca0fefcff04bacf3dab3da1baed4597bd2759d14",
+      "symbol": "WIFUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791603299999,
+      "signal_reference": 0.2193,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "385dbc32c592ca8631bf08d26de72a42a99a57049b869d6d6a9dbae3f3dbb88c",
+          "consumed_fraction": "2.25",
+          "beyond_boundary_fraction": "1.25",
+          "directional_span": "0.0012",
+          "reference": "0.2193"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "2c84cda13f04504571e997859a16273fd2884c26c03e596f7dc30a1fcd62aca2",
+      "symbol": "BRUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791628199999,
+      "signal_reference": 0.4782,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c394a992697a31bc02187c95460ee672d203d9acb4db47c3d8efa6f1a93db274",
+          "consumed_fraction": "1.399323181049069373942470389",
+          "beyond_boundary_fraction": "0.399323181049069373942470389",
+          "directional_span": "0.00591",
+          "reference": "0.4782"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "de983d32b80804bf2610f91674abf153a357faa77a78497aa2af3a77ac83cfa5",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791626699999,
+      "signal_reference": 0.18664,
+      "price_location": {
+        "parent": {
+          "status": "FAILED_OWNER",
+          "owner_id": "7498b58fbf4512f1c72445d4cb3010a78cff4ba174561bb8d88fa3088dfa01f4",
+          "consumed_fraction": "1.058309037900874635568513120",
+          "beyond_boundary_fraction": "0.058309037900874635568513120",
+          "directional_span": "0.00343",
+          "reference": "0.18664"
+        },
+        "child": {
+          "status": "FAILED_OWNER",
+          "owner_id": "f0878208ac6a0588252c2efef957ce17f5d21ea71e6c1c162b2b020869bd7ed8",
+          "consumed_fraction": "0.7939110070257611241217798595",
+          "beyond_boundary_fraction": "-0.2060889929742388758782201405",
+          "directional_span": "0.00427",
+          "reference": "0.18664"
+        }
+      }
+    },
+    {
+      "candidate": "540351a58f288d1331cff2f124c29472261164b8a907d632fa69e3795be4b1ab",
+      "symbol": "SENTUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791633899999,
+      "signal_reference": 0.01951,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "dd07d35e3200710341ddc004f355a46035932db692f1f96861893e0e98ed0ffb",
+          "consumed_fraction": "6.2",
+          "beyond_boundary_fraction": "5.2",
+          "directional_span": "0.00020",
+          "reference": "0.01951"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "5434b67f2dfdc276779f7b31f9b266ff94d69e117d4f149f672e929d094b18b2",
+          "consumed_fraction": "1.5",
+          "beyond_boundary_fraction": "0.5",
+          "directional_span": "0.00026",
+          "reference": "0.01951"
+        }
+      }
+    },
+    {
+      "candidate": "1c5ec4b49076671981f64b5a6839cfe38cd6ff2e05c4a4476a2775c531088667",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791632699999,
+      "signal_reference": 0.03511,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "6e39ae8ae94893bf1e7286fbe2d50578a044d0688b9343b8077d6536d55fdc8f",
+          "consumed_fraction": "1.028985507246376811594202899",
+          "beyond_boundary_fraction": "0.028985507246376811594202899",
+          "directional_span": "0.00069",
+          "reference": "0.03511"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "d65717a3f2b35890e955f31f491586792285ab641a75f80acc3590a36a18f429",
+      "symbol": "LUMIAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791629699999,
+      "signal_reference": 0.10712,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a42cc9160065632fcc132736410bd4086cf1e87af980aca353b7e537522b5ca8",
+          "consumed_fraction": "1.603960396039603960396039604",
+          "beyond_boundary_fraction": "0.603960396039603960396039604",
+          "directional_span": "0.02020",
+          "reference": "0.10712"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "e46826f560c220b14c7abc75e5f771a5877e67b74abba3ff682a1c48edfb5b65",
+          "consumed_fraction": "1.843478260869565217391304348",
+          "beyond_boundary_fraction": "0.843478260869565217391304348",
+          "directional_span": "0.0046",
+          "reference": "0.10712"
+        }
+      }
+    },
+    {
+      "candidate": "908c16934eec6fb9d8b1e9805a124b427255a2c880b59faf33896104bf978d02",
+      "symbol": "ERAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791633899999,
+      "signal_reference": 0.07879,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "68faec1bf3408a0f8cd7f9b4b77ec6100b6f23f8dce5d1b47a2076a9dc2f9f7c",
+          "consumed_fraction": "2.176470588235294117647058824",
+          "beyond_boundary_fraction": "1.176470588235294117647058824",
+          "directional_span": "0.00153",
+          "reference": "0.07879"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "af60e49d831d9ed1c90b66bf005b5fa9210004cf488c4a429dd80f73e60c8674",
+      "symbol": "ERAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791637499999,
+      "signal_reference": 0.08368,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "34fd5680b3c8e2b587945db9f38273229eb35903c0b57338c0d5f801cd786fd2",
+          "consumed_fraction": "12.45985401459854014598540146",
+          "beyond_boundary_fraction": "11.45985401459854014598540146",
+          "directional_span": "0.00137",
+          "reference": "0.08368"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "51f53fa0a8adf0906c802e97edafd1df30b1849418cefec74ec2f7b060a6982c",
+          "consumed_fraction": "1.436974789915966386554621849",
+          "beyond_boundary_fraction": "0.436974789915966386554621849",
+          "directional_span": "0.00357",
+          "reference": "0.08368"
+        }
+      }
+    },
+    {
+      "candidate": "0e638c3eea13ac64f808e8797d8a2ce8d525e4af7adc8416dc66b50690fc0070",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791609299999,
+      "signal_reference": 7.471,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "249c85ea1fb073b31bf8a7bc342aaf2464a8511a2d8fcac586886a546bd6924b",
+          "consumed_fraction": "10.66666666666666666666666667",
+          "beyond_boundary_fraction": "9.66666666666666666666666667",
+          "directional_span": "0.018",
+          "reference": "7.471"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "a079fedd349adfd79309972e2f0911e6d941d2dd24ae80b352f48445dc8c2cef",
+          "consumed_fraction": "1.868131868131868131868131868",
+          "beyond_boundary_fraction": "0.868131868131868131868131868",
+          "directional_span": "0.091",
+          "reference": "7.471"
+        }
+      }
+    },
+    {
+      "candidate": "b8f9b65abd4e49d2e677fd0e8d2040e00de2e82269d14223e65a1dbe00ff50e0",
+      "symbol": "OGNUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791636299999,
+      "signal_reference": 0.03431,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "9f86ed39f6e2005c39d8d6e59bf696a45eb7f063167d1d1252fd37865b3417bc",
+          "consumed_fraction": "1.218655967903711133400200602",
+          "beyond_boundary_fraction": "0.218655967903711133400200602",
+          "directional_span": "0.00997",
+          "reference": "0.03431"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "e5123c466f2cffeda304558e932da2605f6efe37a7752b8836ffd0e324a001bd",
+      "symbol": "STXUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791640199999,
+      "signal_reference": 0.4029,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "dd76d4266b215cf49ea3233556ae36ffc5594809ddcbafbeddd1256c69d8f05d",
+          "consumed_fraction": "1.066666666666666666666666667",
+          "beyond_boundary_fraction": "0.066666666666666666666666667",
+          "directional_span": "0.0030",
+          "reference": "0.4029"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "afd5e06722a99fc1f0151ea8d771205ddd42b7d12d7fcaf75889610ab3995981",
+      "symbol": "APRUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791642299999,
+      "signal_reference": 0.0802,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "f7b209ed4b6835e5a2e18b43193d0b0243ebea45cecc0cbfe16c45ee46639da6",
+          "consumed_fraction": "1.055555555555555555555555556",
+          "beyond_boundary_fraction": "0.055555555555555555555555556",
+          "directional_span": "0.0036",
+          "reference": "0.0802"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "05dc14b14ccb2598eea3bedd97d848a1fd71c3200b29cab26f2363dbc7dfbe75",
+      "symbol": "MAGICUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791643499999,
+      "signal_reference": 0.10865,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "c820bb1e5579900721d1aac7ddec36f2837e7e2cb37257b191b1741ba610a71f",
+          "consumed_fraction": "1.614840989399293286219081272",
+          "beyond_boundary_fraction": "0.614840989399293286219081272",
+          "directional_span": "0.00283",
+          "reference": "0.10865"
+        },
+        "child": {
+          "status": "NO_OBSERVED_OWNER",
+          "consumed_fraction": null,
+          "beyond_boundary_fraction": null
+        }
+      }
+    },
+    {
+      "candidate": "ea5aa6a468ded4b2df82c8f4de6581ba944ab8f1cd96fc27e5c64ce54bce32b3",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791646799999,
+      "signal_reference": 0.03385,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "4c0112b2e8f43870b1780b65e5ca5c57aa559f8351a7e80008d5046179f92ebb",
+          "consumed_fraction": "4.217391304347826086956521739",
+          "beyond_boundary_fraction": "3.217391304347826086956521739",
+          "directional_span": "0.00023",
+          "reference": "0.03385"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "52c6daf2ca538aaf233bfc89f0109599f0abd12a3e86c6c9680dec9cc0d7a50c",
+          "consumed_fraction": "2.526315789473684210526315789",
+          "beyond_boundary_fraction": "1.526315789473684210526315789",
+          "directional_span": "0.00019",
+          "reference": "0.03385"
+        }
+      }
+    },
+    {
+      "candidate": "0a0c19a67060ebd3ccf7758be7d5c672fd05549d1cdbcedc1e1750571c27d92d",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "signal_close": 1791647399999,
+      "signal_reference": 0.05653,
+      "price_location": {
+        "parent": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "abe4506318f736ce133e02fb5b09825f89664dc26682d2688ac60cb091e78693",
+          "consumed_fraction": "1.923076923076923076923076923",
+          "beyond_boundary_fraction": "0.923076923076923076923076923",
+          "directional_span": "0.00091",
+          "reference": "0.05653"
+        },
+        "child": {
+          "status": "ACTIVE_OWNER",
+          "owner_id": "63ed7617844e38ac9b71db456a318135860f89f040faf36026b85eeef3c038be",
+          "consumed_fraction": "1.415584415584415584415584416",
+          "beyond_boundary_fraction": "0.415584415584415584415584416",
+          "directional_span": "0.00077",
+          "reference": "0.05653"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 16,
+      "measured": 16,
+      "median_consumed_fraction": "2.385534062237174095878889824",
+      "median_beyond_boundary_fraction": "1.385534062237174095878889824"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "-1.810218978102189781021897810",
+      "median_beyond_boundary_fraction": "-2.810218978102189781021897810"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 20,
+      "measured": 20,
+      "median_consumed_fraction": "3.047472677595628415300546448",
+      "median_beyond_boundary_fraction": "2.047472677595628415300546448"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "2.133333333333333333333333333",
+      "median_beyond_boundary_fraction": "1.133333333333333333333333333"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 1,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 7,
+      "measured": 7,
+      "median_consumed_fraction": "1.624125874125874125874125874",
+      "median_beyond_boundary_fraction": "0.624125874125874125874125874"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 14,
+      "measured": 14,
+      "median_consumed_fraction": "1.653280542986425339366515837",
+      "median_beyond_boundary_fraction": "0.653280542986425339366515837"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "-0.9827586206896551724137931034",
+      "median_beyond_boundary_fraction": "-1.982758620689655172413793103"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 25,
+      "measured": 25,
+      "median_consumed_fraction": "2.598540145985401459854014599",
+      "median_beyond_boundary_fraction": "1.598540145985401459854014599"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "FAILED_OWNER",
+      "n": 3,
+      "measured": 3,
+      "median_consumed_fraction": "2.894736842105263157894736842",
+      "median_beyond_boundary_fraction": "1.894736842105263157894736842"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 8,
+      "measured": 8,
+      "median_consumed_fraction": "2.088608440170940170940170940",
+      "median_beyond_boundary_fraction": "1.088608440170940170940170940"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 2,
+      "measured": 2,
+      "median_consumed_fraction": "5.328797468354430379746835445",
+      "median_beyond_boundary_fraction": "4.328797468354430379746835445"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 2,
+      "measured": 2,
+      "median_consumed_fraction": "1.414077669902912621359223301",
+      "median_beyond_boundary_fraction": "0.414077669902912621359223301"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.186915887850467289719626168",
+      "median_beyond_boundary_fraction": "0.186915887850467289719626168"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "2.047752808988764044943820224",
+      "median_beyond_boundary_fraction": "1.047752808988764044943820224"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 6,
+      "measured": 6,
+      "median_consumed_fraction": "2.288389258705791785536385455",
+      "median_beyond_boundary_fraction": "1.288389258705791785536385455"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 6,
+      "measured": 6,
+      "median_consumed_fraction": "3.363043478260869565217391304",
+      "median_beyond_boundary_fraction": "2.363043478260869565217391304"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 10,
+      "measured": 10,
+      "median_consumed_fraction": "1.768958956238108181571079098",
+      "median_beyond_boundary_fraction": "0.768958956238108181571079098"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "3.375000000000000000000000000",
+      "median_beyond_boundary_fraction": "2.375000000000000000000000000"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.058309037900874635568513120",
+      "median_beyond_boundary_fraction": "0.058309037900874635568513120"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "1.465327146566770252437103572",
+      "median_beyond_boundary_fraction": "0.465327146566770252437103572"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 8,
+      "measured": 8,
+      "median_consumed_fraction": "1.695919591959195919591959196",
+      "median_beyond_boundary_fraction": "0.695919591959195919591959196"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "stop",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.120092378752886836027713626",
+      "median_beyond_boundary_fraction": "0.120092378752886836027713626"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "2.228698224852071005917159764",
+      "median_beyond_boundary_fraction": "1.228698224852071005917159764"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "3.318840579710144927536231884",
+      "median_beyond_boundary_fraction": "2.318840579710144927536231884"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 2,
+      "measured": 2,
+      "median_consumed_fraction": "1.642168478421847694084890850",
+      "median_beyond_boundary_fraction": "0.642168478421847694084890850"
+    },
+    {
+      "owner_kind": "parent",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "3.737373737373737373737373737",
+      "median_beyond_boundary_fraction": "2.737373737373737373737373737"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 11,
+      "measured": 11,
+      "median_consumed_fraction": "1.28125",
+      "median_beyond_boundary_fraction": "0.28125"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 6,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 14,
+      "measured": 14,
+      "median_consumed_fraction": "1.180755755755755755755755756",
+      "median_beyond_boundary_fraction": "0.180755755755755755755755756"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 8,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 3,
+      "measured": 3,
+      "median_consumed_fraction": "1.265895953757225433526011561",
+      "median_beyond_boundary_fraction": "0.265895953757225433526011561"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 4,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 9,
+      "measured": 9,
+      "median_consumed_fraction": "1.328502415458937198067632850",
+      "median_beyond_boundary_fraction": "0.328502415458937198067632850"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "12.75",
+      "median_beyond_boundary_fraction": "11.75"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 5,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 17,
+      "measured": 17,
+      "median_consumed_fraction": "1.408256880733944954128440367",
+      "median_beyond_boundary_fraction": "0.408256880733944954128440367"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.645161290322580645161290323",
+      "median_beyond_boundary_fraction": "0.645161290322580645161290323"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 10,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 5,
+      "measured": 5,
+      "median_consumed_fraction": "1.533742331288343558282208589",
+      "median_beyond_boundary_fraction": "0.533742331288343558282208589"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_1",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "tp1",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 3,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 2,
+      "measured": 2,
+      "median_consumed_fraction": "1.751507276507276507276507276",
+      "median_beyond_boundary_fraction": "0.751507276507276507276507276"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.153846153846153846153846154",
+      "median_beyond_boundary_fraction": "0.153846153846153846153846154"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 1,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 1,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 3,
+      "measured": 3,
+      "median_consumed_fraction": "2.12",
+      "median_beyond_boundary_fraction": "1.12"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 1,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 3,
+      "measured": 3,
+      "median_consumed_fraction": "1.541666666666666666666666667",
+      "median_beyond_boundary_fraction": "0.541666666666666666666666667"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_2",
+      "cohort": "source_cohort",
+      "side": "short",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 3,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "1.981645289694825298540468819",
+      "median_beyond_boundary_fraction": "0.981645289694825298540468819"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 2,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 5,
+      "measured": 5,
+      "median_consumed_fraction": "1.566666666666666666666666667",
+      "median_beyond_boundary_fraction": "0.566666666666666666666666667"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 5,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "1.872679795452072679795452072",
+      "median_beyond_boundary_fraction": "0.872679795452072679795452072"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "outcome": "tp1",
+      "status": "FAILED_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "0.7939110070257611241217798595",
+      "median_beyond_boundary_fraction": "-0.2060889929742388758782201405"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 2,
+      "measured": 2,
+      "median_consumed_fraction": "1.793199105145413870246085012",
+      "median_beyond_boundary_fraction": "0.793199105145413870246085012"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 2,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 3,
+      "measured": 3,
+      "median_consumed_fraction": "1.843478260869565217391304348",
+      "median_beyond_boundary_fraction": "0.843478260869565217391304348"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "stop",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 6,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "outcome": "tp1",
+      "status": "ACTIVE_OWNER",
+      "n": 4,
+      "measured": 4,
+      "median_consumed_fraction": "1.430068597560975609756097561",
+      "median_beyond_boundary_fraction": "0.430068597560975609756097561"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "long",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 1,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "ACTIVE_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.716763005780346820809248555",
+      "median_beyond_boundary_fraction": "0.716763005780346820809248555"
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "outcome": "profit_lock",
+      "status": "NO_OBSERVED_OWNER",
+      "n": 1,
+      "measured": 0,
+      "median_consumed_fraction": null,
+      "median_beyond_boundary_fraction": null
+    },
+    {
+      "owner_kind": "child",
+      "source_dataset": "FROZEN_SOURCE_3",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "outcome": "stop",
+      "status": "ACTIVE_OWNER",
+      "n": 1,
+      "measured": 1,
+      "median_consumed_fraction": "1.710227272727272727272727273",
+      "median_beyond_boundary_fraction": "0.710227272727272727272727273"
+    }
+  ],
+  "outcomes": {
+    "tp1": 25,
+    "profit_lock": 51,
+    "stop": 78
+  },
+  "threshold_search": false,
+  "economic_validation": false,
+  "financial_writes": 0,
+  "exchange_requests": 0,
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "scope": "SIGNAL_PRICE_LOCATION_NOT_FILLS_NOT_REMAINING_UPSIDE_OR_CAUSAL_EFFECT",
+  "source_hashes": {
+    "hierarchy": "b1a3530fceb89f8c5aa3776dab3291be82ee97d227edd4e02ab882c00a7132bf",
+    "contract": "77fadefb9fde5ab57a85cde6a4d02fc4f79ce98683bb5848f56a2f2aa0d73cd1",
+    "sources": [
+      "18a0a76aeafd3695041ee2f1a6f8031dfb78b042801fe0005eb286913aa61bfc",
+      "353c76d7bda21f5e80126c2dfd43875a3dc169027ec170381b6a090d7de8d86c",
+      "e382e1b7a632e70ccc220f52baad01f3f7dfbde56911a9a9d70e5a7e6b9850bb"
+    ],
+    "runner": "e813a7dde945f0f203ddbdbe5bf52230852a7369031d3905a0f885c9691ebf4c"
+  }
+}

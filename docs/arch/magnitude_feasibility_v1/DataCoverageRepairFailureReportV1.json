@@ -1,0 +1,83 @@
+{
+  "schema_version": "DataCoverageRepairFailureReportV1",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "MEASUREMENT_BUILD_INCOMPLETE",
+  "created_at": "2026-07-27",
+  "contract_sha256": "8e11b31f03261ddd9a486bb2c88bed90a2cd99d6fd0457a7b103ce944bb92c87",
+  "implementation_seal_sha256": "8722391e134448c44c44a1ef065d9482841b0e408426a94697b5cff23ae74bf7",
+  "source": {
+    "base_url": "https://demo-fapi.binance.com",
+    "fallback_used": false,
+    "status_snapshot_path": "research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay/source_status_snapshot.json",
+    "status_snapshot_file_sha256": "56a40056438756c054a792a802cb0d0453010e8f9a5188e91f064c4f5a2be701",
+    "endpoint_probe_path": "research_lab/validation_harness/magnitude_feasibility_v1/backfill_overlay/source_endpoint_probe.json",
+    "endpoint_probe_file_sha256": "090b8028b951a7a9aaa1473c7dffa22817ee86cf0752f75eb3078c8a3a6501ce",
+    "endpoint_probe_summary": {
+      "symbols_probed": 30,
+      "timeframes_per_symbol": 2,
+      "http_400_invalid_status": 22,
+      "http_400_invalid_symbol": 4,
+      "http_200": 4
+    },
+    "symbol_status_counts": {
+      "TRADING": 434,
+      "PENDING_TRADING": 22,
+      "SETTLING": 3,
+      "ABSENT": 5
+    }
+  },
+  "fatal_fetch_evidence": {
+    "symbol": "2ZUSDT",
+    "endpoint": "/fapi/v1/klines",
+    "timeframes": [
+      "15m",
+      "1h"
+    ],
+    "http_status": 400,
+    "binance_code": -1122,
+    "binance_message": "Invalid symbol status.",
+    "request_ledger_rows": 43,
+    "committed_pages": 41,
+    "fatal_http_failures": 2,
+    "request_ledger_sha256": "327d31b1c486ac4d10029b1a482dd332f1f4308d25605b2955a533af015efd87",
+    "fetch_log_sha256": "f11f7101df424d34e105e04f9cda3d5af6472a19c7c4fa5968938b24e5a7c8ca",
+    "failed_response_body_sha256": "6d6e770b1ffaf1627c0d6e0698b8d6ab74ad6e26da76047fbc9c7e01e954a6ee"
+  },
+  "capacity_falsification": {
+    "acceptance_rule": "path_gap_rate strictly less than 0.01 in each cohort",
+    "exchange_info_non_trading_or_absent_symbols": 30,
+    "endpoint_unavailable_symbols": 26,
+    "cohorts": {
+      "15m_to_1h": {
+        "attempts": 581762,
+        "endpoint_unavailable_symbol_attempts": 37693,
+        "current_path_gaps_on_endpoint_unavailable_symbols": 29200,
+        "irreparable_path_gap_lower_bound": 0.05019234669847807
+      },
+      "1h_to_4h": {
+        "attempts": 145439,
+        "endpoint_unavailable_symbol_attempts": 9422,
+        "current_path_gaps_on_endpoint_unavailable_symbols": 7302,
+        "irreparable_path_gap_lower_bound": 0.05020661583206705
+      }
+    },
+    "conclusion": "The demo-only source cannot reduce either cohort below the frozen one-percent path-gap gate. Continuing the fetch cannot change the verdict."
+  },
+  "actions": {
+    "fetch_stopped_fail_closed": true,
+    "merged_snapshot_created": false,
+    "run2_executed": false,
+    "production_fallback_used": false,
+    "live_collector_changed": false,
+    "chronos_changed": false,
+    "shadow_changed": false,
+    "v4_changed": false,
+    "capital_connected": false
+  },
+  "signature": {
+    "signer": "Codex",
+    "method": "sha256-canonical-json-without-signature",
+    "value": "8c9f70df306e7389d7bb6ab2a0b470f01997478ce658d8f5e1b40896d149e2c9"
+  }
+}

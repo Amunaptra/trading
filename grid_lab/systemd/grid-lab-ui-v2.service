@@ -1,0 +1,13 @@
+[Unit]
+Description=Grid Lab V2 paper dashboard (read-only, port 8751)
+After=network.target grid-lab-live-tracker-v2.service
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/ai-server/trading/grid_lab/ui_v2
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/ui_v2/server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Execution V4 Admin</title>
+  <link rel="stylesheet" href="/static/styles.css?v=20260707-restore">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Execution V4 Admin Console</h1>
+      <div class="sub" id="adminSubtitle">Baglaniyor...</div>
+    </div>
+    <div class="top-actions">
+      <a class="pill link-pill" href="/">V4 Dashboard</a>
+      <form method="post" action="/admin/logout">
+        <button type="submit">Cikis</button>
+      </form>
+      <span class="pill" id="adminStatus">-</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Binance Baglantisi</h2>
+        <span class="mini" id="credentialInfo">-</span>
+      </div>
+      <div class="notice">
+        API secret ekranda geri gosterilmez. Bos birakirsan mevcut secret korunur.
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="baseUrl">Futures API Adresi</label>
+          <input id="baseUrl" autocomplete="off" placeholder="https://demo-fapi.binance.com">
+        </div>
+        <div class="field">
+          <label for="publicBaseUrl">Public Market Adresi</label>
+          <input id="publicBaseUrl" autocomplete="off" placeholder="https://fapi.binance.com">
+        </div>
+        <div class="field">
+          <label for="recvWindow">Recv Window</label>
+          <input id="recvWindow" type="number" min="1000" step="500">
+        </div>
+        <div class="field">
+          <label for="entryMode">Entry Mode</label>
+          <select id="entryMode">
+            <option value="market">Market</option>
+            <option value="limit_first">Limit First</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="apiKey">API Key</label>
+          <input id="apiKey" autocomplete="off" placeholder="Degistirmeyeceksen bos birak">
+        </div>
+        <div class="field">
+          <label for="apiSecret">Secret Key</label>
+          <input id="apiSecret" type="password" autocomplete="new-password" placeholder="Degistirmeyeceksen bos birak">
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Engine Manuel Blok</h2>
+        <span class="mini">Kapali engine Binance'a emir uretmez</span>
+      </div>
+      <div class="engine-grid" id="engineGrid"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Risk ve Marjin</h2>
+        <span class="mini" id="riskPreview">-</span>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="marginUsdt">Islem Basina Margin USDT</label>
+          <input id="marginUsdt" type="number" min="1" step="0.1">
+        </div>
+        <div class="field">
+          <label for="minLeverage">Min Leverage</label>
+          <input id="minLeverage" type="number" min="1" max="125" step="1">
+        </div>
+        <div class="field">
+          <label for="leverage">Base Leverage</label>
+          <input id="leverage" type="number" min="1" max="125" step="1">
+        </div>
+        <div class="field">
+          <label for="maxLeverage">Max Leverage</label>
+          <input id="maxLeverage" type="number" min="1" max="125" step="1">
+        </div>
+        <div class="field">
+          <label for="marginType">Margin Type</label>
+          <select id="marginType">
+            <option value="ISOLATED">Isolated</option>
+            <option value="CROSSED">Cross</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="notionalUsdt">Notional USDT</label>
+          <input id="notionalUsdt" type="number" min="1" step="0.1">
+        </div>
+        <div class="field">
+          <label for="maxNotionalUsdt">Max Notional USDT</label>
+          <input id="maxNotionalUsdt" type="number" min="1" step="0.1">
+        </div>
+        <div class="field">
+          <label for="maxOpenPositions">Max Acik Islem</label>
+          <input id="maxOpenPositions" type="number" min="1" max="50" step="1">
+        </div>
+      </div>
+      <div class="actions-row">
+        <button id="saveAdmin">Kaydet ve V4'e Uygula</button>
+        <button id="reloadAdmin">Tekrar Oku</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Profit Lock Eşikleri</h2>
+        <span class="mini">Net USDT bazlı 3 kilit noktası</span>
+      </div>
+      <div class="notice">
+        Trigger: açık net kâr eşiği. Lock: stop taşınınca korunacak yaklaşık net kâr. Lock değeri trigger'dan büyük olamaz.
+      </div>
+      <div class="form-grid compact-grid">
+        <label class="engine-toggle">
+          <span>
+            <strong>USDT Primary</strong>
+            <div class="small">USDT ve R bazlı kilit birlikte aday olur</div>
+          </span>
+          <span>
+            <input id="plPrimary" type="checkbox">
+            aktif
+          </span>
+        </label>
+        <label class="engine-toggle">
+          <span>
+            <strong>R Ön Şartı</strong>
+            <div class="small">Kapalı kalması önerilir</div>
+          </span>
+          <span>
+            <input id="plRequireR" type="checkbox">
+            aktif
+          </span>
+        </label>
+        <div class="field">
+          <label for="plFee15m">15m Fee Buffer</label>
+          <input id="plFee15m" type="number" min="0" step="0.01">
+        </div>
+        <div class="field">
+          <label for="plFee1h">1h Fee Buffer</label>
+          <input id="plFee1h" type="number" min="0" step="0.01">
+        </div>
+        <div class="field">
+          <label for="plFee4h">4h Fee Buffer</label>
+          <input id="plFee4h" type="number" min="0" step="0.01">
+        </div>
+      </div>
+      <div id="profitLockGrid" class="profit-lock-grid"></div>
+
+      <div class="loss-lock-box">
+        <div class="panel-head tight-head">
+          <h3>R Bazlı Profit Lock</h3>
+          <span class="mini">Düşük leverage işlemler için R eşikleri</span>
+        </div>
+        <div class="notice">
+          Trigger R: fiyatın risk birimi cinsinden geldiği eşik. Lock R: stop taşınınca korunacak yaklaşık R. Lock R trigger'dan büyük olamaz.
+        </div>
+        <div class="form-grid compact-grid">
+          <label class="engine-toggle">
+            <span>
+              <strong>R Profit Lock</strong>
+              <div class="small">USDT eşiği beklemeden R bazlı kilitler</div>
+            </span>
+            <span>
+              <input id="rPlEnabled" type="checkbox">
+              aktif
+            </span>
+          </label>
+          <div class="field">
+            <label for="rPlMinImprove">Min Improve %</label>
+            <input id="rPlMinImprove" type="number" min="0" step="0.0001">
+          </div>
+        </div>
+        <div id="rProfitLockGrid" class="profit-lock-grid"></div>
+      </div>
+
+      <div class="loss-lock-box">
+        <div class="panel-head tight-head">
+          <h3>Loss Stop Lock</h3>
+          <span class="mini">Zarar büyümeden uzak stop'u yaklaştırır</span>
+        </div>
+        <div class="form-grid compact-grid">
+          <label class="engine-toggle">
+            <span>
+              <strong>Loss Stop Lock</strong>
+              <div class="small">Açık zarar eşiğinde stop sıkılaştırır</div>
+            </span>
+            <span>
+              <input id="lossLockEnabled" type="checkbox">
+              aktif
+            </span>
+          </label>
+          <div class="field">
+            <label for="lossTrigger">Trigger Loss USDT</label>
+            <input id="lossTrigger" type="number" min="0" step="0.01">
+          </div>
+          <div class="field">
+            <label for="lossLock">Lock Loss USDT</label>
+            <input id="lossLock" type="number" min="0" step="0.01">
+          </div>
+          <div class="field">
+            <label for="lossMinRisk">Min Initial Risk USDT</label>
+            <input id="lossMinRisk" type="number" min="0" step="0.01">
+          </div>
+          <div class="field">
+            <label for="lossMinImprove">Min Improve %</label>
+            <input id="lossMinImprove" type="number" min="0" step="0.0001">
+          </div>
+        </div>
+        <div class="timeframe-checks" id="lossTimeframes"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Admin Sifresi</h2>
+        <span class="mini">Mevcut sifre dogrulanir, yeni sifre hash olarak kaydedilir</span>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="currentAdminPassword">Mevcut Sifre</label>
+          <input id="currentAdminPassword" type="password" autocomplete="current-password">
+        </div>
+        <div class="field">
+          <label for="newAdminPassword">Yeni Sifre</label>
+          <input id="newAdminPassword" type="password" autocomplete="new-password">
+        </div>
+        <div class="field">
+          <label for="newAdminPassword2">Yeni Sifre Tekrar</label>
+          <input id="newAdminPassword2" type="password" autocomplete="new-password">
+        </div>
+      </div>
+      <div class="actions-row">
+        <button id="changePassword">Sifreyi Degistir</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Sonuc</h2>
+        <span class="mini">settings.json ve v4 secret dosyasi guncellenir</span>
+      </div>
+      <div class="kv full-kv" id="resultKv"></div>
+    </section>
+  </main>
+
+  <script>
+    const $ = id => document.getElementById(id);
+    const engineLabels = {
+      pro_scalp_long_5m: "5m ProScalp Long",
+      pro_scalp_short_5m: "5m ProScalp Short",
+      intraday_long_15m: "15m Intraday Long",
+      intraday_short_15m: "15m Intraday Short",
+      swing_long_4h: "4h Swing Long",
+      swing_short_4h: "4h Swing Short",
+    };
+    let ADMIN = null;
+    const esc = value => String(value ?? "-").replace(/[&<>"']/g, ch => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#039;"
+    }[ch]));
+    const kv = rows => rows.map(([k, v, klass = ""]) => `<div>${esc(k)}</div><div class="${klass}">${esc(v)}</div>`).join("");
+    const profitLockTimeframes = ["15m", "1h", "4h"];
+
+    function numValue(id) {
+      const n = Number($(id).value);
+      return Number.isFinite(n) ? n : null;
+    }
+
+    function updatePreview() {
+      const margin = numValue("marginUsdt") || 0;
+      const minLev = numValue("minLeverage") || 0;
+      const leverage = numValue("leverage") || 0;
+      const maxLev = numValue("maxLeverage") || 0;
+      const baseNotional = margin * leverage;
+      const minNotional = margin * minLev;
+      const maxNotional = margin * maxLev;
+      $("riskPreview").textContent = `${margin} USDT x ${minLev}-${leverage}-${maxLev}x = ${minNotional}-${baseNotional}-${maxNotional} USDT notional`;
+      if (document.activeElement === $("marginUsdt") || document.activeElement === $("minLeverage") || document.activeElement === $("leverage") || document.activeElement === $("maxLeverage")) {
+        $("notionalUsdt").value = baseNotional ? String(baseNotional) : "";
+        $("maxNotionalUsdt").value = maxNotional ? String(maxNotional) : "";
+      }
+    }
+
+    function renderProfitLock(config) {
+      const tiers = config?.timeframe_tiers || {};
+      const fee = config?.fee_buffer_usdt_by_timeframe || {};
+      $("plPrimary").checked = config?.primary !== false;
+      $("plRequireR").checked = !!config?.require_min_unrealized_r;
+      $("plFee15m").value = fee["15m"] ?? "0.08";
+      $("plFee1h").value = fee["1h"] ?? "0.08";
+      $("plFee4h").value = fee["4h"] ?? "0.08";
+      $("profitLockGrid").innerHTML = profitLockTimeframes.map(tf => {
+        const rows = tiers[tf] || [];
+        const body = [0, 1, 2].map(i => {
+          const row = rows[i] || {};
+          return `
+            <div class="pl-row">
+              <div class="mini">Nokta ${i + 1}</div>
+              <div class="field">
+                <label for="plName_${tf}_${i}">Ad</label>
+                <input id="plName_${tf}_${i}" value="${esc(row.name || `${tf}_lock_${i + 1}`)}">
+              </div>
+              <div class="field">
+                <label for="plTrigger_${tf}_${i}">Trigger Net USDT</label>
+                <input id="plTrigger_${tf}_${i}" type="number" min="0.01" step="0.01" value="${esc(row.trigger_profit_usdt ?? "")}">
+              </div>
+              <div class="field">
+                <label for="plLock_${tf}_${i}">Lock Net USDT</label>
+                <input id="plLock_${tf}_${i}" type="number" min="0.01" step="0.01" value="${esc(row.lock_profit_usdt ?? "")}">
+              </div>
+            </div>
+          `;
+        }).join("");
+        return `
+          <div class="pl-card">
+            <div class="panel-head tight-head">
+              <h3>${esc(tf)}</h3>
+              <span class="mini">3 profit lock noktası</span>
+            </div>
+            ${body}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function collectProfitLock() {
+      const tiers = {};
+      for (const tf of profitLockTimeframes) {
+        tiers[tf] = [0, 1, 2].map(i => ({
+          name: $(`plName_${tf}_${i}`).value.trim(),
+          trigger_profit_usdt: numValue(`plTrigger_${tf}_${i}`),
+          lock_profit_usdt: numValue(`plLock_${tf}_${i}`),
+        }));
+      }
+      return {
+        primary: $("plPrimary").checked,
+        require_min_unrealized_r: $("plRequireR").checked,
+        fee_buffer_usdt_by_timeframe: {
+          "15m": numValue("plFee15m"),
+          "1h": numValue("plFee1h"),
+          "4h": numValue("plFee4h"),
+          "default": numValue("plFee15m"),
+        },
+        timeframe_tiers: tiers,
+      };
+    }
+
+    function renderStagedProfitLock(config) {
+      const tiers = config?.timeframe_tiers || {};
+      $("rPlEnabled").checked = config?.enabled !== false;
+      $("rPlMinImprove").value = config?.min_improve_pct ?? "0.0001";
+      $("rProfitLockGrid").innerHTML = profitLockTimeframes.map(tf => {
+        const rows = tiers[tf] || [];
+        const body = [0, 1, 2].map(i => {
+          const row = rows[i] || {};
+          return `
+            <div class="pl-row">
+              <div class="mini">Nokta ${i + 1}</div>
+              <div class="field">
+                <label for="rPlName_${tf}_${i}">Ad</label>
+                <input id="rPlName_${tf}_${i}" value="${esc(row.name || `${tf}_r_lock_${i + 1}`)}">
+              </div>
+              <div class="field">
+                <label for="rPlTrigger_${tf}_${i}">Trigger R</label>
+                <input id="rPlTrigger_${tf}_${i}" type="number" min="0.01" step="0.01" value="${esc(row.trigger_r ?? "")}">
+              </div>
+              <div class="field">
+                <label for="rPlLock_${tf}_${i}">Lock R</label>
+                <input id="rPlLock_${tf}_${i}" type="number" min="0.01" step="0.01" value="${esc(row.lock_r ?? "")}">
+              </div>
+            </div>
+          `;
+        }).join("");
+        return `
+          <div class="pl-card">
+            <div class="panel-head tight-head">
+              <h3>${esc(tf)}</h3>
+              <span class="mini">3 R kilit noktası</span>
+            </div>
+            ${body}
+          </div>
+        `;
+      }).join("");
+    }
+
+    function collectStagedProfitLock() {
+      const tiers = {};
+      for (const tf of profitLockTimeframes) {
+        tiers[tf] = [0, 1, 2].map(i => ({
+          name: $(`rPlName_${tf}_${i}`).value.trim(),
+          trigger_r: numValue(`rPlTrigger_${tf}_${i}`),
+          lock_r: numValue(`rPlLock_${tf}_${i}`),
+        }));
+      }
+      return {
+        enabled: $("rPlEnabled").checked,
+        min_improve_pct: numValue("rPlMinImprove"),
+        timeframe_tiers: tiers,
+      };
+    }
+
+    function renderLossStopLock(config) {
+      $("lossLockEnabled").checked = config?.enabled !== false;
+      $("lossTrigger").value = config?.trigger_loss_usdt ?? "0.80";
+      $("lossLock").value = config?.lock_loss_usdt ?? "1.00";
+      $("lossMinRisk").value = config?.min_initial_risk_usdt ?? "1.00";
+      $("lossMinImprove").value = config?.min_improve_pct ?? "0.0001";
+      const enabled = new Set((config?.enabled_timeframes || profitLockTimeframes).map(x => String(x).toLowerCase()));
+      $("lossTimeframes").innerHTML = profitLockTimeframes.map(tf => `
+        <label class="timeframe-check">
+          <input type="checkbox" data-loss-tf="${esc(tf)}" ${enabled.has(tf) ? "checked" : ""}>
+          ${esc(tf)}
+        </label>
+      `).join("");
+    }
+
+    function collectLossStopLock() {
+      return {
+        enabled: $("lossLockEnabled").checked,
+        trigger_loss_usdt: numValue("lossTrigger"),
+        lock_loss_usdt: numValue("lossLock"),
+        min_initial_risk_usdt: numValue("lossMinRisk"),
+        min_improve_pct: numValue("lossMinImprove"),
+        enabled_timeframes: [...document.querySelectorAll("[data-loss-tf]")]
+          .filter(input => input.checked)
+          .map(input => input.dataset.lossTf),
+      };
+    }
+
+    async function loadAdmin() {
+      const res = await fetch(`/api/admin/config?_=${Date.now()}`, { cache: "no-store" });
+      if (!res.ok) throw new Error(`admin config ${res.status}`);
+      ADMIN = await res.json();
+      $("adminSubtitle").textContent = `${ADMIN.settings_path}`;
+      $("credentialInfo").textContent = `key: ${ADMIN.api_key_masked || "yok"} | secret: ${ADMIN.has_api_secret ? "var" : "yok"}`;
+      $("baseUrl").value = ADMIN.base_url || "";
+      $("publicBaseUrl").value = ADMIN.public_base_url || "";
+      $("recvWindow").value = ADMIN.recv_window || 5000;
+      $("entryMode").value = ADMIN.entry_mode || "market";
+      $("apiKey").value = "";
+      $("apiSecret").value = "";
+      const risk = ADMIN.risk || {};
+      $("marginUsdt").value = risk.default_margin_usdt ?? 10;
+      $("minLeverage").value = risk.min_leverage ?? 1;
+      $("leverage").value = risk.leverage ?? 10;
+      $("maxLeverage").value = risk.max_leverage ?? 20;
+      $("marginType").value = String(risk.margin_type || "ISOLATED").toUpperCase();
+      $("notionalUsdt").value = risk.default_notional_usdt ?? 100;
+      $("maxNotionalUsdt").value = risk.max_notional_usdt ?? 100;
+      $("maxOpenPositions").value = risk.max_open_positions ?? 10;
+      
+      renderProfitLock(ADMIN.profit_lock || {});
+      renderStagedProfitLock(ADMIN.staged_profit_lock || {});
+      renderLossStopLock(ADMIN.loss_stop_lock || {});
+      const engines = ADMIN.engine_controls?.engines || [];
+      $("engineGrid").innerHTML = engines.map(row => `
+        <label class="engine-toggle">
+          <span>
+            <strong>${esc(row.label || engineLabels[row.name] || row.name)}</strong>
+            <div class="small">${esc(row.name)}</div>
+          </span>
+          <span>
+            <input type="checkbox" data-engine="${esc(row.name)}" ${row.enabled ? "checked" : ""}>
+            aktif
+          </span>
+        </label>
+      `).join("");
+      updatePreview();
+      $("adminStatus").textContent = "OK";
+      $("resultKv").innerHTML = kv([
+        ["Settings", ADMIN.settings_path],
+        ["Secrets", ADMIN.env_path],
+        ["Disabled Engines", (ADMIN.engine_controls?.disabled_engines || []).join(", ") || "-"],
+      ]);
+    }
+
+    async function saveAdmin() {
+      const disabled = [...document.querySelectorAll("[data-engine]")]
+        .filter(input => !input.checked)
+        .map(input => input.dataset.engine);
+      const payload = {
+        base_url: $("baseUrl").value.trim(),
+        public_base_url: $("publicBaseUrl").value.trim(),
+        recv_window: numValue("recvWindow") || 5000,
+        entry_mode: $("entryMode").value,
+        credentials: {
+          api_key: $("apiKey").value.trim(),
+          api_secret: $("apiSecret").value.trim(),
+        },
+        engine_controls: { disabled_engines: disabled },
+        risk: {
+          default_margin_usdt: numValue("marginUsdt"),
+          min_leverage: numValue("minLeverage"),
+          leverage: numValue("leverage"),
+          max_leverage: numValue("maxLeverage"),
+          margin_type: $("marginType").value,
+          default_notional_usdt: numValue("notionalUsdt"),
+          max_notional_usdt: numValue("maxNotionalUsdt"),
+          max_open_positions: numValue("maxOpenPositions"),
+        },
+        profit_lock: collectProfitLock(),
+        staged_profit_lock: collectStagedProfitLock(),
+        loss_stop_lock: collectLossStopLock(),
+      };
+      $("adminStatus").textContent = "Kaydediliyor...";
+      const res = await fetch("/api/admin/config", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        $("adminStatus").textContent = "HATA";
+        $("resultKv").innerHTML = kv([["Error", data.error || res.status]]);
+        return;
+      }
+      $("adminStatus").textContent = "Kaydedildi";
+      $("resultKv").innerHTML = kv([
+        ["Changed", (data.changed || []).join(", ") || "-"],
+        ["Disabled Engines", (data.config?.engine_controls?.disabled_engines || []).join(", ") || "-"],
+        ["Margin / Lev", `${data.config?.risk?.default_margin_usdt} USDT x ${data.config?.risk?.min_leverage}-${data.config?.risk?.leverage}-${data.config?.risk?.max_leverage}`],
+        ["Margin Type", data.config?.risk?.margin_type],
+        ["Profit Lock", "updated"],
+        ["R Profit Lock", data.config?.staged_profit_lock?.enabled ? "enabled" : "disabled"],
+        ["Loss Stop Lock", data.config?.loss_stop_lock?.enabled ? "enabled" : "disabled"],
+      ]);
+      await loadAdmin();
+    }
+
+    $("marginUsdt").addEventListener("input", updatePreview);
+    $("minLeverage").addEventListener("input", updatePreview);
+    $("leverage").addEventListener("input", updatePreview);
+    $("maxLeverage").addEventListener("input", updatePreview);
+    $("saveAdmin").addEventListener("click", saveAdmin);
+    $("reloadAdmin").addEventListener("click", loadAdmin);
+    $("changePassword").addEventListener("click", async () => {
+      const current = $("currentAdminPassword").value;
+      const next = $("newAdminPassword").value;
+      const next2 = $("newAdminPassword2").value;
+      if (next !== next2) {
+        $("resultKv").innerHTML = kv([["Password", "Yeni sifreler ayni degil"]]);
+        return;
+      }
+      if (next.length < 12) {
+        $("resultKv").innerHTML = kv([["Password", "Yeni sifre en az 12 karakter olmali"]]);
+        return;
+      }
+      const res = await fetch("/api/admin/password", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ current_password: current, new_password: next }),
+      });
+      const data = await res.json();
+      if (!res.ok || !data.ok) {
+        $("resultKv").innerHTML = kv([["Password Error", data.error || res.status]]);
+        return;
+      }
+      $("resultKv").innerHTML = kv([["Password", "Degisti. Yeniden giris yapmalisin."]]);
+      window.setTimeout(() => { window.location.href = "/admin/login"; }, 900);
+    });
+    loadAdmin().catch(err => {
+      $("adminStatus").textContent = "HATA";
+      $("resultKv").innerHTML = kv([["Error", err.message]]);
+    });
+  </script>
+</body>
+</html>

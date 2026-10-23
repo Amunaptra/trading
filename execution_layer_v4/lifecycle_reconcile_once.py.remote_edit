@@ -1,0 +1,312 @@
+#!/usr/bin/env python3
+from __future__ import annotations
+
+import json
+import sys
+from datetime import datetime, timezone
+from decimal import Decimal
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "src"))
+
+from binance_client import BinanceClient  # noqa: E402
+
+
+def utc_now() -> str:
+    return datetime.now(timezone.utc).isoformat()
+
+
+def read_json(path: Path, default: Any) -> Any:
+    try:
+        return json.loads(path.read_text(encoding="utf-8-sig"))
+    except Exception:
+        return default
+
+
+def atomic_write(path: Path, payload: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    tmp.replace(path)
+
+
+def dec(value: Any, default: str = "0") -> Decimal:
+    try:
+        if value is None or value == "":
+            return Decimal(default)
+        return Decimal(str(value))
+    except Exception:
+        return Decimal(default)
+
+
+def side_from_amt(amount: Decimal) -> str:
+    if amount > 0:
+        return "long"
+    if amount < 0:
+        return "short"
+    return ""
+
+
+def plan_key(plan: dict[str, Any]) -> tuple[str, str, str]:
+    return (
+        str(plan.get("symbol") or "").upper(),
+        str(plan.get("side") or "").lower(),
+        str(plan.get("engine") or ""),
+    )
+
+
+def load_plans(settings: dict[str, Any]) -> list[dict[str, Any]]:
+    runtime = Path(settings.get("runtime_dir") or ROOT / "runtime")
+    rows: list[dict[str, Any]] = []
+    for file_name, keys in [
+        ("sanitized_plans.json", ("tradeable_plans", "plans")),
+        ("execution_candidates.json", ("candidates",)),
+        ("policy_plans.json", ("tradeable_plans", "pro_scalp_plans", "plans")),
+    ]:
+        payload = read_json(runtime / file_name, {})
+        if not isinstance(payload, dict):
+            continue
+        for key in keys:
+            data = payload.get(key)
+            if isinstance(data, list):
+                rows.extend(x for x in data if isinstance(x, dict))
+    allowed = set(((settings.get("lifecycle") or {}).get("allowed_engines")) or [])
+    dedup: dict[tuple[str, str, str], dict[str, Any]] = {}
+    for row in rows:
+        if allowed and row.get("engine") not in allowed:
+            continue
+        key = plan_key(row)
+        if not key[0] or not key[1]:
+            continue
+        current = dedup.get(key)
+        if current is None or bool(row.get("tradeable")):
+            dedup[key] = row
+    return list(dedup.values())
+
+
+def find_plan(position: dict[str, Any], plans: list[dict[str, Any]]) -> dict[str, Any] | None:
+    symbol = str(position.get("symbol") or "").upper()
+    side = side_from_amt(dec(position.get("positionAmt")))
+    same_symbol_side = [p for p in plans if str(p.get("symbol") or "").upper() == symbol and str(p.get("side") or "").lower() == side]
+    if same_symbol_side:
+        return sorted(same_symbol_side, key=lambda p: (bool(p.get("tradeable")), float(p.get("score") or 0), float(p.get("quality_score") or 0)), reverse=True)[0]
+    same_symbol = [p for p in plans if str(p.get("symbol") or "").upper() == symbol]
+    if same_symbol:
+        return sorted(same_symbol, key=lambda p: (bool(p.get("tradeable")), float(p.get("score") or 0), float(p.get("quality_score") or 0)), reverse=True)[0]
+    return None
+
+
+def normalize_intent_plan(intent: dict[str, Any]) -> dict[str, Any] | None:
+    plan = intent.get("source_plan")
+    if not isinstance(plan, dict):
+        source_candidate = intent.get("source_candidate")
+        if isinstance(source_candidate, dict):
+            plan = source_candidate.get("source_plan")
+    if not isinstance(plan, dict):
+        return None
+    out = dict(plan)
+    out.setdefault("symbol", intent.get("symbol"))
+    out.setdefault("side", intent.get("side"))
+    out.setdefault("engine", intent.get("engine"))
+    out.setdefault("timeframe", intent.get("timeframe"))
+    out.setdefault("plan_hash", intent.get("plan_hash"))
+    out["_recovered_from_order_intent"] = True
+    out["_order_intent_created_at"] = intent.get("created_at")
+    return out
+
+
+def load_intent_plans(runtime: Path) -> list[dict[str, Any]]:
+    rows: list[dict[str, Any]] = []
+    path = runtime / "order_intents.jsonl"
+    if not path.exists():
+        return rows
+    try:
+        for line in path.read_text(encoding="utf-8-sig").splitlines():
+            if not line.strip():
+                continue
+            try:
+                intent = json.loads(line)
+            except Exception:
+                continue
+            if not isinstance(intent, dict):
+                continue
+            plan = normalize_intent_plan(intent)
+            if plan:
+                rows.append(plan)
+    except Exception:
+        return rows
+    return rows
+
+
+def find_recovered_intent_plan(position: dict[str, Any], intent_plans: list[dict[str, Any]]) -> dict[str, Any] | None:
+    symbol = str(position.get("symbol") or "").upper()
+    side = side_from_amt(dec(position.get("positionAmt")))
+    matches = [
+        p for p in intent_plans
+        if str(p.get("symbol") or "").upper() == symbol and str(p.get("side") or "").lower() == side
+    ]
+    if not matches:
+        matches = [p for p in intent_plans if str(p.get("symbol") or "").upper() == symbol]
+    if not matches:
+        return None
+    return sorted(matches, key=lambda p: str(p.get("_order_intent_created_at") or ""), reverse=True)[0]
+
+
+def classify_orders(symbol: str, open_orders: list[dict[str, Any]]) -> dict[str, Any]:
+    rows = [x for x in open_orders if str(x.get("symbol") or "").upper() == symbol]
+    stop_orders = []
+    tp_orders = []
+    other_orders = []
+    for row in rows:
+        order_type = str(row.get("type") or row.get("origType") or row.get("orderType") or "")
+        reduce_only = bool(row.get("reduceOnly"))
+        if "STOP" in order_type:
+            stop_orders.append(row)
+        elif "TAKE_PROFIT" in order_type or reduce_only:
+            tp_orders.append(row)
+        else:
+            other_orders.append(row)
+    current_stop = None
+    for row in stop_orders:
+        trigger = row.get("stopPrice") or row.get("triggerPrice") or row.get("price")
+        if trigger not in (None, "", "0"):
+            current_stop = str(trigger)
+            break
+    return {
+        "stop_orders": stop_orders,
+        "tp_orders": tp_orders,
+        "other_orders": other_orders,
+        "stop_count": len(stop_orders),
+        "tp_count": len(tp_orders),
+        "other_count": len(other_orders),
+        "current_stop": current_stop,
+    }
+
+
+def lifecycle_state(plan: dict[str, Any] | None, position: dict[str, Any], protection: dict[str, Any]) -> tuple[str, list[str]]:
+    reasons = []
+    if plan is None:
+        return "UNMATCHED_EXCHANGE_POSITION", ["no_v4_plan_for_exchange_position"]
+    if protection.get("stop_count", 0) <= 0:
+        reasons.append("missing_stop_order")
+    if protection.get("tp_count", 0) <= 0:
+        reasons.append("missing_tp_order")
+    if reasons:
+        return "OPEN_UNPROTECTED", reasons
+    return "PROTECTED_OPEN", ["stop_and_tp_seen"]
+
+
+def build_state(position: dict[str, Any], plan: dict[str, Any] | None, open_orders: list[dict[str, Any]]) -> dict[str, Any]:
+    symbol = str(position.get("symbol") or "").upper()
+    amount = dec(position.get("positionAmt"))
+    side = side_from_amt(amount)
+    protection = classify_orders(symbol, open_orders)
+    if protection.get("current_stop") is None and plan:
+        protection["current_stop"] = str(plan.get("stop") or "")
+    state, reasons = lifecycle_state(plan, position, protection)
+    plan_snapshot = dict(plan or {})
+    if plan_snapshot and "initial_stop" not in plan_snapshot:
+        plan_snapshot["initial_stop"] = plan_snapshot.get("stop")
+    recovered = bool(plan_snapshot.get("_recovered_from_order_intent"))
+    if recovered and "recovered_plan_source" not in plan_snapshot:
+        plan_snapshot["recovered_plan_source"] = "runtime/order_intents.jsonl"
+    if recovered and state == "PROTECTED_OPEN":
+        reasons = ["stop_and_tp_seen", "plan_recovered_from_order_intent"]
+    return {
+        "updated_at": utc_now(),
+        "version": "execution_v4_lifecycle_reconcile_v1",
+        "state": state,
+        "state_reasons": reasons,
+        "position_open": True,
+        "symbol": symbol,
+        "engine": plan_snapshot.get("engine"),
+        "timeframe": plan_snapshot.get("timeframe"),
+        "side": side,
+        "position": {
+            "symbol": symbol,
+            "side": side,
+            "positionAmt": str(position.get("positionAmt")),
+            "entryPrice": str(position.get("entryPrice")),
+            "markPrice": str(position.get("markPrice")),
+            "unRealizedProfit": str(position.get("unRealizedProfit")),
+            "leverage": position.get("leverage"),
+            "marginType": position.get("marginType"),
+            "notional": position.get("notional"),
+        },
+        "plan_snapshot": plan_snapshot,
+        "protection": protection,
+        "execution_ready": False,
+        "apply_stop_update": False,
+    }
+
+
+def read_exchange(settings: dict[str, Any]) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+    if not settings.get("private_read_enabled", True):
+        return [], [], {"ok": False, "reason": "private_read_disabled"}
+    client = BinanceClient(settings)
+    if not client.has_credentials():
+        return [], [], {"ok": False, "reason": "missing_binance_api_credentials", "env_file": settings.get("env_file")}
+    pos_res = client.position_risk()
+    order_res = client.open_orders()
+    algo_res = client.open_algo_orders()
+    positions = pos_res.get("data") if pos_res.get("ok") and isinstance(pos_res.get("data"), list) else []
+    open_orders = order_res.get("data") if order_res.get("ok") and isinstance(order_res.get("data"), list) else []
+    algo_orders = algo_res.get("data") if algo_res.get("ok") and isinstance(algo_res.get("data"), list) else []
+    open_positions = [p for p in positions if dec(p.get("positionAmt")) != 0]
+    return open_positions, open_orders + algo_orders, {
+        "position_risk": {"ok": pos_res.get("ok"), "http_status": pos_res.get("http_status"), "error": pos_res.get("error")},
+        "open_orders": {"ok": order_res.get("ok"), "http_status": order_res.get("http_status"), "error": order_res.get("error")},
+        "open_algo_orders": {"ok": algo_res.get("ok"), "http_status": algo_res.get("http_status"), "error": algo_res.get("error")},
+    }
+
+
+def main() -> int:
+    settings = read_json(ROOT / "config" / "settings.json", {})
+    lifecycle_cfg = settings.get("lifecycle") or {}
+    runtime = Path(settings.get("runtime_dir") or ROOT / "runtime")
+    reports = Path(settings.get("reports_dir") or ROOT / "reports")
+    positions_dir = Path(lifecycle_cfg.get("positions_dir") or runtime / "positions")
+    state_path = Path(lifecycle_cfg.get("state_path") or runtime / "positions_state.json")
+    report_path = Path(lifecycle_cfg.get("report_path") or reports / "latest_lifecycle_reconcile.json")
+
+    plans = load_plans(settings)
+    intent_plans = load_intent_plans(runtime)
+    positions, open_orders, exchange_status = read_exchange(settings)
+    states = []
+    for position in positions:
+        plan = find_plan(position, plans)
+        if plan is None:
+            plan = find_recovered_intent_plan(position, intent_plans)
+        state = build_state(position, plan, open_orders)
+        states.append(state)
+        atomic_write(positions_dir / state["symbol"] / "state.json", state)
+
+    report = {
+        "updated_at": utc_now(),
+        "version": "execution_v4_lifecycle_reconcile_v1",
+        "mode": settings.get("mode"),
+        "environment": settings.get("environment"),
+        "base_url": settings.get("base_url"),
+        "private_read_enabled": settings.get("private_read_enabled"),
+        "order_submit_enabled": settings.get("order_submit_enabled"),
+        "apply_stop_update_enabled": settings.get("apply_stop_update_enabled"),
+        "exchange_status": exchange_status,
+        "plan_count": len(plans),
+        "intent_plan_count": len(intent_plans),
+        "open_position_count": len(positions),
+        "open_order_count": len(open_orders),
+        "open_orders": open_orders,
+        "tracked_count": len(states),
+        "positions": states,
+    }
+    atomic_write(state_path, {"updated_at": report["updated_at"], "positions": states})
+    atomic_write(runtime / "lifecycle_reconcile.json", report)
+    atomic_write(report_path, report)
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

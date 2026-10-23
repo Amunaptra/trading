@@ -1,0 +1,50 @@
+{
+  "app_name": "trading-successor",
+  "custom_app": true,
+  "custom_compose_config": {
+    "services": {
+      "capture": {
+        "image": "trading-runtime:20260902",
+        "pull_policy": "never",
+        "restart": "unless-stopped",
+        "working_dir": "/srv/ai-server/trading",
+        "command": ["python3", "-m", "research_lab.cpc_successor_v1.run_forward_capture", "--continuous"],
+        "environment": {"PYTHONDONTWRITEBYTECODE": "1", "PYTHONUNBUFFERED": "1"},
+        "mem_limit": "384m",
+        "cpus": 1,
+        "pids_limit": 64,
+        "read_only": true,
+        "tmpfs": ["/tmp:rw,noexec,nosuid,size=128m,mode=1777"],
+        "volumes": [
+          "/mnt/SlotEng/Project/trading:/srv/ai-server/trading:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/runtime:/srv/ai-server/trading/research_lab/runtime:rw",
+          "/mnt/SlotEng/Project/trading/data_lake/cpc_successor:/srv/ai-server/trading/data_lake/cpc_successor:rw"
+        ],
+        "logging": {"driver": "json-file", "options": {"max-size": "10m", "max-file": "3"}},
+        "security_opt": ["no-new-privileges:true"],
+        "cap_drop": ["ALL"]
+      },
+      "sweep": {
+        "image": "trading-runtime:20260902",
+        "pull_policy": "never",
+        "restart": "unless-stopped",
+        "working_dir": "/srv/ai-server/trading",
+        "command": ["python3", "-m", "research_lab.cpc_successor_v1.run_sweep_worker"],
+        "environment": {"PYTHONDONTWRITEBYTECODE": "1", "PYTHONUNBUFFERED": "1", "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1"},
+        "mem_limit": "512m",
+        "cpus": 2,
+        "pids_limit": 64,
+        "read_only": true,
+        "tmpfs": ["/tmp:rw,noexec,nosuid,size=128m,mode=1777"],
+        "volumes": [
+          "/mnt/SlotEng/Project/trading:/srv/ai-server/trading:ro",
+          "/mnt/SlotEng/Project/trading/research_lab/runtime:/srv/ai-server/trading/research_lab/runtime:rw",
+          "/mnt/SlotEng/Project/trading/data_lake/cpc_successor/selection_audit:/srv/ai-server/trading/data_lake/cpc_successor/selection_audit:rw"
+        ],
+        "logging": {"driver": "json-file", "options": {"max-size": "10m", "max-file": "3"}},
+        "security_opt": ["no-new-privileges:true"],
+        "cap_drop": ["ALL"]
+      }
+    }
+  }
+}

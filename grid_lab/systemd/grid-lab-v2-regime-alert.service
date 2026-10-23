@@ -1,0 +1,9 @@
+[Unit]
+Description=Grid Lab V2 neutral-regime Telegram early warning
+After=network-online.target grid-lab-live-tracker-v2.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading/grid_lab
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/scripts/send_grid_v2_regime_alert_once.py

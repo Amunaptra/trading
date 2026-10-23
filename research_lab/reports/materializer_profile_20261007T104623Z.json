@@ -1,0 +1,100 @@
+{
+  "elapsed_seconds": 1.820543310022913,
+  "result": {
+    "status": "ok",
+    "rows": 153,
+    "source_sha256": "2e5dd5c67ff1f9d5c85bcda0bd1668e7672e3d2ce069c776a778798f4b00d1ca",
+    "database": "/srv/ai-server/trading/data_lake/duckdb/trading_research.duckdb",
+    "report": "/srv/ai-server/trading/research_lab/reports/v4_closed_trades_db_read_model.json",
+    "parity": {
+      "count_match": true,
+      "outcome_match": true,
+      "latest_20_match": true,
+      "net_pnl_match": true,
+      "full_payload_match": true
+    },
+    "changed_rows": 0,
+    "removed_rows": 0,
+    "reordered_rows": 0,
+    "database_write_performed": false
+  },
+  "timings": [
+    {
+      "method": "connect",
+      "seconds": 0.04645456199068576
+    },
+    {
+      "method": "execute",
+      "label": "CREATE SCHEMA IF NOT EXISTS",
+      "seconds": 0.00043288199231028557
+    },
+    {
+      "method": "execute",
+      "label": "CREATE TABLE IF NOT EXISTS",
+      "seconds": 0.000498715991852805
+    },
+    {
+      "method": "execute",
+      "label": "CREATE TABLE IF NOT EXISTS",
+      "seconds": 0.0002864150155801326
+    },
+    {
+      "method": "execute",
+      "label": "BEGIN TRANSACTION",
+      "seconds": 0.00013338899589143693
+    },
+    {
+      "method": "execute",
+      "label": "SELECT trade_key, source_ordinal, payload_json FROM",
+      "seconds": 0.5059748839994427
+    },
+    {
+      "method": "fetchall",
+      "label": "fetchall",
+      "seconds": 0.0007898729818407446
+    },
+    {
+      "method": "execute",
+      "label": "SELECT source_path, source_sha256, source_bytes, source_rows",
+      "seconds": 1.0037586010002997
+    },
+    {
+      "method": "fetchall",
+      "label": "fetchall",
+      "seconds": 5.119500565342605e-05
+    },
+    {
+      "method": "execute",
+      "label": "SELECT table_name FROM information_schema.views WHERE",
+      "seconds": 0.02018974398379214
+    },
+    {
+      "method": "fetchall",
+      "label": "fetchall",
+      "seconds": 4.4401007471606135e-05
+    },
+    {
+      "method": "execute",
+      "label": "COMMIT",
+      "seconds": 0.0002732480061240494
+    },
+    {
+      "method": "execute",
+      "label": "SELECT trade_key, payload_json, materialized_at FROM",
+      "seconds": 0.038270182005362585
+    },
+    {
+      "method": "fetchall",
+      "label": "fetchall",
+      "seconds": 0.0005921690026298165
+    },
+    {
+      "method": "close",
+      "label": "close",
+      "seconds": 0.1649535629840102
+    }
+  ],
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "normal_db_materialization": true
+}

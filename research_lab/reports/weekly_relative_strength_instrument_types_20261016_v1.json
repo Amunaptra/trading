@@ -1,0 +1,4170 @@
+{
+  "captured_at": "2026-10-16T10:08:27.265786+00:00",
+  "coverage_sha256": "643d6b720fe82317445563ef3b9f8c307d765030788bdbeeb791c3c158e39512",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "historical_membership_proved": false,
+  "implementation_sha256": "ad2db1817bde5ecf5055ea9c9448faa9690ac510f9c26fe247752b2f206bd441",
+  "later_snapshot_path": "data_lake/market_state/binance_usdm/exchange_info/date=2026-09-10/observations.jsonl",
+  "leg_reference_type_counts": {
+    "COIN": 232,
+    "COMMODITY": 20,
+    "EQUITY": 8
+  },
+  "returns_or_pnl_evaluated": false,
+  "rows": [
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1738138500000,
+        "status": "TRADING",
+        "symbol": "VVVUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "VVVUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683244800000,
+        "status": "TRADING",
+        "symbol": "1000PEPEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1594371600000,
+        "status": "TRADING",
+        "symbol": "DOGEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1755937800000,
+        "status": "TRADING",
+        "symbol": "WLFIUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "WLFIUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1767780000000,
+        "status": "TRADING",
+        "symbol": "XAGUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "long",
+      "symbol": "XAGUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1761733800000,
+        "status": "TRADING",
+        "symbol": "KITEUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "KITEUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1733497200000,
+        "status": "TRADING",
+        "symbol": "ORCAUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737118800000,
+        "status": "TRADING",
+        "symbol": "ARCUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ARCUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1576745700000,
+        "status": "TRADING",
+        "symbol": "BCHUSDT",
+        "underlyingSubType": [
+          "Payment"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683244800000,
+        "status": "TRADING",
+        "symbol": "1000PEPEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1767780000000,
+        "status": "TRADING",
+        "symbol": "XAGUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "long",
+      "symbol": "XAGUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602748800000,
+        "status": "TRADING",
+        "symbol": "NEARUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1598079600000,
+        "status": "TRADING",
+        "symbol": "DOTUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1750939200000,
+        "status": "TRADING",
+        "symbol": "SAHARAUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SAHARAUSDT"
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1738138500000,
+        "status": "TRADING",
+        "symbol": "VVVUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "VVVUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1767780000000,
+        "status": "TRADING",
+        "symbol": "XAGUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAGUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1750939200000,
+        "status": "TRADING",
+        "symbol": "SAHARAUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SAHARAUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580457600000,
+        "status": "TRADING",
+        "symbol": "ADAUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683244800000,
+        "status": "TRADING",
+        "symbol": "1000PEPEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1772181900000,
+        "status": "TRADING",
+        "symbol": "ROBOUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ROBOUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602748800000,
+        "status": "TRADING",
+        "symbol": "NEARUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1761733800000,
+        "status": "TRADING",
+        "symbol": "KITEUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "KITEUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1735558200000,
+        "status": "TRADING",
+        "symbol": "PHAUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "PHAUSDT"
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1759735800000,
+        "status": "TRADING",
+        "symbol": "LYNUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "LYNUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602828000000,
+        "status": "TRADING",
+        "symbol": "FILUSDT",
+        "underlyingSubType": [
+          "Storage"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "FILUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1767780000000,
+        "status": "TRADING",
+        "symbol": "XAGUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAGUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1743071400000,
+        "status": "TRADING",
+        "symbol": "PAXGUSDT",
+        "underlyingSubType": [
+          "RWA"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "PAXGUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1765440300000,
+        "status": "TRADING",
+        "symbol": "XAUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAUUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737205200000,
+        "status": "TRADING",
+        "symbol": "TRUMPUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TRUMPUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1727701200000,
+        "status": "SETTLING",
+        "symbol": "COSUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "COSUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634900000,
+        "status": "TRADING",
+        "symbol": "BANANAS31USDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BANANAS31USDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712845800000,
+        "status": "TRADING",
+        "symbol": "TAOUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737713700000,
+        "status": "TRADING",
+        "symbol": "PIPPINUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "PIPPINUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737205200000,
+        "status": "TRADING",
+        "symbol": "TRUMPUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TRUMPUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1767780000000,
+        "status": "TRADING",
+        "symbol": "XAGUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAGUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683072000000,
+        "status": "TRADING",
+        "symbol": "SUIUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1765440300000,
+        "status": "TRADING",
+        "symbol": "XAUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAUUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1598079600000,
+        "status": "TRADING",
+        "symbol": "DOTUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1759735800000,
+        "status": "TRADING",
+        "symbol": "LYNUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LYNUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1748601000000,
+        "status": "TRADING",
+        "symbol": "HYPEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HYPEUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737713700000,
+        "status": "TRADING",
+        "symbol": "PIPPINUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "PIPPINUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1770648600000,
+        "status": "TRADING",
+        "symbol": "CRCLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "short",
+      "symbol": "CRCLUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1598079600000,
+        "status": "TRADING",
+        "symbol": "DOTUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1594371600000,
+        "status": "TRADING",
+        "symbol": "DOGEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742561100000,
+        "status": "TRADING",
+        "symbol": "BRUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BRUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712845800000,
+        "status": "TRADING",
+        "symbol": "TAOUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1581408300000,
+        "status": "TRADING",
+        "symbol": "ONTUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ONTUSDT"
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752570000000,
+        "status": "TRADING",
+        "symbol": "CUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "CUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737713700000,
+        "status": "TRADING",
+        "symbol": "PIPPINUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "PIPPINUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1765364400000,
+        "status": "TRADING",
+        "symbol": "NIGHTUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "NIGHTUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1748601000000,
+        "status": "TRADING",
+        "symbol": "HYPEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "HYPEUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1581408300000,
+        "status": "TRADING",
+        "symbol": "ONTUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ONTUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1773928800000,
+        "status": "TRADING",
+        "symbol": "EDGEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "EDGEUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1759305600000,
+        "status": "TRADING",
+        "symbol": "NOMUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "NOMUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1746016200000,
+        "status": "TRADING",
+        "symbol": "AIOTUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "AIOTUSDT"
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1736416800000,
+        "status": "SETTLING",
+        "symbol": "DUSDT",
+        "underlyingSubType": [
+          "Metaverse"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "DUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760712300000,
+        "status": "TRADING",
+        "symbol": "RIVERUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "RIVERUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712845800000,
+        "status": "TRADING",
+        "symbol": "TAOUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034000000,
+        "status": "TRADING",
+        "symbol": "CLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "CLUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034600000,
+        "status": "TRADING",
+        "symbol": "BZUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "BZUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580457600000,
+        "status": "TRADING",
+        "symbol": "ADAUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1601362800000,
+        "status": "TRADING",
+        "symbol": "ENJUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ENJUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760958000000,
+        "status": "TRADING",
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+        "underlyingSubType": [
+          "Chinese"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1765726200000,
+        "status": "TRADING",
+        "symbol": "RAVEUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "RAVEUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1765726200000,
+        "status": "TRADING",
+        "symbol": "RAVEUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "RAVEUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1758619800000,
+        "status": "TRADING",
+        "symbol": "BLESSUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BLESSUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742634000000,
+        "status": "TRADING",
+        "symbol": "SIRENUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SIRENUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034000000,
+        "status": "TRADING",
+        "symbol": "CLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "CLUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1601362800000,
+        "status": "TRADING",
+        "symbol": "ENJUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ENJUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1735906500000,
+        "status": "TRADING",
+        "symbol": "BIOUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BIOUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1699360200000,
+        "status": "TRADING",
+        "symbol": "ORDIUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ORDIUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1675407600000,
+        "status": "SETTLING",
+        "symbol": "HIGHUSDT",
+        "underlyingSubType": [
+          "Metaverse"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HIGHUSDT"
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760958000000,
+        "status": "TRADING",
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+        "underlyingSubType": [
+          "Chinese"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1763119800000,
+        "status": "TRADING",
+        "symbol": "PIEVERSEUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "PIEVERSEUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760958000000,
+        "status": "TRADING",
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+        "underlyingSubType": [
+          "Chinese"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1737205200000,
+        "status": "TRADING",
+        "symbol": "TRUMPUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TRUMPUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1767780000000,
+        "status": "TRADING",
+        "symbol": "XAGUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAGUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1765440300000,
+        "status": "TRADING",
+        "symbol": "XAUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAUUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1647500400000,
+        "status": "TRADING",
+        "symbol": "APEUSDT",
+        "underlyingSubType": [
+          "NFT"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "APEUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1733497200000,
+        "status": "TRADING",
+        "symbol": "ORCAUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1750150800000,
+        "status": "TRADING",
+        "symbol": "SPKUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SPKUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1776323700000,
+        "status": "TRADING",
+        "symbol": "CHIPUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "CHIPUSDT"
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1774439100000,
+        "status": "TRADING",
+        "symbol": "BSBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BSBUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1776323700000,
+        "status": "TRADING",
+        "symbol": "CHIPUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "CHIPUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760700600000,
+        "status": "TRADING",
+        "symbol": "ZBTUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZBTUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1600066800000,
+        "status": "TRADING",
+        "symbol": "SOLUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1578298800000,
+        "status": "TRADING",
+        "symbol": "XRPUSDT",
+        "underlyingSubType": [
+          "Payment"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1581321600000,
+        "status": "TRADING",
+        "symbol": "BNBUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1735906500000,
+        "status": "TRADING",
+        "symbol": "BIOUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BIOUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1757673000000,
+        "status": "TRADING",
+        "symbol": "UBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "UBUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1747129500000,
+        "status": "TRADING",
+        "symbol": "SKYAIUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SKYAIUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760711400000,
+        "status": "TRADING",
+        "symbol": "LABUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LABUSDT"
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1747931400000,
+        "status": "TRADING",
+        "symbol": "BUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1774439100000,
+        "status": "TRADING",
+        "symbol": "BSBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BSBUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034600000,
+        "status": "TRADING",
+        "symbol": "BZUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "BZUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034000000,
+        "status": "TRADING",
+        "symbol": "CLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "CLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1765440300000,
+        "status": "TRADING",
+        "symbol": "XAUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "XAUUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1574840700000,
+        "status": "TRADING",
+        "symbol": "ETHUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ETHUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683072000000,
+        "status": "TRADING",
+        "symbol": "SUIUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1705755600000,
+        "status": "TRADING",
+        "symbol": "ONDOUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ONDOUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1709296200000,
+        "status": "SETTLING",
+        "symbol": "TONUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TONUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1724675400000,
+        "status": "TRADING",
+        "symbol": "DOGSUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "DOGSUSDT"
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760711400000,
+        "status": "TRADING",
+        "symbol": "LABUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LABUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1709296200000,
+        "status": "SETTLING",
+        "symbol": "TONUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TONUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683072000000,
+        "status": "TRADING",
+        "symbol": "SUIUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683244800000,
+        "status": "TRADING",
+        "symbol": "1000PEPEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1777472100000,
+        "status": "TRADING",
+        "symbol": "AIGENSYNUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "AIGENSYNUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1600066800000,
+        "status": "TRADING",
+        "symbol": "SOLUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712658600000,
+        "status": "TRADING",
+        "symbol": "SAGAUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SAGAUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034000000,
+        "status": "TRADING",
+        "symbol": "CLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "long",
+      "symbol": "CLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1748601000000,
+        "status": "TRADING",
+        "symbol": "HYPEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HYPEUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1660633200000,
+        "status": "TRADING",
+        "symbol": "INJUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "INJUSDT"
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1778141700000,
+        "status": "TRADING",
+        "symbol": "BILLUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BILLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1778141700000,
+        "status": "TRADING",
+        "symbol": "BILLUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BILLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034000000,
+        "status": "TRADING",
+        "symbol": "CLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "CLUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034600000,
+        "status": "TRADING",
+        "symbol": "BZUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "BZUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1709296200000,
+        "status": "SETTLING",
+        "symbol": "TONUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TONUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1594371600000,
+        "status": "TRADING",
+        "symbol": "DOGEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1726749000000,
+        "status": "TRADING",
+        "symbol": "FIDAUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "FIDAUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602748800000,
+        "status": "TRADING",
+        "symbol": "NEARUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1774439100000,
+        "status": "TRADING",
+        "symbol": "BSBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BSBUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1759230000000,
+        "status": "TRADING",
+        "symbol": "EDENUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "EDENUSDT"
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762949700000,
+        "status": "TRADING",
+        "symbol": "BEATUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1753783200000,
+        "status": "TRADING",
+        "symbol": "ESPORTSUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ESPORTSUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1774439100000,
+        "status": "TRADING",
+        "symbol": "BSBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BSBUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1766312100000,
+        "status": "TRADING",
+        "symbol": "GUAUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "GUAUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683072000000,
+        "status": "TRADING",
+        "symbol": "SUIUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1690200000000,
+        "status": "TRADING",
+        "symbol": "WLDUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775568600000,
+        "status": "TRADING",
+        "symbol": "MUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "long",
+      "symbol": "MUUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1579507200000,
+        "status": "TRADING",
+        "symbol": "XLMUSDT",
+        "underlyingSubType": [
+          "Layer-2"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "XLMUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760711400000,
+        "status": "TRADING",
+        "symbol": "LABUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LABUSDT"
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762869600000,
+        "status": "TRADING",
+        "symbol": "ALLOUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ALLOUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580457600000,
+        "status": "TRADING",
+        "symbol": "ADAUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1579507200000,
+        "status": "TRADING",
+        "symbol": "XLMUSDT",
+        "underlyingSubType": [
+          "Layer-2"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "XLMUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1600066800000,
+        "status": "TRADING",
+        "symbol": "SOLUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683244800000,
+        "status": "TRADING",
+        "symbol": "1000PEPEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762869600000,
+        "status": "TRADING",
+        "symbol": "ALLOUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ALLOUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1690200000000,
+        "status": "TRADING",
+        "symbol": "WLDUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760711400000,
+        "status": "TRADING",
+        "symbol": "LABUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LABUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1778853900000,
+        "status": "TRADING",
+        "symbol": "MRVLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "long",
+      "symbol": "MRVLUSDT"
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1750843800000,
+        "status": "TRADING",
+        "symbol": "HUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1750843800000,
+        "status": "TRADING",
+        "symbol": "HUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "HUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1753783200000,
+        "status": "TRADING",
+        "symbol": "ESPORTSUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ESPORTSUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034000000,
+        "status": "TRADING",
+        "symbol": "CLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "CLUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775034600000,
+        "status": "TRADING",
+        "symbol": "BZUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "COMMODITY"
+      },
+      "side": "short",
+      "symbol": "BZUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1779338700000,
+        "status": "TRADING",
+        "symbol": "SPCXUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "short",
+      "symbol": "SPCXUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775568600000,
+        "status": "TRADING",
+        "symbol": "MUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "long",
+      "symbol": "MUUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775569200000,
+        "status": "TRADING",
+        "symbol": "SNDKUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "long",
+      "symbol": "SNDKUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1778853600000,
+        "status": "TRADING",
+        "symbol": "SOXLUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "long",
+      "symbol": "SOXLUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752570900000,
+        "status": "TRADING",
+        "symbol": "VELVETUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "VELVETUSDT"
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762949700000,
+        "status": "TRADING",
+        "symbol": "BEATUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762949700000,
+        "status": "TRADING",
+        "symbol": "BEATUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1750843800000,
+        "status": "TRADING",
+        "symbol": "HUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "HUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1753783200000,
+        "status": "TRADING",
+        "symbol": "ESPORTSUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ESPORTSUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712845800000,
+        "status": "TRADING",
+        "symbol": "TAOUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1780582500000,
+        "status": "TRADING",
+        "symbol": "BTWUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BTWUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "TRADIFI_PERPETUAL",
+        "onboardDate": 1775568600000,
+        "status": "TRADING",
+        "symbol": "MUUSDT",
+        "underlyingSubType": [
+          "TradFi"
+        ],
+        "underlyingType": "EQUITY"
+      },
+      "side": "long",
+      "symbol": "MUUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1579507200000,
+        "status": "TRADING",
+        "symbol": "XLMUSDT",
+        "underlyingSubType": [
+          "Layer-2"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "XLMUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1690200000000,
+        "status": "TRADING",
+        "symbol": "WLDUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1774439100000,
+        "status": "TRADING",
+        "symbol": "BSBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BSBUSDT"
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760711400000,
+        "status": "TRADING",
+        "symbol": "LABUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LABUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1690200000000,
+        "status": "TRADING",
+        "symbol": "WLDUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1757673000000,
+        "status": "TRADING",
+        "symbol": "UBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "UBUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683244800000,
+        "status": "TRADING",
+        "symbol": "1000PEPEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "1000PEPEUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602748800000,
+        "status": "TRADING",
+        "symbol": "NEARUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602831600000,
+        "status": "TRADING",
+        "symbol": "AAVEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1739437200000,
+        "status": "TRADING",
+        "symbol": "HEIUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HEIUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762949700000,
+        "status": "TRADING",
+        "symbol": "BEATUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1723811400000,
+        "status": "TRADING",
+        "symbol": "SYNUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SYNUSDT"
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752570900000,
+        "status": "TRADING",
+        "symbol": "VELVETUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "VELVETUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752570900000,
+        "status": "TRADING",
+        "symbol": "VELVETUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "VELVETUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1690200000000,
+        "status": "TRADING",
+        "symbol": "WLDUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602831600000,
+        "status": "TRADING",
+        "symbol": "AAVEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1723811400000,
+        "status": "TRADING",
+        "symbol": "SYNUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SYNUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712061000000,
+        "status": "TRADING",
+        "symbol": "ENAUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ENAUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580457600000,
+        "status": "TRADING",
+        "symbol": "ADAUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752575400000,
+        "status": "TRADING",
+        "symbol": "TACUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TACUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1749645000000,
+        "status": "TRADING",
+        "symbol": "TAIKOUSDT",
+        "underlyingSubType": [
+          "Layer-2"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TAIKOUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1727353800000,
+        "status": "TRADING",
+        "symbol": "HMSTRUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HMSTRUSDT"
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1710351000000,
+        "status": "SETTLING",
+        "symbol": "VANRYUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "VANRYUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760711400000,
+        "status": "TRADING",
+        "symbol": "LABUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "LABUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752575400000,
+        "status": "TRADING",
+        "symbol": "TACUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TACUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1747931400000,
+        "status": "TRADING",
+        "symbol": "BUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580457600000,
+        "status": "TRADING",
+        "symbol": "ADAUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1600844400000,
+        "status": "TRADING",
+        "symbol": "AVAXUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1600412400000,
+        "status": "TRADING",
+        "symbol": "UNIUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1598252400000,
+        "status": "TRADING",
+        "symbol": "SKLUSDT",
+        "underlyingSubType": [
+          "Layer-2"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SKLUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1675148400000,
+        "status": "TRADING",
+        "symbol": "TUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TUSDT"
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1735039800000,
+        "status": "TRADING",
+        "symbol": "DEXEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1734521400000,
+        "status": "TRADING",
+        "symbol": "LUMIAUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "LUMIAUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1675148400000,
+        "status": "TRADING",
+        "symbol": "TUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1691496000000,
+        "status": "TRADING",
+        "symbol": "DODOXUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "DODOXUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1755855000000,
+        "status": "TRADING",
+        "symbol": "XPLUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "XPLUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1718893800000,
+        "status": "TRADING",
+        "symbol": "ZROUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZROUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1702893600000,
+        "status": "TRADING",
+        "symbol": "ACEUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ACEUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1754404200000,
+        "status": "TRADING",
+        "symbol": "TOWNSUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TOWNSUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1753442100000,
+        "status": "TRADING",
+        "symbol": "TAGUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TAGUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1758285000000,
+        "status": "TRADING",
+        "symbol": "TRADOORUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TRADOORUSDT"
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1747931400000,
+        "status": "TRADING",
+        "symbol": "BUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1735039800000,
+        "status": "TRADING",
+        "symbol": "DEXEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1697891400000,
+        "status": "TRADING",
+        "symbol": "RIFUSDT",
+        "underlyingSubType": [
+          "Storage"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "RIFUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1580889600000,
+        "status": "TRADING",
+        "symbol": "ZECUSDT",
+        "underlyingSubType": [
+          "PoW"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ZECUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1602748800000,
+        "status": "TRADING",
+        "symbol": "NEARUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "NEARUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1683072000000,
+        "status": "TRADING",
+        "symbol": "SUIUSDT",
+        "underlyingSubType": [
+          "Layer-1"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1753783200000,
+        "status": "TRADING",
+        "symbol": "ESPORTSUSDT",
+        "underlyingSubType": [
+          "Gaming"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ESPORTSUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1620630000000,
+        "status": "TRADING",
+        "symbol": "1000SHIBUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "1000SHIBUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1758889800000,
+        "status": "TRADING",
+        "symbol": "AKEUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "AKEUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1745001000000,
+        "status": "TRADING",
+        "symbol": "BANKUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BANKUSDT"
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760365800000,
+        "status": "TRADING",
+        "symbol": "EULUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "EULUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1745001000000,
+        "status": "TRADING",
+        "symbol": "BANKUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BANKUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760365800000,
+        "status": "TRADING",
+        "symbol": "EULUSDT",
+        "underlyingSubType": [],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "EULUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1735039800000,
+        "status": "TRADING",
+        "symbol": "DEXEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1740056400000,
+        "status": "TRADING",
+        "symbol": "KAITOUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1748601000000,
+        "status": "TRADING",
+        "symbol": "HYPEUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "HYPEUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1760003100000,
+        "status": "TRADING",
+        "symbol": "GIGGLEUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "GIGGLEUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1615273200000,
+        "status": "TRADING",
+        "symbol": "COTIUSDT",
+        "underlyingSubType": [
+          "Payment"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "COTIUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1761294600000,
+        "status": "TRADING",
+        "symbol": "ONUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "ONUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1733832900000,
+        "status": "TRADING",
+        "symbol": "KOMAUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "KOMAUSDT"
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1758619800000,
+        "status": "TRADING",
+        "symbol": "BLESSUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BLESSUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1758619800000,
+        "status": "TRADING",
+        "symbol": "BLESSUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BLESSUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1757673000000,
+        "status": "TRADING",
+        "symbol": "UBUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "UBUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1745001000000,
+        "status": "TRADING",
+        "symbol": "BANKUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BANKUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1578298800000,
+        "status": "TRADING",
+        "symbol": "XRPUSDT",
+        "underlyingSubType": [
+          "Payment"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1712061000000,
+        "status": "TRADING",
+        "symbol": "ENAUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "ENAUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1739437200000,
+        "status": "TRADING",
+        "symbol": "HEIUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HEIUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1695904200000,
+        "status": "TRADING",
+        "symbol": "BICOUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "BICOUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1747129500000,
+        "status": "TRADING",
+        "symbol": "SKYAIUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "SKYAIUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1765537200000,
+        "status": "TRADING",
+        "symbol": "CYSUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "CYSUSDT"
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742461200000,
+        "status": "TRADING",
+        "symbol": "TUTUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "TUTUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1762949700000,
+        "status": "TRADING",
+        "symbol": "BEATUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BEATUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742461200000,
+        "status": "TRADING",
+        "symbol": "TUTUSDT",
+        "underlyingSubType": [
+          "Meme"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "TUTUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1742218200000,
+        "status": "TRADING",
+        "symbol": "BMTUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "BMTUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1740056400000,
+        "status": "TRADING",
+        "symbol": "KAITOUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1765537200000,
+        "status": "TRADING",
+        "symbol": "CYSUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "short",
+      "symbol": "CYSUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1756441800000,
+        "status": "TRADING",
+        "symbol": "HEMIUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "HEMIUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1690200000000,
+        "status": "TRADING",
+        "symbol": "WLDUSDT",
+        "underlyingSubType": [
+          "AI"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1579248000000,
+        "status": "TRADING",
+        "symbol": "LINKUSDT",
+        "underlyingSubType": [
+          "Infrastructure"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1752570900000,
+        "status": "TRADING",
+        "symbol": "VELVETUSDT",
+        "underlyingSubType": [
+          "DeFi"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "VELVETUSDT"
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "historical_type_proved": false,
+      "later_snapshot_instrument": {
+        "contractType": "PERPETUAL",
+        "onboardDate": 1758889800000,
+        "status": "TRADING",
+        "symbol": "AKEUSDT",
+        "underlyingSubType": [
+          "Alpha"
+        ],
+        "underlyingType": "COIN"
+      },
+      "side": "long",
+      "symbol": "AKEUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "runtime_writes": 0,
+  "selection_changed": false,
+  "snapshot_market_environment": "binance_usdm_public",
+  "snapshot_received_at_ms": 1789077378802,
+  "snapshot_record_sha256": "df469d48e21131d3d51fa25becfea2dc1d72558f11a7e4fcbe9e5239ff68e568",
+  "snapshot_source": "https://fapi.binance.com/fapi/v1/exchangeInfo"
+}

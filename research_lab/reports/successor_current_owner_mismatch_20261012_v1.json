@@ -1,0 +1,148 @@
+{
+  "canonical_sha256": "a14fa2a02470fedd17f2b06e2e68e5ad022647d1c03a7b6e12db941876af965b",
+  "canonical_updated_at": "2026-10-12T16:16:37.114034+00:00",
+  "captured_at": "2026-10-12T16:16:43.046560+00:00",
+  "eligible_count": 248,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "mismatches": [
+    {
+      "allocation": {
+        "entry_bound": "0.114198525696493875",
+        "side": "long",
+        "status": "RESERVED",
+        "symbol": "LUMIAUSDT",
+        "verified_protection": [
+          {
+            "actualOrderId": "",
+            "actualQty": "0.0",
+            "algoId": 1000000237713476,
+            "algoStatus": "NEW",
+            "algoType": "CONDITIONAL",
+            "clientAlgoId": "v4pl_8748d06073a233f81b1581ba",
+            "closePosition": false,
+            "createTime": 1791781006546,
+            "goodTillDate": 0,
+            "icebergQuantity": null,
+            "isActivated": false,
+            "orderType": "STOP_MARKET",
+            "positionSide": "BOTH",
+            "price": "0.0",
+            "priceMatch": "NONE",
+            "priceProtect": false,
+            "quantity": "132.4",
+            "reduceOnly": true,
+            "selfTradePreventionMode": "EXPIRE_MAKER",
+            "side": "SELL",
+            "symbol": "LUMIAUSDT",
+            "timeInForce": "GTC",
+            "triggerPrice": "0.115",
+            "triggerTime": 0,
+            "updateTime": 1791781006546,
+            "workingType": "MARK_PRICE"
+          },
+          {
+            "actualOrderId": "",
+            "actualQty": "0.0",
+            "algoId": 1000000237699644,
+            "algoStatus": "NEW",
+            "algoType": "CONDITIONAL",
+            "clientAlgoId": "v4tp1_LUMIAUSDT_23eefdf5f880",
+            "closePosition": false,
+            "createTime": 1791780311210,
+            "goodTillDate": 0,
+            "icebergQuantity": null,
+            "isActivated": false,
+            "orderType": "TAKE_PROFIT_MARKET",
+            "positionSide": "BOTH",
+            "price": "0.0",
+            "priceMatch": "NONE",
+            "priceProtect": false,
+            "quantity": "132.4",
+            "reduceOnly": true,
+            "selfTradePreventionMode": "EXPIRE_MAKER",
+            "side": "SELL",
+            "symbol": "LUMIAUSDT",
+            "timeInForce": "GTC",
+            "triggerPrice": "0.1164",
+            "triggerTime": 0,
+            "updateTime": 1791780311210,
+            "workingType": "MARK_PRICE"
+          }
+        ]
+      },
+      "candidate": "e083d65c78faccd5ab425d9fc8e7cd29a12f213e000c782630f61cd7df1d3297",
+      "canonical": {
+        "closure_id": null,
+        "commission_usdt": "0.01521715",
+        "engine": "cpc_successor_entry_v2",
+        "entry_price": "0.1137663897280966767371601208",
+        "evaluation_eligible": true,
+        "evaluation_exclusion_reason": null,
+        "net_pnl_usdt": "0.29375285",
+        "qty": "132.4",
+        "realized_pnl_usdt": "0.30897000",
+        "source": null
+      },
+      "closed_at": "2026-10-12T04:59:00.066000+00:00",
+      "diff": {
+        "entry_price": {
+          "canonical": "0.1137663897280966767371601208",
+          "owner": "0.11376639"
+        }
+      },
+      "entry": {
+        "avgPrice": "0.11376639",
+        "clientOrderId": "csv2_e083d65c78faccd5ab425d9fc8e7cd",
+        "cumQuote": "15.06267000",
+        "executedQty": "132.4",
+        "orderId": 264532844,
+        "status": "EXPIRED",
+        "updateTime": 1791780307952
+      },
+      "exit_progress": {
+        "closure_ready": true,
+        "exit_orders": [
+          {
+            "avgPrice": "0.11610000",
+            "clientOrderId": "v4tp1_LUMIAUSDT_23eefdf5f880",
+            "closePosition": false,
+            "cumQuote": "15.37164000",
+            "executedQty": "132.4",
+            "goodTillDate": 0,
+            "orderId": 264539410,
+            "origQty": "132.4",
+            "origType": "MARKET",
+            "positionSide": "BOTH",
+            "price": "0.0000000",
+            "priceMatch": "NONE",
+            "priceProtect": false,
+            "reduceOnly": true,
+            "selfTradePreventionMode": "EXPIRE_MAKER",
+            "side": "SELL",
+            "status": "FILLED",
+            "stopPrice": "0.0000000",
+            "symbol": "LUMIAUSDT",
+            "time": 1791781140066,
+            "timeInForce": "GTC",
+            "type": "MARKET",
+            "updateTime": 1791781140066,
+            "workingType": "MARK_PRICE"
+          }
+        ],
+        "exited_quantity": "132.4",
+        "flat": true,
+        "original_quantity": "132.4",
+        "partial_exit": false,
+        "pending_child_order_ids": [],
+        "remaining_quantity": "0.0"
+      },
+      "ledger_state": "CLOSED",
+      "opened_at": "2026-10-12T04:45:07.952000+00:00",
+      "outcome": "tp1",
+      "side": "long",
+      "symbol": "LUMIAUSDT"
+    }
+  ],
+  "runtime_authority": "NONE"
+}

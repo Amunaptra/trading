@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "COVERAGE_PRIMITIVES_V2_20261002 CoverageResources SegmentedAuditWriter worker-integrated 232",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2334,
+  "matches": [
+    {
+      "score": 0.5449643731117249,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T16:32:40.158765+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-02 — Coverage32 primitives coded/tested; NOT worker-integrated/deployed\n\nNew inert CoverageResources/ReservedAuditQueue/OwnedPools, CoverageCohort,\nSegmen"
+    },
+    {
+      "score": 0.4681394696235657,
+      "source_path": "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditPlanV2_2.md",
+      "chunk_index": 0,
+      "updated_at": "2026-07-28T07:32:50.394084+00:00",
+      "text": "# Production Public Finality Audit V2.2\n\nStatus: COUNTERSIGNED_AWAITING_OPERATOR_SEAL\n\nAuthority: VALIDATION_ONLY\n\nStamp: NOT_PROMOTION_ELIGIBLE\n\n## Why This Exists\n\nThe sealed V2/V2.1/V2.1.1 coverage"
+    }
+  ]
+}

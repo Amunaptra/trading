@@ -1,0 +1,60 @@
+{
+  "deployment": {
+    "applied": true,
+    "applied_at_ms": 1791958872040,
+    "backup": "/srv/ai-server/trading/backups/profit_lock_fee_profile_20261014T062112Z",
+    "exchange_requests": 0,
+    "inherited_reservation_ids": [
+      "2d87f11984a12ebd0034f7c8b5f83a13257c3d66d4ae6c827b6bdc030b07a7d5",
+      "6ffbfa13ce59bf8300ece58f5ef24eb02ca059af81ba5f69a88213e377f3169f",
+      "c437374b59580b4a23ce7f08e65d828a9f31719c6d1effdfc60b119d14910115",
+      "d9de06b29b8680aef14df73c29e8e64a53036f4d75a9f77217a8321e126406e8"
+    ],
+    "new_sha256": "3f14b9e0de1a553aa39cfc5df9af08374d19440beffc0ffdc92191ec922cad01",
+    "old_sha256": "bafbb3b9ac6cd21c204cc0d38428e8ed908ac9d551fbf16062335f497f082ae4",
+    "restarted": false,
+    "rollback": false,
+    "unchanged_pins": {
+      "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+      "execution_layer_v4/src/successor_batch_v2.py": "0af5d73670c3ea0ac2187ed2b2434896a3a3ebf1350007ff009001fe59504fb8",
+      "execution_layer_v4/successor_demo_consumer_v2.py": "7667bee5c7b8b63a888a46ac6bf8e8e32905037202c896cb1a8f98089820e81a",
+      "research_lab/cpc_successor_v1/entry_window_v2.py": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224"
+    }
+  },
+  "economic_cure_proved": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "natural_report_updated_at": "2026-10-14T06:23:06.380068+00:00",
+  "private_read_errors": [],
+  "report_sha256": "119f89bf3c5bf2e4ba7618080b60fc92f6beaf8e934365110e36c8ecd660cfc1",
+  "rows": [
+    {
+      "fee_buffer_usdt": "0.08",
+      "reason": "candidate_improves_stop",
+      "side": "short",
+      "staged_profile_reason": "missing_tiers",
+      "symbol": "BEAMXUSDT"
+    },
+    {
+      "fee_buffer_usdt": "0.08",
+      "reason": "below_usdt_threshold",
+      "side": "short",
+      "staged_profile_reason": "missing_tiers",
+      "symbol": "QUSDT"
+    },
+    {
+      "fee_buffer_usdt": "0.08",
+      "reason": "candidate_improves_stop",
+      "side": "short",
+      "staged_profile_reason": "missing_tiers",
+      "symbol": "OPUSDT"
+    },
+    {
+      "fee_buffer_usdt": "0.08",
+      "reason": "below_usdt_threshold",
+      "side": "short",
+      "staged_profile_reason": "missing_tiers",
+      "symbol": "QNTUSDT"
+    }
+  ]
+}

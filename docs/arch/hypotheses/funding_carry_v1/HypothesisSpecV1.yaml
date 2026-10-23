@@ -1,0 +1,110 @@
+schema_version: HypothesisSpecV1
+hypothesis_id: funding_carry_persistence_v1
+author: Codex (OpenAI)
+date: 2026-08-09
+status: DRAFT_PRESEAL
+authority: MEASUREMENT_SCOPE_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+
+economic_thesis: >
+  Persistently positive USD-M perpetual funding can compensate a delta-neutral
+  long-spot plus short-perpetual position after basis movement and all four
+  fills are charged. The payer is the crowded leveraged-long population.
+
+single_mechanism: positive_funding_persistence_carry
+direction:
+  spot: LONG
+  perpetual: SHORT
+  post_hoc_direction_change: FORBIDDEN
+
+measurement_contract: docs/arch/contracts/FundingCarryMeasurementContractV1.yaml
+universe: [BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT]
+
+signal_frozen:
+  decision_event: third consecutive observed Regular funding settlement
+  history_window_events: 3
+  all_three_rates_must_be_positive: true
+  expected_rate: median_of_last_3_observed_rates
+  cadence: median_hours_between_last_3_observed_regular_events
+  cadence_allowed_hours: [4, 8]
+  cadence_matching_tolerance_minutes: 5
+  cadence_tolerance_note: >
+    Exchange settlement timestamps may contain millisecond jitter. Match the
+    median observed interval to 4h or 8h only when it is within this tolerance;
+    do not require exact floating-point equality.
+  projected_events_in_fixed_horizon: floor(168 / cadence_hours)
+  projected_gross_funding: expected_rate * projected_events_in_fixed_horizon
+  entry_hurdle: >
+    projected_gross_funding must cover the frozen base four-fill fee, adverse
+    spread, and slippage bound from FundingCarryMeasurementContractV1. The
+    separate economic gate applies the 1.5x cost stress; entry selection must
+    not double-apply that stress.
+  outcome_information_in_signal: FORBIDDEN
+
+entry:
+  time: first complete 1m open strictly after decision_event
+  legs: [long_spot, short_usdm_perpetual]
+  hedge: equal_base_asset_quantity_after_step_rounding
+  fill_model: FundingCarryMeasurementContractV1.cost_and_legging_bound
+
+exit:
+  rule: fixed_horizon_only
+  horizon_hours: 168
+  reference: first complete 1m open at_or_after_horizon
+  adaptive_exit: FORBIDDEN_IN_V1
+
+independence:
+  unit: fixed_168h_nonoverlap_per_symbol
+  cross_symbol_cluster: decision_UTC_day
+
+accounting:
+  primary_metric: net_return_on_unlevered_locked_capital
+  primary_denominator: spot_entry_notional + perpetual_entry_notional
+  required_components:
+    - spot_price_pnl
+    - perpetual_price_pnl
+    - funding_cashflow
+    - spot_entry_fee
+    - spot_exit_fee
+    - perpetual_entry_fee
+    - perpetual_exit_fee
+    - adverse_spread_slippage
+    - legging_loss
+  leverage_scenario: REPORT_ONLY_NOT_PRIMARY
+  absolute_capital_scenarios_usdt: [1000, 10000, 50000]
+
+splits:
+  rule: chronological_purged_walk_forward
+  threshold_calibration: NONE_FIXED_ECONOMIC_HURDLE
+  purge: 168h
+  audit: sealed_outcome_blind_until_validation_report_signed
+  exact_boundaries: TO_BE_FROZEN_AFTER_SPOT_COVERAGE_MANIFEST
+
+capacity_gate:
+  minimum_validation_opportunities: 100
+  minimum_symbols: 3
+  minimum_independent_utc_days: 30
+  minimum_distinct_funding_cadence_states: 1
+  concentration_max_single_symbol_share: 0.40
+
+economic_gate:
+  gross_funding_positive: true
+  net_expectancy_95ci_lower: greater_than_0
+  profit_factor: at_least_1.15
+  cost_stress_1_5x_expectancy: at_least_0
+  median_net_annualized_return_on_locked_capital: greater_than_0
+  no_single_symbol_carries_result: true
+  legging_failure_stress_included: true
+
+kill_criteria:
+  - gross_funding_does_not_cover_frozen_four_fill_cost
+  - net_expectancy_ci_lower_not_positive
+  - basis_loss_dominates_funding_capture
+  - result_depends_on_one_symbol_or_one_week
+  - result_disappears_at_1_5x_cost
+  - required_spot_or_legging_observables_cannot_be_bounded
+
+execution_boundary:
+  current_v4_applicable: false
+  reason: V4 owns one directional position, while carry requires an atomic two-leg parent lifecycle.
+  future_requirement: dedicated_two_leg_parent_executor_after_separate_approval

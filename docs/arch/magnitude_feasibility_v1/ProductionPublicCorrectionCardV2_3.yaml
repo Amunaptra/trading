@@ -1,0 +1,130 @@
+schema_version: ProductionPublicCorrectionCardV2_3
+status: COUNTERSIGNED_AWAITING_OPERATOR_SEAL
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+
+claim: >-
+  A composite snapshot that replaces exactly the 452 sealed
+  PROVISIONAL_MONOTONIC rows with their finalized public values can support a
+  complete, rule-identical re-derivation of run1.
+
+pre_registered_falsifiers:
+  - any frozen input or seal hash drift
+  - overlay key count differs from 452
+  - any overlay key is not PROVISIONAL_MONOTONIC in the sealed finality ledger
+  - any overlay old-side row differs from the frozen base snapshot
+  - any overlay final-side field or provenance differs from the finality ledger
+  - any network request or new source evidence
+  - attempt identity set differs from the frozen 727201 keys
+  - attempt identity canonical ordered digest differs from frozen run1
+  - included identity set differs from the frozen 469460 keys
+  - exclusion reason eligible-anchor set or anchor membership differs
+  - pre-compute exposure set differs from the sealed 5050 included attempts
+  - membership decision time or MarketRegime label drift
+  - finalized overlay is visible to membership anchor or regime computation
+  - any live data-lake read
+  - old included exclusion_reason or market_regime is used as a compute input
+  - any frozen run1 compute module is copied reimplemented or hash-drifted
+  - any funding event, threshold, cost, barrier, horizon or report-rule drift
+  - any changed outcome outside the sealed exposure set
+  - any unaffected paired outcome differs after conversion to the frozen old-run PyArrow schema
+  - any unaffected float64 field differs at IEEE-754 bit level
+  - any rounding quantization NaN or dtype coercion is used to hide parity drift
+  - any partial replay, old-outcome cache use or old artifact mutation
+  - any output lacks NOT_PROMOTION_ELIGIBLE
+  - any live service runtime exchange or capital connection
+
+required_measurements:
+  correction:
+    - overlay count and ordered key digest
+    - old-side and final-side field parity
+    - provenance and source counts
+    - overlay key roles path_only=206 funding_mark_only=243 both=3
+  population:
+    - all attempt identities
+    - included identities
+    - exposed identities by path funding_mark and both
+    - exposure roles path_only=105 funding_mark_only=4842 both=103
+    - unchanged membership and MarketRegime labels
+  economic_delta:
+    - old and corrected metrics by cohort and side
+    - exposed-subset metrics
+    - outcome transition matrix
+    - changed-attempt count
+    - exclusions and verdict changes
+  independence:
+    - separate overlay verification
+    - separate identity and unaffected-parity verification
+    - separate calculation of at least one verdict-bearing metric
+    - post-run PASS review followed by an authoritative closure seal
+
+interpretation:
+  old_run1: not trusted for economic interpretation after V2.2 exposure proof
+  corrected_run: validation-only base-rate evidence
+  proves_not:
+    - selection edge
+    - executable strategy
+    - live readiness
+    - promotion eligibility
+    - capital suitability
+
+verdict_options:
+  - PASS_CORRECTED_RUN1_REDERIVED
+  - CORRECTION_CONTRACT_VIOLATION
+  - MEASUREMENT_BUILD_INCOMPLETE
+  - REJECT
+
+authoritative_verdict_rule:
+  corrected_run_compute_report: NOT_AUTHORITATIVE
+  correction_package_preliminary_signed_report: PRELIMINARY_AWAITING_POST_RUN_REVIEW
+  pass_source: closure_seal_only
+  closure_requires: PASS_POST_RUN independent review
+
+boundaries:
+  corrected_snapshot_before_operator_seal: FORBIDDEN
+  implementation_before_operator_seal: FORBIDDEN
+  replay_before_implementation_seal: FORBIDDEN
+  network_fetch: FORBIDDEN
+  run2: FORBIDDEN
+  v4_shadow_capital: FORBIDDEN
+
+codex_countersign:
+  verdict: PASS_PRE_SEAL
+  dataset_lineage_ok: PASS
+  overlay_determinism_ok: PASS
+  population_freeze_ok: PASS
+  replay_lookahead_free_ok: PASS
+  unaffected_parity_rule_ok: PASS
+  notes:
+    - all path-bearing frozen-input hashes matched live
+    - YAML parse passed
+    - four-round independent adversarial review closed all blocker high and medium findings
+    - Claude returned PASS_PRE_SEAL on the exact pre-amendment hashes
+    - both Claude low findings were patched and independently re-reviewed with zero remaining findings
+  signature: sha256:1b1b60ed7d0995026040a8f75442c071cfb76180ee83487ff1e81a87006fefb9
+
+claude_countersign:
+  verdict: PASS_PRE_SEAL
+  adversarial_rounds: 1
+  findings:
+    - LOW old attempt state must be comparison-only
+    - LOW frozen compute modules require direct hash-pinned reuse
+  reviewed_version_scope: exact pre-amendment hashes in ProductionPublicCorrectionClaudeReviewV2_3.json
+  findings_patched: true
+  patch_review: independent Codex PASS_PRE_SEAL_DELTA
+  signature: sha256:b2eb652d727f40091d990464ddab30dc1ddd19aba4b0aeaa5435d41bf910dce0
+
+delta_countersign:
+  verdict: PASS_PRE_SEAL_DELTA
+  blocker: 0
+  high: 0
+  medium: 0
+  low: 0
+  signature: sha256:1b1b60ed7d0995026040a8f75442c071cfb76180ee83487ff1e81a87006fefb9
+
+operator_seal:
+  status: PENDING
+  authority_if_approved: VALIDATION_ONLY
+  promotion_eligible: false
+  funding_rule: inherited_rule_A_exclude_FIXED_HORIZON
+  live_connection: FORBIDDEN

@@ -1,0 +1,4177 @@
+{
+  "economic_cure_demonstrated": false,
+  "financial_writes": 0,
+  "groups": [
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 14,
+      "current_owner_state": "NONE",
+      "reason": "NO_REASON_FIELD",
+      "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 15,
+      "current_owner_state": "NONE",
+      "reason": "NO_REASON_FIELD",
+      "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 2,
+      "current_owner_state": "NONE",
+      "reason": "initial_read_deadline_exhausted",
+      "status": "INITIAL_READ_UNAVAILABLE"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 9,
+      "current_owner_state": "NONE",
+      "reason": "initial_read_failed_or_invalid",
+      "status": "INITIAL_READ_UNAVAILABLE"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 2,
+      "current_owner_state": "NONE",
+      "reason": "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED",
+      "status": "PREPARATION_OR_DISPATCH_ERROR"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 6,
+      "current_owner_state": "NONE",
+      "reason": "demo_price_lost_original_breakout",
+      "status": "REJECTED"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 31,
+      "current_owner_state": "NONE",
+      "reason": "demo_spread_above_existing_cap",
+      "status": "REJECTED"
+    },
+    {
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "count": 5,
+      "current_owner_state": "NONE",
+      "reason": "public_demo_basis_outside_declared_bound",
+      "status": "REJECTED"
+    },
+    {
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "count": 12,
+      "current_owner_state": "NONE",
+      "reason": "UNKNOWN",
+      "status": "NONE"
+    }
+  ],
+  "journal_extent": {
+    "count": 1306,
+    "first_finished": 1791206114212,
+    "last_finished": 1791888904247
+  },
+  "market_requests": 0,
+  "matched_attempts": 84,
+  "matched_current_owners": 0,
+  "missing_attempt_does_not_infer_rejection": true,
+  "original_scope": 96,
+  "rows": [
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "652730ce3b07d5e26e42be2af84931a0bb28e89eddb2eefdb7ea57b21e1cd141",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791297001530,
+      "recorded_status": null,
+      "side": "short",
+      "symbol": "LPTUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "672e1fa818ba9950fbdc7fbce6b2ea5ffb3d357e5a2ba09c1e2df21d6c603bb7",
+        "error_type": "ValueError",
+        "finished_at_ms": 1791297014369,
+        "original_expires_at_ms": 1791297014999,
+        "plan_hash": "00fb2fc4fa528cd22017b3a377166c25cff0db569baa163aeda9458bf2d07fd0",
+        "preparation_trace": {
+          "current_stage": "final_account",
+          "quote": {
+            "age_ms": 292,
+            "best_ask": "0.2468",
+            "best_bid": "0.2467",
+            "observed_at_ms": 1791297013500,
+            "recovery_reason": "demo_stream_fresh_post_plan_quote_unavailable",
+            "spread_bp": "4.052684903748733535967578521",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_REST_FRESH_RECOVERY"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 567,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 575,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 1,
+              "stage": "final_account"
+            }
+          ],
+          "started_at_ms": 1791297013225
+        },
+        "reason": "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED",
+        "status": "PREPARATION_OR_DISPATCH_ERROR",
+        "symbol": "BANDUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "672e1fa818ba9950fbdc7fbce6b2ea5ffb3d357e5a2ba09c1e2df21d6c603bb7",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 9973,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED",
+      "original_publication_at": 1791297004396,
+      "recorded_status": "PREPARATION_OR_DISPATCH_ERROR",
+      "side": "long",
+      "symbol": "BANDUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "c79ab8ee834228f3c712b471eb671ac46826ccc543a4fd1d56b642a030c88812",
+        "executable": false,
+        "finished_at_ms": 1791304803201,
+        "original_expires_at_ms": 1791304814999,
+        "plan_hash": "2d9b854f4547c51f49567648ab9427f66aa2d8e30b950236c46926a396e1a69f",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1425,
+            "best_ask": "2.2333000",
+            "best_bid": "2.2217000",
+            "observed_at_ms": 1791304801776,
+            "recovery_reason": null,
+            "spread_bp": "52.07631874298540965207631874",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791304803200
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ZROUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c79ab8ee834228f3c712b471eb671ac46826ccc543a4fd1d56b642a030c88812",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1879,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791304801322,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ZROUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "fa52b955e6da1bc7cb986c1c20c9b4c3acd3e528d8c18ee089b0cf5041162f07",
+        "finished_at_ms": 1791305109015,
+        "original_expires_at_ms": 1791305114999,
+        "plan_hash": "43ced2c721881f18e96db85a743d9f81fcf8c0e7bf5ef5aa0d9f5f19a8db1b96",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791305109014
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "NMRUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "fa52b955e6da1bc7cb986c1c20c9b4c3acd3e528d8c18ee089b0cf5041162f07",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2053,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791305106962,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "NMRUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "b80c53cf5b8fc7a531f8292336f8dc98034f948509cf395a5a0e4c65040a83aa",
+        "executable": false,
+        "finished_at_ms": 1791309909535,
+        "original_expires_at_ms": 1791309914999,
+        "plan_hash": "fd7a3e9127cfa9183af26dade1cefb00fd81539dc1c65285fb0c32eccf41dd5b",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 887,
+            "best_ask": "0.5549000",
+            "best_bid": "0.5532000",
+            "observed_at_ms": 1791309908647,
+            "recovery_reason": null,
+            "spread_bp": "30.68315134013175706163703637",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791309909534
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "WLDUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "b80c53cf5b8fc7a531f8292336f8dc98034f948509cf395a5a0e4c65040a83aa",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5983,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791309903552,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "1890b6fecc303070dd778de80e45c97577b9c821f9e59c73e8f825a3f4146a4c",
+        "finished_at_ms": 1791312906284,
+        "original_expires_at_ms": 1791312914999,
+        "plan_hash": "5951e7ed4543710ec154a7e37042e1f87c4acec6432eb12a30698219cb5ccaaa",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 888,
+            "best_ask": "0.0508000",
+            "best_bid": "0.0507000",
+            "observed_at_ms": 1791312905395,
+            "recovery_reason": null,
+            "spread_bp": "19.70443349753694581280788177",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 580,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 1013,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791312904688
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "STRKUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "1890b6fecc303070dd778de80e45c97577b9c821f9e59c73e8f825a3f4146a4c",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3502,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791312902782,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "STRKUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "a1d0b20406db339f709dd57444ca7a46472e36d9cf16b0988e0a3f4c865e8d86",
+        "finished_at_ms": 1791315611916,
+        "original_expires_at_ms": 1791315614999,
+        "plan_hash": "124b556fa5fc5eafea09f6634fce530e512c8cd975f8ee37ad0b2c6718daabe3",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1480,
+            "best_ask": "0.0514000",
+            "best_bid": "0.0513000",
+            "observed_at_ms": 1791315610435,
+            "recovery_reason": null,
+            "spread_bp": "19.47419668938656280428432327",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 568,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 294,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791315611052
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "STRKUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "a1d0b20406db339f709dd57444ca7a46472e36d9cf16b0988e0a3f4c865e8d86",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5961,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791315605955,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "STRKUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "e8163a45d5934eedca3dd8514048edfb3b010460705c9750564b1f0f6b3c18c4",
+        "executable": false,
+        "finished_at_ms": 1791317110075,
+        "original_expires_at_ms": 1791317114999,
+        "plan_hash": "0365899c9aebb3e5776091f2bcd0a01a70264eff4cab90455d74a190cf016013",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 640,
+            "best_ask": "2.8060000",
+            "best_bid": "2.8050000",
+            "observed_at_ms": 1791317109435,
+            "recovery_reason": null,
+            "spread_bp": "3.564427018356799144537515594",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791317110074
+        },
+        "reason": "demo_price_lost_original_breakout",
+        "status": "REJECTED",
+        "symbol": "ORCAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "e8163a45d5934eedca3dd8514048edfb3b010460705c9750564b1f0f6b3c18c4",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5612,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_price_lost_original_breakout",
+      "original_publication_at": 1791317104463,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "94ba30cfe09500903411f7030ddb05c4f30bcc8636f602a5de0d3cff70d475ed",
+        "finished_at_ms": 1791317109979,
+        "original_expires_at_ms": 1791317114999,
+        "plan_hash": "f4cf5be6b296248baaed9d961c42f6126731790d977d98e050c27da9f0b23900",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 1,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791317109978
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "EDUUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "94ba30cfe09500903411f7030ddb05c4f30bcc8636f602a5de0d3cff70d475ed",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5768,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791317104211,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "EDUUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "9132e10e81c653b61d0883ac8c04c37461037cb735f55845ecdc47d492ad724e",
+        "executable": false,
+        "finished_at_ms": 1791329413168,
+        "original_expires_at_ms": 1791329414999,
+        "plan_hash": "9e2067dd57c3c37c6be11f51976b0535950084b9b7241eb7373bda4e9c11df6b",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1896,
+            "best_ask": "0.2413",
+            "best_bid": "0.2402",
+            "observed_at_ms": 1791329411272,
+            "recovery_reason": null,
+            "spread_bp": "45.69055036344755970924195223",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791329413167
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "BANDUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "9132e10e81c653b61d0883ac8c04c37461037cb735f55845ecdc47d492ad724e",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 8096,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791329405072,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "BANDUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "03607a9c1f19df376e7eaccd761c78fb7d5e53f7706ae9417b4164a50ed30352",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791333302154,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "FLUIDUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "4286b7cd0bb907db12f6e4eebf6424b41201baab5dc6ac8d4405b8162f9d504a",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791333302730,
+      "recorded_status": null,
+      "side": "short",
+      "symbol": "SANDUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "f19bd4ab9a9688fc98d02b68312ee66cb381f429d71c34a777fc44ec322832b4",
+        "error_type": "ValueError",
+        "finished_at_ms": 1791333314222,
+        "original_expires_at_ms": 1791333314999,
+        "plan_hash": "248e1c72f5f55b2e5530dfb20c9905b9e96518517eb8b64876d4cd5e83ae3f5f",
+        "preparation_trace": {
+          "current_stage": "final_account",
+          "quote": {
+            "age_ms": 1702,
+            "best_ask": "0.190300",
+            "best_bid": "0.190200",
+            "observed_at_ms": 1791333311943,
+            "recovery_reason": null,
+            "spread_bp": "5.256241787122207621550591327",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 576,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "final_account"
+            }
+          ],
+          "started_at_ms": 1791333313645
+        },
+        "reason": "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED",
+        "status": "PREPARATION_OR_DISPATCH_ERROR",
+        "symbol": "ALICEUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "f19bd4ab9a9688fc98d02b68312ee66cb381f429d71c34a777fc44ec322832b4",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 10291,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED",
+      "original_publication_at": 1791333303931,
+      "recorded_status": "PREPARATION_OR_DISPATCH_ERROR",
+      "side": "long",
+      "symbol": "ALICEUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "39e3b10f3437595dabbf26b251e06d73313e39fe3f45dbb058321ccf7542d6ec",
+        "executable": false,
+        "finished_at_ms": 1791336608749,
+        "original_expires_at_ms": 1791336614999,
+        "plan_hash": "3080bbd1c49e2beb95c927db7133b430e50c2961de9232b9fd37881deccd108e",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1221,
+            "best_ask": "0.09953",
+            "best_bid": "0.09871",
+            "observed_at_ms": 1791336607527,
+            "recovery_reason": null,
+            "spread_bp": "82.72800645682001614205004036",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791336608748
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "HBARUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "39e3b10f3437595dabbf26b251e06d73313e39fe3f45dbb058321ccf7542d6ec",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2158,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791336606591,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "HBARUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "98c808317f5d056a7072275afdc0b264ef1b009bdd665c882c1016c4a834e372",
+        "executable": false,
+        "finished_at_ms": 1791336614139,
+        "original_expires_at_ms": 1791336614999,
+        "plan_hash": "54a12f89efb0c7c47225e9eb357d15a3daed872cb27b09eca7c9eb42484cba52",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1463,
+            "best_ask": "11.5240",
+            "best_bid": "11.5100",
+            "observed_at_ms": 1791336612675,
+            "recovery_reason": null,
+            "spread_bp": "12.15594338803507857949118694",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791336614138
+        },
+        "reason": "public_demo_basis_outside_declared_bound",
+        "status": "REJECTED",
+        "symbol": "AVAXUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "98c808317f5d056a7072275afdc0b264ef1b009bdd665c882c1016c4a834e372",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 7488,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "public_demo_basis_outside_declared_bound",
+      "original_publication_at": 1791336606651,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "2b91d3693b82d38dfff2ba0077f2c772775b7e00e21e3dd175cffa1ff25b4caf",
+        "finished_at_ms": 1791337208564,
+        "original_expires_at_ms": 1791337214999,
+        "plan_hash": "5ce9fb3099779e5d290523895eff5bc3ce1d7a11aa4ae3573681c34df00dd526",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791337208564
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "ZROUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "2b91d3693b82d38dfff2ba0077f2c772775b7e00e21e3dd175cffa1ff25b4caf",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2508,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791337206056,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "ZROUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "ffb61b3dfe0e273ec77be43c03608ac47bebf6011428d0310eebc6c96f0a4157",
+        "executable": false,
+        "finished_at_ms": 1791347705159,
+        "original_expires_at_ms": 1791347714999,
+        "plan_hash": "24cde3508738147d90dc1bad27f9dbb4a343072b8f282f086e425c27c6bc3743",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 983,
+            "best_ask": "0.185600",
+            "best_bid": "0.184500",
+            "observed_at_ms": 1791347704175,
+            "recovery_reason": null,
+            "spread_bp": "59.44339367738449067819508241",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791347705157
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ARBUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "ffb61b3dfe0e273ec77be43c03608ac47bebf6011428d0310eebc6c96f0a4157",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2738,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791347702421,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ARBUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "47ab1732c998e029d4efcda4f904ed2c2b6324e757c642d26f4d20453503d1c9",
+        "executable": false,
+        "finished_at_ms": 1791347704184,
+        "original_expires_at_ms": 1791347714999,
+        "plan_hash": "c0c989358b94a304070bd822b2a6bad2134e30a17e80533d3ae7fae8062dbc45",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 828,
+            "best_ask": "0.4666000",
+            "best_bid": "0.4645000",
+            "observed_at_ms": 1791347703355,
+            "recovery_reason": null,
+            "spread_bp": "45.10793684888841155622382129",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791347704183
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ONDOUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "47ab1732c998e029d4efcda4f904ed2c2b6324e757c642d26f4d20453503d1c9",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2228,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791347701956,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ONDOUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "50bb0813ba6f5d5668369aa6027f3b1674ec902ecfa17c02a1ee3f6bed01fa80",
+        "executable": false,
+        "finished_at_ms": 1791347704115,
+        "original_expires_at_ms": 1791347714999,
+        "plan_hash": "c9b813faf7727cdea55af1f2c0476e7c21f78f00780f269b54ce1bd981da616f",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 959,
+            "best_ask": "0.092600",
+            "best_bid": "0.092100",
+            "observed_at_ms": 1791347703156,
+            "recovery_reason": null,
+            "spread_bp": "54.14185165132647536545749865",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791347704115
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "NILUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "50bb0813ba6f5d5668369aa6027f3b1674ec902ecfa17c02a1ee3f6bed01fa80",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1944,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791347702171,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "NILUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "513810038e4982616efd8c07170ce398b2b41e4978e1361be4f4ed5f04431a6a",
+        "executable": false,
+        "finished_at_ms": 1791355211711,
+        "original_expires_at_ms": 1791355214999,
+        "plan_hash": "db6bdabcf486e043cef906b937dfd9a7dd9db1455e420e9dd4f2ee852b387855",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 420,
+            "best_ask": "0.5231000",
+            "best_bid": "0.5221000",
+            "observed_at_ms": 1791355211291,
+            "recovery_reason": null,
+            "spread_bp": "19.13509376195943360122464600",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791355211710
+        },
+        "reason": "demo_price_lost_original_breakout",
+        "status": "REJECTED",
+        "symbol": "WLDUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "513810038e4982616efd8c07170ce398b2b41e4978e1361be4f4ed5f04431a6a",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 7388,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_price_lost_original_breakout",
+      "original_publication_at": 1791355204323,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "WLDUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "09642fd35966ee2e800e45bb2bed659ebbc8d5dffd693aa0709b7f0c6fc845ab",
+        "executable": false,
+        "finished_at_ms": 1791356707468,
+        "original_expires_at_ms": 1791356714999,
+        "plan_hash": "ee4f3a9f5dceea1617c7adea8cd6a21e50c85206b8ec0718996ca637c517783d",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1285,
+            "best_ask": "1.2070",
+            "best_bid": "1.2060",
+            "observed_at_ms": 1791356706183,
+            "recovery_reason": null,
+            "spread_bp": "8.288437629506837961044343141",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791356707468
+        },
+        "reason": "demo_price_lost_original_breakout",
+        "status": "REJECTED",
+        "symbol": "AXSUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "09642fd35966ee2e800e45bb2bed659ebbc8d5dffd693aa0709b7f0c6fc845ab",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2985,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_price_lost_original_breakout",
+      "original_publication_at": 1791356704483,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "AXSUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "66b4759c25d7334d4c5c9331188827448846b87705314ec695e8b212e9258bf8",
+        "finished_at_ms": 1791380712067,
+        "original_expires_at_ms": 1791380714999,
+        "plan_hash": "018c25b80e4de823d70a7bba80923ba2c367b657fd56deca230f0dd24c62c5a3",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 1,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791380712066
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "UNIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "66b4759c25d7334d4c5c9331188827448846b87705314ec695e8b212e9258bf8",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 7033,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791380705034,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "3765608aefa8696d2e3d7aa14d298eda62346b2738d9d56a9d0161238a06160e",
+        "error_type": "TimeoutError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791471914191,
+        "original_expires_at_ms": 1791471914999,
+        "plan_hash": "236b7c5ada996185dc6793aa71a75c3d1f7614e70ec1f1ff0d38f716e7e85316",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791471914191
+        },
+        "read_error_code": null,
+        "reason": "initial_read_deadline_exhausted",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "GRASSUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "3765608aefa8696d2e3d7aa14d298eda62346b2738d9d56a9d0161238a06160e",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5586,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_deadline_exhausted",
+      "original_publication_at": 1791471908605,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "short",
+      "symbol": "GRASSUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "20a6a76a1b9f538d959311dc527287f26a0f264ffd7bebe1149ddccc7befd7fc",
+        "executable": false,
+        "finished_at_ms": 1791479104734,
+        "original_expires_at_ms": 1791479114999,
+        "plan_hash": "37333a61939d1edf340afe52867cff5ee1a81866d3a5db0b0ba898110cfb0326",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1575,
+            "best_ask": "279.08",
+            "best_bid": "278.09",
+            "observed_at_ms": 1791479103159,
+            "recovery_reason": null,
+            "spread_bp": "35.53673026185903763662795915",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791479104733
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "BCHUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "20a6a76a1b9f538d959311dc527287f26a0f264ffd7bebe1149ddccc7befd7fc",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2742,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791479101992,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "9ded8c9972a3b8275c4922addea694a395d59756772aaf40f21c22d9041e5fb1",
+        "executable": false,
+        "finished_at_ms": 1791479104425,
+        "original_expires_at_ms": 1791479114999,
+        "plan_hash": "a02e1bab049fbbaa1bdac97f343e1a0d3eee6021c639fbf77d937550dd22b60e",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 314,
+            "best_ask": "9.9380",
+            "best_bid": "9.9170",
+            "observed_at_ms": 1791479104110,
+            "recovery_reason": null,
+            "spread_bp": "21.15336187358348023167967766",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791479104424
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "AVAXUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "9ded8c9972a3b8275c4922addea694a395d59756772aaf40f21c22d9041e5fb1",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 969,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791479103456,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "d509fff7f7fb71b51d57c643c343b6c666d6384528d4b7008843fccb1fdc71fc",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486302307,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "5959aa4c7c25f5b77b05e60f19d2e1012da31888a798c64d6e2c28b4c7723c3b",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486302558,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "OPUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "702ee4bfce80853e4dff1b4cdd0f6f7be8b6917a458481052766617a6016448d",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791486304105,
+        "original_expires_at_ms": 1791486314999,
+        "plan_hash": "6caf32e6030bcbb0776f70a397392d13a466a055be56ee31e39c5de5476ae167",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791486304105
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "2ZUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "702ee4bfce80853e4dff1b4cdd0f6f7be8b6917a458481052766617a6016448d",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1405,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791486302700,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "long",
+      "symbol": "2ZUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "47695b46c380f1ef4ca681bd2a7ee0f610c4f0bbcb0c3ddf1354c5b93e0cf3dc",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486306389,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "LYNUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "c54e1112f15a8b328a88f0164917417d545889b8997520403da39bd3bbb7f70e",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486308076,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "MINAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "3cbeed1000572e96b1497d26b6d70145a2120a21bd5ebcada4201402e58a8ed7",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486304531,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "0GUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "6a36e3ae326f10a536149e27654a8f56adf2b365793e3ba4cadab98247e57431",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486305177,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "6a1e44d7604c7255386091e9da541ac5bdf8067278b7e62abb9c5ca894851063",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486306356,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "ARUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "f7a3e60334b0280150472759e8d43655fbfda00f8c51e1f42a8220154701963e",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791486309959,
+      "recorded_status": null,
+      "side": "long",
+      "symbol": "SEIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "7774b3df429d6c801c0c3c422e53777d7cbf6cb1cb6e911e479494e6afcec67b",
+        "finished_at_ms": 1791489905471,
+        "original_expires_at_ms": 1791489914999,
+        "plan_hash": "e6370707eb0cd09b19aa9e277917d4dd5a3200dc97d0ef93cb55ed5b7a35bdf5",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791489905471
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "ONEUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "7774b3df429d6c801c0c3c422e53777d7cbf6cb1cb6e911e479494e6afcec67b",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3398,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791489902073,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "long",
+      "symbol": "ONEUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "7fb83a9ea539642300782a49fc9c7a24fd0e0a68f0262266d5f5f62a11c44489",
+        "finished_at_ms": 1791489906605,
+        "original_expires_at_ms": 1791489914999,
+        "plan_hash": "76a4f5add23c82b82e1a9250fba925351211733321eacfbf21019bdd53118dc8",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791489906605
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "SEIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "7fb83a9ea539642300782a49fc9c7a24fd0e0a68f0262266d5f5f62a11c44489",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3097,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791489903508,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "long",
+      "symbol": "SEIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "f7622e6fb73c64d986a95b5beb95a234ca4f4b9298590461f22940290ff97d16",
+        "executable": false,
+        "finished_at_ms": 1791489904727,
+        "original_expires_at_ms": 1791489914999,
+        "plan_hash": "fd40ff202b778f2dc35a188f7db1933c0111779c6d9d27cb3c7043b19165aa0e",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 994,
+            "best_ask": "0.4373000",
+            "best_bid": "0.4340000",
+            "observed_at_ms": 1791489903732,
+            "recovery_reason": null,
+            "spread_bp": "75.74888098244003213588890164",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791489904726
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "METUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "f7622e6fb73c64d986a95b5beb95a234ca4f4b9298590461f22940290ff97d16",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1998,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791489902729,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "METUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "e5e7709789d933d8846b646645dc7843f69b263d8e9b874a5ece1579094f3258",
+        "executable": false,
+        "finished_at_ms": 1791489904726,
+        "original_expires_at_ms": 1791489914999,
+        "plan_hash": "a5c95b71b3afca75f51e6eda1a7307f19679490d2ce4de2cdc97d823be52412a",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1695,
+            "best_ask": "10.1380",
+            "best_bid": "10.0950",
+            "observed_at_ms": 1791489903031,
+            "recovery_reason": null,
+            "spread_bp": "42.50481886027776404883111748",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791489904725
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "AVAXUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "e5e7709789d933d8846b646645dc7843f69b263d8e9b874a5ece1579094f3258",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1517,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791489903209,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "c908dcca0fbb0401857dbcc6d0d68457929e3a44747afd1a28f15516a9c4db9a",
+        "executable": false,
+        "finished_at_ms": 1791489913783,
+        "original_expires_at_ms": 1791489914999,
+        "plan_hash": "95372b2d80db2c16a2376b571e6a4c28e42ae6b491808c041aca6f83b84b78b2",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 284,
+            "best_ask": "0.0126050",
+            "best_bid": "0.0125360",
+            "observed_at_ms": 1791489913499,
+            "recovery_reason": "demo_stream_fresh_post_plan_quote_unavailable",
+            "spread_bp": "54.89041804224175649337735174",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_REST_FRESH_RECOVERY"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 299,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791489913484
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "COTIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c908dcca0fbb0401857dbcc6d0d68457929e3a44747afd1a28f15516a9c4db9a",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 9514,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791489904269,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "COTIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "6d68afde0e2dc280ffead2c3e48c46e21b1c93d88967a16f2ae86be38481007b",
+        "executable": false,
+        "finished_at_ms": 1791490204339,
+        "original_expires_at_ms": 1791490214999,
+        "plan_hash": "290051c8c3b2a37af9a69ccdd895c832fef3a1fa6d7b6173e380b36d8898ebbf",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 284,
+            "best_ask": "282.53",
+            "best_bid": "282.43",
+            "observed_at_ms": 1791490204055,
+            "recovery_reason": "demo_stream_fresh_post_plan_quote_unavailable",
+            "spread_bp": "3.540073633531577456811101671",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_REST_FRESH_RECOVERY"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 1784,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791490202555
+        },
+        "reason": "public_demo_basis_outside_declared_bound",
+        "status": "REJECTED",
+        "symbol": "BCHUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "6d68afde0e2dc280ffead2c3e48c46e21b1c93d88967a16f2ae86be38481007b",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2998,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "public_demo_basis_outside_declared_bound",
+      "original_publication_at": 1791490201341,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "BCHUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "9c6a25e5dd1f1077f6b954fa92498716148a1a6d22d7c73cc5229b9f73c4d086",
+        "finished_at_ms": 1791490206449,
+        "original_expires_at_ms": 1791490214999,
+        "plan_hash": "09020b4168b40d6c1cdc2961b75b7a7bbee2cdc61d808a5b6a8c6d2dc271c0ae",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "entry_identity_preflight": {
+            "duration_ms": 283,
+            "finished_at_ms": 1791490204941,
+            "started_at_ms": 1791490204658,
+            "status": "NOT_FOUND",
+            "symbol": "UNIUSDT"
+          },
+          "quote": {
+            "age_ms": 551,
+            "best_ask": "7.2860",
+            "best_bid": "7.2810",
+            "observed_at_ms": 1791490205897,
+            "recovery_reason": null,
+            "spread_bp": "6.864831468387451088075787739",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 1490,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 301,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 1,
+              "stage": "batch_admission_dispatch_and_protection"
+            }
+          ],
+          "started_at_ms": 1791490204654
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "UNIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "9c6a25e5dd1f1077f6b954fa92498716148a1a6d22d7c73cc5229b9f73c4d086",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4875,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791490201574,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "UNIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "7686eae59699e838c00ec1ae9fef679304674aae7dd70e30d4b85927b8859839",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791490204652,
+        "original_expires_at_ms": 1791490214999,
+        "plan_hash": "580f5ad45d35bafb235301a20f88813a88f8a9b2ddbeb3397ffb43100bc98808",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791490204652
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "LYNUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "7686eae59699e838c00ec1ae9fef679304674aae7dd70e30d4b85927b8859839",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2381,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791490202271,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "long",
+      "symbol": "LYNUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "e3d4b42003670cab6f1a062e9443786eebd5c6aba575bcdb58bfdd31490da7ed",
+        "finished_at_ms": 1791490206716,
+        "original_expires_at_ms": 1791490214999,
+        "plan_hash": "b1e620cfa984d7a1d090f93c0209c535bd0d6e4ced0ae73f093c75de85be0802",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "entry_identity_preflight": {
+            "duration_ms": 285,
+            "finished_at_ms": 1791490204941,
+            "started_at_ms": 1791490204656,
+            "status": "NOT_FOUND",
+            "symbol": "ENSUSDT"
+          },
+          "quote": {
+            "age_ms": 1303,
+            "best_ask": "6.171",
+            "best_bid": "6.170",
+            "observed_at_ms": 1791490205412,
+            "recovery_reason": null,
+            "spread_bp": "1.620614212786646138886638036",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 1502,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 556,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 1,
+              "stage": "batch_admission_dispatch_and_protection"
+            }
+          ],
+          "started_at_ms": 1791490204650
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "ENSUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "e3d4b42003670cab6f1a062e9443786eebd5c6aba575bcdb58bfdd31490da7ed",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4218,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791490202498,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "ENSUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "0013948eda901112a5dba5c0798beca5a30b92fe915dd5047777bc310b98ebea",
+        "executable": false,
+        "finished_at_ms": 1791490204650,
+        "original_expires_at_ms": 1791490214999,
+        "plan_hash": "e594746a94b6fa40b753e3e041601c337a8f98bb4fa9490f9ce351a8bd2e4004",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1261,
+            "best_ask": "3.975",
+            "best_bid": "3.955",
+            "observed_at_ms": 1791490203389,
+            "recovery_reason": null,
+            "spread_bp": "50.44136191677175283732660782",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791490204650
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ARUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "0013948eda901112a5dba5c0798beca5a30b92fe915dd5047777bc310b98ebea",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2605,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791490202045,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "ARUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "dc17b248f1e5ce4d4e0a6b2998898e5f37c583ac3337a0136dd0341b5110c9bc",
+        "executable": false,
+        "finished_at_ms": 1791492004335,
+        "original_expires_at_ms": 1791492014999,
+        "plan_hash": "99a0732ddec7eaa8ba95610cee4b253d881b7049781182b393bb71c854d3394f",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 991,
+            "best_ask": "0.1902000",
+            "best_bid": "0.1892000",
+            "observed_at_ms": 1791492003343,
+            "recovery_reason": null,
+            "spread_bp": "52.71481286241433842909857670",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791492004334
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "USELESSUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "dc17b248f1e5ce4d4e0a6b2998898e5f37c583ac3337a0136dd0341b5110c9bc",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2754,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791492001581,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "USELESSUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "4e9c807b4653619f40d69df9eac72cf7a1b5b2182bfeb4ff698e3058c2a844f6",
+        "finished_at_ms": 1791503104351,
+        "original_expires_at_ms": 1791503114999,
+        "plan_hash": "88b205ed8aafc2cd8ac45501f91492c0e9959e7a565fd568f4bcb1ab1ab52943",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791503104351
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "PARTIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "4e9c807b4653619f40d69df9eac72cf7a1b5b2182bfeb4ff698e3058c2a844f6",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2709,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791503101642,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "PARTIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "68d6e98849f1235e8f91cb562e9cecbcab4fdb6aa8a56c95f0a99630f835320d",
+        "executable": false,
+        "finished_at_ms": 1791503104351,
+        "original_expires_at_ms": 1791503114999,
+        "plan_hash": "3cd5310056710b33c0e26ba5cf4bcbd9d437933d1cc19e56f665ad42b7beaddf",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1084,
+            "best_ask": "0.0775000",
+            "best_bid": "0.0771000",
+            "observed_at_ms": 1791503103267,
+            "recovery_reason": null,
+            "spread_bp": "51.74644243208279430789133247",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791503104350
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "MINAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "68d6e98849f1235e8f91cb562e9cecbcab4fdb6aa8a56c95f0a99630f835320d",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2644,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791503101707,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "MINAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "b3078ad5146a29ee11776ab764fc03c2312aadac2ed3c7f996ccc1a6311c9a57",
+        "finished_at_ms": 1791503106133,
+        "original_expires_at_ms": 1791503114999,
+        "plan_hash": "a3fb4427b8c6d388d00db7ab4e6a8faafcd239d9d73da59a620d296f224b7a08",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "entry_identity_preflight": {
+            "duration_ms": 287,
+            "finished_at_ms": 1791503104916,
+            "started_at_ms": 1791503104629,
+            "status": "NOT_FOUND",
+            "symbol": "SUIUSDT"
+          },
+          "quote": {
+            "age_ms": 1268,
+            "best_ask": "1.047700",
+            "best_bid": "1.047000",
+            "observed_at_ms": 1791503104863,
+            "recovery_reason": null,
+            "spread_bp": "6.683534635031269394185324868",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 895,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 883,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 2,
+              "stage": "batch_admission_dispatch_and_protection"
+            }
+          ],
+          "started_at_ms": 1791503104351
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "SUIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "b3078ad5146a29ee11776ab764fc03c2312aadac2ed3c7f996ccc1a6311c9a57",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4198,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791503101935,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "645b5edb5519a2a62435d05c9ecf978bd2d3dc65254fa6013e699a45d70fb695",
+        "executable": false,
+        "finished_at_ms": 1791503106841,
+        "original_expires_at_ms": 1791503114999,
+        "plan_hash": "0aad34c6e75629c62ec398f8ff288a490ec4cd59d4c2e0adc01e46507c7823a5",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1046,
+            "best_ask": "3.996",
+            "best_bid": "3.975",
+            "observed_at_ms": 1791503105795,
+            "recovery_reason": null,
+            "spread_bp": "52.69100489273616861121565676",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791503106840
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ARUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "645b5edb5519a2a62435d05c9ecf978bd2d3dc65254fa6013e699a45d70fb695",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2735,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791503104106,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ARUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "aaabe44ccc6a682e31b71a958da23ab57028ee89c5e527d9e69cf8ed6a59cdc2",
+        "executable": false,
+        "finished_at_ms": 1791503707734,
+        "original_expires_at_ms": 1791503714999,
+        "plan_hash": "6751e52873afa1c6d0a13e55e72af1609a50b0fce98a79ac0f9413c71bb32293",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 438,
+            "best_ask": "270.50",
+            "best_bid": "268.87",
+            "observed_at_ms": 1791503707295,
+            "recovery_reason": null,
+            "spread_bp": "60.44088473589558188256669818",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791503707733
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "TAOUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "aaabe44ccc6a682e31b71a958da23ab57028ee89c5e527d9e69cf8ed6a59cdc2",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6443,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791503701291,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "c2b37bdf9f6903f59343423b403c9fe9173f36e008ed861eadf4883d7008d957",
+        "finished_at_ms": 1791503707458,
+        "original_expires_at_ms": 1791503714999,
+        "plan_hash": "1c1ec9a50a89bc66e9e18583eff5d8cc2031764c00ab767b241a5ba557287201",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 269,
+            "best_ask": "0.0923900",
+            "best_bid": "0.0923700",
+            "observed_at_ms": 1791503707187,
+            "recovery_reason": null,
+            "spread_bp": "2.164970772894565923360034640",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 872,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 1980,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791503704602
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "MANAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c2b37bdf9f6903f59343423b403c9fe9173f36e008ed861eadf4883d7008d957",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4852,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791503702606,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "MANAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "25c771540fe884513f9cc8094ee69b5e218a998265d716925814da413d30f69e",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791503703671,
+        "original_expires_at_ms": 1791503714999,
+        "plan_hash": "abadbab263b0da8f83ee258113790a3cb3dabf69e6670ed4df39b737d61b6d79",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791503703671
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "LYNUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "25c771540fe884513f9cc8094ee69b5e218a998265d716925814da413d30f69e",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1437,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791503702234,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "short",
+      "symbol": "LYNUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "c9928dec61024ddd067626ebfc2e30a237f419088915f30582ca57ec1661625b",
+        "executable": false,
+        "finished_at_ms": 1791509103461,
+        "original_expires_at_ms": 1791509114999,
+        "plan_hash": "725a104a2d61c9c5277ebe08c34e77067266266e90ee948f424f7db54aeef8f6",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 586,
+            "best_ask": "0.005317",
+            "best_bid": "0.005316",
+            "observed_at_ms": 1791509102875,
+            "recovery_reason": null,
+            "spread_bp": "1.880936706479826953823003856",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 323,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791509103138
+        },
+        "reason": "demo_price_lost_original_breakout",
+        "status": "REJECTED",
+        "symbol": "1000SHIBUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c9928dec61024ddd067626ebfc2e30a237f419088915f30582ca57ec1661625b",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1485,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_price_lost_original_breakout",
+      "original_publication_at": 1791509101976,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "1000SHIBUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "777bd203a0e193eb2de45191fe5a3cbd1ec36689b0d9898029713ed090b0038e",
+        "executable": false,
+        "finished_at_ms": 1791513003381,
+        "original_expires_at_ms": 1791513014999,
+        "plan_hash": "dca2e9749a6d1c438ceadf662a7e3734070851d276f9a9f7bcfc9062d1186963",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1301,
+            "best_ask": "0.8699",
+            "best_bid": "0.8685",
+            "observed_at_ms": 1791513002079,
+            "recovery_reason": null,
+            "spread_bp": "16.10676484123331799355729406",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791513003380
+        },
+        "reason": "public_demo_basis_outside_declared_bound",
+        "status": "REJECTED",
+        "symbol": "RLCUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "777bd203a0e193eb2de45191fe5a3cbd1ec36689b0d9898029713ed090b0038e",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2058,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "public_demo_basis_outside_declared_bound",
+      "original_publication_at": 1791513001323,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "RLCUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "bd9d67a8e2e8f08c98b5e06d87debaa9e46afb32d99d47527d196cbb176a6dcb",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791514507783,
+        "original_expires_at_ms": 1791514514999,
+        "plan_hash": "095c77ad5b80294297635408a0924b23176dfc880f3a9fd4a02b5972969d0187",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791514507783
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "2ZUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "bd9d67a8e2e8f08c98b5e06d87debaa9e46afb32d99d47527d196cbb176a6dcb",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4510,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791514503273,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "long",
+      "symbol": "2ZUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "514c73694e88d4bde0105261443dc2542cf26dbc4b1b09c7cd165d7a2b6d8701",
+        "executable": false,
+        "finished_at_ms": 1791520509490,
+        "original_expires_at_ms": 1791520514999,
+        "plan_hash": "028372e14fc1fef9390229708fefa92a551fdcfa1dced2e64065efeb4909bbb4",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1720,
+            "best_ask": "0.0454800",
+            "best_bid": "0.0454500",
+            "observed_at_ms": 1791520507769,
+            "recovery_reason": null,
+            "spread_bp": "6.598482349059716265258990432",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791520509489
+        },
+        "reason": "demo_price_lost_original_breakout",
+        "status": "REJECTED",
+        "symbol": "NIGHTUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "514c73694e88d4bde0105261443dc2542cf26dbc4b1b09c7cd165d7a2b6d8701",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5760,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_price_lost_original_breakout",
+      "original_publication_at": 1791520503730,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "NIGHTUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "75496616a96b1169edb9439dd5f8f59a1a8d1bc468d446c9ffd3a7a026967632",
+        "executable": false,
+        "finished_at_ms": 1791522304696,
+        "original_expires_at_ms": 1791522314999,
+        "plan_hash": "4d5816d35f7fb57a22e571a9ab2ff8259cd3c7ffe67579f46a96935233ef9943",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1429,
+            "best_ask": "0.177300",
+            "best_bid": "0.177200",
+            "observed_at_ms": 1791522303267,
+            "recovery_reason": null,
+            "spread_bp": "5.641748942172073342736248237",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791522304695
+        },
+        "reason": "public_demo_basis_outside_declared_bound",
+        "status": "REJECTED",
+        "symbol": "ARBUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "75496616a96b1169edb9439dd5f8f59a1a8d1bc468d446c9ffd3a7a026967632",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1945,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "public_demo_basis_outside_declared_bound",
+      "original_publication_at": 1791522302751,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "ARBUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "221f92cfebc37638f7cc50b8644b36013e0ab61b53331434cdaf537f2f9d62de",
+        "executable": false,
+        "finished_at_ms": 1791523203325,
+        "original_expires_at_ms": 1791523214999,
+        "plan_hash": "ec5185c0f95c66cdb9370ea40a50c6084b3c7b4dde99f5319ec2ecf834ec90c7",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 313,
+            "best_ask": "7.0660000",
+            "best_bid": "7.0480000",
+            "observed_at_ms": 1791523203011,
+            "recovery_reason": null,
+            "spread_bp": "25.50658920221057106419158283",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791523203324
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "INJUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "221f92cfebc37638f7cc50b8644b36013e0ab61b53331434cdaf537f2f9d62de",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1962,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791523201363,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "INJUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "7a0e58e30236256bb6d4aeee952db2386280991ac77246d5adfe37be2dcaaa88",
+        "finished_at_ms": 1791523208011,
+        "original_expires_at_ms": 1791523214999,
+        "plan_hash": "9a438cb4b73629d2c80e30c08d27e3fdce4e5f33ace01823a0be8febefa9e814",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 443,
+            "best_ask": "743.000",
+            "best_bid": "742.980",
+            "observed_at_ms": 1791523207567,
+            "recovery_reason": null,
+            "spread_bp": "0.2691826269532564368295670197",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 285,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 303,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791523207418
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "BNBUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "7a0e58e30236256bb6d4aeee952db2386280991ac77246d5adfe37be2dcaaa88",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5697,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791523202314,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "412f7589728eeb06029cf20d9ebe9ef7614d4e3bf44546db47d69df841087ef2",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791525303964,
+        "original_expires_at_ms": 1791525314999,
+        "plan_hash": "48d1c8e80f4dd00ffe1344ee44a85bf9895c509e2ddaed16d6dbc6f886ebca2c",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791525303964
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "LYNUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "412f7589728eeb06029cf20d9ebe9ef7614d4e3bf44546db47d69df841087ef2",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2218,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791525301746,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "short",
+      "symbol": "LYNUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "f4518de362a84e08627bac4a8fcda4e269ea10f8b4b503635eaaccfb716ebd2d",
+        "finished_at_ms": 1791533105035,
+        "original_expires_at_ms": 1791533114999,
+        "plan_hash": "7d533e68a10b0d28bd8392c772c1dbc05e7fa25ef587523c00cc7dfd4e6eb66a",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "entry_identity_preflight": {
+            "duration_ms": 308,
+            "finished_at_ms": 1791533104071,
+            "started_at_ms": 1791533103763,
+            "status": "NOT_FOUND",
+            "symbol": "MANAUSDT"
+          },
+          "quote": {
+            "age_ms": 466,
+            "best_ask": "0.0937400",
+            "best_bid": "0.0937300",
+            "observed_at_ms": 1791533104568,
+            "recovery_reason": null,
+            "spread_bp": "1.066837360644369765829199339",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 956,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 316,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 1,
+              "stage": "batch_admission_dispatch_and_protection"
+            }
+          ],
+          "started_at_ms": 1791533103758
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "MANAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "f4518de362a84e08627bac4a8fcda4e269ea10f8b4b503635eaaccfb716ebd2d",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3014,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791533102021,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "MANAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "0018793edb3c308330fc2a1213090eea4820364c47c6b874d3b8c052dbb94b20",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791542104312,
+        "original_expires_at_ms": 1791542114999,
+        "plan_hash": "85580924d6cfa59bdaeb48749525aaff1e3227f19d331ccd1567139d84396e90",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791542104312
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "2ZUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "0018793edb3c308330fc2a1213090eea4820364c47c6b874d3b8c052dbb94b20",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2518,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791542101794,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "short",
+      "symbol": "2ZUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "c5d7bb54ac8b58cdea7c769d3899fd25b3608ca31f5654d40e8b3dccbae0878c",
+        "finished_at_ms": 1791545709568,
+        "original_expires_at_ms": 1791545714999,
+        "plan_hash": "72ba776332690b8620f1b53efc367acab855367086ac027cbd3933ec4cb597a5",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791545709568
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c5d7bb54ac8b58cdea7c769d3899fd25b3608ca31f5654d40e8b3dccbae0878c",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6076,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791545703492,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "acd718889080d1dcad07e43f2162efbd73affc56eef018b329d855d1b765a7c0",
+        "executable": false,
+        "finished_at_ms": 1791547506409,
+        "original_expires_at_ms": 1791547514999,
+        "plan_hash": "b9d93e7ee0f9d212e71258a78c209a74e804b8741b4641af7fc6bc91a0e2b924",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 205,
+            "best_ask": "0.0530000",
+            "best_bid": "0.0528000",
+            "observed_at_ms": 1791547506203,
+            "recovery_reason": null,
+            "spread_bp": "37.80718336483931947069943289",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791547506408
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "KAIAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "acd718889080d1dcad07e43f2162efbd73affc56eef018b329d855d1b765a7c0",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3253,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791547503156,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "KAIAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "2e6c925746e1269fa6eec8c060ab08b527e83c462c3d6016983913e0fafc9602",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791549307093,
+        "original_expires_at_ms": 1791549314999,
+        "plan_hash": "5d5b7f094cb7389b8066c60d0f7cd9a00febcc8303831e1b3d5802eaf6f3aa58",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791549307093
+        },
+        "read_error_code": "ReadTimeout",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "OGNUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "2e6c925746e1269fa6eec8c060ab08b527e83c462c3d6016983913e0fafc9602",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5470,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791549301623,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "short",
+      "symbol": "OGNUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "093f48072b8fc287cc6c23787edc6dffd4f0a9e4aaf698073aa3dddb140f4b9e",
+        "executable": false,
+        "finished_at_ms": 1791551708838,
+        "original_expires_at_ms": 1791551714999,
+        "plan_hash": "48c107f697c02e0b59c6c1b518a7b993cf310c968d3f511a5611a9e7217a2b95",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 798,
+            "best_ask": "0.180800",
+            "best_bid": "0.180400",
+            "observed_at_ms": 1791551708039,
+            "recovery_reason": null,
+            "spread_bp": "22.14839424141749723145071982",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791551708837
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ARBUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "093f48072b8fc287cc6c23787edc6dffd4f0a9e4aaf698073aa3dddb140f4b9e",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 7494,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791551701344,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "ARBUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "e134ae7384f03936a94b5e37cbb66b6d65d797ae96348bd4fac28f7e06e0db51",
+        "finished_at_ms": 1791552004142,
+        "original_expires_at_ms": 1791552014999,
+        "plan_hash": "08c9bd06941d7a7858ca03e37e0bb4e8eaa6f5fab38059ffc5bc8aab519f9c73",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791552004142
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "MAGICUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "e134ae7384f03936a94b5e37cbb66b6d65d797ae96348bd4fac28f7e06e0db51",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2221,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791552001921,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "long",
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "c9370bad3519cc418441bf1a7fe15dca74aab0aeaa2a707776dfe4c8ecac7ab7",
+        "executable": false,
+        "finished_at_ms": 1791556503840,
+        "original_expires_at_ms": 1791556514999,
+        "plan_hash": "0aa3c0a163d59d7cf0aa7fdf2fb346cd5824b284a3e32df9686e0117939c68fc",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 744,
+            "best_ask": "0.112730",
+            "best_bid": "0.112520",
+            "observed_at_ms": 1791556503096,
+            "recovery_reason": null,
+            "spread_bp": "18.64594894561598224195338513",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791556503839
+        },
+        "reason": "public_demo_basis_outside_declared_bound",
+        "status": "REJECTED",
+        "symbol": "BATUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c9370bad3519cc418441bf1a7fe15dca74aab0aeaa2a707776dfe4c8ecac7ab7",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2033,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "public_demo_basis_outside_declared_bound",
+      "original_publication_at": 1791556501807,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "BATUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "5e65a18b5b5a8e8e5a7fbe99c23078fc4934df780ef87d1bc2e70507eb6675b9",
+        "finished_at_ms": 1791556508342,
+        "original_expires_at_ms": 1791556514999,
+        "plan_hash": "5a27d67edb6a05210917364a01fe135c63b3d500dfa0441530d58a31a38834b6",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "entry_identity_preflight": {
+            "duration_ms": 284,
+            "finished_at_ms": 1791556504125,
+            "started_at_ms": 1791556503841,
+            "status": "NOT_FOUND",
+            "symbol": "1000BONKUSDT"
+          },
+          "quote": {
+            "age_ms": 889,
+            "best_ask": "0.0033350",
+            "best_bid": "0.0033330",
+            "observed_at_ms": 1791556507451,
+            "recovery_reason": null,
+            "spread_bp": "5.998800239952009598080383923",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 2487,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 2013,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 2,
+              "stage": "batch_admission_dispatch_and_protection"
+            }
+          ],
+          "started_at_ms": 1791556503838
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "1000BONKUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "5e65a18b5b5a8e8e5a7fbe99c23078fc4934df780ef87d1bc2e70507eb6675b9",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6294,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791556502048,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "1000BONKUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "db37ef4d6235dfe294bd67b492466a85780c9ade7ec89c5ea1ebb06174ad2ed0",
+        "finished_at_ms": 1791558910706,
+        "original_expires_at_ms": 1791558914999,
+        "plan_hash": "a6f3f07ee588f8960b7062da4e0f837585fea6dc283d353d1fa5573b289e07a5",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 284,
+            "best_ask": "0.0652000",
+            "best_bid": "0.0651000",
+            "observed_at_ms": 1791558910421,
+            "recovery_reason": null,
+            "spread_bp": "15.34919416730621642363775902",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 943,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 308,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791558909452
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "SEIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "db37ef4d6235dfe294bd67b492466a85780c9ade7ec89c5ea1ebb06174ad2ed0",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 7433,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791558903273,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "SEIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": true,
+      "attempt_evidence": "NO_MATCHED_DURABLE_ATTEMPT_OBSERVED",
+      "candidate": "b6fbdbd5d121e42cd3fbba5f996e034d4a4eb2c41bc8cab0ed0775b1459c5b68",
+      "current_owner_state": null,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "UNKNOWN",
+      "original_publication_at": 1791565507689,
+      "recorded_status": null,
+      "side": "short",
+      "symbol": "RAYSOLUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "8d9091286a96782069d4a37f1e3910826420968fd942bfedebda7b8bd30041e5",
+        "finished_at_ms": 1791569404946,
+        "original_expires_at_ms": 1791569414999,
+        "plan_hash": "cdd34b60d05f4a97087ab562af7295fc29312738e6b777e0d019f956f64e25f8",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 1,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791569404945
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "PHAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "8d9091286a96782069d4a37f1e3910826420968fd942bfedebda7b8bd30041e5",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2574,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791569402372,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "long",
+      "symbol": "PHAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "aab7cb8b3eaeada942ac34c354b34235aee563a87fd6e26695fcf57eb521aa55",
+        "executable": false,
+        "finished_at_ms": 1791572706909,
+        "original_expires_at_ms": 1791572714999,
+        "plan_hash": "7eb7d054a721171350cd2f98df8bb76b39c486b8cf4bbf682b97f0f1feee1caf",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1017,
+            "best_ask": "0.191000",
+            "best_bid": "0.189900",
+            "observed_at_ms": 1791572705891,
+            "recovery_reason": null,
+            "spread_bp": "57.75794171698608558676818062",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791572706908
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "GTCUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "aab7cb8b3eaeada942ac34c354b34235aee563a87fd6e26695fcf57eb521aa55",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2769,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791572704140,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "GTCUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "c69869a59c411969cd79ef18b23574c634b695b815b074fe4aba183638822d66",
+        "executable": false,
+        "finished_at_ms": 1791574203071,
+        "original_expires_at_ms": 1791574214999,
+        "plan_hash": "dbeb86a0e5bf7c44472e5712d214e6d9e2369f9b5b380a25eba41577beb0f062",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 276,
+            "best_ask": "0.2131000",
+            "best_bid": "0.2123000",
+            "observed_at_ms": 1791574202795,
+            "recovery_reason": null,
+            "spread_bp": "37.61165961448048895157498825",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791574203071
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "FETUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c69869a59c411969cd79ef18b23574c634b695b815b074fe4aba183638822d66",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1702,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791574201369,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "FETUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "613e4f20172bf0259f931c699271746fcd20828826777f379170822e876ce785",
+        "executable": false,
+        "finished_at_ms": 1791583509389,
+        "original_expires_at_ms": 1791583514999,
+        "plan_hash": "d5ddf7eb2e04ef98c9ffa0a255da4a6985e3eb2d2e99951c70d771fa542407c9",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 756,
+            "best_ask": "2.2460000",
+            "best_bid": "2.2300000",
+            "observed_at_ms": 1791583508631,
+            "recovery_reason": null,
+            "spread_bp": "71.49240393208221626452189455",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791583509387
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ORCAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "613e4f20172bf0259f931c699271746fcd20828826777f379170822e876ce785",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6576,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791583502813,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "3b5cdce5453526a82b8cb4d257c5a43e0a5b7d4e495dd1628b06fd6332a288cf",
+        "executable": false,
+        "finished_at_ms": 1791583809261,
+        "original_expires_at_ms": 1791583814999,
+        "plan_hash": "588991f25b1323a9d9994155b1b8492b12338bfa7015997b726d83b290a6d926",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 906,
+            "best_ask": "0.117700",
+            "best_bid": "0.116800",
+            "observed_at_ms": 1791583808355,
+            "recovery_reason": null,
+            "spread_bp": "76.75906183368869936034115139",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791583809261
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "MAGICUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "3b5cdce5453526a82b8cb4d257c5a43e0a5b7d4e495dd1628b06fd6332a288cf",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3245,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791583806016,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "MAGICUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "3d6aa6b3e46274c74bfd9426c07337861a08d9c4c66dc81062ed425d2f379ab1",
+        "executable": false,
+        "finished_at_ms": 1791583808366,
+        "original_expires_at_ms": 1791583814999,
+        "plan_hash": "aeb0b124bc561c479094327e6b9a9eb664f03a381332d74419526ccf7ea0bb42",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 446,
+            "best_ask": "2.2460000",
+            "best_bid": "2.2260000",
+            "observed_at_ms": 1791583807919,
+            "recovery_reason": null,
+            "spread_bp": "89.44543828264758497316636852",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791583808365
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "ORCAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "3d6aa6b3e46274c74bfd9426c07337861a08d9c4c66dc81062ed425d2f379ab1",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5159,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791583803207,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "ORCAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "75aaab4408c3d7d5b7099744304b6586fca06cab74c870727ec0b43a339fd7ca",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791584404015,
+        "original_expires_at_ms": 1791584414999,
+        "plan_hash": "b1a52ae1f2ccf757ca0a05ad64ac35ccc3ff4a55b27fbf830ef4e2ef1f1c3d1b",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791584404015
+        },
+        "read_error_code": "-4141",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "PUMPUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "75aaab4408c3d7d5b7099744304b6586fca06cab74c870727ec0b43a339fd7ca",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1750,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791584402265,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "long",
+      "symbol": "PUMPUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "580d345f2a166744455bbe8d468fdd92445a6a603d7c510273bd9fb079c97b35",
+        "finished_at_ms": 1791585305863,
+        "original_expires_at_ms": 1791585314999,
+        "plan_hash": "88f91a648ce46d68d9a733830de77f0cec36bfb296b93335c0133460c88f504e",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "entry_identity_preflight": {
+            "duration_ms": 498,
+            "finished_at_ms": 1791585305135,
+            "started_at_ms": 1791585304637,
+            "status": "NOT_FOUND",
+            "symbol": "QNTUSDT"
+          },
+          "quote": {
+            "age_ms": 406,
+            "best_ask": "248.790000",
+            "best_bid": "248.440000",
+            "observed_at_ms": 1791585305455,
+            "recovery_reason": null,
+            "spread_bp": "14.07799207610160287995495043",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 919,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 306,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 2,
+              "stage": "batch_admission_dispatch_and_protection"
+            }
+          ],
+          "started_at_ms": 1791585304634
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "QNTUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "580d345f2a166744455bbe8d468fdd92445a6a603d7c510273bd9fb079c97b35",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3946,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791585301917,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "QNTUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "cd246c8531865f1a543d56465daff69e9e8b671e49f046666d99fd6d9ef08c9f",
+        "executable": false,
+        "finished_at_ms": 1791598808631,
+        "original_expires_at_ms": 1791598814999,
+        "plan_hash": "29468d28e943da67608ae43c97339d3a9b3a558630d12a3e4da5e8f78c5e1eb3",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 184,
+            "best_ask": "0.5635200",
+            "best_bid": "0.5592000",
+            "observed_at_ms": 1791598808447,
+            "recovery_reason": null,
+            "spread_bp": "76.95596408721675929884566054",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 47,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791598808584
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "cd246c8531865f1a543d56465daff69e9e8b671e49f046666d99fd6d9ef08c9f",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 7297,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791598801334,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "ee3c25fbf2a7a20c63f9cb825c239cfda42959a93c1c8bfdd8f47a7f03781475",
+        "executable": false,
+        "finished_at_ms": 1791605105575,
+        "original_expires_at_ms": 1791605114999,
+        "plan_hash": "b9fd910aaf775af1949235721adf1c85738926906b840f8bee5ffb85e7b45e09",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 568,
+            "best_ask": "277.96",
+            "best_bid": "276.33",
+            "observed_at_ms": 1791605105007,
+            "recovery_reason": null,
+            "spread_bp": "58.81397824243626982265601039",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 967,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791605104608
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "TAOUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "ee3c25fbf2a7a20c63f9cb825c239cfda42959a93c1c8bfdd8f47a7f03781475",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2284,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791605103291,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "c70054f31842a0d5db8183d93332e0b043b3f72e06466a1628d44b8b6a35e3b6",
+        "finished_at_ms": 1791609312178,
+        "original_expires_at_ms": 1791609314999,
+        "plan_hash": "b6f234df6f67a11f728c74e0d9ad77ccdeb31a2e05b34bf4d7500dee8d5c5f53",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1690,
+            "best_ask": "278.82",
+            "best_bid": "278.55",
+            "observed_at_ms": 1791609310487,
+            "recovery_reason": null,
+            "spread_bp": "9.688357823348942354270951074",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 295,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 886,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791609310994
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "TAOUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "c70054f31842a0d5db8183d93332e0b043b3f72e06466a1628d44b8b6a35e3b6",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6320,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791609305858,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "5039088340f567f60f16b7cdb3e419a7de528d9cae467ea9caa4d5601111cdf7",
+        "finished_at_ms": 1791609304379,
+        "original_expires_at_ms": 1791609314999,
+        "plan_hash": "eafc3a83f1385f79a335ededafb13d23ced93736128b790fcf9bb7a6994d4948",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791609304379
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "SUIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "5039088340f567f60f16b7cdb3e419a7de528d9cae467ea9caa4d5601111cdf7",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2494,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791609301885,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "long",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "8f39063c69f5b683e07591ec2c935fe94a34a08016f6b1a9d40dea89de6d4b85",
+        "finished_at_ms": 1791609304085,
+        "original_expires_at_ms": 1791609314999,
+        "plan_hash": "8f5290d2bec1e2bfd0621b92c39c70f1891f24c7269a21f480ce27f4258d5c97",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791609304084
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "INJUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "8f39063c69f5b683e07591ec2c935fe94a34a08016f6b1a9d40dea89de6d4b85",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1127,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791609302958,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "long",
+      "symbol": "INJUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "0903741f9599dea7cb5f4eeaf9c4e065a92bc69b77be61d6c318541ff2de414b",
+        "finished_at_ms": 1791612303845,
+        "original_expires_at_ms": 1791612314999,
+        "plan_hash": "451dd9f28378eb24141aec99552c7b1122625c9234234619dd816144086e2499",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791612303845
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "DOTUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "0903741f9599dea7cb5f4eeaf9c4e065a92bc69b77be61d6c318541ff2de414b",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1763,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791612302082,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "1a7398a236e0b23b2687fdc4225604903745afb6be44b6c344a3ebf9938706d2",
+        "finished_at_ms": 1791612908127,
+        "original_expires_at_ms": 1791612914999,
+        "plan_hash": "fb482b2527b832ee04b2c58ad7c6ae367d73117d4c1ec339c1e1382ba3476400",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791612908126
+        },
+        "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+        "symbol": "DOTUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "1a7398a236e0b23b2687fdc4225604903745afb6be44b6c344a3ebf9938706d2",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6185,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791612901942,
+      "recorded_status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "side": "short",
+      "symbol": "DOTUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "a9862bc7ed1c020d34df65f89adbf0876b1512caa639eabeebb869d2cfcbf31b",
+        "executable": false,
+        "finished_at_ms": 1791612909918,
+        "original_expires_at_ms": 1791612914999,
+        "plan_hash": "7cb4fa27f0fe9f54ed928d3bd87b22d1171e21f8e5ed08a5bc585a0247ca8f74",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 179,
+            "best_ask": "1.911000",
+            "best_bid": "1.903000",
+            "observed_at_ms": 1791612909739,
+            "recovery_reason": null,
+            "spread_bp": "41.95070791819611955951756686",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 80,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791612909837
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "TRUMPUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "a9862bc7ed1c020d34df65f89adbf0876b1512caa639eabeebb869d2cfcbf31b",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4529,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791612905389,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "TRUMPUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "fb61f5effcf027e64606ad76fac06e879fa0b33c08d8eaa03e7e58e8e7fe028d",
+        "finished_at_ms": 1791623704220,
+        "original_expires_at_ms": 1791623714999,
+        "plan_hash": "7eceb26067491d6e184be762b54b26711b90e92ab78f427f1ffaa66f6466e2aa",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 389,
+            "best_ask": "284.46",
+            "best_bid": "284.24",
+            "observed_at_ms": 1791623703830,
+            "recovery_reason": null,
+            "spread_bp": "7.736943907156673114119922631",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 289,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 311,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791623703618
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "TAOUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "fb61f5effcf027e64606ad76fac06e879fa0b33c08d8eaa03e7e58e8e7fe028d",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 3069,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791623701151,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "long",
+      "symbol": "TAOUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "34764e9244a35b66d907819b764a7064147883d87e69ad946ad39d011a9fe9e5",
+        "finished_at_ms": 1791637504467,
+        "original_expires_at_ms": 1791637514999,
+        "plan_hash": "465d855ad76913417552a0e930194d84e8d5f15f52af808ab8afb04c7742949f",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 355,
+            "best_ask": "2.3436000",
+            "best_bid": "2.3412000",
+            "observed_at_ms": 1791637504111,
+            "recovery_reason": null,
+            "spread_bp": "10.24590163934426229508196721",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 293,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 309,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791637503862
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "RAYSOLUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "34764e9244a35b66d907819b764a7064147883d87e69ad946ad39d011a9fe9e5",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2571,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791637501896,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "RAYSOLUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "45efd66d47f828cf7acdb415e0078ff9f84438c094ad5e49c38e256d7cbe47c6",
+        "error_type": "ValueError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791642306084,
+        "original_expires_at_ms": 1791642314999,
+        "plan_hash": "15833272db52c0f644d5dd633f34dbe6722adf009ceb53f1bb289c7f182c1752",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791642306083
+        },
+        "read_error_code": "ReadTimeout",
+        "reason": "initial_read_failed_or_invalid",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "ATOMUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "45efd66d47f828cf7acdb415e0078ff9f84438c094ad5e49c38e256d7cbe47c6",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 4009,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_failed_or_invalid",
+      "original_publication_at": 1791642302075,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "long",
+      "symbol": "ATOMUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "a1ba5c80560134143b5883b48e80ff589f36a96ea09fcfae4acd14a13393f0bd",
+        "error_type": "TimeoutError",
+        "exchange_write_attempted": false,
+        "finished_at_ms": 1791642314137,
+        "original_expires_at_ms": 1791642314999,
+        "plan_hash": "4ebe07d6f5b668e77c8f3ae48d86ea9a1e72cbfed07a8dce08e77e40cbdb23ce",
+        "preparation_trace": {
+          "current_stage": "initial_facts_and_account",
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            }
+          ],
+          "started_at_ms": 1791642314137
+        },
+        "read_error_code": null,
+        "reason": "initial_read_deadline_exhausted",
+        "status": "INITIAL_READ_UNAVAILABLE",
+        "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "a1ba5c80560134143b5883b48e80ff589f36a96ea09fcfae4acd14a13393f0bd",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5393,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "initial_read_deadline_exhausted",
+      "original_publication_at": 1791642308744,
+      "recorded_status": "INITIAL_READ_UNAVAILABLE",
+      "side": "long",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "295a3027dfc368d8b379822bcfe3c80a20db6907e0f388a70f68ecd4fa0559d0",
+        "executable": false,
+        "finished_at_ms": 1791646806373,
+        "original_expires_at_ms": 1791646814999,
+        "plan_hash": "e9c92bc48be17a8cebc3efcdca4f1ac86967c23c447e530ee745d9bde6c75df8",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 502,
+            "best_ask": "1.959",
+            "best_bid": "1.958",
+            "observed_at_ms": 1791646805871,
+            "recovery_reason": null,
+            "spread_bp": "5.105948429920857799336226704",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791646806373
+        },
+        "reason": "demo_price_lost_original_breakout",
+        "status": "REJECTED",
+        "symbol": "ATOMUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "295a3027dfc368d8b379822bcfe3c80a20db6907e0f388a70f68ecd4fa0559d0",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1627,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_price_lost_original_breakout",
+      "original_publication_at": 1791646804746,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "ATOMUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "candidate_id": "a38ebd4dbcfd55b54d4dca817715b26cc53bb5e6d3da122968d38c94055acfd9",
+        "finished_at_ms": 1791649209089,
+        "original_expires_at_ms": 1791649214999,
+        "plan_hash": "8793b01057db0ea13d82575ff2f0429c89d486e6fa5fd57ae9cc4578eba848dd",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 1044,
+            "best_ask": "0.0270380",
+            "best_bid": "0.0270180",
+            "observed_at_ms": 1791649208044,
+            "recovery_reason": null,
+            "spread_bp": "7.399733609590054758028710966",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            },
+            {
+              "duration_ms": 292,
+              "stage": "configure"
+            },
+            {
+              "duration_ms": 4787,
+              "stage": "final_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791649204006
+        },
+        "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+        "symbol": "AKEUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "a38ebd4dbcfd55b54d4dca817715b26cc53bb5e6d3da122968d38c94055acfd9",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 6378,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "NO_REASON_FIELD",
+      "original_publication_at": 1791649202711,
+      "recorded_status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "side": "short",
+      "symbol": "AKEUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "a478bf136df3c2db28e7b2c63c16b3c3ced155f22a37a6b70ae165559c2d23b5",
+        "executable": false,
+        "finished_at_ms": 1791664204443,
+        "original_expires_at_ms": 1791664214999,
+        "plan_hash": "940abfc7b8071f4d10fa74841efcfed81e1640dfe484c7d2ffd1ff3a65fc0184",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 275,
+            "best_ask": "0.0367300",
+            "best_bid": "0.0365600",
+            "observed_at_ms": 1791664204167,
+            "recovery_reason": null,
+            "spread_bp": "46.39104925637876927275208078",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791664204442
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "CTSIUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "a478bf136df3c2db28e7b2c63c16b3c3ced155f22a37a6b70ae165559c2d23b5",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 2558,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791664201885,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "CTSIUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "75b5dcdeecad5394d748567bf25eab2de8a5bda4f6b12a3ace2a7763adcf1b0f",
+        "executable": false,
+        "finished_at_ms": 1791668103547,
+        "original_expires_at_ms": 1791668114999,
+        "plan_hash": "2e62e299bd3353805dc91c125cd77d676659d318a816388629ec615320e5b003",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 579,
+            "best_ask": "0.0851000",
+            "best_bid": "0.0849000",
+            "observed_at_ms": 1791668102968,
+            "recovery_reason": null,
+            "spread_bp": "23.52941176470588235294117647",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791668103547
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "MINAUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "75b5dcdeecad5394d748567bf25eab2de8a5bda4f6b12a3ace2a7763adcf1b0f",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 1929,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791668101618,
+      "recorded_status": "REJECTED",
+      "side": "long",
+      "symbol": "MINAUSDT"
+    },
+    {
+      "absence_not_proof_of_no_consumer_read": false,
+      "attempt": {
+        "binding": null,
+        "candidate_id": "5ef77b764a584a3a3323e3edd838c64ffeeaf13098d7757732754baba4067640",
+        "executable": false,
+        "finished_at_ms": 1791674409242,
+        "original_expires_at_ms": 1791674414999,
+        "plan_hash": "c1a63614023190b59ec0159030dfda3e0cd0a64b12c9b6199b00390c8507da54",
+        "preparation_trace": {
+          "current_stage": "demo_quote",
+          "quote": {
+            "age_ms": 319,
+            "best_ask": "0.0475000",
+            "best_bid": "0.0474000",
+            "observed_at_ms": 1791674408923,
+            "recovery_reason": null,
+            "spread_bp": "21.07481559536354056902002107",
+            "spread_limit_bp": "20",
+            "transport": "DEMO_WEBSOCKET"
+          },
+          "stages": [
+            {
+              "duration_ms": 0,
+              "stage": "initial_facts_and_account"
+            },
+            {
+              "duration_ms": 0,
+              "stage": "demo_quote"
+            }
+          ],
+          "started_at_ms": 1791674409242
+        },
+        "reason": "demo_spread_above_existing_cap",
+        "status": "REJECTED",
+        "symbol": "SUSDT"
+      },
+      "attempt_evidence": "EXACT_CANDIDATE_ATTEMPT_RECORDED",
+      "candidate": "5ef77b764a584a3a3323e3edd838c64ffeeaf13098d7757732754baba4067640",
+      "current_owner_state": null,
+      "finished_after_publication_ms": 5806,
+      "finished_before_original_expiry": true,
+      "full_archived_plan_hash_independently_verified": false,
+      "historical_reason": "demo_spread_above_existing_cap",
+      "original_publication_at": 1791674403436,
+      "recorded_status": "REJECTED",
+      "side": "short",
+      "symbol": "SUSDT"
+    }
+  ],
+  "snapshot_sha256": "2562b31c9ed8208b7a4008b1a03d5c4a962e73c3de8158a6d09a27d640e39fbe",
+  "source_sha256": "4e4981d264f25fc565cb90a65457d2a8319d55df8822a71a9c7104ad5807df71"
+}

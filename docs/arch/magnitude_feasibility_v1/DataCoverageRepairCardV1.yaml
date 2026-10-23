@@ -1,0 +1,42 @@
+{
+  "schema_version": "DataCoverageRepairFalsifiabilityCardV1",
+  "status": "MEASUREMENT_BUILD_INCOMPLETE",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "question": "Can Binance demo REST provide a conflict-free, point-in-time bounded overlay that reduces MagnitudeFeasibility path missingness below 1 percent?",
+  "falsifiers": [
+    "any response resolves outside demo-fapi.binance.com",
+    "any existing OHLC or funding key conflicts with demo REST beyond frozen tolerance",
+    "any unresolved REST page failure",
+    "path-gap rate is greater than or equal to 0.01 in either cohort",
+    "funding exclusion is greater than or equal to 0.10",
+    "run2 attempt identity-key set differs from run1",
+    "membership or regime population is recalculated after backfill",
+    "run1, collector, Chronos, Shadow, V4, runtime config or exchange path changes",
+    "economic thresholds or outcome rules change before run2"
+  ],
+  "verdicts": [
+    "PASS_COVERAGE_REPAIRED",
+    "MEASUREMENT_BUILD_INCOMPLETE",
+    "SOURCE_CONFLICT",
+    "SOURCE_AUTHORITY_VIOLATION",
+    "REJECT"
+  ],
+  "codex_pre_build": {
+    "status": "PASS",
+    "contract_sha256": "8e11b31f03261ddd9a486bb2c88bed90a2cd99d6fd0457a7b103ce944bb92c87",
+    "notes": "Three adversarial rounds closed population drift, resume, pagination, decimal conflict, transport authority, strict acceptance and replay hash sealing findings. Claude active-session review request is persisted separately.",
+    "signature": "Codex-adversarial-countersign-2026-07-27"
+  },
+  "post_build": {
+    "status": "FAIL_SOURCE_CAPACITY",
+    "overlay_manifest_sha256": null,
+    "merged_manifest_sha256": null,
+    "coverage_report_sha256": null,
+    "source_status_snapshot_sha256": "56a40056438756c054a792a802cb0d0453010e8f9a5188e91f064c4f5a2be701",
+    "source_endpoint_probe_sha256": "090b8028b951a7a9aaa1473c7dffa22817ee86cf0752f75eb3078c8a3a6501ce",
+    "implementation_seal_sha256": "8722391e134448c44c44a1ef065d9482841b0e408426a94697b5cff23ae74bf7",
+    "failure_report": "docs/arch/magnitude_feasibility_v1/DataCoverageRepairFailureReportV1.json",
+    "signature": "Codex-DataCoverageRepairV1-falsification-2026-07-27"
+  }
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run LLM V4 Loss Anatomy Report every 2 days
+
+[Timer]
+OnBootSec=10min
+OnUnitActiveSec=2d
+Persistent=true
+Unit=llm-v4-loss-anatomy-report.service
+
+[Install]
+WantedBy=timers.target

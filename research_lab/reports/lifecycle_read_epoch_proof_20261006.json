@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "tests": 18,
+  "skips": 0,
+  "original_hashes": {
+    "execution_layer_v4/lifecycle_reconcile_once.py": "211a7237f31564bfdd4d59719a11e65f823894cc2655db959171b5c0a0448ad5",
+    "execution_layer_v4/run_manage_once.sh": "a5a8db1ee80e5505e24b91569acecbc7ecd41b05ce1dcd30e9bb7d7e26ded0ac",
+    "execution_layer_v4/tests/test_manage_stage_lock_fairness.py": "98f6966f6b198b50b7a6b513f43f09e0e9cb632ac4cef69042c8e208b1f77cf5"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/src/lifecycle_publication_guard.py": "552e60924fb98b068161334be951d011a5554cd23275b47087401669570df3b8",
+    "execution_layer_v4/lifecycle_reconcile_once.py": "3c0d0c6ee80690cf9977768b8585279c9b86fc07bbea76631372b685df2ff428",
+    "execution_layer_v4/run_manage_once.sh": "97e69b1bda3937e8c1a811a0725ff57176a0ae5bc138fca72aec1aa2e495a623",
+    "execution_layer_v4/tests/test_lifecycle_publication_guard.py": "e29ec728dc3167d6abb03232b436021fb2cde9e7c1e52dfc19f9f71f81fc768d",
+    "execution_layer_v4/tests/test_manage_stage_lock_fairness.py": "1ed9e7c4c978f6bedd23d04a4185f93678544fb18b03bd30a79bc64804dcd33c"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "restarts": 0,
+  "snapshot_max_age_seconds": 15,
+  "publication_lock_wait_seconds": 2
+}

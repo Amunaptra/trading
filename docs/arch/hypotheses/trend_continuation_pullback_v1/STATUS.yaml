@@ -1,0 +1,29 @@
+schema_version: HypothesisStatusV1
+hypothesis_id: trend_continuation_pullback_v1
+status: DEPRIORITIZED_FROZEN_BENCHMARK
+date: 2026-07-26
+decided_by: operatör
+
+verdict_scope:   # (operatör düzeltmesi — Claude'un "edge yok" ifadesi daraltıldı)
+  proven: "MÜHÜRLÜ trend_continuation_pullback_v1 formülasyonu mevcut promotion kriterlerini GEÇEMEDİ ve capacity/audit penceresinde anlamlı NEGATİF"
+  NOT_proven: "Tüm trend stratejilerinin / trend-continuation ekonomik tezinin edge'siz olduğu"
+
+evidence:
+  validation: "n=1943, exp +0.00269914, %95 CI [-0.00106,+0.00646] (sıfırı kapsıyor), PF 1.096 (<1.15)"
+  capacity_audit_only: "n=1860, exp -0.00402720, %95 CI [-0.00702,-0.00099] (tamamen negatif), PF 0.847"
+  sample: "3803 ölçülmüş işlem — sorun veri azlığı DEĞİL"
+  run: research_lab/reports/trend_continuation_pullback_v1_validation/runs/20260725T205000Z/
+
+policy:
+  - "Spec/parametreler DEĞİŞTİRİLMEZ (mühürlü authority korunur)"
+  - "Aktif mühendislik zamanı AYRILMAZ"
+  - "Yalnız YENİ, önceden-mühürlü forward fold ile pasif yeniden-ölçüm yapılabilir (frozen benchmark)"
+  - "Parametre değiştirip 'sonucu düzeltmek' = aynı tez, curve-fit; YASAK"
+  - "NOT_PROMOTION_ELIGIBLE devam eder"
+
+reusable_contracts_produced:   # bu hipotezin platforma kalıcı kazanımı
+  - docs/arch/contracts/MarketRegimeV1.yaml (767e6136...)
+  - docs/arch/contracts/CostModelV1.yaml (27c971b8...)
+  - research_lab/validation_harness/ (5-modül platform iskeleti)
+
+— İmza: Claude (Fable 5) — operatör kararı ile, 2026-07-26

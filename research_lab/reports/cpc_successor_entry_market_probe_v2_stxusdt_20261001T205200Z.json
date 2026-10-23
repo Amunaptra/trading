@@ -1,0 +1,28 @@
+{
+  "bootstrap_receipt_count": 22,
+  "cohort": "MANUAL_SOURCE_PROOF_NOT_V1_FORWARD_COHORT",
+  "completed_at_ms": 1790888039983,
+  "context_clock": "ACTUAL_READ_VISIBILITY_NOT_HISTORICAL_RECEIPT_REPLAY",
+  "context_receipt_cutoff_ms": 1790887907343,
+  "decision_time": 1790884799999,
+  "economic_validation": false,
+  "eligible_for_execution": false,
+  "error_code": "public_kline_stream_no_frames_10s",
+  "error_type": "ValueError",
+  "exchange_writes": 0,
+  "execution_authority": "NONE",
+  "max_close_delay_ms": 15000,
+  "public_stream_url": "wss://fstream.binance.com/market/stream?streams=stxusdt@kline_5m",
+  "request_counts": {
+    "demo_commission_read_calls": 0,
+    "public_depth_get_attempts": 0,
+    "public_klines_get_attempts": 1,
+    "public_ws_connections": 1
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "CPCSuccessorEntryMarketLiveProbeV2",
+  "started_at_ms": 1790887907343,
+  "status": "UNAVAILABLE",
+  "symbol": "STXUSDT",
+  "ws_frames_received": 40
+}

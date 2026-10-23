@@ -1,0 +1,78 @@
+schema_version: ProductionPublicFinalityAuditCardV2_2
+status: COUNTERSIGNED_AWAITING_OPERATOR_SEAL
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+
+question: >-
+  Across every finalized kline path key consumed by the 469460 included run1
+  attempts, how many frozen snapshot rows are exact, provisional-monotonic,
+  non-monotonic conflicts or unresolved?
+
+known_before_seal:
+  visible_overlap_rows: 37953
+  provisional_monotonic_rows: 994
+  conflicting_fields: 1953
+  known_included_attempts_touched: 189
+  included_path_keys_not_yet_refetched: 1843084
+  funding_mark_source: frozen_run1_input_snapshot
+  funding_mark_uses: 76180
+  unique_funding_mark_keys: 36037
+  funding_mark_keys_outside_path: 621
+  total_unique_audit_keys: 1878461
+  corrected_outcomes_observed: false
+
+falsifiers:
+  - any required path or funding-mark key omitted from the sealed plan
+  - any source outside fapi.binance.com or data.binance.vision
+  - any authenticated, account, order, position or capital endpoint
+  - any non-monotonic overlapping row
+  - any unresolved required finalized row
+  - any run1 identity, included-set, membership, regime or economic-rule drift
+  - any corrected snapshot or economic outcome produced by the audit
+  - any mutation of prior run, fetch, raw, manifest or seal artifacts
+
+required_pre_fetch_proofs:
+  - exact 1877840 path-key derivation from the frozen included ledger
+  - exact 36037 frozen-funding mark keys and exact 621-key outside-path complement
+  - exact 1878461-key path-plus-mark union
+  - exact 31027 UTC-day units and exact 29747 additional-unit complement
+  - verified V2_1_1 reuse intersection is exactly 1280 day units
+  - path-key manifest file and payload hashes match the frozen contract
+  - path-key parquet file and ordered-content hashes match the frozen contract
+  - UTC-day plan file and payload hashes match the frozen contract
+  - independent recomputation of all population counts
+  - implementation tests for exact, monotonic, non-monotonic, path-gap and resume cases
+  - immutable raw HTTP marker and day-marker resume reconciliation is implemented
+  - fetch starts only after every in-window bar is final
+  - implementation seal created before the first additional request
+
+verdicts:
+  - PASS_FINALITY_MEASURED
+  - SOURCE_CONFLICT
+  - MEASUREMENT_BUILD_INCOMPLETE
+  - REJECT
+
+promotion:
+  eligible: false
+  correction_authorized: false
+  replay_authorized: false
+  capital_connection: FORBIDDEN
+
+countersign:
+  codex:
+    verdict: PASS_PRE_SEAL
+    notes: >-
+      Current V2.1.1 outcome remains SOURCE_CONFLICT. This card governs only a
+      new population-wide measurement and does not amend that outcome.
+    signature: OpenAI Codex
+  claude:
+    verdict: PASS_PRE_SEAL
+    notes: >-
+      Two adversarial rounds closed funding-mark source fidelity, immutable
+      resume/completion and sealed-plan hash findings; no blocker, high or
+      medium finding remains.
+    signature: Claude session 6153f999-06bc-49d1-89fd-27583ea2d357
+  operator:
+    verdict: PENDING
+    instruction: null
+    seal_sha256: null

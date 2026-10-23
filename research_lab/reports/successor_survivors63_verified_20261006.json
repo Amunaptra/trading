@@ -1,0 +1,60 @@
+{
+  "at": "2026-10-05T21:17:11.590841+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_survivors63_20261005T210306Z",
+  "app_state": "RUNNING",
+  "owners_unchanged": true,
+  "sealed_unchanged": true,
+  "member": "fc565dbcc5e3470327b80e7649b776cd151654f7b0691281d5dba7c00930c3b2",
+  "source": {
+    "started_at_ms": 1791234418845,
+    "generated_at_ms": 1791235027832,
+    "health_state": "DEGRADED",
+    "health_reasons": [
+      "history_warming_or_repair",
+      "public_history_TimeoutError"
+    ],
+    "connected": true,
+    "subscription_acknowledged": true,
+    "counters": {
+      "audit_rows_written": 371,
+      "closed_events": 126,
+      "closed_work_evaluated": 126,
+      "contexts_captured": 63,
+      "long_INVALIDATED": 1,
+      "long_UNAVAILABLE": 102,
+      "long_WAIT_BREAKOUT": 20,
+      "long_WAIT_GEOMETRY": 2,
+      "long_WAIT_RETEST": 1,
+      "pattern_batches": 56,
+      "public_history_get_attempts": 53,
+      "short_UNAVAILABLE": 102,
+      "short_WAIT_BREAKOUT": 24,
+      "ws_connection_attempts": 1,
+      "ws_frames": 12190
+    },
+    "missing_context_symbols": [],
+    "missing_current_closed_symbols": []
+  },
+  "source_age_ms": 3449,
+  "symbol_count": 63,
+  "consumer": {
+    "generated_at_ms": 1791235030592,
+    "state": "ACTIVE_DEMO",
+    "orders_enabled": true,
+    "symbol_count": 63,
+    "membership_sha256": "fc565dbcc5e3470327b80e7649b776cd151654f7b0691281d5dba7c00930c3b2",
+    "source_handoff_state": "CURRENT_OUTBOX_VALIDATED",
+    "demo_quotes": {
+      "connected": true,
+      "error_type": null,
+      "fresh_symbol_count": 0,
+      "reconnects": 0,
+      "rejected_events": 15535,
+      "rejection_reasons": {
+        "stale_event_timestamp": 15513,
+        "stale_transaction_timestamp": 22
+      },
+      "symbol_count": 63
+    }
+  }
+}

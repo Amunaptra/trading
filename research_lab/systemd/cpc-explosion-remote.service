@@ -1,0 +1,12 @@
+[Unit]
+Description=CPC EXPLOSION zero-authority research scan on AI host
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+Environment=CPC_EXPLOSION_ROOT=/srv/ai-server/trading
+ExecStart=/usr/bin/timeout --signal=TERM --kill-after=10s 270s /srv/ai-server/trading/research_lab/alpha_program_v1/run_cpc_explosion_host_cycle.sh
+TimeoutStartSec=285
+Nice=10

@@ -1,0 +1,68 @@
+{
+  "schema_version": "ProductionPublicCorrectionIndependentReviewV2_3",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "reviewed_artifacts": {
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionPlanV2_3.md": "a24c9287e2c6b296bebff10a237c664020176087823c404766fbf8e957fc56a7",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionContractV2_3.yaml": "7b09ec119606f64a1d25a6392175db494df2ab9f233409ebd5f953ea1a3d0c4a",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionCardV2_3.yaml": "a7535ee2c011fc8e71ff41617140415f0c076dfedc2bad526232841bb70fe2d5"
+  },
+  "reviewer": {
+    "role": "independent Codex adversarial subagent",
+    "agent_id": "019fa93a-9885-7e30-a6b3-a3ffa39bc0ad"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "result": "AMENDMENT_REQUIRED",
+      "closed_findings": [
+        "role-scope finalized overlay away from membership anchor and regime construction",
+        "freeze exact 452 overlay and 5050 exposure derivation",
+        "require complete isolated 727201-attempt re-derivation"
+      ]
+    },
+    {
+      "round": 2,
+      "result": "AMENDMENT_REQUIRED",
+      "closed_findings": [
+        "define unaffected parity with frozen PyArrow schema and IEEE-754 bit equality",
+        "freeze canonical identity digest algorithms and expected hashes",
+        "make post-run closure seal the only authoritative PASS source"
+      ]
+    },
+    {
+      "round": 3,
+      "result": "AMENDMENT_REQUIRED",
+      "closed_findings": [
+        "separate corrected-run compute report from correction-package preliminary report",
+        "freeze result-summary paths and report/recalc/closure sequence"
+      ]
+    },
+    {
+      "round": 4,
+      "result": "PASS_PRE_SEAL",
+      "blocker": 0,
+      "high": 0,
+      "medium": 0
+    }
+  ],
+  "live_schema_measurements": {
+    "overlay_keys": 452,
+    "overlay_roles": {
+      "path_only": 206,
+      "funding_mark_only": 243,
+      "both": 3
+    },
+    "exposed_attempts": 5050,
+    "exposure_roles": {
+      "path_only": 105,
+      "funding_mark_only": 4842,
+      "both": 103
+    }
+  },
+  "verdict": "PASS_PRE_SEAL",
+  "claude_review": {
+    "status": "UNAVAILABLE_SESSION_LIMIT",
+    "claim": "No Claude countersign is claimed for this review."
+  }
+}

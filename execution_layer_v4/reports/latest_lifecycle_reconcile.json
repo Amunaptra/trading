@@ -1,0 +1,53 @@
+{
+  "updated_at": "2026-10-01T16:27:36.828576+00:00",
+  "version": "execution_v4_lifecycle_reconcile_v1",
+  "mode": "demo_live_orders",
+  "environment": "binance_futures_demo",
+  "base_url": "https://demo-fapi.binance.com",
+  "private_read_enabled": true,
+  "order_submit_enabled": true,
+  "apply_stop_update_enabled": true,
+  "exchange_status": {
+    "position_risk": {
+      "ok": true,
+      "http_status": 200,
+      "error": null
+    },
+    "account_positions_fallback": null,
+    "open_orders": {
+      "ok": true,
+      "http_status": 200,
+      "error": null,
+      "retry_recovered": null,
+      "retry_attempt": null
+    },
+    "open_algo_orders": {
+      "ok": true,
+      "http_status": 200,
+      "error": null,
+      "retry_recovered": null,
+      "retry_attempt": null
+    },
+    "private_read_retry": {
+      "attempts": 3,
+      "delay_seconds": 0.35
+    }
+  },
+  "state_write_skipped": false,
+  "state_write_skip_reason": null,
+  "plan_count": 0,
+  "intent_plan_count": 0,
+  "cpc_owned_plan_count": 0,
+  "cpc_ownership": {
+    "status": "READY",
+    "active_reservation_count": 0,
+    "claim_count": 0,
+    "plan_count": 0,
+    "errors": []
+  },
+  "open_position_count": 0,
+  "open_order_count": 0,
+  "open_orders": [],
+  "tracked_count": 0,
+  "positions": []
+}

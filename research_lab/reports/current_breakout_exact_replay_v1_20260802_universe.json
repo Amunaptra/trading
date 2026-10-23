@@ -1,0 +1,974 @@
+{
+  "updated_at": "2026-08-02T15:56:17.265582+00:00",
+  "mode": "opportunity_mix_plus_dynamic",
+  "selection_mix": {
+    "top_volume_core_target": 60,
+    "top_gainer_target": 35,
+    "top_loser_target": 35,
+    "top_abs_mover_target": 20,
+    "early_hotset_target": 20
+  },
+  "universe_filter": {
+    "allowlist_path": "/srv/ai-server/trading/ws_collector/config/allowed_symbols.txt",
+    "allowlist_count": 525,
+    "execution_exchange_info_path": "/srv/ai-server/trading/execution_layer_v4/runtime/exchange_info.json",
+    "execution_tradable_count": 530,
+    "execution_skip_reasons": {
+      "PERPETUAL:SETTLING": 122,
+      "PERPETUAL:PENDING_TRADING": 1,
+      "TRADIFI_PERPETUAL:TRADING": 149
+    },
+    "effective_allowed_count": 467
+  },
+  "max_symbols": 150,
+  "top_volume_target": 150,
+  "selected_count": 78,
+  "selected_symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "AKEUSDT",
+    "1000RATSUSDT",
+    "BLESSUSDT",
+    "XRPUSDT",
+    "ZECUSDT",
+    "HYPEUSDT",
+    "DOGEUSDT",
+    "GIGGLEUSDT",
+    "ADAUSDT",
+    "BNBUSDT",
+    "HOMEUSDT",
+    "KOMAUSDT",
+    "BEATUSDT",
+    "BANKUSDT",
+    "1000PEPEUSDT",
+    "ENAUSDT",
+    "AVAXUSDT",
+    "KAITOUSDT",
+    "LINKUSDT",
+    "1000SHIBUSDT",
+    "SUIUSDT",
+    "WLDUSDT",
+    "IDOLUSDT",
+    "EULUSDT",
+    "HYPERUSDT",
+    "COTIUSDT",
+    "AAVEUSDT",
+    "UNIUSDT",
+    "NEARUSDT",
+    "ONDOUSDT",
+    "ONUSDT",
+    "UBUSDT",
+    "AEVOUSDT",
+    "EPICUSDT",
+    "USUSDT",
+    "DEXEUSDT",
+    "TAOUSDT",
+    "DOTUSDT",
+    "LTCUSDT",
+    "PENGUUSDT",
+    "FILUSDT",
+    "XLMUSDT",
+    "BCHUSDT",
+    "1000SATSUSDT",
+    "HEIUSDT",
+    "TRXUSDT",
+    "LABUSDT",
+    "ORDIUSDT",
+    "ARBUSDT",
+    "INJUSDT",
+    "TRUMPUSDT",
+    "XMRUSDT",
+    "AIOUSDT",
+    "WIFUSDT",
+    "ICNTUSDT",
+    "HUSDT",
+    "TAKEUSDT",
+    "PTBUSDT",
+    "XANUSDT",
+    "SKYAIUSDT",
+    "PEOPLEUSDT",
+    "BOMEUSDT",
+    "SAGAUSDT",
+    "NILUSDT",
+    "ALGOUSDT",
+    "ESPUSDT",
+    "BSBUSDT",
+    "FIGHTUSDT",
+    "LAUSDT",
+    "BULLAUSDT",
+    "BABYUSDT",
+    "ACEUSDT",
+    "BIRBUSDT",
+    "AEROUSDT",
+    "ZAMAUSDT"
+  ],
+  "engine_symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "AKEUSDT",
+    "1000RATSUSDT",
+    "BLESSUSDT",
+    "XRPUSDT",
+    "ZECUSDT",
+    "HYPEUSDT",
+    "DOGEUSDT",
+    "GIGGLEUSDT",
+    "ADAUSDT",
+    "BNBUSDT",
+    "HOMEUSDT",
+    "KOMAUSDT",
+    "BEATUSDT",
+    "BANKUSDT",
+    "1000PEPEUSDT",
+    "ENAUSDT",
+    "AVAXUSDT",
+    "KAITOUSDT",
+    "LINKUSDT",
+    "1000SHIBUSDT",
+    "SUIUSDT",
+    "WLDUSDT",
+    "IDOLUSDT",
+    "EULUSDT",
+    "HYPERUSDT",
+    "COTIUSDT",
+    "AAVEUSDT",
+    "UNIUSDT",
+    "NEARUSDT",
+    "ONDOUSDT",
+    "ONUSDT",
+    "UBUSDT",
+    "AEVOUSDT",
+    "EPICUSDT",
+    "USUSDT",
+    "DEXEUSDT",
+    "TAOUSDT",
+    "DOTUSDT",
+    "LTCUSDT",
+    "PENGUUSDT",
+    "FILUSDT",
+    "XLMUSDT",
+    "BCHUSDT",
+    "1000SATSUSDT",
+    "HEIUSDT",
+    "TRXUSDT",
+    "LABUSDT",
+    "ORDIUSDT",
+    "ARBUSDT",
+    "INJUSDT",
+    "TRUMPUSDT",
+    "XMRUSDT",
+    "AIOUSDT",
+    "WIFUSDT",
+    "ICNTUSDT",
+    "HUSDT",
+    "TAKEUSDT",
+    "PTBUSDT",
+    "XANUSDT",
+    "SKYAIUSDT",
+    "PEOPLEUSDT",
+    "BOMEUSDT",
+    "SAGAUSDT",
+    "NILUSDT",
+    "ALGOUSDT",
+    "ESPUSDT",
+    "BSBUSDT",
+    "FIGHTUSDT",
+    "LAUSDT",
+    "BULLAUSDT",
+    "BABYUSDT"
+  ],
+  "impulse_symbols": [
+    "ACEUSDT"
+  ],
+  "engine_symbols_source": "volume_early_gainer_loser_abs_mover_mix",
+  "early_hotset": {
+    "active_count": 14,
+    "symbols": [
+      "ACEUSDT",
+      "AIOUSDT",
+      "AKEUSDT",
+      "BANKUSDT",
+      "BEATUSDT",
+      "BULLAUSDT",
+      "EPICUSDT",
+      "HOMEUSDT",
+      "ICNTUSDT",
+      "IDOLUSDT",
+      "KAITOUSDT",
+      "KOMAUSDT",
+      "TAKEUSDT",
+      "UBUSDT"
+    ],
+    "metrics": {
+      "ACEUSDT": {
+        "window": "15m",
+        "window_seconds": 865.631,
+        "ticker_move_pct": 2.800814,
+        "quote_volume_24h": 9263870.805,
+        "move_pct": 2.691285,
+        "previous_move_pct": -0.652884,
+        "acceleration_pct": 2.038401,
+        "quote_volume": 185747.736,
+        "volume_ratio": 4.037595,
+        "score": 13.221953,
+        "detected_at": "2026-08-02T15:53:11.276286+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:53:11.276286+00:00",
+        "demo_data_ready_at": null
+      },
+      "AIOUSDT": {
+        "window": "15m",
+        "window_seconds": 865.174,
+        "ticker_move_pct": 2.556744,
+        "quote_volume_24h": 21149057.382,
+        "move_pct": 2.710451,
+        "previous_move_pct": -0.544606,
+        "acceleration_pct": 2.165845,
+        "quote_volume": 455374.849,
+        "volume_ratio": 1.436457,
+        "score": 7.641646,
+        "detected_at": "2026-08-02T15:49:04.926866+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:39:47.620204+00:00",
+        "demo_data_ready_at": null
+      },
+      "AKEUSDT": {
+        "window": "15m",
+        "window_seconds": 861.677,
+        "ticker_move_pct": 8.258593,
+        "quote_volume_24h": 662565475.706,
+        "move_pct": 9.518237,
+        "previous_move_pct": 0.450627,
+        "acceleration_pct": 9.06761,
+        "quote_volume": 12645145.94,
+        "volume_ratio": 7.945309,
+        "score": 209.966922,
+        "detected_at": "2026-08-02T15:56:15.982296+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:42:55.617601+00:00",
+        "demo_data_ready_at": null
+      },
+      "BANKUSDT": {
+        "window": "15m",
+        "window_seconds": 250.021,
+        "ticker_move_pct": 1.518935,
+        "quote_volume_24h": 175259487.927,
+        "move_pct": 2.756154,
+        "previous_move_pct": 1.213541,
+        "acceleration_pct": 1.542613,
+        "quote_volume": 6475736.709,
+        "volume_ratio": 3.26466,
+        "score": 10.1639,
+        "detected_at": "2026-08-02T15:41:54.305678+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T14:42:18.834525+00:00",
+        "demo_data_ready_at": null
+      },
+      "BEATUSDT": {
+        "window": "15m",
+        "window_seconds": 861.787,
+        "ticker_move_pct": -2.230672,
+        "quote_volume_24h": 188866738.596,
+        "move_pct": -2.100734,
+        "previous_move_pct": -0.75358,
+        "acceleration_pct": 1.347154,
+        "quote_volume": 766079.053,
+        "volume_ratio": 1.827655,
+        "score": 5.125255,
+        "detected_at": "2026-08-02T15:55:14.714406+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:53:11.276286+00:00",
+        "demo_data_ready_at": null
+      },
+      "BULLAUSDT": {
+        "window": "15m",
+        "window_seconds": 860.393,
+        "ticker_move_pct": -2.022179,
+        "quote_volume_24h": 13837097.649,
+        "move_pct": -3.004661,
+        "previous_move_pct": -0.847277,
+        "acceleration_pct": 2.157385,
+        "quote_volume": 86141.732,
+        "volume_ratio": 2.916777,
+        "score": 12.952131,
+        "detected_at": "2026-08-02T15:34:39.752504+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:21:20.641929+00:00",
+        "demo_data_ready_at": null
+      },
+      "EPICUSDT": {
+        "window": "15m",
+        "window_seconds": 860.787,
+        "ticker_move_pct": 2.363881,
+        "quote_volume_24h": 47067643.288,
+        "move_pct": 2.571589,
+        "previous_move_pct": 0.872225,
+        "acceleration_pct": 1.699364,
+        "quote_volume": 441922.596,
+        "volume_ratio": 2.298996,
+        "score": 8.285686,
+        "detected_at": "2026-08-02T15:37:44.285030+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:24:24.886954+00:00",
+        "demo_data_ready_at": null
+      },
+      "HOMEUSDT": {
+        "window": "5m",
+        "window_seconds": 861.677,
+        "ticker_move_pct": -3.480902,
+        "quote_volume_24h": 207880677.026,
+        "move_pct": -2.045401,
+        "previous_move_pct": -1.341264,
+        "acceleration_pct": 0.704137,
+        "quote_volume": 1734048.756,
+        "volume_ratio": 1.64391,
+        "score": 3.388947,
+        "detected_at": "2026-08-02T15:56:15.982296+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:56:15.982296+00:00",
+        "demo_data_ready_at": null
+      },
+      "ICNTUSDT": {
+        "window": "5m",
+        "window_seconds": 249.972,
+        "ticker_move_pct": -1.743796,
+        "quote_volume_24h": 6263973.336,
+        "move_pct": 1.381215,
+        "previous_move_pct": -0.069013,
+        "acceleration_pct": 1.312202,
+        "quote_volume": 449178.602,
+        "volume_ratio": 11.416183,
+        "score": 8.044806,
+        "detected_at": "2026-08-02T15:42:55.617601+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:38:45.645242+00:00",
+        "demo_data_ready_at": null
+      },
+      "IDOLUSDT": {
+        "window": "5m",
+        "window_seconds": 246.866,
+        "ticker_move_pct": -1.324503,
+        "quote_volume_24h": 83470176.493,
+        "move_pct": -1.275992,
+        "previous_move_pct": 0.189215,
+        "acceleration_pct": 1.086778,
+        "quote_volume": 157327.881,
+        "volume_ratio": 2.70346,
+        "score": 3.486203,
+        "detected_at": "2026-08-02T15:54:13.408958+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:10:04.803112+00:00",
+        "demo_data_ready_at": null
+      },
+      "KAITOUSDT": {
+        "window": "5m",
+        "window_seconds": 245.923,
+        "ticker_move_pct": 3.481698,
+        "quote_volume_24h": 91698899.574,
+        "move_pct": 3.336475,
+        "previous_move_pct": -0.384977,
+        "acceleration_pct": 2.951498,
+        "quote_volume": 1338796.479,
+        "volume_ratio": 2.0548,
+        "score": 14.722844,
+        "detected_at": "2026-08-02T15:56:15.982296+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:56:15.982296+00:00",
+        "demo_data_ready_at": null
+      },
+      "KOMAUSDT": {
+        "window": "15m",
+        "window_seconds": 864.864,
+        "ticker_move_pct": 3.172222,
+        "quote_volume_24h": 191528801.503,
+        "move_pct": 3.594698,
+        "previous_move_pct": 2.869515,
+        "acceleration_pct": 0.725183,
+        "quote_volume": 5170391.716,
+        "volume_ratio": 1.499336,
+        "score": 5.680741,
+        "detected_at": "2026-08-02T15:50:06.542988+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T14:33:02.514911+00:00",
+        "demo_data_ready_at": null
+      },
+      "TAKEUSDT": {
+        "window": "15m",
+        "window_seconds": 245.69,
+        "ticker_move_pct": 1.386377,
+        "quote_volume_24h": 6602687.651,
+        "move_pct": 2.127013,
+        "previous_move_pct": 0.950337,
+        "acceleration_pct": 1.176676,
+        "quote_volume": 159042.915,
+        "volume_ratio": 2.311071,
+        "score": 5.543151,
+        "detected_at": "2026-08-02T15:48:03.137479+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:19:18.153008+00:00",
+        "demo_data_ready_at": null
+      },
+      "UBUSDT": {
+        "window": "5m",
+        "window_seconds": 245.893,
+        "ticker_move_pct": 1.444274,
+        "quote_volume_24h": 48776722.973,
+        "move_pct": 2.283164,
+        "previous_move_pct": -1.169778,
+        "acceleration_pct": 1.113387,
+        "quote_volume": 384587.999,
+        "volume_ratio": 1.74229,
+        "score": 4.867638,
+        "detected_at": "2026-08-02T15:38:45.645242+00:00",
+        "source": "binance_public_closed_1m_aggregate",
+        "admitted_at": "2026-08-02T15:38:45.645242+00:00",
+        "demo_data_ready_at": null
+      }
+    }
+  },
+  "dynamic_source_policy": {
+    "shadow_active_positions_enabled": true,
+    "llm_paper_active_positions_enabled": false
+  },
+  "source_counts": {
+    "top_volume": 57,
+    "top_loser": 35,
+    "top_gainer": 35,
+    "top_abs_mover": 20,
+    "early_hotset": 14,
+    "shadow_active_positions": 6
+  },
+  "dynamic_extra_count": 3,
+  "dynamic_extra_symbols": [
+    "BIRBUSDT",
+    "AEROUSDT",
+    "ZAMAUSDT"
+  ],
+  "sources": {
+    "shadow_active_positions": [
+      "AEROUSDT",
+      "BABYUSDT",
+      "BIRBUSDT",
+      "ORDIUSDT",
+      "UNIUSDT",
+      "ZAMAUSDT"
+    ],
+    "llm_paper_active_positions": [],
+    "top_volume": [
+      "1000PEPEUSDT",
+      "1000RATSUSDT",
+      "1000SATSUSDT",
+      "1000SHIBUSDT",
+      "AAVEUSDT",
+      "ACEUSDT",
+      "ADAUSDT",
+      "AEVOUSDT",
+      "AIOUSDT",
+      "AKEUSDT",
+      "ALGOUSDT",
+      "ARBUSDT",
+      "AVAXUSDT",
+      "BABYUSDT",
+      "BANKUSDT",
+      "BCHUSDT",
+      "BEATUSDT",
+      "BLESSUSDT",
+      "BNBUSDT",
+      "BOMEUSDT",
+      "BSBUSDT",
+      "BTCUSDT",
+      "BULLAUSDT",
+      "COTIUSDT",
+      "DEXEUSDT",
+      "DOGEUSDT",
+      "DOTUSDT",
+      "ENAUSDT",
+      "EPICUSDT",
+      "ESPUSDT",
+      "ETHUSDT",
+      "EULUSDT",
+      "FIGHTUSDT",
+      "FILUSDT",
+      "GIGGLEUSDT",
+      "HEIUSDT",
+      "HOMEUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "HYPEUSDT",
+      "ICNTUSDT",
+      "IDOLUSDT",
+      "INJUSDT",
+      "KAITOUSDT",
+      "KOMAUSDT",
+      "LABUSDT",
+      "LAUSDT",
+      "LINKUSDT",
+      "LTCUSDT",
+      "NEARUSDT",
+      "NILUSDT",
+      "ONDOUSDT",
+      "ONUSDT",
+      "ORDIUSDT",
+      "PENGUUSDT",
+      "PEOPLEUSDT",
+      "PTBUSDT",
+      "SAGAUSDT",
+      "SKYAIUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "TAKEUSDT",
+      "TAOUSDT",
+      "TRUMPUSDT",
+      "TRXUSDT",
+      "UBUSDT",
+      "UNIUSDT",
+      "USUSDT",
+      "WIFUSDT",
+      "WLDUSDT",
+      "XANUSDT",
+      "XLMUSDT",
+      "XMRUSDT",
+      "XRPUSDT",
+      "ZECUSDT"
+    ],
+    "top_gainer": [
+      "1000PEPEUSDT",
+      "1000RATSUSDT",
+      "ADAUSDT",
+      "AKEUSDT",
+      "ALGOUSDT",
+      "ARBUSDT",
+      "AVAXUSDT",
+      "BCHUSDT",
+      "BLESSUSDT",
+      "BNBUSDT",
+      "BOMEUSDT",
+      "BSBUSDT",
+      "DOTUSDT",
+      "ENAUSDT",
+      "ESPUSDT",
+      "GIGGLEUSDT",
+      "HOMEUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "ICNTUSDT",
+      "KOMAUSDT",
+      "LINKUSDT",
+      "NEARUSDT",
+      "NILUSDT",
+      "PENGUUSDT",
+      "PEOPLEUSDT",
+      "PTBUSDT",
+      "SAGAUSDT",
+      "SKYAIUSDT",
+      "TAKEUSDT",
+      "UNIUSDT",
+      "WLDUSDT",
+      "XANUSDT",
+      "XLMUSDT",
+      "XRPUSDT"
+    ],
+    "top_loser": [
+      "1000SATSUSDT",
+      "1000SHIBUSDT",
+      "AAVEUSDT",
+      "AEVOUSDT",
+      "AIOUSDT",
+      "BABYUSDT",
+      "BANKUSDT",
+      "BEATUSDT",
+      "BTCUSDT",
+      "BULLAUSDT",
+      "COTIUSDT",
+      "DEXEUSDT",
+      "DOGEUSDT",
+      "EPICUSDT",
+      "ETHUSDT",
+      "EULUSDT",
+      "FIGHTUSDT",
+      "FILUSDT",
+      "HYPEUSDT",
+      "IDOLUSDT",
+      "KAITOUSDT",
+      "LABUSDT",
+      "LAUSDT",
+      "ONDOUSDT",
+      "ONUSDT",
+      "ORDIUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "TAOUSDT",
+      "TRUMPUSDT",
+      "TRXUSDT",
+      "UBUSDT",
+      "USUSDT",
+      "WIFUSDT",
+      "ZECUSDT"
+    ],
+    "top_abs_mover": [
+      "ADAUSDT",
+      "AIOUSDT",
+      "AKEUSDT",
+      "BANKUSDT",
+      "BEATUSDT",
+      "BLESSUSDT",
+      "BOMEUSDT",
+      "COTIUSDT",
+      "ENAUSDT",
+      "HOMEUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "ICNTUSDT",
+      "IDOLUSDT",
+      "KOMAUSDT",
+      "PEOPLEUSDT",
+      "PTBUSDT",
+      "SKYAIUSDT",
+      "TAKEUSDT",
+      "XANUSDT"
+    ],
+    "early_hotset": [
+      "ACEUSDT",
+      "AIOUSDT",
+      "AKEUSDT",
+      "BANKUSDT",
+      "BEATUSDT",
+      "BULLAUSDT",
+      "EPICUSDT",
+      "HOMEUSDT",
+      "ICNTUSDT",
+      "IDOLUSDT",
+      "KAITOUSDT",
+      "KOMAUSDT",
+      "TAKEUSDT",
+      "UBUSDT"
+    ]
+  },
+  "symbol_sources": {
+    "BTCUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "ETHUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "SOLUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "AKEUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "1000RATSUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "BLESSUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "XRPUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "ZECUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "HYPEUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "DOGEUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "GIGGLEUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "ADAUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "BNBUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "HOMEUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "KOMAUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "BEATUSDT": [
+      "top_volume",
+      "top_loser",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "BANKUSDT": [
+      "top_volume",
+      "top_loser",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "1000PEPEUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "ENAUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "AVAXUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "KAITOUSDT": [
+      "top_volume",
+      "top_loser",
+      "early_hotset"
+    ],
+    "LINKUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "1000SHIBUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "SUIUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "WLDUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "IDOLUSDT": [
+      "top_volume",
+      "top_loser",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "EULUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "HYPERUSDT": [
+      "top_volume",
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "COTIUSDT": [
+      "top_volume",
+      "top_loser",
+      "top_abs_mover"
+    ],
+    "AAVEUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "UNIUSDT": [
+      "top_volume",
+      "top_gainer",
+      "shadow_active_positions"
+    ],
+    "NEARUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "ONDOUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "ONUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "UBUSDT": [
+      "top_volume",
+      "top_loser",
+      "early_hotset"
+    ],
+    "AEVOUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "EPICUSDT": [
+      "top_volume",
+      "top_loser",
+      "early_hotset"
+    ],
+    "USUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "DEXEUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "TAOUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "DOTUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "LTCUSDT": [
+      "top_volume"
+    ],
+    "PENGUUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "FILUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "XLMUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "BCHUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "1000SATSUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "HEIUSDT": [
+      "top_volume"
+    ],
+    "TRXUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "LABUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "ORDIUSDT": [
+      "top_volume",
+      "top_loser",
+      "shadow_active_positions"
+    ],
+    "ARBUSDT": [
+      "top_volume",
+      "top_gainer"
+    ],
+    "INJUSDT": [
+      "top_volume"
+    ],
+    "TRUMPUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "XMRUSDT": [
+      "top_volume"
+    ],
+    "AIOUSDT": [
+      "top_volume",
+      "top_loser",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "WIFUSDT": [
+      "top_volume",
+      "top_loser"
+    ],
+    "ICNTUSDT": [
+      "top_gainer",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "HUSDT": [
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "TAKEUSDT": [
+      "top_gainer",
+      "top_abs_mover",
+      "early_hotset"
+    ],
+    "PTBUSDT": [
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "XANUSDT": [
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "SKYAIUSDT": [
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "PEOPLEUSDT": [
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "BOMEUSDT": [
+      "top_gainer",
+      "top_abs_mover"
+    ],
+    "SAGAUSDT": [
+      "top_gainer"
+    ],
+    "NILUSDT": [
+      "top_gainer"
+    ],
+    "ALGOUSDT": [
+      "top_gainer"
+    ],
+    "ESPUSDT": [
+      "top_gainer"
+    ],
+    "BSBUSDT": [
+      "top_gainer"
+    ],
+    "FIGHTUSDT": [
+      "top_loser"
+    ],
+    "LAUSDT": [
+      "top_loser"
+    ],
+    "BULLAUSDT": [
+      "top_loser",
+      "early_hotset"
+    ],
+    "BABYUSDT": [
+      "top_loser",
+      "shadow_active_positions"
+    ],
+    "ACEUSDT": [
+      "early_hotset"
+    ],
+    "BIRBUSDT": [
+      "shadow_active_positions"
+    ],
+    "AEROUSDT": [
+      "shadow_active_positions"
+    ],
+    "ZAMAUSDT": [
+      "shadow_active_positions"
+    ]
+  }
+}

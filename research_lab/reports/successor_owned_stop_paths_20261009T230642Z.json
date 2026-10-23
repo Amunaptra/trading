@@ -1,0 +1,4818 @@
+{
+  "rows": [
+    {
+      "candidate": "69cbf6a5561ad5e8709aba563dfea5e8490d00f1db4c214cbdc4fbd023e4e6e7",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "1.38696071",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.759868900",
+      "realized_net_r": "1.825263160526769815161536418",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234841549,
+          "client_algo_id": "v4stop_WUSDT_3ca3de9dbc1a",
+          "stop_price": "0.0175",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9774436090225563909774436090",
+          "locked_gross_usdt": "-0.742729000"
+        },
+        {
+          "algo_id": 1000000234856726,
+          "client_algo_id": "v4pl_c87b533b4f0b62d5da39a4a2",
+          "stop_price": "0.01727",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7518796992481203007518796992",
+          "locked_gross_usdt": "0.571330000"
+        },
+        {
+          "algo_id": 1000000234861406,
+          "client_algo_id": "v4pl_84aa7684de2b700ab215cd67",
+          "stop_price": "0.01723",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1.052631578947368421052631579",
+          "locked_gross_usdt": "0.799862000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791571165322,
+        "sequence": 2,
+        "algo_id": 1000000234861406,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234841556,
+          "clientAlgoId": "v4tp1_WUSDT_3ca3de9dbc1a",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0171",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.01723"
+    },
+    {
+      "candidate": "ea243f70f4c505ca6069a5b7b2a1c76d0ea3cd965cff1e908f09c4bf0a47b350",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.60342064",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.4087300",
+      "realized_net_r": "0.4283437138415452215825601783",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234810964,
+          "client_algo_id": "v4stop_uc530928286_e863bf8b1297",
+          "stop_price": "0.5491",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.4087300"
+        },
+        {
+          "algo_id": 1000000234850412,
+          "client_algo_id": "v4pl_bc4fbf599c0d18b560beca23",
+          "stop_price": "0.56116",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.5324015247776365946632782719",
+          "locked_gross_usdt": "0.7500100"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791570195704,
+        "sequence": 1,
+        "algo_id": 1000000234850412,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234810970,
+          "clientAlgoId": "v4tp1_uc530928286_e863bf8b1297",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.5716",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.56116"
+    },
+    {
+      "candidate": "aa05c111cd05fdadd3b4a770efc579263a793cd9d3d0a0ba4d2027b487e6e892",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.94770000",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.1178000",
+      "realized_net_r": "-0.8478260869565217391304347826",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234797271,
+          "client_algo_id": "v4stop_METUSDT_02af713610dd",
+          "stop_price": "0.4099",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.1178000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234797290,
+          "clientAlgoId": "v4tp1_METUSDT_02af713610dd",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3946",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "fe8d398130f7a1e7585925fbe61eedbdb623bc675ab867e46a1251cc8fa7755f",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.50297771",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.5282200",
+      "realized_net_r": "-0.9834825548677546426561620709",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234779946,
+          "client_algo_id": "v4stop_PHAUSDT_6a48570f9aeb",
+          "stop_price": "0.05626",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.5282200"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234779949,
+          "clientAlgoId": "v4tp1_PHAUSDT_6a48570f9aeb",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.05365",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "a4e237329882f6df75b5a2ff939a699371a3c9c195b509590f0b27c2d7d28077",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.77436857",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.23170200",
+      "realized_net_r": "0.3469856504138993467765857628",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234807386,
+          "client_algo_id": "v4stop_GTCUSDT_65f1916f23c6",
+          "stop_price": "0.1821",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9808612440191387559808612440",
+          "locked_gross_usdt": "-2.18899000"
+        },
+        {
+          "algo_id": 1000000234812623,
+          "client_algo_id": "v4pl_f1ea99f9ed80b06501b0effe",
+          "stop_price": "0.1877",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.3588516746411483253588516746",
+          "locked_gross_usdt": "0.80085000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791566838668,
+        "sequence": 1,
+        "algo_id": 1000000234812623,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234807389,
+          "clientAlgoId": "v4tp1_GTCUSDT_65f1916f23c6",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1953",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.1877"
+    },
+    {
+      "candidate": "b70e33f1c54b347a2c9d181e8b5d83e4df0b1ecc580a99a9f6b865dc2f962ab4",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-3.26693960",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.6841600",
+      "realized_net_r": "-1.217118055555555555555555556",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234797211,
+          "client_algo_id": "v4stop_KAIAUSDT_0349d4472f38",
+          "stop_price": "0.0521",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9722222222222222222222222222",
+          "locked_gross_usdt": "-2.6096000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234797216,
+          "clientAlgoId": "v4tp1_KAIAUSDT_0349d4472f38",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0559",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "b918bf5d23dc242c32c7b224cf30438effa61619617895a80893612d5e664616",
+      "symbol": "USUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-5.02856038",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "5.1007100",
+      "realized_net_r": "-0.9858549848942598187311178248",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234765641,
+          "client_algo_id": "v4stop_USUSDT_4b6a7cdb0e06",
+          "stop_price": "0.03244",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9969788519637462235649546828",
+          "locked_gross_usdt": "-5.0853000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234765645,
+          "clientAlgoId": "v4tp1_USUSDT_4b6a7cdb0e06",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0279",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "a9c4882b41f274c564999e34de689b24b83a3a387bd93ad4f379ce8b80f3d8af",
+      "symbol": "METUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.03400000",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.2220000",
+      "realized_net_r": "0.8461538461538461538461538462",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234728793,
+          "client_algo_id": "v4stop_METUSDT_66e666a21c9c",
+          "stop_price": "0.4244",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.2220000"
+        },
+        {
+          "algo_id": 1000000234751430,
+          "client_algo_id": "v4pl_78616573489ac8aeab000d50",
+          "stop_price": "0.416",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6153846153846153846153846154",
+          "locked_gross_usdt": "0.7520000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791561737431,
+        "sequence": 1,
+        "algo_id": 1000000234751430,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234728798,
+          "clientAlgoId": "v4tp1_METUSDT_66e666a21c9c",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.4088",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.416"
+    },
+    {
+      "candidate": "205fe9b8b304e3dafb4e92e0be5f5e12785247a05b542897779137a4de8314ea",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.05800649",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.9585000",
+      "realized_net_r": "-1.103814804381846635367762128",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234718057,
+          "client_algo_id": "v4stop_PHAUSDT_c0712b33cca1",
+          "stop_price": "0.05633",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.9585000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234718064,
+          "clientAlgoId": "v4tp1_PHAUSDT_c0712b33cca1",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.05456",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "c487fc58355ad345b5f0ec8725abeffbcc0dce9ec55fefdac90cce9b14de17ba",
+      "symbol": "INJUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.71301888",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.633600000",
+      "realized_net_r": "-1.125345454545454545454545455",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234718055,
+          "client_algo_id": "v4stop_INJUSDT_a4b747accddb",
+          "stop_price": "6.916",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.633600000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234718061,
+          "clientAlgoId": "v4tp1_INJUSDT_a4b747accddb",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "6.784",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "07da8a01f5ac15284caf5308161d3b3dceca7fb566d10be930739704b4125fcd",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-3.09105599",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "3.537300000",
+      "realized_net_r": "-0.8738461510191388912447346846",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234636005,
+          "client_algo_id": "v4stop_STRKUSDT_d7bf30c50d66",
+          "stop_price": "0.0735",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-3.537300000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234636017,
+          "clientAlgoId": "v4tp1_STRKUSDT_d7bf30c50d66",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0656",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "8d1ef3aa1e3c3e9d5f8022bfb45f542cc02c2a116dab8a58a474a1c8f9e3d911",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "0.75207283",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.7165000",
+      "realized_net_r": "1.049648053035589672016748081",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234688527,
+          "client_algo_id": "v4stop_CTSIUSDT_58f363020865",
+          "stop_price": "0.03488",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.7165000"
+        },
+        {
+          "algo_id": 1000000234693524,
+          "client_algo_id": "v4pl_eab702e93e4c3c2e1abedc1b",
+          "stop_price": "0.0344400",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.76",
+          "locked_gross_usdt": "0.5445400"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791556923698,
+        "sequence": 1,
+        "algo_id": 1000000234693524,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234688533,
+          "clientAlgoId": "v4tp1_CTSIUSDT_58f363020865",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.03416",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.03444"
+    },
+    {
+      "candidate": "d81a7f463b86cafa4cb66fd46195edb93eb7e6f3d8f909acf2916a8157e85000",
+      "symbol": "PHAUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "2.56867828",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.2475700",
+      "realized_net_r": "2.058945213495034346770121115",
+      "stop_move_sequence": 3,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234632466,
+          "client_algo_id": "v4stop_PHAUSDT_1fb263bd0c5a",
+          "stop_price": "0.05848",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.2475700"
+        },
+        {
+          "algo_id": 1000000234647483,
+          "client_algo_id": "v4pl_f572d353b1e9aac0a51179ba",
+          "stop_price": "0.05731",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6027397260273972602739726027",
+          "locked_gross_usdt": "0.7519600"
+        },
+        {
+          "algo_id": 1000000234651513,
+          "client_algo_id": "v4pl_c4e1a48c537186396549aba0",
+          "stop_price": "0.0572",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7534246575342465753424657534",
+          "locked_gross_usdt": "0.9399500"
+        },
+        {
+          "algo_id": 1000000234670835,
+          "client_algo_id": "v4pl_63cfe3b85d215b9ce54db342",
+          "stop_price": "0.05701",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1.013698630136986301369863014",
+          "locked_gross_usdt": "1.2646600"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791555053354,
+        "sequence": 3,
+        "algo_id": 1000000234670835,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234632473,
+          "clientAlgoId": "v4tp1_PHAUSDT_1fb263bd0c5a",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.05626",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.05701"
+    },
+    {
+      "candidate": "f637e19ba697f6b9f1c137c94a001f4bef66e09c53894bce51026d1229754447",
+      "symbol": "MAGICUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-4.86380279",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "4.78572000",
+      "realized_net_r": "-1.016315787384134466705114382",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234585969,
+          "client_algo_id": "v4stop_MAGICUSDT_bd0350301693",
+          "stop_price": "0.0794",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-4.78572000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234585974,
+          "clientAlgoId": "v4tp1_MAGICUSDT_bd0350301693",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0681",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "afcbdc5837a46eb7ab806afc475d2889794116de0be9ed5b1c2990b496e75906",
+      "symbol": "WUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-2.83307529",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.784719400",
+      "realized_net_r": "-1.017364726226994360724459348",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234585983,
+          "client_algo_id": "v4stop_WUSDT_8eab0583741e",
+          "stop_price": "0.01791",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9819639278557114228456913828",
+          "locked_gross_usdt": "-2.734494000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234585988,
+          "clientAlgoId": "v4tp1_WUSDT_8eab0583741e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.01644",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "3768eea61fbb51142d6ea840d25f02d6784262dd88c9a7d46ca3c0d743645d56",
+      "symbol": "STRKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.46918800",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.493300000",
+      "realized_net_r": "-0.9838532110091743119266055046",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234606258,
+          "client_algo_id": "v4stop_STRKUSDT_8870423c0f35",
+          "stop_price": "0.0729",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9174311926605504587155963303",
+          "locked_gross_usdt": "-1.370000000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234606263,
+          "clientAlgoId": "v4tp1_STRKUSDT_8870423c0f35",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0701",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "ab97788197013072552395767b8cbc1f22af25a1e92b22812da5f750ba09512d",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.97791848",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.6601200",
+      "realized_net_r": "0.5890649350649350649350649351",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234564561,
+          "client_algo_id": "v4stop_AINUSDT_8ffd1dd957ef",
+          "stop_price": "0.0454",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.6601200"
+        },
+        {
+          "algo_id": 1000000234570306,
+          "client_algo_id": "v4pl_0977b9442e9cbe538383915c",
+          "stop_price": "0.04652",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4545454545454545454545454545",
+          "locked_gross_usdt": "0.7546000"
+        },
+        {
+          "algo_id": 1000000234573538,
+          "client_algo_id": "v4pl_2c626222653f652c334879fd",
+          "stop_price": "0.04675",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7532467532467532467532467532",
+          "locked_gross_usdt": "1.2504800"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791546463647,
+        "sequence": 2,
+        "algo_id": 1000000234573538,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234564567,
+          "clientAlgoId": "v4tp1_AINUSDT_8ffd1dd957ef",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.04762",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.04675"
+    },
+    {
+      "candidate": "1757e6f46ac2e061a67c18af6c96457920bd11e8581fb395d70e198dea28776a",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.92468735",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.7992000",
+      "realized_net_r": "-1.157016203703703703703703704",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234568038,
+          "client_algo_id": "v4stop_uc530928286_6d01a5f3e2e5",
+          "stop_price": "0.5404",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.7992000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234568046,
+          "clientAlgoId": "v4tp1_uc530928286_6d01a5f3e2e5",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.5275",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "a717315a1d8e4d80d9088930ea1109a1c4fd074da3e720f977f5c4c3f2958202",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.02629200",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.0660500",
+      "realized_net_r": "-0.9627053140096618357487922705",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234510256,
+          "client_algo_id": "v4stop_USELESSUSDT_0dd5fbc24d5f",
+          "stop_price": "0.1939",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9661835748792270531400966184",
+          "locked_gross_usdt": "-1.0300000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234510260,
+          "clientAlgoId": "v4tp1_USELESSUSDT_0dd5fbc24d5f",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1881",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "44ec8b5cc7bae8d3e4d988c6d108ff5ae7371721f9acee18669e847c562cc06a",
+      "symbol": "\u5e01\u5b89\u4eba\u751fUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.51523451",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.4164200",
+      "realized_net_r": "-1.069763565891472868217054264",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234395855,
+          "client_algo_id": "v4stop_uc530928286_a4594bc4bfae",
+          "stop_price": "0.5361",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.4164200"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234395867,
+          "clientAlgoId": "v4tp1_uc530928286_a4594bc4bfae",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.5592",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "dcfa5af0d27d4bb574c27ed360c050d88c22d8f45cfd5532886494b9c72b16a4",
+      "symbol": "ATOMUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.69630175",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.6165600",
+      "realized_net_r": "-1.129333317114311664720384066",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234555609,
+          "client_algo_id": "v4stop_ATOMUSDT_0d0c214bc8a6",
+          "stop_price": "1.946",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.6165600"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234555613,
+          "clientAlgoId": "v4tp1_ATOMUSDT_0d0c214bc8a6",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "1.91",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "9548f289a1f35178873543582a1aae0f5315a021d648664bf4425c99002cd997",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.93738955",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.298950000",
+      "realized_net_r": "-0.7216517571884984025559105431",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234501444,
+          "client_algo_id": "v4stop_RAYSOLUSDT_20676468911d",
+          "stop_price": "2.4089",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.298950000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234501450,
+          "clientAlgoId": "v4tp1_RAYSOLUSDT_20676468911d",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.3168",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "342f7703ca333a56788b090ff257a3fa4f276115b014db002bfe18819c5ebf6f",
+      "symbol": "RLCUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-6.09764760",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "5.880510",
+      "realized_net_r": "-1.036924960590152894901972788",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234442165,
+          "client_algo_id": "v4stop_RLCUSDT_12dd675c2abc",
+          "stop_price": "1.0552",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-5.880510"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234442171,
+          "clientAlgoId": "v4tp1_RLCUSDT_12dd675c2abc",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "1.2556",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "af0c5653801fd58696ef3529b99d9ce966684cb64ada6098f07955750bc0ce72",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.96999794",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.89056000",
+      "realized_net_r": "-1.089199986525332375134746676",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234335092,
+          "client_algo_id": "v4stop_ARBUSDT_1dff6d93326d",
+          "stop_price": "0.1776",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.89056000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234335096,
+          "clientAlgoId": "v4tp1_ARBUSDT_1dff6d93326d",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1825",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "1910dc312fc565c463dbe2a825302c695e50939d963196fb5bbf85fb03c87ef0",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.05173639",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.9880",
+      "realized_net_r": "-1.064510516194331983805668016",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234216513,
+          "client_algo_id": "v4stop_UNIUSDT_89b499f4e4c2",
+          "stop_price": "7.34",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.9880"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234216519,
+          "clientAlgoId": "v4tp1_UNIUSDT_89b499f4e4c2",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "7.568",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "6ff99fe70121a8a697f79c8aa1b00d2119b29b9846acb97916e781f6158b1e7c",
+      "symbol": "TAOUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.77260212",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.65522000",
+      "realized_net_r": "-1.179149171270718232044198895",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234216626,
+          "client_algo_id": "v4stop_TAOUSDT_f2fdd9683924",
+          "stop_price": "273.38",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.65522000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234216630,
+          "clientAlgoId": "v4tp1_TAOUSDT_f2fdd9683924",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "278.96",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "dbfb108c32649729d9a949469e181da5465a5dbaaa57f818c5fbccc4e15811a6",
+      "symbol": "JUPUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.16532880",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.0138000",
+      "realized_net_r": "-1.149466166896823831130400473",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234334945,
+          "client_algo_id": "v4stop_JUPUSDT_780db976bac3",
+          "stop_price": "0.3593",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.0138000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234334954,
+          "clientAlgoId": "v4tp1_JUPUSDT_780db976bac3",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3704",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "e7a6e7a126a1545e47e90cb5a2ee1327cfd78bb683cf6f9465c428d8330028d2",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.47741194",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.729430000",
+      "realized_net_r": "0.6545000068546673429938445087",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234372728,
+          "client_algo_id": "v4stop_RAYSOLUSDT_17e7249bb3fd",
+          "stop_price": "2.4788",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.729430000"
+        },
+        {
+          "algo_id": 1000000234405764,
+          "client_algo_id": "v4pl_ec86f49a2322c00ba6a1816a",
+          "stop_price": "2.4471",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7513812154696132596685082873",
+          "locked_gross_usdt": "0.548080000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791535244553,
+        "sequence": 1,
+        "algo_id": 1000000234405764,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234372733,
+          "clientAlgoId": "v4tp1_RAYSOLUSDT_17e7249bb3fd",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.4137",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "2.4471"
+    },
+    {
+      "candidate": "f63a097ace92f0661948e43d71804f93539239d9eb2ed35fe10005c5169025fc",
+      "symbol": "BRUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.75020398",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.1017500",
+      "realized_net_r": "1.588567261175402768323122305",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234372835,
+          "client_algo_id": "v4stop_BRUSDT_e5a6a2afa252",
+          "stop_price": "0.5042",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.1017500"
+        },
+        {
+          "algo_id": 1000000234398058,
+          "client_algo_id": "v4pl_3b784199295040fbc2212a43",
+          "stop_price": "0.5137000",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6814159292035398230088495575",
+          "locked_gross_usdt": "0.7507500"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791534746165,
+        "sequence": 1,
+        "algo_id": 1000000234398058,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234372841,
+          "clientAlgoId": "v4tp1_BRUSDT_e5a6a2afa252",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.52055",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.5137"
+    },
+    {
+      "candidate": "92c07a80f5017e5a13ed0605fdae1d8d620cfef7888ff2ad3c64962d38ae19a4",
+      "symbol": "MANAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.83779206",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.7476300",
+      "realized_net_r": "-1.120597167047871273223385899",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234250869,
+          "client_algo_id": "v4stop_MANAUSDT_baeb4e608f61",
+          "stop_price": "0.09488",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.7476300"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234250873,
+          "clientAlgoId": "v4tp1_MANAUSDT_baeb4e608f61",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.09287",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "962fe3e27890f40353697071af4e77156c22118b586ab25613678f9468ce0e06",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.66593310",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.728600000",
+      "realized_net_r": "0.3852441860465116279069767442",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234155123,
+          "client_algo_id": "v4stop_ORCAUSDT_7ca309ab9aec",
+          "stop_price": "2.487",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.728600000"
+        },
+        {
+          "algo_id": 1000000234246770,
+          "client_algo_id": "v4pl_b9ed22beb6318572a4c89af5",
+          "stop_price": "2.425",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4418604651162790697674418605",
+          "locked_gross_usdt": "0.763800000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791525031668,
+        "sequence": 1,
+        "algo_id": 1000000234246770,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234155129,
+          "clientAlgoId": "v4tp1_ORCAUSDT_7ca309ab9aec",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.361",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "2.425"
+    },
+    {
+      "candidate": "9c3322e5e614be85e566ce386db02051d967079acbc84967bc253ad4e06e21b0",
+      "symbol": "1000BONKUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.64543082",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.6560620",
+      "realized_net_r": "0.9837954644530547417774539601",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234202690,
+          "client_algo_id": "v4stop_1000BONKUSDT_5108a55839a6",
+          "stop_price": "0.003322",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.6560620"
+        },
+        {
+          "algo_id": 1000000234225206,
+          "client_algo_id": "v4pl_6e79fec3f2702195b599aeb2",
+          "stop_price": "0.003361",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7727272727272727272727272727",
+          "locked_gross_usdt": "0.5069570"
+        },
+        {
+          "algo_id": 1000000234243368,
+          "client_algo_id": "v4pl_ef413c90a24193d3fed818b5",
+          "stop_price": "0.00337",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1.181818181818181818181818182",
+          "locked_gross_usdt": "0.7753460"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791524819727,
+        "sequence": 2,
+        "algo_id": 1000000234243368,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234202699,
+          "clientAlgoId": "v4tp1_1000BONKUSDT_5108a55839a6",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.003394",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.00337"
+    },
+    {
+      "candidate": "4bc4cdc5b70456f7bfbdbe839d887f73e7ee7cd18f2a3dbaa74c0af428c6850f",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-3.75389748",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "4.0162500",
+      "realized_net_r": "-0.9346772436974789915966386555",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234177728,
+          "client_algo_id": "v4stop_OGNUSDT_98ee4479807f",
+          "stop_price": "0.04465",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-4.0162500"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234177734,
+          "clientAlgoId": "v4tp1_OGNUSDT_98ee4479807f",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.05035",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "91772d307d8c38352e8b8f768dcf6340a5b8ecf063334b47ee9107d6d2339b41",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.66002571",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.94520400",
+      "realized_net_r": "0.6982891629743420467962471593",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234084147,
+          "client_algo_id": "v4stop_ARBUSDT_7823503c6195",
+          "stop_price": "0.1738",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9638554216867469879518072289",
+          "locked_gross_usdt": "-0.91104000"
+        },
+        {
+          "algo_id": 1000000234173781,
+          "client_algo_id": "v4pl_58e8c23ebe1a49f560dce8ca",
+          "stop_price": "0.1767",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7831325301204819277108433735",
+          "locked_gross_usdt": "0.74022000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791520244233,
+        "sequence": 1,
+        "algo_id": 1000000234173781,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234084155,
+          "clientAlgoId": "v4tp1_ARBUSDT_7823503c6195",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1783",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.1767"
+    },
+    {
+      "candidate": "d059ec784186947d8c4843ce38d3129f5ff0236834a907da3e8c1da1feadf115",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-2.61792730",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.4758300",
+      "realized_net_r": "-1.057393803290209747842137788",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234054270,
+          "client_algo_id": "v4stop_AINUSDT_ecbc9ccc8524",
+          "stop_price": "0.0443",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.4758300"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234054278,
+          "clientAlgoId": "v4tp1_AINUSDT_ecbc9ccc8524",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.04748",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "73a16190b3c20109af1edfa7bedb6c3e4772421c4786d1499112ba6411681665",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "2.23752256",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.302080000",
+      "realized_net_r": "1.718421725239616613418530351",
+      "stop_move_sequence": 4,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234018027,
+          "client_algo_id": "v4stop_RAYSOLUSDT_c1e76ccb084d",
+          "stop_price": "2.354",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.302080000"
+        },
+        {
+          "algo_id": 1000000234057973,
+          "client_algo_id": "v4pl_6990da107f247a8ab0c79b9b",
+          "stop_price": "2.4034",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.5782747603833865814696485623",
+          "locked_gross_usdt": "0.752960000"
+        },
+        {
+          "algo_id": 1000000234059175,
+          "client_algo_id": "v4pl_2f0551d59ba1ac4d9a36c474",
+          "stop_price": "2.4088",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7507987220447284345047923323",
+          "locked_gross_usdt": "0.977600000"
+        },
+        {
+          "algo_id": 1000000234069652,
+          "client_algo_id": "v4pl_cf2e82514fda54fa0c8a33f0",
+          "stop_price": "2.4154",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.9616613418530351437699680511",
+          "locked_gross_usdt": "1.252160000"
+        },
+        {
+          "algo_id": 1000000234082015,
+          "client_algo_id": "v4pl_637d003276593ca4098d1480",
+          "stop_price": "2.4166",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1",
+          "locked_gross_usdt": "1.302080000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791514394773,
+        "sequence": 4,
+        "algo_id": 1000000234082015,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234018033,
+          "clientAlgoId": "v4tp1_RAYSOLUSDT_c1e76ccb084d",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.4605",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "2.4166"
+    },
+    {
+      "candidate": "58c17e0164708da1a7f8c0b27119b5a5a602d36e184e9822ae7e254c226112fb",
+      "symbol": "USELESSUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.67841085",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.8459700",
+      "realized_net_r": "0.8019325153374233128834355828",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234074346,
+          "client_algo_id": "v4stop_USELESSUSDT_f8ea9c6bb72e",
+          "stop_price": "0.1905",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9815950920245398773006134969",
+          "locked_gross_usdt": "-0.8304000"
+        },
+        {
+          "algo_id": 1000000234083426,
+          "client_algo_id": "v4pl_de71d539c51058d81a503630",
+          "stop_price": "0.1934",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7975460122699386503067484663",
+          "locked_gross_usdt": "0.6747000"
+        },
+        {
+          "algo_id": 1000000234088160,
+          "client_algo_id": "v4pl_45a14d413801249ee33f18ff",
+          "stop_price": "0.1936",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.9202453987730061349693251534",
+          "locked_gross_usdt": "0.7785000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791514709195,
+        "sequence": 2,
+        "algo_id": 1000000234088160,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234074348,
+          "clientAlgoId": "v4tp1_USELESSUSDT_f8ea9c6bb72e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1951",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.1936"
+    },
+    {
+      "candidate": "37a37ebc141961e421dece73d55ad24ec24512f0a03dc98f9ab3633dd585e77c",
+      "symbol": "SPXUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.94273840",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.8432000",
+      "realized_net_r": "-1.118048387096774193548387097",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234064425,
+          "client_algo_id": "v4stop_SPXUSDT_51f97ba466f6",
+          "stop_price": "0.3675",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.8432000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234064429,
+          "clientAlgoId": "v4tp1_SPXUSDT_51f97ba466f6",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3576",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "383bdae77be1cca5451e3fd0731ddf5ec55f0828d911221d9a5a88ca400e1532",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.88584192",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.8064000",
+      "realized_net_r": "-1.098514285714285714285714286",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000234064361,
+          "client_algo_id": "v4stop_CTSIUSDT_315cd179eaa0",
+          "stop_price": "0.03434",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.8064000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000234064366,
+          "clientAlgoId": "v4tp1_CTSIUSDT_315cd179eaa0",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.03521",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "2d0d405d77b063ada598b124065cb833d509b2e99682bffdcbe216e548eb117c",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.70937460",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.7666560",
+      "realized_net_r": "-0.9252840909090909090909090909",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233955676,
+          "client_algo_id": "v4stop_ZKUSDT_88f88180a979",
+          "stop_price": "0.01147",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9090909090909090909090909091",
+          "locked_gross_usdt": "-0.6969600"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233955684,
+          "clientAlgoId": "v4tp1_ZKUSDT_88f88180a979",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.01123",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "7a64c85edb654fb6d7e709d93299af784ef80f3eae03ec49d9211d62ed47a63d",
+      "symbol": "GALAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.67039117",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.5906290",
+      "realized_net_r": "-1.135046145719224758689464960",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233949165,
+          "client_algo_id": "v4stop_GALAUSDT_5de32e5a4026",
+          "stop_price": "0.002201",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.5906290"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233949171,
+          "clientAlgoId": "v4tp1_GALAUSDT_5de32e5a4026",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.002159",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "a887b49810ce57af5e448c296730d15fc24c63e67eab6780d471f0edb12783fa",
+      "symbol": "STRKUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.12311315",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.905211000",
+      "realized_net_r": "0.5894954154684179337616673429",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233994646,
+          "client_algo_id": "v4stop_STRKUSDT_5db0728899e8",
+          "stop_price": "0.0561",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9174311926605504587155963303",
+          "locked_gross_usdt": "-1.747900000"
+        },
+        {
+          "algo_id": 1000000233998326,
+          "client_algo_id": "v4pl_c094f4238cdd99c14fc7e832",
+          "stop_price": "0.0576",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4587155963302752293577981651",
+          "locked_gross_usdt": "0.873950000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791507333965,
+        "sequence": 1,
+        "algo_id": 1000000233998326,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233994655,
+          "clientAlgoId": "v4tp1_STRKUSDT_5db0728899e8",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.059",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.0576"
+    },
+    {
+      "candidate": "8fd4517121ccd73ff3ca5c1f33d394f2237541a503f2f8ce0a6b60edbe4dde65",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.65522116",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.6360900",
+      "realized_net_r": "-1.030076184187772170604788631",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233987852,
+          "client_algo_id": "v4stop_CTSIUSDT_f5541e849790",
+          "stop_price": "0.03301",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.6360900"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233987855,
+          "clientAlgoId": "v4tp1_CTSIUSDT_f5541e849790",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.03235",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "64c6f11b4c35f5c14621c162878eb28ae6f9a2997a7ab02273dfdf83c63ca1ef",
+      "symbol": "CTSIUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.77471823",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.8528300",
+      "realized_net_r": "0.4181269895241333527630705461",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233914777,
+          "client_algo_id": "v4stop_CTSIUSDT_c11966206d82",
+          "stop_price": "0.034",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.8528300"
+        },
+        {
+          "algo_id": 1000000233958255,
+          "client_algo_id": "v4pl_cce1bc9666c5d8d407d126d3",
+          "stop_price": "0.03311",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4126984126984126984126984127",
+          "locked_gross_usdt": "0.7646600"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791503946013,
+        "sequence": 1,
+        "algo_id": 1000000233958255,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233914783,
+          "clientAlgoId": "v4tp1_CTSIUSDT_c11966206d82",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.03202",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.03311"
+    },
+    {
+      "candidate": "ca2762babfac6c4087693ae8977dd0c3b3c5f6e0719f0ece18c42405f79a45c5",
+      "symbol": "INJUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.66340062",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.569400000",
+      "realized_net_r": "-1.165087144362486828240252898",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233888712,
+          "client_algo_id": "v4stop_INJUSDT_11ceb6ff19e5",
+          "stop_price": "6.779",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.569400000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233888716,
+          "clientAlgoId": "v4tp1_INJUSDT_11ceb6ff19e5",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "6.899",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "74459974854cc73496dfc991656773df7e582f4cbbf04202fbfd33a8f85bfcad",
+      "symbol": "WUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.87689779",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.797003100",
+      "realized_net_r": "-1.100243888637321485951560289",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233933867,
+          "client_algo_id": "v4stop_WUSDT_29bb251f5e13",
+          "stop_price": "0.01527",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9756097560975609756097560976",
+          "locked_gross_usdt": "-0.777564000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233933870,
+          "clientAlgoId": "v4tp1_WUSDT_29bb251f5e13",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.01566",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "1d4a25e2c9688839fd0e0049e6cad49b60ac35f83513d2e54248ab3bb294dd03",
+      "symbol": "SANDUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.05490179",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.97548",
+      "realized_net_r": "-1.081418163365727641776356255",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233924383,
+          "client_algo_id": "v4stop_SANDUSDT_15e8af887258",
+          "stop_price": "0.06684",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.97548"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233924388,
+          "clientAlgoId": "v4tp1_SANDUSDT_15e8af887258",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.06882",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "aec2f8abe9442cebe3ff5f9ce6caf7503747521881cd10d3044e7970c8354678",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.75399660",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.281000000",
+      "realized_net_r": "0.5886",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233885377,
+          "client_algo_id": "v4stop_ORCAUSDT_cfe47a9ee585",
+          "stop_price": "2.302",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.281000000"
+        },
+        {
+          "algo_id": 1000000233891805,
+          "client_algo_id": "v4pl_03ce939d1e44652d6aa1474f",
+          "stop_price": "2.35",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6",
+          "locked_gross_usdt": "0.768600000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791497665087,
+        "sequence": 1,
+        "algo_id": 1000000233891805,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233885384,
+          "clientAlgoId": "v4tp1_ORCAUSDT_cfe47a9ee585",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.392",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "2.35"
+    },
+    {
+      "candidate": "5f9891c7311016925172e71cc46159eae09f2be9a05cda3529c2966e82e46a3f",
+      "symbol": "MINAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-2.21911339",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.0773500",
+      "realized_net_r": "-1.068242419428598936144607312",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233833570,
+          "client_algo_id": "v4stop_MINAUSDT_ff9799bab793",
+          "stop_price": "0.0775",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9696969696969696969696969697",
+          "locked_gross_usdt": "-2.0144000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233833578,
+          "clientAlgoId": "v4tp1_MINAUSDT_ff9799bab793",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0821",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "54ad74a2d56b94dad74a71e1d7b79abaaff80807e17aaa0dfc1855c3d58cbd4c",
+      "symbol": "0GUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.60210540",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.3689000",
+      "realized_net_r": "0.4398461538461538461538461538",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233794620,
+          "client_algo_id": "v4stop_0GUSDT_38538295fb51",
+          "stop_price": "0.2797",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.3689000"
+        },
+        {
+          "algo_id": 1000000233825533,
+          "client_algo_id": "v4pl_cbd0130b3c064976cef90bcf",
+          "stop_price": "0.2858",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.5641025641025641025641025641",
+          "locked_gross_usdt": "0.7722000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791492519177,
+        "sequence": 1,
+        "algo_id": 1000000233825533,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233794627,
+          "clientAlgoId": "v4tp1_0GUSDT_38538295fb51",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.2914",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.2858"
+    },
+    {
+      "candidate": "14fd124296c87bb733b9f30abd944765e84d7e1f902b46558ec69f6ee9aafb54",
+      "symbol": "SEIUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.13412817",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.5635400",
+      "realized_net_r": "0.7253592296967138672499584277",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233721588,
+          "client_algo_id": "v4stop_SEIUSDT_b8570ff911cc",
+          "stop_price": "0.0647",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9708737864077669902912621359",
+          "locked_gross_usdt": "-1.5180000"
+        },
+        {
+          "algo_id": 1000000233797694,
+          "client_algo_id": "v4pl_c5847ee0108aab8781166ba6",
+          "stop_price": "0.0662",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4854368932038834951456310680",
+          "locked_gross_usdt": "0.7590000"
+        },
+        {
+          "algo_id": 1000000233810806,
+          "client_algo_id": "v4pl_6e8336b10ab334de8b95a9fa",
+          "stop_price": "0.0665",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7766990291262135922330097087",
+          "locked_gross_usdt": "1.2144000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791491242608,
+        "sequence": 2,
+        "algo_id": 1000000233810806,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233721592,
+          "clientAlgoId": "v4tp1_SEIUSDT_b8570ff911cc",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0676",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.0665"
+    },
+    {
+      "candidate": "63c61b3730ee5fc87c2c6f33e21afbe3e9c37f268a46027e7bfe631c48aec6d2",
+      "symbol": "QNTUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.31209440",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.70800000",
+      "realized_net_r": "1.853240677966101694915254237",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233819627,
+          "client_algo_id": "v4stop_QNTUSDT_7f4c0ba171d8",
+          "stop_price": "233.7",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.70800000"
+        },
+        {
+          "algo_id": 1000000233846091,
+          "client_algo_id": "v4pl_2cfb4fa7aabb3d6c59323168",
+          "stop_price": "236.8",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7514124293785310734463276836",
+          "locked_gross_usdt": "0.53200000"
+        },
+        {
+          "algo_id": 1000000233847473,
+          "client_algo_id": "v4pl_56bce19729d548a9054404e2",
+          "stop_price": "237.35",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1.062146892655367231638418079",
+          "locked_gross_usdt": "0.75200000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791494238651,
+        "sequence": 2,
+        "algo_id": 1000000233847473,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233819632,
+          "clientAlgoId": "v4tp1_QNTUSDT_7f4c0ba171d8",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "239.55",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "237.35"
+    },
+    {
+      "candidate": "a7932dcc8a473a2bb498836a7117c76737fd9c2e4fbd3b0a7e123c0d156e3c53",
+      "symbol": "OPUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.42421716",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.731235000",
+      "realized_net_r": "0.5801379310344827586206896552",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233798256,
+          "client_algo_id": "v4stop_OPUSDT_0624aff86c1f",
+          "stop_price": "0.118",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9195402298850574712643678161",
+          "locked_gross_usdt": "-0.672400000"
+        },
+        {
+          "algo_id": 1000000233827065,
+          "client_algo_id": "v4pl_9216c5c2aa08eee856eacba8",
+          "stop_price": "0.1195",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.8045977011494252873563218391",
+          "locked_gross_usdt": "0.588350000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791492651772,
+        "sequence": 1,
+        "algo_id": 1000000233827065,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233798262,
+          "clientAlgoId": "v4tp1_OPUSDT_0624aff86c1f",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1204",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.1195"
+    },
+    {
+      "candidate": "66d801c046bad2478354af0e29fe41ca2b6b22ea62ab1373e44534c35dc42ea6",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.03837860",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.896700000",
+      "realized_net_r": "-1.158",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233829935,
+          "client_algo_id": "v4stop_ORCAUSDT_f2e620fbbb35",
+          "stop_price": "2.308",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.896700000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233829960,
+          "clientAlgoId": "v4tp1_ORCAUSDT_f2e620fbbb35",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.374",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "8763d2070ae828f53d3288debae9012923abe54d0b06b5865257e657a7d9f4e6",
+      "symbol": "ONEUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.27925214",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.6798540",
+      "realized_net_r": "1.881657149917482282960753338",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233787637,
+          "client_algo_id": "v4stop_ONEUSDT_6b721a7e5e2b",
+          "stop_price": "0.002043",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.6798540"
+        },
+        {
+          "algo_id": 1000000233824579,
+          "client_algo_id": "v4pl_c7b3b7094858f2cd793111ff",
+          "stop_price": "0.002068",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7857142857142857142857142857",
+          "locked_gross_usdt": "0.5341710"
+        },
+        {
+          "algo_id": 1000000233827772,
+          "client_algo_id": "v4pl_348baae4c49c5fa7b3fd9fa1",
+          "stop_price": "0.002073",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1.142857142857142857142857143",
+          "locked_gross_usdt": "0.7769760"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791492716454,
+        "sequence": 2,
+        "algo_id": 1000000233827772,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233787641,
+          "clientAlgoId": "v4tp1_ONEUSDT_6b721a7e5e2b",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.002084",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.002073"
+    },
+    {
+      "candidate": "34a726655e58fa9a9e4f60c09fdd4eeb9d7ddcb4708650d994a19860d987c7e9",
+      "symbol": "1000BONKUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.38380426",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.8039980",
+      "realized_net_r": "1.721153858591688039024972699",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233744650,
+          "client_algo_id": "v4stop_1000BONKUSDT_f73862c7d84e",
+          "stop_price": "0.0032",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.8039980"
+        },
+        {
+          "algo_id": 1000000233770237,
+          "client_algo_id": "v4pl_1adf093f18fe1b0d5e7c8f9a",
+          "stop_price": "0.003246",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7692307692307692307692307692",
+          "locked_gross_usdt": "0.6184600"
+        },
+        {
+          "algo_id": 1000000233795172,
+          "client_algo_id": "v4pl_455935b2cf8b030a27951510",
+          "stop_price": "0.003251",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.9615384615384615384615384615",
+          "locked_gross_usdt": "0.7730750"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791489956816,
+        "sequence": 2,
+        "algo_id": 1000000233795172,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233744653,
+          "clientAlgoId": "v4tp1_1000BONKUSDT_f73862c7d84e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.003281",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.003251"
+    },
+    {
+      "candidate": "b5e0ce6bc0f54079f35a2030651b5c7401d89ca30d47b0055be038160e760884",
+      "symbol": "LDOUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.67954181",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.249500",
+      "realized_net_r": "0.5438509883953581432573029212",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233762178,
+          "client_algo_id": "v4stop_LDOUSDT_0e7444f5e9bd",
+          "stop_price": "0.4013",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.249500"
+        },
+        {
+          "algo_id": 1000000233775824,
+          "client_algo_id": "v4pl_30b1a513316b973dc2be8a2f",
+          "stop_price": "0.4095",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6078431372549019607843137255",
+          "locked_gross_usdt": "0.759500"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791488423425,
+        "sequence": 1,
+        "algo_id": 1000000233775824,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233762180,
+          "clientAlgoId": "v4tp1_LDOUSDT_0e7444f5e9bd",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.4163",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.4095"
+    },
+    {
+      "candidate": "d40e3560be5cb85d3f05219196513b1b1769ff86e907887537e71df5cd847d8b",
+      "symbol": "LABUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "3.93051000",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.060862000",
+      "realized_net_r": "1.907216494845360824742268041",
+      "stop_move_sequence": 4,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233721672,
+          "client_algo_id": "v4stop_LABUSDT_b97b8fa56ab9",
+          "stop_price": "0.04588",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.060862000"
+        },
+        {
+          "algo_id": 1000000233745001,
+          "client_algo_id": "v4pl_c45fde85b5c3ab96fb55f621",
+          "stop_price": "0.04721",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.3711340206185567010309278351",
+          "locked_gross_usdt": "0.764856000"
+        },
+        {
+          "algo_id": 1000000233749738,
+          "client_algo_id": "v4pl_458fce2f4564af3990138f57",
+          "stop_price": "0.04744",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6082474226804123711340206186",
+          "locked_gross_usdt": "1.253514000"
+        },
+        {
+          "algo_id": 1000000233758647,
+          "client_algo_id": "v4pl_6f427855d52909290000b124",
+          "stop_price": "0.04758",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7525773195876288659793814433",
+          "locked_gross_usdt": "1.550958000"
+        },
+        {
+          "algo_id": 1000000233763534,
+          "client_algo_id": "v4pl_d1159832c6e7e90cd79301c2",
+          "stop_price": "0.0478",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.9793814432989690721649484536",
+          "locked_gross_usdt": "2.018370000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791487605610,
+        "sequence": 4,
+        "algo_id": 1000000233763534,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233721680,
+          "clientAlgoId": "v4tp1_LABUSDT_b97b8fa56ab9",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0487",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.0478"
+    },
+    {
+      "candidate": "cea153e33ea1dae187e7f4e0878d11a8256e8a51b5c41ee6c87133612810f3e2",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.18661475",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.305000000",
+      "realized_net_r": "-0.9092833333333333333333333333",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233701590,
+          "client_algo_id": "v4stop_ORCAUSDT_2c2c116671f0",
+          "stop_price": "2.296",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.305000000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233701598,
+          "clientAlgoId": "v4tp1_ORCAUSDT_2c2c116671f0",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.194",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "fd37e06e96fa12fed4f6d87d75f0b5dadb2359e2864f19006beb826a82ccb59f",
+      "symbol": "1000BONKUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.71423690",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.0940650",
+      "realized_net_r": "0.6528285796547737108855506757",
+      "stop_move_sequence": 1,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233644833,
+          "client_algo_id": "v4stop_1000BONKUSDT_478dc6b95c9d",
+          "stop_price": "0.003199",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.0940650"
+        },
+        {
+          "algo_id": 1000000233666113,
+          "client_algo_id": "v4pl_7aacad0f30931320e08ee2ed",
+          "stop_price": "0.00314",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6857142857142857142857142857",
+          "locked_gross_usdt": "0.7502160"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791480418597,
+        "sequence": 1,
+        "algo_id": 1000000233666113,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233644839,
+          "clientAlgoId": "v4tp1_1000BONKUSDT_478dc6b95c9d",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.003094",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.00314"
+    },
+    {
+      "candidate": "cd73d89b3ee80711bd897fa5e184222f594412fdb0ed00c801a6c5f30734a45e",
+      "symbol": "WIFUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "1.29927322",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.081920000",
+      "realized_net_r": "1.200895833333333333333333333",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000233521775,
+          "client_algo_id": "v4stop_WIFUSDT_bcf6f7018101",
+          "stop_price": "0.2218",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.081920000"
+        },
+        {
+          "algo_id": 1000000233532551,
+          "client_algo_id": "v4pl_dec0850bf451a76e2011e238",
+          "stop_price": "0.2177",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7083333333333333333333333333",
+          "locked_gross_usdt": "0.766360000"
+        },
+        {
+          "algo_id": 1000000233533174,
+          "client_algo_id": "v4pl_e1a0a3c45a4a68bfd6e43b78",
+          "stop_price": "0.2175",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7916666666666666666666666667",
+          "locked_gross_usdt": "0.856520000"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791472569478,
+        "sequence": 2,
+        "algo_id": 1000000233533174,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000233521783,
+          "clientAlgoId": "v4tp1_WIFUSDT_bcf6f7018101",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.2146",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.2175"
+    },
+    {
+      "candidate": "252d9c3bf3b8007f5e1b77336b066ee015968c8673aaac5a6a59d1d6f1862840",
+      "symbol": "UNIUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "1.66422240",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.9240",
+      "realized_net_r": "1.801106493506493506493506494",
+      "stop_move_sequence": 2,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000232095811,
+          "client_algo_id": "v4stop_UNIUSDT_adc30026a303",
+          "stop_price": "8.043",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.9240"
+        },
+        {
+          "algo_id": 1000000232299077,
+          "client_algo_id": "v4pl_11835d6739eaa10c5e5840bd",
+          "stop_price": "7.908",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7532467532467532467532467532",
+          "locked_gross_usdt": "0.6960"
+        },
+        {
+          "algo_id": 1000000232299798,
+          "client_algo_id": "v4pl_8f52b7dc8ed5ed04276b68e2",
+          "stop_price": "7.903",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.8181818181818181818181818182",
+          "locked_gross_usdt": "0.7560"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791383348498,
+        "sequence": 2,
+        "algo_id": 1000000232299798,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000232095837,
+          "clientAlgoId": "v4tp1_UNIUSDT_adc30026a303",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "7.812",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "7.903"
+    },
+    {
+      "candidate": "ce67e5ef6ba9cddab96095ad509cf2bc5e697af4afc633cdc9d73363441bdca0",
+      "symbol": "RLCUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.88155890",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.132800",
+      "realized_net_r": "-0.8822012846961740435108777194",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000232266617,
+          "client_algo_id": "v4stop_RLCUSDT_fc06bdf32801",
+          "stop_price": "0.7266",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.132800"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000232266625,
+          "clientAlgoId": "v4tp1_RLCUSDT_fc06bdf32801",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.6825",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "201cde818771f4eca5b361f6991751b086944779ec8968bddc9f2473d240f930",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "3.00430650",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.494240",
+      "realized_net_r": "2.010591672020558946353999358",
+      "stop_move_sequence": 3,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000232095656,
+          "client_algo_id": "v4stop_API3USDT_3b0397d0ed1c",
+          "stop_price": "0.3212",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.494240"
+        },
+        {
+          "algo_id": 1000000232138097,
+          "client_algo_id": "v4pl_bd2351b4040351ddeed585e3",
+          "stop_price": "0.3139",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.5208333333333333333333333333",
+          "locked_gross_usdt": "0.778250"
+        },
+        {
+          "algo_id": 1000000232144255,
+          "client_algo_id": "v4pl_fc9f168c6704ce6519a76514",
+          "stop_price": "0.3128",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.75",
+          "locked_gross_usdt": "1.120680"
+        },
+        {
+          "algo_id": 1000000232149424,
+          "client_algo_id": "v4pl_2ae2fb956a9eb8d788fde3f8",
+          "stop_price": "0.3123",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.8541666666666666666666666667",
+          "locked_gross_usdt": "1.276330"
+        }
+      ],
+      "last_stop_move": {
+        "state": "OBSERVED",
+        "claimed_at_ms": 1791373932195,
+        "sequence": 3,
+        "algo_id": 1000000232149424,
+        "algo_status": "NEW"
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000232095668,
+          "clientAlgoId": "v4tp1_API3USDT_3b0397d0ed1c",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3065",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": "0.3123"
+    },
+    {
+      "candidate": "f06d8150c156c9d6f9b8fcd420fa15621c09c70d1b0945d3cae12fad6f32f087",
+      "symbol": "AKEUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.58287807",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.0381140",
+      "realized_net_r": "0.5614779012709586808385206249",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000232076558,
+          "client_algo_id": "v4stop_AKEUSDT_212a1e385481",
+          "stop_price": "0.028316",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.0381140"
+        },
+        {
+          "algo_id": 1000000232091864,
+          "client_algo_id": "v4pl_2c89f3e7c293e66df96de499",
+          "stop_price": "0.0278095",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7227891156462585034013605442",
+          "locked_gross_usdt": "0.7503375"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000232076562,
+          "clientAlgoId": "v4tp1_AKEUSDT_212a1e385481",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.02732",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "494d44bdff419019e4022fd8607a6eee32f5e90882766ea748805eb485478da5",
+      "symbol": "LSKUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.20342115",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.079760",
+      "realized_net_r": "-1.114526515151515151515151515",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000232069257,
+          "client_algo_id": "v4stop_LSKUSDT_65a173d2e300",
+          "stop_price": "0.2411",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9848484848484848484848484848",
+          "locked_gross_usdt": "-1.063400"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000232069262,
+          "clientAlgoId": "v4tp1_LSKUSDT_65a173d2e300",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.2493",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "6a14aa1bfa79c3b54207aebc3169cd28fa8af3e8d40a1aec87900fca4f2555b5",
+      "symbol": "USELESSUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.25679035",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.2686200",
+      "realized_net_r": "-0.9906751824817518248175182482",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231969366,
+          "client_algo_id": "v4stop_USELESSUSDT_1b50ad086cc7",
+          "stop_price": "0.213",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9854014598540145985401459854",
+          "locked_gross_usdt": "-1.2501000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231969373,
+          "clientAlgoId": "v4tp1_USELESSUSDT_1b50ad086cc7",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.2202",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "f7c3c40195ffa56c5dd5e89314fe6002d3a4938834d9173562109f02f5cf5dfe",
+      "symbol": "SPXUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.12376640",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.8784000",
+      "realized_net_r": "-1.279333333333333333333333333",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231958015,
+          "client_algo_id": "v4stop_SPXUSDT_270c376aa205",
+          "stop_price": "0.4041",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.8784000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231958021,
+          "clientAlgoId": "v4tp1_SPXUSDT_270c376aa205",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.4164",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "3f49f1a7637456b62c49413c148b791941298ba84db616f5a882f1c6bd66896c",
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.82403473",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.65411400",
+      "realized_net_r": "-1.259772348550864222444405715",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231913450,
+          "client_algo_id": "v4stop_ARBUSDT_5d3cf794a7d0",
+          "stop_price": "0.1864",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9756097560975609756097560976",
+          "locked_gross_usdt": "-0.63816000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231913451,
+          "clientAlgoId": "v4tp1_ARBUSDT_5d3cf794a7d0",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1903",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "9c40aa34c8a3c4f8de82f687d16995c0f999e1ad8edee79ea5e1507be24ad7a7",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.96154962",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "4.22907000",
+      "realized_net_r": "0.4638252901938251199436282682",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231993813,
+          "client_algo_id": "v4stop_GTCUSDT_bd1106ff762e",
+          "stop_price": "0.1951",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-4.22907000"
+        },
+        {
+          "algo_id": 1000000232010355,
+          "client_algo_id": "v4pl_acc5b7fa5d0d9cb50a6f9bf2",
+          "stop_price": "0.2054",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.1839080459770114942528735632",
+          "locked_gross_usdt": "0.77776000"
+        },
+        {
+          "algo_id": 1000000232010969,
+          "client_algo_id": "v4pl_18d8125e30e1c53c099a5f0e",
+          "stop_price": "0.208",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4827586206896551724137931034",
+          "locked_gross_usdt": "2.04162000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231993821,
+          "clientAlgoId": "v4tp1_GTCUSDT_bd1106ff762e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.221",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "4dc14ab69ae33f48a898db8d7b09bd89eb769d5a4ded46bcf23469fe19e4653c",
+      "symbol": "RAYSOLUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.53942328",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.705180000",
+      "realized_net_r": "0.7649440993788819875776397516",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231931241,
+          "client_algo_id": "v4stop_RAYSOLUSDT_eecba2a564b5",
+          "stop_price": "2.261",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.705180000"
+        },
+        {
+          "algo_id": 1000000231943348,
+          "client_algo_id": "v4pl_e6eb1bf6b75b6f21b62acfc2",
+          "stop_price": "2.2892",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7515527950310559006211180124",
+          "locked_gross_usdt": "0.529980000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231931253,
+          "clientAlgoId": "v4tp1_RAYSOLUSDT_eecba2a564b5",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.3096",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "df04e7857e672a847b443f5fa0c23a16bfa553f51ff62624ceb9ba3bc19594ce",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "1.45007730",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.617600000",
+      "realized_net_r": "0.8964375",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231924130,
+          "client_algo_id": "v4stop_ORCAUSDT_f39fa171d292",
+          "stop_price": "2.9",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.617600000"
+        },
+        {
+          "algo_id": 1000000231932167,
+          "client_algo_id": "v4pl_6f64c8b3b50f7e6ffae2f4aa",
+          "stop_price": "2.971",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4791666666666666666666666667",
+          "locked_gross_usdt": "0.775100000"
+        },
+        {
+          "algo_id": 1000000231935082,
+          "client_algo_id": "v4pl_6ec470f2b914b6b4c28fd002",
+          "stop_price": "2.986",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7916666666666666666666666667",
+          "locked_gross_usdt": "1.280600000"
+        },
+        {
+          "algo_id": 1000000231938648,
+          "client_algo_id": "v4pl_0e274343db9258a19a7900dc",
+          "stop_price": "3.008",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1.25",
+          "locked_gross_usdt": "2.022000000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231924136,
+          "clientAlgoId": "v4tp1_ORCAUSDT_f39fa171d292",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "3.044",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "e0366e22468934793f5b44decb39fbc661c8d47054181566baf94dc85e8f4a0e",
+      "symbol": "NMRUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.77337820",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.05910000",
+      "realized_net_r": "0.3755904035743771550677480453",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231906556,
+          "client_algo_id": "v4stop_NMRUSDT_af2412764c76",
+          "stop_price": "16.93",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.05910000"
+        },
+        {
+          "algo_id": 1000000231918851,
+          "client_algo_id": "v4pl_45450b1b0f26c2b80171366a",
+          "stop_price": "16.453",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.3667621776504297994269340974",
+          "locked_gross_usdt": "0.75520000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231906562,
+          "clientAlgoId": "v4tp1_NMRUSDT_af2412764c76",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "15.955",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "14e1f255c1dc281e9372a4c1fe23f4c0114eedca078d16b84ef48310071b6cb0",
+      "symbol": "FLUIDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.11025740",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.01080000",
+      "realized_net_r": "-1.098394736842105263157894737",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231829658,
+          "client_algo_id": "v4stop_FLUIDUSDT_5f6c810d2faf",
+          "stop_price": "1.879",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.01080000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231829664,
+          "clientAlgoId": "v4tp1_FLUIDUSDT_5f6c810d2faf",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "1.825",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "61276f41a54da6b546a38002a2cb1a1cec7be9df7d50e1c5616e48cc17c0940c",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.58287832",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.9310400",
+      "realized_net_r": "0.8197025022785649183859474687",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231648946,
+          "client_algo_id": "v4stop_MINAUSDT_ed1fe53a7d5e",
+          "stop_price": "0.1117",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9722222222222222222222222222",
+          "locked_gross_usdt": "-1.8774000"
+        },
+        {
+          "algo_id": 1000000231751390,
+          "client_algo_id": "v4pl_968c721c82d8cbfda16e6b17",
+          "stop_price": "0.1087",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4166666666666666666666666667",
+          "locked_gross_usdt": "0.8046000"
+        },
+        {
+          "algo_id": 1000000231762309,
+          "client_algo_id": "v4pl_1b41b6f70e2b1b3d8f5244f5",
+          "stop_price": "0.1082",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6481481481481481481481481481",
+          "locked_gross_usdt": "1.2516000"
+        },
+        {
+          "algo_id": 1000000231763109,
+          "client_algo_id": "v4pl_2f86c48625c914821051bd72",
+          "stop_price": "0.1079",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7870370370370370370370370370",
+          "locked_gross_usdt": "1.5198000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231648951,
+          "clientAlgoId": "v4tp1_MINAUSDT_ed1fe53a7d5e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1055",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "455180a7187a0b33ea332b6630aa1c590f07fbfcc949a542289c5d3dab02ccfe",
+      "symbol": "ORCAUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "2.14323200",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.016000000",
+      "realized_net_r": "1.063111111111111111111111111",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231679821,
+          "client_algo_id": "v4stop_ORCAUSDT_192283b869fa",
+          "stop_price": "3.122",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.016000000"
+        },
+        {
+          "algo_id": 1000000231707558,
+          "client_algo_id": "v4pl_5d7d9fbc1b4ef4acd75365c4",
+          "stop_price": "3.035",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.3809523809523809523809523810",
+          "locked_gross_usdt": "0.768000000"
+        },
+        {
+          "algo_id": 1000000231709080,
+          "client_algo_id": "v4pl_98c92525f167db7b0f0c150c",
+          "stop_price": "3.019",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6349206349206349206349206349",
+          "locked_gross_usdt": "1.280000000"
+        },
+        {
+          "algo_id": 1000000231710292,
+          "client_algo_id": "v4pl_5556ff3755124c863b8c21bc",
+          "stop_price": "3.011",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7619047619047619047619047619",
+          "locked_gross_usdt": "1.536000000"
+        },
+        {
+          "algo_id": 1000000231716513,
+          "client_algo_id": "v4pl_4901389a75295eaa024f78e2",
+          "stop_price": "2.996",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "1",
+          "locked_gross_usdt": "2.016000000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231679831,
+          "clientAlgoId": "v4tp1_ORCAUSDT_192283b869fa",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.951",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "37494d9cbcd763ebcfc83fd154b71161229d606d7edd4f005b37d01006d64d2f",
+      "symbol": "ZROUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "0.73036216",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.864360000",
+      "realized_net_r": "0.8449745013651719191077791661",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231666480,
+          "client_algo_id": "v4stop_ZROUSDT_862ac27cfe1e",
+          "stop_price": "2.2675",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.864360000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231666489,
+          "clientAlgoId": "v4tp1_ZROUSDT_862ac27cfe1e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "2.206",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "61e423e6f954d4e3a989a069c41793eeb03025d42061bea230e595f0b8585bcb",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.48235956",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.5901800",
+      "realized_net_r": "-0.9321960784313725490196078431",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231610900,
+          "client_algo_id": "v4stop_EDUUSDT_71858941a50a",
+          "stop_price": "0.0641",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9803921568627450980392156863",
+          "locked_gross_usdt": "-1.5590000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231610917,
+          "clientAlgoId": "v4tp1_EDUUSDT_71858941a50a",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0609",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "3d63aabb45e05ab99b61929bf48c18aa72d152746af533a6dc644e21cfc034e7",
+      "symbol": "AXSUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.71093680",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.6715",
+      "realized_net_r": "-1.058729411764705882352941176",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231335255,
+          "client_algo_id": "v4stop_AXSUSDT_b98e5bab4aea",
+          "stop_price": "1.253",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9411764705882352941176470588",
+          "locked_gross_usdt": "-0.6320"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231335260,
+          "clientAlgoId": "v4tp1_AXSUSDT_b98e5bab4aea",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "1.227",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "bd080c73ad17dbf5012125089c2e0b297e1ba43ac565aa1f477cefc93f92bf62",
+      "symbol": "GRIFFAINUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-2.79881693",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.7437490",
+      "realized_net_r": "-1.020070323488045007032348805",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231486851,
+          "client_algo_id": "v4stop_GRIFFAINUSDT_6440d9ce70ad",
+          "stop_price": "0.02491",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9985935302390998593530239100",
+          "locked_gross_usdt": "-2.7398900"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231486863,
+          "clientAlgoId": "v4tp1_GRIFFAINUSDT_6440d9ce70ad",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.02734",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "41602df13ac1b5c2d4d14cdcd5398d64fc275de1d8192fb8878fcbb9e069009a",
+      "symbol": "AINUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "1.01410891",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.4137100",
+      "realized_net_r": "0.4201452991452991452991452991",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231550646,
+          "client_algo_id": "v4stop_AINUSDT_b7eda5bf887b",
+          "stop_price": "0.04699",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.4137100"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231550659,
+          "clientAlgoId": "v4tp1_AINUSDT_b7eda5bf887b",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.05047",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "2f2cd3edba80a0a73cbea257db9843b4d96daec27ec9bb15a82ce3a4b81c00e5",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.39059864",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "3.7408500",
+      "realized_net_r": "0.3717333333333333333333333333",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231478138,
+          "client_algo_id": "v4stop_EDUUSDT_028b712227e3",
+          "stop_price": "0.0681",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9803921568627450980392156863",
+          "locked_gross_usdt": "-3.6675000"
+        },
+        {
+          "algo_id": 1000000231504260,
+          "client_algo_id": "v4pl_b410fb3bab3298e87e3eef3f",
+          "stop_price": "0.065",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.2352941176470588235294117647",
+          "locked_gross_usdt": "0.8802000"
+        },
+        {
+          "algo_id": 1000000231511013,
+          "client_algo_id": "v4pl_8da7618360e8d89e7244ea1f",
+          "stop_price": "0.0647",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.3529411764705882352941176471",
+          "locked_gross_usdt": "1.3203000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231478149,
+          "clientAlgoId": "v4tp1_EDUUSDT_028b712227e3",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0605",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "21ce8b369db2845ae606b4a50e015aa7499ccb9be35132decce8cad80c0bf98b",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "outcome": "tp1",
+      "net": "2.63793200",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.703400000",
+      "realized_net_r": "1.548627450980392156862745098",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231410472,
+          "client_algo_id": "v4stop_ORCAUSDT_8f833ed58694",
+          "stop_price": "2.928",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.703400000"
+        },
+        {
+          "algo_id": 1000000231415430,
+          "client_algo_id": "v4pl_0c407080d6b7a1c6fccad57a",
+          "stop_price": "3.017",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7450980392156862745098039216",
+          "locked_gross_usdt": "1.269200000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231410475,
+          "clientAlgoId": "v4tp1_ORCAUSDT_8f833ed58694",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "3.078",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "8ef809dd1be0c5080de290d4014573f4bcbf580f42471fa34b709192293e307d",
+      "symbol": "MINAUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-3.72485695",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "3.7057600",
+      "realized_net_r": "-1.005153315379301411856137472",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231374062,
+          "client_algo_id": "v4stop_MINAUSDT_d2357df122d0",
+          "stop_price": "0.1178",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9839816933638443935926773455",
+          "locked_gross_usdt": "-3.6464000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231374065,
+          "clientAlgoId": "v4tp1_MINAUSDT_d2357df122d0",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1058",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "c6b5710ffda8ee27b73f2cc83a44f3ef4050013d1e42033419599de984751d4a",
+      "symbol": "C98USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.39322213",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.7436800",
+      "realized_net_r": "0.7990125080289961460818498807",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231306994,
+          "client_algo_id": "v4stop_C98USDT_7f6115b51814",
+          "stop_price": "0.01835",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.7436800"
+        },
+        {
+          "algo_id": 1000000231320945,
+          "client_algo_id": "v4pl_2f4e191b58d322ce97e107e5",
+          "stop_price": "0.01789",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4375",
+          "locked_gross_usdt": "0.7628600"
+        },
+        {
+          "algo_id": 1000000231356838,
+          "client_algo_id": "v4pl_110c97994c8f3331394d410f",
+          "stop_price": "0.0178",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.71875",
+          "locked_gross_usdt": "1.2532700"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231307006,
+          "clientAlgoId": "v4tp1_C98USDT_7f6115b51814",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.01751",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "ec618864eed94ab14dec461e4d77d40c687b8b18eceb60ea77acae522382eca6",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "1.21448328",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "4.1872800",
+      "realized_net_r": "0.2900410958904109589041095890",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231335193,
+          "client_algo_id": "v4stop_EDUUSDT_a945bec3a2a3",
+          "stop_price": "0.0697",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-0.9931506849315068493150684932",
+          "locked_gross_usdt": "-4.1586000"
+        },
+        {
+          "algo_id": 1000000231362874,
+          "client_algo_id": "v4pl_3e4516587d05eb15ada60eab",
+          "stop_price": "0.0662",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.2054794520547945205479452055",
+          "locked_gross_usdt": "0.8604000"
+        },
+        {
+          "algo_id": 1000000231370220,
+          "client_algo_id": "v4pl_a0afec005b0091fe5cc31601",
+          "stop_price": "0.0659",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.3082191780821917808219178082",
+          "locked_gross_usdt": "1.2906000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231335202,
+          "clientAlgoId": "v4tp1_EDUUSDT_a945bec3a2a3",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.0608",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "5bed3d8d54db82a0a98a3494250679d6215ae3f4e3e01d8bc49c81223c0063fe",
+      "symbol": "BANDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.94992082",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.828800",
+      "realized_net_r": "-1.146139985521235521235521236",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231349511,
+          "client_algo_id": "v4stop_BANDUSDT_fab153150a6e",
+          "stop_price": "0.2413",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.828800"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231349518,
+          "clientAlgoId": "v4tp1_BANDUSDT_fab153150a6e",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.2359",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "16217a6b8927a17065cf305f5c4f303184f2925b20a16cef003171e417c940d6",
+      "symbol": "AINUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "2.02892374",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "3.1053600",
+      "realized_net_r": "0.6533618453255017131669114048",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231281521,
+          "client_algo_id": "v4stop_AINUSDT_5cc089a89cd7",
+          "stop_price": "0.04893",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-3.1053600"
+        },
+        {
+          "algo_id": 1000000231358214,
+          "client_algo_id": "v4pl_9c1f4e4896d2420847cc67a4",
+          "stop_price": "0.04679",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4078947368421052631578947368",
+          "locked_gross_usdt": "1.2666600"
+        },
+        {
+          "algo_id": 1000000231360520,
+          "client_algo_id": "v4pl_3d2190e7bbf3a25bae3be697",
+          "stop_price": "0.04643",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6447368421052631578947368421",
+          "locked_gross_usdt": "2.0021400"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231281528,
+          "clientAlgoId": "v4tp1_AINUSDT_5cc089a89cd7",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.04461",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "be90391ad2e1b8a4583ca2f5526cf2cadd1a0a567fabaf9dd1287a9f5f607041",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.80204960",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.7040",
+      "realized_net_r": "-1.139275",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231266404,
+          "client_algo_id": "v4stop_UNIUSDT_3f6e8d2a8ef4",
+          "stop_price": "8.611",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.7040"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231266410,
+          "clientAlgoId": "v4tp1_UNIUSDT_3f6e8d2a8ef4",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "8.803",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "a7b764999abffd42338f31632ed6d2a86e8931fa2128ac9967c83fa3dde4cc5b",
+      "symbol": "NMRUSDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "2.25351568",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "2.95240000",
+      "realized_net_r": "0.7632826446280991735537190083",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231201470,
+          "client_algo_id": "v4stop_NMRUSDT_9b8c96a5e8c0",
+          "stop_price": "16.389",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-2.95240000"
+        },
+        {
+          "algo_id": 1000000231234037,
+          "client_algo_id": "v4pl_1d9565dd5424b06e82dc631e",
+          "stop_price": "15.7",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4235537190082644628099173554",
+          "locked_gross_usdt": "1.25050000"
+        },
+        {
+          "algo_id": 1000000231244016,
+          "client_algo_id": "v4pl_b3c6201b475d7d9df9254778",
+          "stop_price": "15.577",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.6776859504132231404958677686",
+          "locked_gross_usdt": "2.00080000"
+        },
+        {
+          "algo_id": 1000000231244877,
+          "client_algo_id": "v4pl_6a5af1c48bc0e0d20cd7e618",
+          "stop_price": "15.541",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7520661157024793388429752066",
+          "locked_gross_usdt": "2.22040000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231201477,
+          "clientAlgoId": "v4tp1_NMRUSDT_9b8c96a5e8c0",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "14.844",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "8b564797908deceda76f44f0e0fcfdabc393bf76da660d4ea199cc98b81650af",
+      "symbol": "API3USDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.48405707",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.780800",
+      "realized_net_r": "0.2718200078616352201257861635",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231274205,
+          "client_algo_id": "v4stop_API3USDT_26b6a9b7399d",
+          "stop_price": "0.3294",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.780800"
+        },
+        {
+          "algo_id": 1000000231280300,
+          "client_algo_id": "v4pl_4b5b412c0abd65b9d1d789a5",
+          "stop_price": "0.338",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4333333333333333333333333333",
+          "locked_gross_usdt": "0.771680"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231274210,
+          "clientAlgoId": "v4tp1_API3USDT_26b6a9b7399d",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3474",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "5710e05924fc5e37a448b0c478091aed2d3463bb698da0c7bca2c2e49d1dac2b",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.21492079",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.195200",
+      "realized_net_r": "-1.016499991633199464524765730",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231208643,
+          "client_algo_id": "v4stop_API3USDT_aa8fdfc33831",
+          "stop_price": "0.3346",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.195200"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231208648,
+          "clientAlgoId": "v4tp1_API3USDT_aa8fdfc33831",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3223",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "321446e1341c9e8ff01ad3fd757bf4b94ddd386cef81daca38fd10e9e6fc1d83",
+      "symbol": "AVAXUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.61756800",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.5440",
+      "realized_net_r": "-1.135235294117647058823529412",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231182529,
+          "client_algo_id": "v4stop_AVAXUSDT_508930352d15",
+          "stop_price": "11.529",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.5440"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231182537,
+          "clientAlgoId": "v4tp1_AVAXUSDT_508930352d15",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "11.328",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "447c51a9ac21edc9da8f7ab3a1065ad73abed3fcab5e4695cb969e498e262e71",
+      "symbol": "JUPUSDT",
+      "side": "long",
+      "outcome": "profit_lock",
+      "net": "0.93608200",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.8680000",
+      "realized_net_r": "1.078435483870967741935483871",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231205187,
+          "client_algo_id": "v4stop_JUPUSDT_d593e2e42db2",
+          "stop_price": "0.3519",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.8680000"
+        },
+        {
+          "algo_id": 1000000231221871,
+          "client_algo_id": "v4pl_1a10fe0cafcd43c62c1c7e4c",
+          "stop_price": "0.3574",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.7741935483870967741935483871",
+          "locked_gross_usdt": "0.6720000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231205194,
+          "clientAlgoId": "v4tp1_JUPUSDT_d593e2e42db2",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3648",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "11e8d670d4a954e78086f17388b2e3f7152e8f1a2b0196fbafe8ec1825ea1e2d",
+      "symbol": "API3USDT",
+      "side": "short",
+      "outcome": "profit_lock",
+      "net": "0.74340028",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.584900",
+      "realized_net_r": "0.4690518518518518518518518519",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231091891,
+          "client_algo_id": "v4stop_API3USDT_748182d35f8f",
+          "stop_price": "0.3407",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.584900"
+        },
+        {
+          "algo_id": 1000000231184485,
+          "client_algo_id": "v4pl_19058ee4b194985f446e828d",
+          "stop_price": "0.3327",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "0.4814814814814814814814814815",
+          "locked_gross_usdt": "0.763100"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231091897,
+          "clientAlgoId": "v4tp1_API3USDT_748182d35f8f",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.3242",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "816e4eb35f15ef88475b72107cab6d88eb5467ae0ff20baf72e15dfdbb46e8dc",
+      "symbol": "FILUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-0.91063105",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.75416000",
+      "realized_net_r": "-1.207477259467487005409992575",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231150187,
+          "client_algo_id": "v4stop_FILUSDT_4880a0a55012",
+          "stop_price": "1.1533",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.75416000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231150200,
+          "clientAlgoId": "v4tp1_FILUSDT_4880a0a55012",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "1.1845",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "bcfe301b6c8d3ba632c67b581dbd1f21e4166940ca4d707aa5d4598d015833ed",
+      "symbol": "ALICEUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-0.95709673",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.98078000",
+      "realized_net_r": "-0.9758526173045943024939333999",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231141687,
+          "client_algo_id": "v4stop_ALICEUSDT_a8da51bd1631",
+          "stop_price": "0.1937",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.98078000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231141692,
+          "clientAlgoId": "v4tp1_ALICEUSDT_a8da51bd1631",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.1871",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "03ef343177e292e3e7f159ee7f0d5e5ca8004f76640ab7b32ba9d095450715f4",
+      "symbol": "SANDUSDT",
+      "side": "long",
+      "outcome": "stop",
+      "net": "-1.14224093",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.00299",
+      "realized_net_r": "-1.138835810925333253571820257",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000231025001,
+          "client_algo_id": "v4stop_SANDUSDT_37b9c91db2d2",
+          "stop_price": "0.06596",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.00299"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000231025006,
+          "clientAlgoId": "v4tp1_SANDUSDT_37b9c91db2d2",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.06791",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "0bcb858d48fea371f5fb963fdc77c244c34447227986b6ff6009feeb2e851daf",
+      "symbol": "FILUSDT",
+      "side": "short",
+      "outcome": "tp1",
+      "net": "0.05465101",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "0.64526000",
+      "realized_net_r": "0.08469610699562966866069491368",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000230815210,
+          "client_algo_id": "v4stop_FILUSDT_d48a29dc4164",
+          "stop_price": "1.1933",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-0.64526000"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000230815219,
+          "clientAlgoId": "v4tp1_FILUSDT_d48a29dc4164",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "1.1711",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    },
+    {
+      "candidate": "166168cc207904ac7d6029ae96cd2fb276eae85176ef8e2023e6bc99c785f8ee",
+      "symbol": "SANDUSDT",
+      "side": "short",
+      "outcome": "stop",
+      "net": "-1.18782130",
+      "status": "EXACT_CLOSED_OWNER",
+      "initial_risk_usdt": "1.34498",
+      "realized_net_r": "-0.8831516453776264331068119972",
+      "stop_move_sequence": 0,
+      "timeframe": "5m",
+      "stop_legs": [
+        {
+          "algo_id": 1000000230025539,
+          "client_algo_id": "v4stop_SANDUSDT_8d0a7955d567",
+          "stop_price": "0.06762",
+          "algo_status": "NEW",
+          "working_type": "MARK_PRICE",
+          "locked_r": "-1",
+          "locked_gross_usdt": "-1.34498"
+        }
+      ],
+      "last_stop_move": {
+        "state": null,
+        "claimed_at_ms": null,
+        "sequence": null,
+        "algo_id": null,
+        "algo_status": null
+      },
+      "target_legs": [
+        {
+          "algoId": 1000000230025550,
+          "clientAlgoId": "v4tp1_SANDUSDT_8d0a7955d567",
+          "orderType": "TAKE_PROFIT_MARKET",
+          "triggerPrice": "0.06516",
+          "price": "0.0",
+          "workingType": "MARK_PRICE"
+        }
+      ],
+      "last_stop_request_price": null
+    }
+  ],
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "role": "EXACT_OWNER_STORED_PROTECTION_NOT_CURRENT_EXCHANGE_OR_COUNTERFACTUAL"
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "CPCSuccessorMeasurementPolicyV1",
+  "policy_id": "cpc_successor_measurement_v1_20261001",
+  "mode": "BOUNDED_REPLAY_ONLY",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "thresholds": {
+    "min_regime_confidence": 0.6,
+    "max_fresh_impulse_age_bars": 3,
+    "max_fresh_extension_r": 0.5,
+    "max_entry_extension_r": 1.0,
+    "min_remaining_target_space_r": 2.25,
+    "min_retracement_depth_r": 0.25,
+    "min_recovery_quality": 0.6,
+    "max_bbo_spread_bps": 20.0,
+    "min_quote_volume_24h": 10000000.0,
+    "max_cost_r": 0.25,
+    "min_net_target_r": 1.5
+  },
+  "threshold_status": "INITIAL_FALSIFIABLE_MEASUREMENT_BOUNDS_NOT_LIVE_PARAMETERS",
+  "notes": "This policy classifies causal snapshots for bounded replay only. Thresholds are predeclared measurement bounds, not economically validated execution parameters. Missing regime, movement age, target room, liquidity or cost evidence fails closed. No V4 adapter or queue consumer is authorized."
+}

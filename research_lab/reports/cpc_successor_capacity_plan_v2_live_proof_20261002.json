@@ -1,0 +1,82 @@
+{
+  "existing_tests": 207,
+  "new_host_tests": 4,
+  "dependencies_unchanged": {
+    "research_lab/cpc_successor_v1/run_entry_feed_v2.py": true,
+    "research_lab/cpc_successor_v1/entry_market_scheduler_v2.py": true,
+    "research_lab/config/cpc_successor_entry_feed_pilot_v2.json": true,
+    "research_lab/config/cpc_successor_entry_window_v2.json": true,
+    "research_lab/config/cpc_successor_market_scheduler_v2.json": true
+  },
+  "protected": {
+    "ix-trading-collector-1": {
+      "started": "2026-09-27T10:30:30.234774596Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-shared-public-capture-1": {
+      "started": "2026-09-27T10:30:30.218343664Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-v4-manager-1": {
+      "started": "2026-09-27T10:30:30.192956713Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-v4-sync-1": {
+      "started": "2026-09-27T10:30:30.10912937Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-successor-capture-1": {
+      "started": "2026-10-01T17:30:57.483037638Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-successor-sweep-1": {
+      "started": "2026-10-01T17:03:11.981484297Z",
+      "restart": 0,
+      "oom": false
+    },
+    "ix-trading-entry-v2-feed-1": {
+      "started": "2026-10-02T12:28:30.003744816Z",
+      "restart": 0,
+      "oom": false
+    }
+  },
+  "installed_sha256": {
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "850c03c315621d861f25e44d23b1440523a34906a4c527516eeff6b7ca970dbe",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "b8a942a2eba3fbb25b1d5738e39f8e2032f6ffc1fc25dd9a650a53382b7a99f2",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "ff35ecfe1adbbc3a641140f745df6c076016695d365a7dda010c3e4988f2b840",
+    "docs/arch/cpc_successor_v1/COVERAGE_CAPACITY_PLAN_V2_20261002.md": "70e2553588348dfd6cd3ccccfb0a52ac72a94352ce909e9a675b890d986ee9bf",
+    "tools/measure_entry_feed_capacity_v2_20261002.py": "1c9c44b6219e33b5dd97e934c2ab4e9b4cf2502101bf5ba7dffa63cacbf543a4",
+    "tools/test_measure_entry_feed_capacity_v2_20261002.py": "dc5adfcfb98e115b1422ab4492ddb55753598d871bf6afd377b4f196ddc1223c"
+  },
+  "status": {
+    "health": "HEALTHY_SOURCE",
+    "symbols": 12,
+    "audit_queue": 0,
+    "authority": "NONE",
+    "orders": false,
+    "counters": {
+      "audit_rows_written": 1048,
+      "closed_events": 492,
+      "closed_work_evaluated": 492,
+      "contexts_captured": 48,
+      "long_INVALIDATED": 30,
+      "long_UNAVAILABLE": 248,
+      "long_WAIT_BREAKOUT": 177,
+      "long_WAIT_GEOMETRY": 12,
+      "long_WAIT_RETEST": 25,
+      "public_history_get_attempts": 13,
+      "short_INVALIDATED": 63,
+      "short_UNAVAILABLE": 248,
+      "short_WAIT_BREAKOUT": 157,
+      "short_WAIT_GEOMETRY": 11,
+      "short_WAIT_RETEST": 13,
+      "ws_connection_attempts": 1,
+      "ws_frames": 128559
+    }
+  }
+}

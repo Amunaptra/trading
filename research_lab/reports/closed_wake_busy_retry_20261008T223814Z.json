@@ -1,0 +1,19 @@
+{
+  "at_utc": "2026-10-08T22:38:14.542176+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/closed_wake_busy_retry_20261008T223814Z",
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "linux_tests": 12,
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "restarts": 0,
+  "originals": {
+    "execution_layer_v4/wake_closed_sync_once.py": "a0eac9bbd2b0d8bc02aa29c71bfecf87da9dab7f45d94260929ee4e354998899",
+    "execution_layer_v4/run_sync_once.sh": "bb7dbf256d47539bc4d65564b7545761bce8f972132809fe1194ea82a308d045",
+    "execution_layer_v4/tests/test_closed_sync_wake.py": "56dec0eb898e6e30bcae02752c69f4f11c515fa355fa6f39cf859f5b5a00f17a"
+  },
+  "installed": {
+    "execution_layer_v4/wake_closed_sync_once.py": "55197a57b370d75721581dd49ab20e04cd5ec0c5d448969baacf615cd2b97c5a",
+    "execution_layer_v4/run_sync_once.sh": "c1daa921aa12f31785c59858105a9f44e76b64b0ce9eacb09df3ebb33603344f",
+    "execution_layer_v4/tests/test_closed_sync_wake.py": "11610c09b636b59717bc8905b1792f3f84d349ca166e013d0f1f96d784a18da0"
+  }
+}

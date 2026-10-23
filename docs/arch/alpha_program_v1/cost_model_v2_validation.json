@@ -1,0 +1,16 @@
+{
+  "schema_version": "cost_model_v2_validation_v1",
+  "generated_at": "2026-08-17",
+  "runtime_authority": "NONE",
+  "implementation": "research_lab/alpha_program_v1/cost_model_v2.py",
+  "tests": "research_lab/alpha_program_v1/tests/test_cost_model_v2.py",
+  "required_behaviors": {
+    "signed_funding_cashflow": "PASS",
+    "independent_multileg_accounting": "PASS",
+    "spread_double_count_guard": "PASS",
+    "maker_adverse_selection_role_guard": "PASS",
+    "component_provenance_required": "PASS"
+  },
+  "legacy_model_policy": "CostModelV1 and sealed 26/39 bps outcomes remain unchanged",
+  "actual_cost_claim": "NOT_AVAILABLE_UNTIL_ACCOUNT_FEE_AND_BBO_SLIPPAGE_EVIDENCE_EXIST"
+}

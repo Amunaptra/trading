@@ -1,0 +1,135 @@
+schema_version: HypothesisSpecV1
+status: FROZEN_DRAFT
+hypothesis_id: trend_continuation_pullback_v1
+spec_version: v1
+
+provenance:
+  drafted_by: "Claude (Fable 5)"
+  drafted_date: "2026-07-24"
+  authority: "docs/arch/ADR-001-claude-codex-thread.md — Turn 4 OPERATOR SEAL"
+  settled_by_turns: [Turn2-CODEX, Turn3-CLAUDE, Turn4-OPERATOR_SEAL]
+  pending_before_harness:
+    - "Codex read-only counter-signature: live data / event-time / sample-capacity adequacy (FalsifiabilityCardV1)"
+    - "Operator manifest + OOS seal (separate from Turn 4 seal; Turn 4 is NOT harness implementation authorization)"
+
+# ---------------------------------------------------------------------------
+# GUARD 1 (Turn 3 — CLAUDE): "en-falsifiye-edilebilir" != "en-yüksek-edge"
+# ---------------------------------------------------------------------------
+guard_1_falsifiability_is_not_edge:
+  statement: >
+    trend_continuation_pullback_v1 was selected as hypothesis #1 because it is
+    the MOST FALSIFIABLE candidate given current observability (all required
+    variables live on closed klines; no queue-position, partial-fill,
+    cross-venue, or borrow dependency) — NOT because there is a prior belief
+    that it is profitable. The economic thesis below is deliberately weak.
+  consequence: >
+    A NULL result (falsified hypothesis, no promotable edge) is a SUCCESS of
+    the measurement platform, not a failure of it. It proves the harness can
+    tell a real signal from noise. Nobody on this thread — Claude, Codex, or
+    the operator — should treat "we picked it first" as "we expect it to
+    win." This hypothesis is expected to plausibly die, and that is healthy.
+  binding_on: ["hypothesis_author(Claude)", "harness_author(Codex)", "operator"]
+
+# ---------------------------------------------------------------------------
+# Economic thesis (intentionally weak-but-falsifiable, per Guard 1)
+# ---------------------------------------------------------------------------
+economic_thesis:
+  edge_claim: >
+    Weak momentum-persistence / late-entry liquidity-provision effect: once a
+    1h expansion move aligned with the 4h trend direction occurs, the first
+    controlled pullback that closes back above/below the reclaim level
+    (closed-candle confirmation, direction-dependent) captures a further slice
+    of the same persistence, before it fully mean-reverts.
+  counterparty_and_payoff:
+    counterparty: >
+      Capitulating pullback-side sellers (in an uptrend case) or late shorts
+      fading the expansion, who are stopped out / reclaimed through on the
+      confirming close.
+    payoff_mechanism: >
+      Directional continuation captured between reclaim-confirmation entry and
+      a frozen invalidation/exit geometry, net of pessimistic taker fill,
+      spread, fee, and funding carry over the hold duration. No maker-fill
+      assumption; no queue-position dependency.
+  falsification_bar: >
+    If, after full pessimistic cost application and independence-aware
+    evaluation, the edge is not distinguishable from the all-candidate /
+    no-trade baseline (or requires an optimistic same-bar assumption to
+    survive), the hypothesis is REJECTED — not re-tuned in place. Re-tuning
+    would require a new strategy_version and a fresh sealed lineage.
+
+# ---------------------------------------------------------------------------
+# Universe / timeframe (K2 constraints from Turn 2, verbatim scope)
+# ---------------------------------------------------------------------------
+universe_and_timeframe:
+  universe: "REQUIRES_CODEX_LIVE_VERIFICATION — instrument/symbol scope must be confirmed against live collector coverage before sealing"
+  primary_timeframe: "1h"
+  context_timeframe: "4h — directional alignment filter only"
+  auxiliary_timeframe: "15m — context only, NOT authority (per Turn2 K2 explicit constraint); no entry/exit condition may be derived solely from 15m"
+  explicitly_excluded:
+    - "LLM / context-model signal input (retired per DURUM SETTLED, no LLM directional role)"
+    - "counter-trend reversal variant (first version is single-setup, single-direction-logic)"
+    - "watch-state / fallback logic (no watch-reversal lineage)"
+    - "Chronos or any external model as a hard dependency (may exist only as a separate ablation arm)"
+
+# ---------------------------------------------------------------------------
+# Setup mechanics
+# ---------------------------------------------------------------------------
+setup_definition:
+  step_1_alignment:
+    description: "4h trend direction filter, computed on closed 4h candles only"
+    frozen_before_oos_unlock: true
+    numeric_threshold: "TBD — to be frozen in StrategyManifestV1 before OOS unlock; not decided in this draft"
+  step_2_expansion:
+    description: "1h expansion move aligned with the step-1 4h direction, computed on closed 1h candles only"
+    frozen_before_oos_unlock: true
+    numeric_threshold: "TBD — magnitude/ATR-multiple threshold requires Codex data profiling before freezing"
+  step_3_pullback:
+    description: "first controlled pullback following the expansion; 'controlled' bounded by a retracement-depth / ATR multiple"
+    frozen_before_oos_unlock: true
+    numeric_threshold: "TBD — frozen before OOS unlock"
+  step_4_reclaim:
+    description: "closed-candle reclaim/continuation signal is the entry trigger; no intra-candle or unclosed-bar trigger"
+    frozen_before_oos_unlock: true
+  candidate_generation_purity: >
+    Candidate generation is a pure function of closed-bar inputs only (K1 item
+    3). It does not read the LLM monolith, watch-state, decision-memory, or
+    any online outcome feedback. Identical input must yield an identical
+    candidate hash.
+
+entry_invalidation_exit:
+  entry: "next-event pessimistic taker fill after the closed-candle reclaim confirmation (no maker-fill assumption)"
+  invalidation_stop: "geometry frozen at setup time; exact ATR/structure multiple is TBD and must be frozen in StrategyManifestV1 before OOS unlock"
+  exit: "TBD — target and/or time-based exit frozen at setup time; MFE/MAE and first-passage reported regardless of which exit rule is chosen"
+  same_bar_ambiguity_policy: "pessimistic resolution only, no optimistic tie-break (mirrors FalsifiabilityCardV1 hard rule 3)"
+
+cost_model_reference: >
+  This spec does not itself define spread/fee/slippage/funding numbers. It
+  requires that the versioned replay/cost contract (K1 item 4, Codex-owned)
+  exist and be applied pessimistically to every candidate before any result
+  is reported.
+
+splits_reference: >
+  Train/validation/purge-embargo/OOS boundaries are deferred to the sealed
+  split manifest (K1 item 5, Codex-owned) and must be frozen and hashed by
+  the operator before OOS unlock. No mutable START state.
+
+kill_criteria:
+  pre_registered_falsifier_source_of_truth: "FalsifiabilityCardV1-trend_continuation_pullback_v1.yaml (pre_registered_falsifier field) — not duplicated here to avoid drift between the two documents"
+  spec_immutability_invariant: >
+    The hypothesis author (Claude) may not silently modify this spec after
+    OOS results are seen (independence invariant 1, Turn2 K3 / DURUM line 17).
+    Any change after OOS unlock opens a new strategy_version and a fresh
+    sealed lineage; it does not amend this document in place.
+
+open_items_for_codex_counter_signature:
+  - "Live universe / instrument coverage confirmation"
+  - "Event-time semantics confirmation for the 1h/4h/15m klines feeding this setup"
+  - "Sample-capacity adequacy against the promotion gate (>=200 sealed-OOS, >=3 regimes, >=20 independent days) — see Guard 2 and FalsifiabilityCardV1.sample_capacity"
+  - "Concrete numeric thresholds for expansion magnitude / pullback depth / stop geometry (currently TBD placeholders in this draft; Claude does not set these unilaterally since they interact with the data profiling Codex owns)"
+
+status_note: >
+  FROZEN DRAFT. No numeric threshold in this document is final; TBD markers
+  are deliberate and must be resolved and hashed into StrategyManifestV1
+  before OOS unlock. No harness implementation may proceed against this spec
+  until (1) Codex completes the read-only counter-signature described above
+  and (2) the operator seals the manifest/OOS split, per Turn 4.

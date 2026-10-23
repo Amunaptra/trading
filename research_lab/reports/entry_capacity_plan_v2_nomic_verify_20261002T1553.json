@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "COVERAGE_CAPACITY_PLAN_V2_20261002 ilk 12 32 kapsam kapasite segment audit",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2327,
+  "matches": [
+    {
+      "score": 0.5655401945114136,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T15:53:16.122295+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-02 — Coverage capacity plan ready, NOT deployed\n\nRead-only measured12 pilot:480 closes/evaluations, p95 close-to-eval3187ms,\n85.99MiB/512MiB, restart0/OOM"
+    },
+    {
+      "score": 0.5437116026878357,
+      "source_path": "docs/arch/cpc_successor_v1/COVERAGE_CAPACITY_PLAN_V2_20261002.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-02T15:53:15.659778+00:00",
+      "text": "# V2 kapsam genisletme: kaynak butcesi ve uygulama plani\n\nDurum: HAZIRLANMIS PLAN; 32 coin deploy edilmedi. Tarih: 2026-10-02.\nYetki: NONE; orders_enabled=false. Collector ve V4 degismeyecek.\nCanli he"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "backup": "/mnt/SlotEng/Project/trading/backups/ui_funding_basis_20261008T224646Z",
+  "tests": 165,
+  "skips": 0,
+  "modules": [
+    "research_lab.cpc_successor_v1.tests.test_full_universe_core",
+    "research_lab.cpc_successor_v1.tests.test_coverage_worker_v2",
+    "research_lab.cpc_successor_v1.tests.test_coverage_capacity64",
+    "execution_layer_v4.tests.test_successor_full_consumer_v2",
+    "execution_layer_v4.tests.test_successor_full_prefetch_v2",
+    "execution_layer_v4.tests.test_successor_demo_quotes_v2",
+    "tools.test_successor_full_universe_ops",
+    "execution_layer_v4.tests.test_successor_consumer_batch_v2",
+    "execution_layer_v4.tests.test_successor_dispatch_v2",
+    "execution_layer_v4.tests.test_ui_coverage_overview",
+    "tools.test_successor_full_qa_safety",
+    "execution_layer_v4.tests.test_successor_protection_v2",
+    "execution_layer_v4.tests.test_successor_v4_intent_v2",
+    "execution_layer_v4.tests.test_successor_exit_execution_v2",
+    "execution_layer_v4.tests.test_successor_partial_exit_v2",
+    "execution_layer_v4.tests.test_ui_funding_basis"
+  ],
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "network": "none",
+  "original_hashes": {
+    "execution_layer_v4/ui/app.py": "300d1940d840c379374637945785962320757020c546eb198fa28f7f5494d2a9",
+    "execution_layer_v4/ui/static/app.js": "933d56e895ed65d53452790053c4c864c540187a19b308d0aaa18fd1460dfe4e",
+    "execution_layer_v4/tests/test_ui_funding_basis.py": null
+  },
+  "installed_hashes": {
+    "execution_layer_v4/ui/app.py": "192dd329f3f749c3d9b52d735d51fc33e953f0c30f3f4664e3ae95b19125f824",
+    "execution_layer_v4/ui/static/app.js": "3d2c759bf2fb668961c57853baa9a727388c7fc7066e904674f792bc35d60d7d",
+    "execution_layer_v4/tests/test_ui_funding_basis.py": "bb777eadbf977c8483e0c2830b63891ea24b6111f9d733035175568b7d3f9c50"
+  },
+  "boundary_hashes": {
+    "execution_layer_v4/successor_demo_consumer_v2.py": "ec7e28353f0e5da8bc8b5a13d075337f0e5348de6f9abb819d4a0551828136e4",
+    "execution_layer_v4/successor_demo_gateway_v2.py": "a7c292385d0c0fe3c7f9c49a3e4ee2a716b7a0ca329323a0e546d85c232944c5",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "66ae9cb5230d917090b1bbf8e1b0035579c412cb1d41529c953c6a45bed70aed",
+    "execution_layer_v4/src/successor_demo_transport_v2.py": "36ad483a3559deadb48f78e69f2f5a6e78741786d356eda77096074cf5b05b29",
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "boundary_unchanged": true,
+  "refresh": {
+    "master_pid": 1,
+    "signal": "HUP",
+    "container_restarted": false
+  },
+  "financial_records_changed": false,
+  "exchange_writes": 0,
+  "container_restarts": 0,
+  "funding_settlement_implemented": false
+}

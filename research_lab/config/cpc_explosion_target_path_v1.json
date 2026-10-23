@@ -1,0 +1,60 @@
+{
+  "schema_version": "CPCExplosionTargetPathConfigV1",
+  "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+  "hypothesis_label": "EXPERIMENTAL_UNVALIDATED_OBSERVATION_HYPOTHESIS",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "enabled": true,
+  "note": "Forward-only research lane. Every number is an experimental hypothesis, not a promoted rule. 1 ATR = 1R is a proxy and is NOT the live CPC structural stop. Levels are gross of fees, slippage and funding. Set enabled=false to switch the lane off without touching the observation lane.",
+  "geometry": {
+    "version": "ATR1_STOP_2R_TARGET_4H_V1",
+    "risk_atr_multiple": 1.0,
+    "stop_r": 1.0,
+    "target_r": 2.0,
+    "horizon_ms": 14400000
+  },
+  "episode": {
+    "quiet_reset_ms": 3600000,
+    "track_ineligible": true
+  },
+  "entry": {
+    "max_bbo_age_ms": 60000,
+    "max_bbo_future_skew_ms": 5000,
+    "max_bbo_spread_bps": 20.0,
+    "timeout_seconds": 5.0,
+    "attempts": 2,
+    "retry_seconds": 0.5,
+    "pending_max_attempts": 3,
+    "pending_grace_ms": 900000
+  },
+  "path": {
+    "bar_ms": 60000,
+    "settle_ms": 5000,
+    "checkpoints_ms": [300000, 900000, 3600000, 14400000],
+    "grace_ms": 1800000,
+    "expire_after_ms": 43200000,
+    "poll_every_cycles": 1
+  },
+  "caps": {
+    "max_new_per_cycle": 40,
+    "max_new_ineligible_per_cycle": 20
+  },
+  "fetch": {
+    "workers": 32,
+    "pacing_seconds": 0.05,
+    "timeout_seconds": 5.0,
+    "cycle_deadline_seconds": 45.0,
+    "max_requests_per_cycle": 120,
+    "settle_ms": 5000,
+    "planned_open_hypotheses": 100,
+    "assumed_latency_seconds": 5.0,
+    "bbo_weight": 5,
+    "max_weight_per_cycle": 400,
+    "phase_start_deadline_seconds": 200.0,
+    "watchdog_seconds": 270.0
+  },
+  "read_model": {
+    "summary_window_days": 7,
+    "recent": 40
+  }
+}

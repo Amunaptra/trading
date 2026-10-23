@@ -1,0 +1,9 @@
+[Unit]
+Description=Post each fresh Grid Lab V2 candidate epoch to Telegram
+After=network-online.target grid-lab-candidates-v2.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading/grid_lab
+ExecStart=/usr/bin/python3 /srv/ai-server/trading/grid_lab/scripts/send_grid_v2_candidate_telegram_once.py

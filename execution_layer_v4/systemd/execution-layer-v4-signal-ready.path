@@ -1,0 +1,9 @@
+[Unit]
+Description=RETIRED by architecture v1.2 - do not install legacy signal-ready watcher
+
+[Path]
+PathChanged=/srv/ai-server/trading/execution_layer_v4/runtime/RETIRED_SIGNAL_READY_DO_NOT_CREATE
+Unit=execution-layer-v4-signal-ready.service
+
+[Install]
+WantedBy=default.target

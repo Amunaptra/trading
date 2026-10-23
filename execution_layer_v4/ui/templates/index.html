@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V4 İşlem Merkezi</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css?v=20260918-operator-ui-v1">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>V4 İşlem Merkezi</h1>
+      <div class="sub" id="subtitle">Bağlanıyor...</div>
+    </div>
+    <div class="top-actions">
+      <span class="pill" id="modePill">-</span>
+      <span class="pill" id="submitPill">-</span>
+      <span class="pill" id="refreshPill">-</span>
+    </div>
+  </header>
+  <div id="connectionWarning" class="notice bad" role="alert" aria-live="polite" hidden></div>
+
+  <nav class="quick-nav" aria-label="Ekran bölümleri">
+    <a href="#positions">Açık Pozisyonlar</a>
+    <a href="#orders">Koruma Emirleri</a>
+    <a href="#closed">Kapanan İşlemler</a>
+    <a href="#successor">Yeni Motor</a>
+  </nav>
+
+  <main class="wrap">
+    <section class="operator-banner" aria-live="polite">
+      <span class="status-dot" id="operatorDot"></span>
+      <strong id="operatorHeadline">Sistem durumu okunuyor...</strong>
+      <span class="mini" id="operatorSummary">-</span>
+    </section>
+
+    <section class="metrics overview-metrics" id="cards"></section>
+
+    <section class="panel primary-panel" id="positions">
+      <div class="panel-head">
+        <div><h2>Açık Pozisyonlar</h2><div class="mini">Canlı risk, koruma ve kâr/zarar görünümü</div></div>
+        <span class="mini" id="positionInfo">-</span>
+      </div>
+      <div class="table-wrap operator-table"><table class="positions-table">
+        <thead><tr><th>Pozisyon</th><th>Yön</th><th>Durum</th><th>Giriş / Mark</th><th>Boyut</th><th>Stop / Hedef</th><th>Sonuç</th><th>Profit Lock</th><th>İşlem</th></tr></thead>
+        <tbody id="positionsRows"></tbody>
+      </table></div>
+    </section>
+
+    <section class="panel" id="orders">
+      <div class="panel-head">
+        <div><h2>Koruma Emirleri</h2><div class="mini">Stop ve kâr-al emirlerinin borsa görünümü</div></div>
+        <span class="mini" id="orderInfo">-</span>
+      </div>
+      <div class="table-wrap operator-table"><table class="orders-table">
+        <thead><tr><th>Coin</th><th>Sahip</th><th>Emir</th><th>Yön</th><th>Tetik Fiyatı</th><th>Miktar</th><th>Durum</th></tr></thead>
+        <tbody id="orderRows"></tbody>
+      </table></div>
+    </section>
+
+    <section class="panel" id="closed">
+      <div class="panel-head">
+        <div><h2 id="closedTitle">Yeni Motor — Kapanan İşlemler</h2><div class="mini" id="closedSourceInfo">Kaynak: -</div></div>
+        <div class="filters compact-filters">
+          <select id="closedScope" aria-label="Kapanış dönemi"><option value="current" selected>Yeni motor — temiz örneklem</option><option value="current_excluded">Yeni motor — değerlendirme dışı</option><option value="all">Arşiv — tüm dönemler</option></select>
+          <input id="closedSearch" placeholder="Coin ara" aria-label="Kapanan işlemlerde coin ara">
+          <select id="closedEngine"><option value="">Motor: Hepsi</option></select>
+          <select id="closedOutcome"><option value="">Sonuç: Hepsi</option></select>
+          <select id="closedSide"><option value="">Yön: Hepsi</option></select>
+        </div>
+      </div>
+      <div class="notice" id="closedTotals" aria-live="polite">Kapanış toplamları yükleniyor…</div>
+      <div class="table-wrap closed-scroll operator-table"><table class="closed-table">
+        <thead><tr><th>İşlem</th><th>Yön / Sonuç</th><th>Giriş → Çıkış</th><th>Brüt / R</th><th>Masraf</th><th>Net</th><th>Kapanış</th><th>UI Gecikmesi</th></tr></thead>
+        <tbody id="closedRows"></tbody>
+      </table></div>
+      <div class="filters compact-filters">
+        <button type="button" id="closedPrev" disabled>Önceki</button>
+        <span id="closedPageInfo" class="mini" aria-live="polite">Kapanışlar yükleniyor…</span>
+        <button type="button" id="closedNext" disabled>Sonraki</button>
+      </div>
+    </section>
+
+    <section class="panel cpc-panel" id="successor">
+      <div class="panel-head"><div><h2>Aktif Motor — Aktif Coin Evreni · V2</h2><div class="mini" id="successorUpdated">Okunuyor...</div></div></div>
+      <div class="notice">Kapanmış 5m giriş yapısı · 1h/4h rejim bağlamı. Kaynak ölçümleri ile V4 Demo emir tüketicisi ayrı gösterilir. Piyasa onayı, gerçekleşmiş dolum veya kazanç değildir.</div>
+      <section class="metrics cpc-summary" id="successorCards"></section>
+      <div class="notice" id="successorStatus">-</div>
+      <h3>V4 Demo — son adayların emir sonuçları</h3>
+      <div class="mini">Gerçek V4 sonuçları; aşağıdaki kaynak ölçümlerinden ayrıdır. Ret nedeni ve gecikme burada gösterilir.</div>
+      <div class="table-wrap closed-scroll"><table><thead><tr><th>Coin / Zaman</th><th>Sonuç / Neden</th><th>Hazırlık aşamaları</th><th>Demo fiyat / Spread</th><th>Fiyat yolu / Yaş</th></tr></thead><tbody id="successorAttempts"></tbody></table></div>
+      <h3>Nedenler — her coinin son 5m değerlendirmesi</h3>
+      <div class="mini">Aktif kapsamdaki coinler × 2 yön; ilk neden gösterilir. Toplam sayaçlar süreç başlangıcından beridir, bağımsız işlem sayısı değildir.</div>
+      <div class="table-wrap"><table><thead><tr><th>Eleme nedeni</th><th>Adet</th></tr></thead><tbody id="successorReasons"></tbody></table></div>
+      <h3>Aktif kapsam — Long ve Short durumları</h3>
+      <div class="mini">Tam evren izleme, her coinin Demo'da işlem açılabilir olduğu anlamına gelmez. UNKNOWN taze Demo doğrulaması değildir.</div>
+      <div><label>Coin ara <input type="search" placeholder="BTCUSDT" oninput="filterCoverageSymbols(this.value)"></label>
+        <button type="button" onclick="moveCoveragePage(-1)">Önceki</button><span id="coveragePageStatus">-</span><button type="button" onclick="moveCoveragePage(1)">Sonraki</button></div>
+      <div class="table-wrap closed-scroll"><table><thead><tr><th>Coin</th><th>Long</th><th>Short</th><th>Demo uyumluluk / neden</th><th>5m kapanış</th><th>Kapanış → karar</th><th>Veri</th></tr></thead><tbody id="successorCandidates"></tbody></table></div>
+      <h3>Son piyasa kontrolleri — coin başına son gözlem</h3>
+      <div class="mini">Eski gözlem yeni mumla birleştirilmez. 15 saniyelik pencere yenilenmez. Fiyatlar ve maliyetler o anki dondurulmuş kitaba aittir; 100 USDT teşhis boyutu hesap tahsisi değildir.</div>
+      <div class="table-wrap closed-scroll"><table><thead><tr><th>Coin / Yön</th><th>Sonuç / Neden</th><th>Gözlem / Pencere</th><th>Giriş / Stop / Hedef</th><th>Uzama / Alan R</th><th>Tahmini masraf / Net hedef R</th></tr></thead><tbody id="successorOutcomes"></tbody></table></div>
+      <details class="disclosure"><summary>Kaynaklar ve ölçüm teşhisi</summary><div class="disclosure-body"><div class="kv full-kv" id="successorSources"></div><div id="successorDiagnostics"></div></div></details>
+    </section>
+
+    <details class="panel research-panel" id="research" hidden aria-hidden="true">
+      <summary><span><strong>Araştırma / Ölçüm Katmanı</strong><small>READ-ONLY · işlem ve emir yetkisi yok</small></span><span class="mini" id="researchUpdatedAt">-</span></summary>
+      <div class="research-body">
+        <section class="metrics" id="researchCards"></section>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Coin</th><th>Bin Başlangıç (UTC)</th><th>Kapsama</th><th>Satış Notional</th><th>Alış Notional</th><th>Tail %</th><th>Tail Durumu</th><th>OI Değişim %</th><th>OI Kalitesi</th><th>Stabilizasyon</th><th>Neden</th></tr></thead>
+          <tbody id="researchBinRows"></tbody>
+        </table></div>
+      </div>
+    </details>
+  </main>
+  <script src="/static/app.js?v=20261021-post-risk-stabilization-tag-v1"></script>
+</body>
+</html>

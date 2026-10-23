@@ -1,0 +1,69 @@
+{
+  "schema_version": "ProductionPublicCorrectionPostRunIndependentReviewV2_3",
+  "reviewed_at_utc": "2026-07-29T16:03:38Z",
+  "status": "COMPLETE",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "verdict": "PASS_POST_RUN",
+  "finding_counts": {
+    "blocker": 0,
+    "high": 0,
+    "medium": 0,
+    "low": 0
+  },
+  "reviewer": {
+    "agent": "OpenAI Codex independent subagent",
+    "agent_id": "019fae93-b157-77e3-969d-abe9237fc978"
+  },
+  "binding_checks": {
+    "contract_frozen_compute": "28/28",
+    "operator_seal": "6/6",
+    "implementation_seal": "32/32",
+    "preliminary_report": "10/10",
+    "independent_recalc": "10/10"
+  },
+  "verified_invariants": {
+    "attempt_rows": 727201,
+    "included_rows": 469460,
+    "overlay_rows": 452,
+    "overlay_role_counts": {
+      "path_only": 206,
+      "funding_mark_only": 243,
+      "both": 3
+    },
+    "exposed_attempts": 5050,
+    "exposure_role_counts": {
+      "path_only": 105,
+      "funding_mark_only": 4842,
+      "both": 103
+    },
+    "changed_attempts": 4655,
+    "changed_attempts_outside_exposure": 0,
+    "independent_recalc": "PASS_INDEPENDENT_RECALC",
+    "preliminary_authoritative_correction_verdict": false,
+    "live_or_capital_authority": "NONE"
+  },
+  "reviewed_sha256": {
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionContractV2_3.yaml": "f136e0120ff132a35298a0de3b79ec559970dc8c5765b261c9dde13eaed35c2d",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionSealV2_3.json": "8eb562db87c8ce7ff7fc015c5fca54710a0797cdaa2f58b9631115b650c549f7",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicCorrectionImplementationSealV2_3.json": "994135e9de8f591d120547c28a2eb3ed5b62b58ae5bfcad12d88dceaa2640519",
+    "research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/corrected_run_result_summary.json": "2fc3db0098752b12ec954d461c5ae1755a0b7b9da35ae76c381b64db37c71cf3",
+    "research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/independent_recalc.json": "15c7e11a325c5a3a30b6d1388111db39a5c960958bdd88d2ff1490dcf85c0060",
+    "research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/correction_package_preliminary_signed_report.json": "f2b7358e279478faf986c3556a84f05bb362f4d4886261e1afe5b8ca09451d52",
+    "research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/corrected_run_delta.json": "358b6cfefde4a6379521270bd63dac3a2edaa55fb5a34d308aff67312b23b5a4",
+    "research_lab/validation_harness/magnitude_feasibility_v1/correction_v2_3/precompute_verification.json": "cc090ae6175557913fd84b5156b7356a35f914f2c0643a3dc58f392ea250b2f4",
+    "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1_corrected_v2_3/signed_report.json": "eabcffc495f5793dbf0d8ea3d4aac9743033f72b2f8245371ae6291f8d67c1dd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/independent_recalc_v2_3.py": "0a41f942dabdd1c82958c18bea9f868c5b5c6abf744f1db322da572c36f7a542",
+    "research_lab/validation_harness/magnitude_feasibility_v1/create_correction_preliminary_report_v2_3.py": "95fea000fc5105a3de789b578f0fa1bbf78c0bb834a0845f19ba197001cbd784"
+  },
+  "closure_bindings": {
+    "correction_package_preliminary_signed_report_file_sha256": "f2b7358e279478faf986c3556a84f05bb362f4d4886261e1afe5b8ca09451d52",
+    "correction_package_preliminary_signed_report_canonical_signature": "65e1f779a23ee1aa58b800d6417f41dd61477b600d749edbe4807c63856ebec1",
+    "implementation_seal_sha256": "994135e9de8f591d120547c28a2eb3ed5b62b58ae5bfcad12d88dceaa2640519"
+  },
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "signer": "OpenAI Codex independent subagent",
+    "value": "9484c161598e1f0c5503f961218456a246827d09a183f6db6b5886473fae261a"
+  }
+}

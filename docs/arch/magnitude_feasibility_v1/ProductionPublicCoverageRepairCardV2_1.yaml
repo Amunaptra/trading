@@ -1,0 +1,57 @@
+schema_version: ProductionPublicCoverageRepairCardV2_1
+status: DRAFT_AWAITING_COUNTERSIGN
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+
+question: >-
+  Can the 18608 completed V2 production-public kline units be reused without
+  refetching, the exact 98-unit AERGOUSDT complement be completed under
+  unchanged V2 rules, and five pre-frozen HTTP-200-empty funding symbols be
+  honestly retained in the denominator as rule_A funding-uncovered exclusions?
+
+falsifiers:
+  - any change to the 727201 frozen identity-key set or cohort denominators
+  - any observed-empty symbol outside the five-name presealed set
+  - any observed-empty symbol with snapshot funding rows or a run1 included attempt
+  - any affected attempt removed from its denominator
+  - any funding exclusion rate greater than or equal to 0.10
+  - any kline carry-forward raw, marker, ledger, plan or seal hash mismatch
+  - any refetch of the 18608 completed kline units or fetch outside the exact 98-unit AERGOUSDT completion set
+  - any carry-forward of old partial funding responses
+  - any rest_funding artifact or ledger row in the carry-forward manifest
+  - any funding merge input outside backfill_overlay_v2_1
+  - any observed-empty frame without the frozen typed schema
+  - any V2.1 funding terminal-result set other than the exact 464 planned symbols
+  - any source conflict or unresolved failure after amended classification
+  - any target, stop, horizon, cost, regime, membership or verdict-gate change
+  - any V4, Shadow, collector, Chronos, runtime, service, account or capital mutation
+
+required_reports:
+  - hash-pinned preseal Binance Vision funding-empty corroboration report
+  - pre-completion 18608 marker set and exact 98-unit AERGOUSDT complement report
+  - bounded-completion report and exact 18706 day-unit reconciliation
+  - carry-forward manifest proving zero funding artifacts
+  - observed-empty funding report by symbol, cohort, attempt count and rate
+  - V2.1 funding fetch report for all 464 symbols
+  - overlay and merged_snapshot_v2_1 manifests
+  - exact run1/run2 identity comparison
+  - signed run2 report and independent arithmetic recalculation
+
+verdicts:
+  - PASS_PRE_SEAL
+  - PASS_COVERAGE_REPAIRED
+  - MEASUREMENT_BUILD_INCOMPLETE
+  - SOURCE_CONFLICT
+  - SOURCE_AUTHORITY_VIOLATION
+  - REJECT
+
+countersign:
+  codex: PENDING
+  claude: PENDING
+  operator: PENDING
+
+adversarial_review:
+  round_1:
+    claude_verdict: AMENDMENT_REQUIRED
+    findings: [H1, M1, M2, M3, L1]
+    status: ADDRESSED_IN_DRAFT_ROUND_2

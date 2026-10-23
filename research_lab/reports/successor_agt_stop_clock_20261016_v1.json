@@ -1,0 +1,155 @@
+{
+  "anonymous_demo_gets": 2,
+  "candidate": "0ad49d9bf9472b748b3f0f9311ed85d01b1a77462f38f6a3083466b34344eda5",
+  "cohort_sha256": "9ca0edc48ad51d0bddf0d6fa04e3b9520b78bc47aee80347721664692d5977be",
+  "financial_writes": 0,
+  "implementation_sha256": "79e14634c94f76e335a843079569c802d5c6594752e80fbc72657fbd865d5887",
+  "prior_cli_transport": "REQUEST_FAILED_AFTER_3_RETRIES_NO_RESPONSE",
+  "role": "MINUTE_BOUNDS_NOT_SUBSECOND_TRIGGER_PROOF",
+  "rows": [
+    {
+      "bars": [
+        {
+          "close": "0.03979815",
+          "close_time": 1792143359999,
+          "high": "0.03999512",
+          "low": "0.03979815",
+          "open": "0.03994100",
+          "open_time": 1792143300000
+        },
+        {
+          "close": "0.03979498",
+          "close_time": 1792143419999,
+          "high": "0.03988145",
+          "low": "0.03970197",
+          "open": "0.03971605",
+          "open_time": 1792143360000
+        },
+        {
+          "close": "0.03993600",
+          "close_time": 1792143479999,
+          "high": "0.03993900",
+          "low": "0.03974229",
+          "open": "0.03979498",
+          "open_time": 1792143420000
+        },
+        {
+          "close": "0.03978684",
+          "close_time": 1792143539999,
+          "high": "0.03993600",
+          "low": "0.03978449",
+          "open": "0.03993600",
+          "open_time": 1792143480000
+        },
+        {
+          "close": "0.04015356",
+          "close_time": 1792143599999,
+          "high": "0.04015356",
+          "low": "0.03977147",
+          "open": "0.03978700",
+          "open_time": 1792143540000
+        },
+        {
+          "close": "0.03958335",
+          "close_time": 1792143659999,
+          "high": "0.04015498",
+          "low": "0.03880387",
+          "open": "0.04015498",
+          "open_time": 1792143600000
+        },
+        {
+          "close": "0.03952641",
+          "close_time": 1792143719999,
+          "high": "0.03960582",
+          "low": "0.03949787",
+          "open": "0.03957650",
+          "open_time": 1792143660000
+        }
+      ],
+      "complete_grid": true,
+      "endpoint": "https://demo-fapi.binance.com/fapi/v1/markPriceKlines",
+      "http_status": 200,
+      "ok": true,
+      "params": {
+        "endTime": 1792143719999,
+        "interval": "1m",
+        "limit": 7,
+        "startTime": 1792143300000,
+        "symbol": "AGTUSDT"
+      }
+    },
+    {
+      "bars": [
+        {
+          "close": "0.0397190",
+          "close_time": 1792143359999,
+          "high": "0.0400550",
+          "low": "0.0396790",
+          "open": "0.0399410",
+          "open_time": 1792143300000
+        },
+        {
+          "close": "0.0397130",
+          "close_time": 1792143419999,
+          "high": "0.0397130",
+          "low": "0.0397090",
+          "open": "0.0397100",
+          "open_time": 1792143360000
+        },
+        {
+          "close": "0.0399340",
+          "close_time": 1792143479999,
+          "high": "0.0399390",
+          "low": "0.0397090",
+          "open": "0.0397130",
+          "open_time": 1792143420000
+        },
+        {
+          "close": "0.0397970",
+          "close_time": 1792143539999,
+          "high": "0.0399390",
+          "low": "0.0397580",
+          "open": "0.0399340",
+          "open_time": 1792143480000
+        },
+        {
+          "close": "0.0401560",
+          "close_time": 1792143599999,
+          "high": "0.0401610",
+          "low": "0.0397090",
+          "open": "0.0397930",
+          "open_time": 1792143540000
+        },
+        {
+          "close": "0.0395320",
+          "close_time": 1792143659999,
+          "high": "0.0401610",
+          "low": "0.0389840",
+          "open": "0.0401560",
+          "open_time": 1792143600000
+        },
+        {
+          "close": "0.0393510",
+          "close_time": 1792143719999,
+          "high": "0.0395610",
+          "low": "0.0393510",
+          "open": "0.0395320",
+          "open_time": 1792143660000
+        }
+      ],
+      "complete_grid": true,
+      "endpoint": "https://demo-fapi.binance.com/fapi/v1/klines",
+      "http_status": 200,
+      "ok": true,
+      "params": {
+        "endTime": 1792143719999,
+        "interval": "1m",
+        "limit": 7,
+        "startTime": 1792143300000,
+        "symbol": "AGTUSDT"
+      }
+    }
+  ],
+  "runtime_writes": 0,
+  "signed_requests": 0
+}

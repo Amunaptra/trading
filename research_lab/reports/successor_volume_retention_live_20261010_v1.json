@@ -1,0 +1,45 @@
+{
+  "inspected_at_ms": 1791591681618,
+  "source_started_at_ms": 1791591464923,
+  "source_age_ms": 5410,
+  "connected": true,
+  "subscription_acknowledged": true,
+  "checkpoint_saved_at_ms": 1791591648078,
+  "cached_symbols": 522,
+  "post_restart_checkpoint_rows": 522,
+  "checkpoint_volume_quality": {
+    "OK": 522
+  },
+  "checkpoint_samples": [
+    {
+      "symbol": "0GUSDT",
+      "close_time": 1791591599999,
+      "received_at_ms": 1791591600293,
+      "volume": 792964.0,
+      "volume_quality": "OK"
+    },
+    {
+      "symbol": "1000000MOGUSDT",
+      "close_time": 1791591599999,
+      "received_at_ms": 1791591601282,
+      "volume": 9491.4,
+      "volume_quality": "OK"
+    },
+    {
+      "symbol": "1000BONKUSDT",
+      "close_time": 1791591599999,
+      "received_at_ms": 1791591601281,
+      "volume": 16964840.0,
+      "volume_quality": "OK"
+    }
+  ],
+  "committed_tail_bytes_read": 2091019,
+  "post_restart_audit_receipts": 0,
+  "audit_volume_quality": {},
+  "audit_samples": [],
+  "evidence_scope": "Bounded committed tail and runtime checkpoint, not economic performance",
+  "installed_sources_match": true,
+  "protected_boundaries_unchanged": true,
+  "original_activation_restored": true,
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_volume_retention_20261010T001646Z"
+}

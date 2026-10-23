@@ -1,0 +1,77 @@
+schema_version: ProductionPublicFinalityLedgerAmendmentV2_2_1
+status: COUNTERSIGNED_OPERATOR_SCOPE_INHERITED
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+
+trigger:
+  stage: post_fetch_pre_ledger
+  error: "KeyError: taker_buy_base"
+  fetch_completed: true
+  fetch_report_sha256: c7775591f1c083ec52fba23d6ac3ec8f60d3a48d24c1803a70906250252fd839
+  additional_day_markers: 29747
+  additional_http_markers: 29751
+  fetch_verdict: PASS_FETCH_COMPLETE
+  economic_outcome_started: false
+  corrected_snapshot_started: false
+
+root_cause:
+  frozen_parquet_contains_taker_buy_base: true
+  raw_column_name: taker_buy_base
+  general_loader_projection_omits_taker_buy_base: true
+  affected_function: alpha_discovery_v1.dataset_panel.load_klines
+  data_loss_location: read_projection_only
+  frozen_source_mutation: false
+
+minimal_change:
+  - add an audit-local frozen-kline reader that requests taker_buy_base
+  - preserve the general loader bounds, numeric coercion, sort and keep-last dedupe
+  - fail closed if any selected frozen partition lacks a required audit column
+  - use the audit-local reader only for old-side finality comparison
+  - create a new post-fetch pre-ledger implementation seal
+
+unchanged:
+  - sealed 1878461 key population
+  - sealed 31027 UTC-day population
+  - exact 1280 reused units
+  - exact 29747 fetched units and all immutable raw/marker artifacts
+  - REST and Vision source authority
+  - decimal quantum
+  - FINAL_EXACT rule
+  - PROVISIONAL_MONOTONIC rule including taker-buy non-decrease
+  - conflict and path-gap verdict rules
+  - run1 identity and included set
+
+forbidden:
+  - any network request or refetch
+  - any fetch-plan or marker mutation
+  - any old or final market-data value synthesis
+  - deriving taker_buy_base from another field
+  - weakening or dropping the taker_buy_base invariant
+  - corrected snapshot
+  - economic outcome or replay
+  - V4, Shadow, collector, Chronos, service, runtime or capital change
+
+required_tests:
+  - frozen raw parquet reader retains taker_buy_base
+  - reader bounds and keep-last duplicate semantics match load_klines
+  - missing taker_buy_base fails closed
+  - taker_buy_base decrease remains SOURCE_CONFLICT_NON_MONOTONIC
+  - no network artifact changes across ledger amendment
+
+restore_point:
+  path: /mnt/usbbackup/trading_restore_points/20260728T141500Z_v2_2_postfetch_preledger_amendment
+  files: 89328
+  compressed_size: 112M
+  tar_sha256: 055e22af62d887f42ec492ee03a4e5507b1e963d4a4311aeeea4391fb7f86940
+  verified: true
+
+countersign:
+  codex: PASS_PRE_REVIEW
+  claude: PASS_LEDGER_AMENDMENT
+  claude_session: 6153f999-06bc-49d1-89fd-27583ea2d357
+  finding_counts:
+    blocker: 0
+    high: 0
+    medium: 0
+    low: 0
+  operator_scope: inherited_from_v2_2_for_offline_ledger_only

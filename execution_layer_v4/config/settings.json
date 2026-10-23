@@ -1,0 +1,669 @@
+{
+  "version": "execution_layer_v4_settings_v1",
+  "mode": "demo_live_orders",
+  "environment": "binance_futures_demo",
+  "base_url": "https://demo-fapi.binance.com",
+  "raw_signal_source": "tradeable_plans",
+  "native_signal_execution": {
+    "enabled": false,
+    "reason": "V4 native Signal execution disabled; independently owned sources use explicit source contracts.",
+    "updated_at": "2026-06-29T10:41:25+00:00"
+  },
+  "strategy_v4_source": {
+    "enabled": false,
+    "queue_path": "/srv/ai-server/trading/execution_layer_v4/runtime/strategy_v4_queue.json",
+    "allowed_timeframes": [
+      "1h",
+      "15m"
+    ],
+    "max_queue_age_seconds": 90,
+    "entry_window_seconds_by_timeframe": {
+      "1h": 3600,
+      "15m": 90
+    },
+    "entry_limit_expire_seconds_by_timeframe": {
+      "1h": 3600,
+      "15m": 90
+    },
+    "max_entry_adverse_drift_pct_by_timeframe": {
+      "1h": 0.55,
+      "15m": 0.2
+    },
+    "initial_margin_usdt": 20,
+    "max_margin_usdt": 30,
+    "dynamic_margin": {
+      "enabled": true,
+      "version": "strategy_dynamic_margin_v1",
+      "min_margin_usdt": 20,
+      "max_margin_usdt": 30,
+      "max_leverage": 10,
+      "max_concurrent_slots": 10,
+      "portfolio_margin_budget_usdt": null,
+      "capital_limit_status": "operator_unset_pending_performance_review",
+      "tiers": [
+        {
+          "name": "exceptional",
+          "margin_usdt": 30,
+          "target_risk_usdt": 2.5,
+          "min_quality_score": 95,
+          "max_risk_pct": 1.5,
+          "min_tp2_r": 4
+        },
+        {
+          "name": "strong",
+          "margin_usdt": 25,
+          "target_risk_usdt": 2,
+          "min_quality_score": 90,
+          "max_risk_pct": 2.25,
+          "min_tp2_r": 3
+        },
+        {
+          "name": "standard",
+          "margin_usdt": 20,
+          "target_risk_usdt": 1.5,
+          "min_quality_score": 75,
+          "max_risk_pct": 3.5,
+          "min_tp2_r": 2
+        }
+      ]
+    },
+    "bounded_ioc": {
+      "enabled": true,
+      "max_price_band_pct": 0.15,
+      "max_risk_pct": 3.5,
+      "min_tp1_r": 1.25,
+      "min_tp2_r": 2.0,
+      "min_tp1_net_usdt": 0.5,
+      "max_leverage": 10,
+      "round_trip_cost_rate": 0.0026
+    },
+    "updated_at": "2026-08-16T00:45:00+03:00",
+    "reason": "2026-08-16: retired strategy engines removed; V4 remains available for a future separately approved source contract."
+  },
+  "signal_latest_signals_path": "/srv/ai-server/trading/signal_layer/runtime/latest_signals.json",
+  "signal_decisions_jsonl_path": "/srv/ai-server/trading/signal_layer/data/decisions.jsonl",
+  "signal_engine_status_path": "/srv/ai-server/trading/signal_layer/runtime/engine_status.json",
+  "v3_tradeable_plans_path": "/srv/ai-server/trading/signal_layer/runtime/tradeable_plans.json",
+  "shadow_v4_mirror": {
+    "enabled": false,
+    "events_path": "/srv/ai-server/trading/execution_layer_v4/runtime/shadow_v4_mirror_events.jsonl",
+    "queue_path": "/srv/ai-server/trading/execution_layer_v4/runtime/shadow_v4_mirror_queue.json",
+    "tail_lines": 2000,
+    "grace_seconds": 15,
+    "updated_at": "2026-07-06T15:32:27.643995+00:00",
+    "shadow_only_timeframes": [],
+    "edge_profile_filter": {
+      "enabled": false,
+      "report_path": "/srv/ai-server/trading/research_lab/reports/v4_shadow_profile_advice.json",
+      "allowed_actions": [
+        "allow_export_candidate"
+      ],
+      "max_report_age_seconds": 900,
+      "fail_open": false,
+      "mode": "disabled_shadow_mirror_direct_to_v4_safety_only",
+      "updated_at": "2026-07-03T02:45:00+03:00"
+    }
+  },
+  "reentry_cooldown": {
+    "enabled": true,
+    "symbol_wide_after_loss": true,
+    "stop_or_loss_minutes_by_timeframe": {
+      "5m": 10,
+      "15m": 10,
+      "1h": 20,
+      "4h": 30
+    },
+    "tp2_continuation_minutes_by_timeframe": {},
+    "recent_loss_fill_safety_seconds": 600,
+    "recent_loss_fill_uses_timeframe_cooldown": true,
+    "loss_outcomes": [
+      "stop",
+      "be_stop",
+      "closed",
+      "closed_loss",
+      "loss_stop",
+      "lost_stop",
+      "profit_lock_fee_loss",
+      "unattributed_close"
+    ]
+  },
+  "research_policy_plan_path": "/srv/ai-server/trading/research_lab/reports/shadow_policy_emulation_plan.json",
+  "signal_health_audit_path": "/srv/ai-server/trading/signal_layer/runtime/signal_layer_health_audit.json",
+  "signal_sync_audit_path": "/srv/ai-server/trading/signal_layer/runtime/signal_layer_sync_audit.json",
+  "signal_performance_report_path": "/srv/ai-server/trading/signal_layer/runtime/performance_report.json",
+  "research_ui_overlay_path": "/srv/ai-server/trading/research_lab/reports/research_ui_overlay.json",
+  "runtime_dir": "/srv/ai-server/trading/execution_layer_v4/runtime",
+  "reports_dir": "/srv/ai-server/trading/execution_layer_v4/reports",
+  "env_file": "/srv/ai-server/trading/execution_layer_v4/secrets/binance_futures_trade.env",
+  "credential_scope": "v4_local_secret_file",
+  "recv_window": 60000,
+  "exchange_write_safety": {
+    "enabled": true,
+    "write_event_log_path": "/srv/ai-server/trading/execution_layer_v4/runtime/exchange_write_events.jsonl",
+    "position_margin_add_enabled": false,
+    "position_margin_add_policy": "disabled_after_2026_06_23_isolated_margin_topup_incident",
+    "max_isolated_wallet_before_add_usdt": 25.0,
+    "position_margin_add_history_window_seconds": 3600,
+    "max_position_margin_adds_per_symbol_window": 1,
+    "min_position_margin_add_amount_usdt": 0.5,
+    "max_position_margin_add_amount_usdt": 5.0
+  },
+  "private_read_enabled": true,
+  "private_read_retry": {
+    "attempts": 3,
+    "delay_seconds": 0.35,
+    "http_statuses": [
+      403,
+      408,
+      425,
+      429,
+      500,
+      502,
+      503,
+      504
+    ]
+  },
+  "order_submit_enabled": true,
+  "apply_stop_update_enabled": true,
+  "risk": {
+    "leverage": 10,
+    "margin_type": "ISOLATED",
+    "default_margin_usdt": 20.0,
+    "default_notional_usdt": 400.0,
+    "max_notional_usdt": 500.0,
+    "max_open_positions": 20,
+    "min_leverage": 10,
+    "max_leverage": 10,
+    "risk_normalized_sizing": {
+      "enabled": true,
+      "target_risk_usdt": "1.5",
+      "min_notional_usdt": "20",
+      "max_notional_usdt": "500",
+      "min_leverage": 1,
+      "notes": "2026-07-30 operator karari: global leverage tavani 10x; strategy 20/25/30 USDT marjin ile dogal notional tavanlari 200/250/300 USDT. Boyut stop mesafesi ve hedef 1R ile asagi normalize edilir."
+    }
+  },
+  "max_loss_cap": {
+    "enabled": false,
+    "max_loss_usdt": 1.0,
+    "fee_buffer_usdt": 0.1,
+    "mode": "post_fill_stop_cap",
+    "notes": "Synced from Admin Loss Stop Lock / Lock Loss USDT; protection stops are capped from actual entry and actual filled quantity.",
+    "source": "profit_lock_mirror.loss_stop_lock.lock_loss_usdt"
+  },
+  "arm_file": "/srv/ai-server/trading/execution_layer_v4/runtime/ARM_ORDER_SUBMIT.json",
+  "order_intents_path": "/srv/ai-server/trading/execution_layer_v4/runtime/order_intents.jsonl",
+  "closed_sync_intent_limit": 120,
+  "closed_sync_budget_seconds": 45,
+  "closed_sync_symbol_limit": 18,
+  "one_way_mode_only": true,
+  "working_type": "MARK_PRICE",
+  "public_base_url": "https://fapi.binance.com",
+  "pre_submit_market_quality_guard": {
+    "enabled": true,
+    "apply_to_limit": true,
+    "block_marketable_limit": true,
+    "collector_quote_only_in_demo": true
+  },
+  "structure_stop_validator": {
+    "enabled": true,
+    "timeframes": [
+      "15m",
+      "1h",
+      "4h"
+    ],
+    "public_klines_limit": 60,
+    "atr_period": 14,
+    "lookback_bars_by_timeframe": {
+      "15m": 4,
+      "1h": 4,
+      "4h": 3,
+      "default": 4
+    },
+    "atr_buffer_mult_by_timeframe": {
+      "15m": "0.20",
+      "1h": "0.25",
+      "4h": "0.20",
+      "default": "0.25"
+    },
+    "min_buffer_ticks": "5",
+    "max_risk_expand_mult": "1.75",
+    "max_risk_pct_by_timeframe": {
+      "15m": "2.80",
+      "1h": "3.50",
+      "4h": "5.00",
+      "default": "4.00"
+    },
+    "min_tp1_r_after_adjust": "1.10",
+    "min_tp2_r_after_adjust": "1.80",
+    "mode": "pre_submit_adjust_or_reject_preserve_risk_sizing"
+  },
+  "exchange_info_cache_seconds": 7200,
+  "exchange_info_cache_path": "/srv/ai-server/trading/execution_layer_v4/runtime/exchange_info.json",
+  "allowed_timeframes": [
+    "4h"
+  ],
+  "entry_window_seconds_by_timeframe": {
+    "5m": 60,
+    "15m": 180,
+    "1h": 900,
+    "4h": 1800
+  },
+  "entry_limit_expire_seconds_by_timeframe": {
+    "5m": 60,
+    "15m": 180,
+    "1h": 600,
+    "4h": 1800
+  },
+  "entry_mode": "limit_first",
+  "max_entry_adverse_drift_pct_by_timeframe": {
+    "5m": 0.25,
+    "15m": 0.35,
+    "1h": 0.55,
+    "4h": 0.75
+  },
+  "slippage_policy": {
+    "enabled": true,
+    "normal_max_pct": 0.15,
+    "reduced_max_pct": 0.35,
+    "a_setup_max_pct": 0.6,
+    "reduced_risk_multiplier": 0.7,
+    "a_setup_risk_multiplier": 0.5,
+    "block_market_above_a_setup_max_pct": true,
+    "allow_limit_override": true,
+    "strong_a": {
+      "min_quality_score": 90,
+      "min_confidence": 0.9,
+      "allowed_risk_levels": [
+        "low"
+      ]
+    }
+  },
+  "operational_research_policy": {
+    "enabled": true,
+    "version": "v1_intraday_long_negative_continuation_block",
+    "apply_to_engines": [
+      "intraday_long_15m"
+    ],
+    "apply_to_behavior_labels": [
+      "late_momentum",
+      "aggressive_extension"
+    ],
+    "block_when_label_in": [
+      "weak_negative",
+      "negative"
+    ],
+    "block_when_action_in": [
+      "tighten_or_decay_candidate",
+      "risk_reduce_candidate"
+    ],
+    "required_continuation_flags": [
+      "late_long_far_from_ema9"
+    ],
+    "any_continuation_flags": [
+      "near_donchian_high",
+      "overheated_rsi"
+    ],
+    "min_continuation_risk_score": 2
+  },
+  "long_quality_policy": {
+    "enabled": true,
+    "version": "v1_long_quality_guard",
+    "apply_to_engines": [
+      "intraday_long_15m",
+      "pro_scalp_long_5m"
+    ],
+    "require_primary_trend_bull": true,
+    "require_1h_trend_bull": true,
+    "max_conflict_count": 0,
+    "block_dump_risk": true,
+    "block_bearish_impulse_risk": true,
+    "hot_rsi_threshold": 70.0,
+    "late_extension_donchian_min": 0.92,
+    "late_extension_volume_override_min": 1.8,
+    "scalp_require_15m_alignment_or_reclaim": true
+  },
+  "lifecycle": {
+    "enabled": true,
+    "allowed_engines": [
+      "pro_scalp_long_5m",
+      "pro_scalp_short_5m",
+      "intraday_long_15m",
+      "intraday_short_15m",
+      "swing_long_4h",
+      "swing_short_4h"
+    ],
+    "state_path": "/srv/ai-server/trading/execution_layer_v4/runtime/positions_state.json",
+    "positions_dir": "/srv/ai-server/trading/execution_layer_v4/runtime/positions",
+    "report_path": "/srv/ai-server/trading/execution_layer_v4/reports/latest_lifecycle_reconcile.json"
+  },
+  "profit_lock_mirror": {
+    "enabled": true,
+    "apply_stop_update": true,
+    "position_state_paths": [
+      "/srv/ai-server/trading/execution_layer_v4/runtime/positions_state.json",
+      "/srv/ai-server/trading/execution_layer_v4/runtime/positions/*/state.json"
+    ],
+    "output_path": "/srv/ai-server/trading/execution_layer_v4/runtime/profit_lock_mirror.json",
+    "report_path": "/srv/ai-server/trading/execution_layer_v4/reports/latest_profit_lock_mirror.json",
+    "loss_stop_lock": {
+      "enabled": false,
+      "trigger_loss_usdt": "0.8",
+      "lock_loss_usdt": "1",
+      "min_initial_risk_usdt": "1",
+      "enabled_timeframes": [],
+      "min_improve_pct": "0.0001"
+    },
+    "llm_invalidation_guard": {
+      "enabled": false
+    },
+    "usdt_profit_lock": {
+      "primary": true,
+      "require_min_unrealized_r": false,
+      "fee_buffer_usdt_by_timeframe": {
+        "15m": "0.08",
+        "1h": "0.08",
+        "4h": "0.08",
+        "default": "0.08"
+      },
+      "timeframe_tiers": {
+        "15m": [
+          {
+            "name": "15m_big_notional_9_net",
+            "trigger_profit_usdt": "9",
+            "lock_profit_usdt": "6.5"
+          },
+          {
+            "name": "15m_big_notional_7_net",
+            "trigger_profit_usdt": "7",
+            "lock_profit_usdt": "4.5"
+          },
+          {
+            "name": "15m_big_notional_5_net",
+            "trigger_profit_usdt": "5",
+            "lock_profit_usdt": "2.5"
+          }
+        ],
+        "1h": [
+          {
+            "name": "1h_big_notional_9_net",
+            "trigger_profit_usdt": "3.5",
+            "lock_profit_usdt": "3"
+          },
+          {
+            "name": "1h_big_notional_7_net",
+            "trigger_profit_usdt": "2.75",
+            "lock_profit_usdt": "2"
+          },
+          {
+            "name": "1h_big_notional_5_net",
+            "trigger_profit_usdt": "1.5",
+            "lock_profit_usdt": "1"
+          }
+        ],
+        "4h": [
+          {
+            "name": "4h_big_notional_9_net",
+            "trigger_profit_usdt": "4.5",
+            "lock_profit_usdt": "3.5"
+          },
+          {
+            "name": "4h_big_notional_7_net",
+            "trigger_profit_usdt": "3.5",
+            "lock_profit_usdt": "2.5"
+          },
+          {
+            "name": "4h_big_notional_5_net",
+            "trigger_profit_usdt": "2",
+            "lock_profit_usdt": "1.5"
+          }
+        ]
+      },
+      "enabled": true
+    },
+    "exclusive_staged_r": {
+      "enabled": true,
+      "engine": "cpc_successor_entry_v2",
+      "timeframe": "5m",
+      "policy_id": "successor_5m_r_lock_v1_20261020",
+      "tiers": [
+        {"name": "5m_runner_lock_3r", "trigger_r": "3", "lock_r": "2.2"},
+        {"name": "5m_tp1_lock_2r", "trigger_r": "2", "lock_r": "1.2"},
+        {"name": "5m_be_guard_1_2r", "trigger_r": "1.2", "lock_r": "0.3"}
+      ]
+    },
+    "staged_r_profit_lock": {
+      "enabled": true,
+      "min_improve_pct": "0.0001",
+      "timeframe_tiers": {
+        "15m": [
+          {
+            "name": "15m_runner_lock_3r",
+            "trigger_r": "3",
+            "lock_r": "2.2"
+          },
+          {
+            "name": "15m_tp1_lock_2r",
+            "trigger_r": "2",
+            "lock_r": "1.2"
+          },
+          {
+            "name": "15m_be_guard_1_2r",
+            "trigger_r": "1.2",
+            "lock_r": "0.3"
+          }
+        ],
+        "1h": [
+          {
+            "name": "1h_runner_lock_3r",
+            "trigger_r": "3",
+            "lock_r": "2.2"
+          },
+          {
+            "name": "1h_tp1_lock_2r",
+            "trigger_r": "2",
+            "lock_r": "1.2"
+          },
+          {
+            "name": "1h_be_guard_1_2r",
+            "trigger_r": "1.2",
+            "lock_r": "0.3"
+          }
+        ],
+        "4h": [
+          {
+            "name": "4h_runner_lock_3r",
+            "trigger_r": "3",
+            "lock_r": "2.2"
+          },
+          {
+            "name": "4h_tp1_lock_2r",
+            "trigger_r": "2",
+            "lock_r": "1.2"
+          },
+          {
+            "name": "4h_be_guard_1_2r",
+            "trigger_r": "1.2",
+            "lock_r": "0.3"
+          }
+        ]
+      }
+    },
+    "strategy_trail": {
+      "enabled": false,
+      "validated": false,
+      "strategy_versions": [],
+      "manager_stale_seconds": 150,
+      "shadow_recommendations": false,
+      "economic_floor": {
+        "enabled": true,
+        "taker_fee_rate_per_side": "0.0005",
+        "exit_adverse_rate": "0.0008",
+        "funding_buffer_usdt": "0.10",
+        "min_net_lock_usdt": "0.25"
+      },
+      "shadow_policy": {
+        "activation_r": 1.0,
+        "min_stop_step_r": 0.1,
+        "floor_tiers": [
+          {
+            "min_mfe_r": 1.0,
+            "protected_r": 0.1
+          },
+          {
+            "min_mfe_r": 1.5,
+            "protected_r": 0.5
+          },
+          {
+            "min_mfe_r": 2.0,
+            "protected_r": 1.0
+          },
+          {
+            "min_mfe_r": 2.5,
+            "protected_r": 1.5
+          },
+          {
+            "min_mfe_r": 3.0,
+            "protected_r": 2.0
+          }
+        ],
+        "atr": {
+          "period": 14,
+          "timeframe": "1h",
+          "mult": 1.65
+        },
+        "mfe_giveback": {
+          "starts_at_r": 4.0,
+          "lock_ratio": 0.7
+        },
+        "time_stop": {
+          "no_progress_bars": 8,
+          "min_progress_r": 0.5,
+          "action": "close"
+        },
+        "manager_stale_seconds": 150,
+        "stale_fallback": "fixed_tp_v1"
+      }
+    }
+  },
+  "telemetry_audit": {
+    "enabled": true,
+    "output_path": "/srv/ai-server/trading/execution_layer_v4/runtime/telemetry_audit.json",
+    "report_path": "/srv/ai-server/trading/execution_layer_v4/reports/latest_telemetry_audit.json"
+  },
+  "notes": "V4 reads signal-layer tradeable_plans as the accepted execution source of truth, submits Binance demo orders when a fresh candidate exists, and manages protection after fill.",
+  "engine_controls": {
+    "disabled_engines": [
+      "intraday_long_15m",
+      "intraday_short_15m",
+      "pro_scalp_long_5m",
+      "pro_scalp_short_5m",
+      "swing_long_4h",
+      "swing_short_4h"
+    ],
+    "updated_at": "2026-10-18T21:15:37.363411+00:00"
+  },
+  "position_margin_reconcile": {
+    "enabled": false,
+    "apply_enabled": false,
+    "disabled_reason": "EMERGENCY: repeated isolated positionMargin USER_ADJUST loop drained USDT available balance; do not re-enable until fixed with actual isolated margin check and durable dedupe.",
+    "disabled_at": "2026-06-23T20:10:00+00:00"
+  },
+  "llm_v4_mirror": {
+    "enabled": false,
+    "bypass_quality_gate": true,
+    "latest_signals_path": "/srv/ai-server/trading/research_lab/rooms/llm_signal_trader_lab/runtime/llm_signals_latest.json",
+    "queue_path": "/srv/ai-server/trading/execution_layer_v4/runtime/llm_v4_mirror_queue.json",
+    "grace_seconds": 15,
+    "notional_usdt": 100,
+    "allow_fallback": false,
+    "allowed_timeframes": [
+      "1h",
+      "4h"
+    ],
+    "freshness_windows_seconds_by_timeframe": {
+      "15m": 180,
+      "1h": 900,
+      "4h": 1800
+    },
+    "min_confidence_by_timeframe": {
+      "15m": 0.75,
+      "1h": 0.75,
+      "4h": 0.75
+    },
+    "cost_buffer_usdt_by_timeframe": {
+      "15m": 0.25,
+      "1h": 0.3,
+      "4h": 0.4
+    },
+    "min_tp1_net_usdt_by_timeframe": {
+      "15m": 1.0,
+      "1h": 1.25,
+      "4h": 1.5
+    },
+    "min_tp2_net_usdt_by_timeframe": {
+      "15m": 1.75,
+      "1h": 2.25,
+      "4h": 3.0
+    },
+    "pending_entry_limit_expire_seconds_by_timeframe": {
+      "15m": 60,
+      "1h": 300,
+      "4h": 600
+    },
+    "signal_limit_expire_seconds_by_timeframe": {
+      "15m": 90,
+      "1h": 450,
+      "4h": 900
+    },
+    "source": "fresh_llm_signals_or_fresh_paper_positions",
+    "updated_at": "2026-07-06T15:32:27.644040+00:00",
+    "paper_positions_path": "/srv/ai-server/trading/research_lab/rooms/llm_signal_trader_lab/runtime/paper_positions.json",
+    "min_stop_distance_pct_by_timeframe": {
+      "15m": "0.30",
+      "1h": "0.40",
+      "4h": "0.50"
+    },
+    "watch_lane_enabled": true,
+    "watch_lane_policy": {
+      "blocked_triggers": [
+        "watch_live_scan"
+      ],
+      "blocked_timeframes": [
+        "1h"
+      ],
+      "max_move_from_watch_pct": 2.0,
+      "block_unknown_trigger": true,
+      "note": "2026-07-12 kok neden: live_scan tetigi ve 1h vadesi toksik, kovalama>=2 zararli; selected_candidate ve 4h kesitleri karli. Tarihsel E politikasi: -35$ -> +30$/96 islem."
+    }
+  },
+  "native_signal_telemetry_blocks": {
+    "enabled": true,
+    "block_setup_entry_intents": [
+      "location_risk_observe_or_shadow_only_candidate"
+    ],
+    "block_htf_1h_trade_alignments": [
+      "unfavorable"
+    ],
+    "block_late_extension_with_unfavorable_htf": true,
+    "block_early_formation_requires_retest": true,
+    "applies_to": "native_signal_only",
+    "mirror_bypass": true,
+    "updated_at": "2026-06-25T10:48:57.367045+00:00",
+    "note": "Native V4 must honor source-layer telemetry intent. Shadow/LLM mirror lanes remain execution-safety-only."
+  },
+  "live_execution_policy": {
+    "enabled": false,
+    "version": "live_lane_restriction_v1_20260711",
+    "rule_engine_allowed_timeframes": [
+      "4h"
+    ],
+    "llm_lane_exempt": true,
+    "note": "2026-08-16: no rule engine is installed; policy retained only as inactive historical configuration."
+  },
+  "maker_first_rule_engine": {
+    "enabled": false,
+    "time_in_force": "GTX",
+    "note": "2026-08-16: inactive because no rule engine is installed."
+  }
+}

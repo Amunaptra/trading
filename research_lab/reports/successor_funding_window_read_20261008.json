@@ -1,0 +1,18 @@
+{
+  "evidence_type": "SIGNED_DEMO_FUNDING_WINDOW_READ_NOT_TRADE_SETTLEMENT",
+  "host": "192.168.100.197",
+  "environment": "binance_futures_demo",
+  "endpoint": "/fapi/v1/income",
+  "income_type": "FUNDING_FEE",
+  "start_time_ms": 1791417600000,
+  "end_time_ms": 1791499467914,
+  "limit": 1000,
+  "response_ok": true,
+  "returned_rows": 0,
+  "bound_hit": false,
+  "authenticated_exchange_gets": 1,
+  "exchange_writes": 0,
+  "funding_attribution_complete": false,
+  "financial_records_changed": false,
+  "note": "Empty response is evidence for this endpoint/window only. It does not prove per-trade settlement completeness or authorize inferred zero funding. Existing cold BinanceClient signed GET used after exact Demo environment/base validation; hot DemoTransport allowlist remains unchanged."
+}

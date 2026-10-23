@@ -1,0 +1,79 @@
+{
+  "consumer_sha256": "7667bee5c7b8b63a888a46ac6bf8e8e32905037202c896cb1a8f98089820e81a",
+  "earlier_dispatch_profitability_proved": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "force_orders_for_measurement": false,
+  "history_before_observation_not_reconstructed": true,
+  "implementation_sha256": "19e59984c72f633dec6a58a548abdac9a7a2bbef92647ea43b65f10607c7658f",
+  "measured_ready_wait_not_inferred_from_empty_stage": true,
+  "natural_samples": 2,
+  "rows": [
+    {
+      "actual_endpoint_start_not_recorded": true,
+      "candidate": "c4dd474b77adbcf65193fd7ea639e43ea242c464a3cbcca65181f5ffa6edbecf",
+      "dispatch_after_close_ms": 5029,
+      "entry_budget_remaining_at_dispatch_ms": 9971,
+      "initial_or_final_read_deadline_ms": 1791911113999,
+      "observed_preparation_stages": [
+        {
+          "duration_ms": 0,
+          "stage": "initial_facts_and_account"
+        }
+      ],
+      "original_close_ms": 1791911099999,
+      "outer_read_duration_ms": 1641,
+      "queue_wait_ms": 0,
+      "read_budget_remaining_at_dispatch_ms": 8971,
+      "read_failure_code": null,
+      "read_ready_after_close_ms": 4959,
+      "ready_to_dispatch_ms": 70,
+      "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "symbol": "APRUSDT"
+    },
+    {
+      "actual_endpoint_start_not_recorded": true,
+      "candidate": "9a7713b36f033133a533d43fbcbfbdfd47966e97ced21ca0a6214bac3dbf2d4e",
+      "dispatch_after_close_ms": 5030,
+      "entry_budget_remaining_at_dispatch_ms": 9970,
+      "initial_or_final_read_deadline_ms": 1791911113999,
+      "observed_preparation_stages": [
+        {
+          "duration_ms": 0,
+          "stage": "initial_facts_and_account"
+        },
+        {
+          "duration_ms": 0,
+          "stage": "demo_quote"
+        },
+        {
+          "duration_ms": 955,
+          "stage": "configure"
+        },
+        {
+          "duration_ms": 330,
+          "stage": "final_account"
+        },
+        {
+          "duration_ms": 0,
+          "stage": "demo_quote"
+        },
+        {
+          "duration_ms": 1,
+          "stage": "batch_admission_dispatch_and_protection"
+        }
+      ],
+      "original_close_ms": 1791911099999,
+      "outer_read_duration_ms": 2528,
+      "queue_wait_ms": 2,
+      "read_budget_remaining_at_dispatch_ms": 8970,
+      "read_failure_code": null,
+      "read_ready_after_close_ms": 4958,
+      "ready_to_dispatch_ms": 72,
+      "status": "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY",
+      "symbol": "XRPUSDT"
+    }
+  ],
+  "source_loss_cure": false,
+  "source_sha256": "b2134e45348836852fd9d4dd327638b803bc7307685167081e9de4d7d5aeec38"
+}

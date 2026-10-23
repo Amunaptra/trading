@@ -1,0 +1,474 @@
+{
+  "adaptation": "current Binance USD-M futures 1h external validation; not source-period reproduction",
+  "authority": "VALIDATION_ONLY",
+  "contract_sha256": "f9c332d4c1487093b18d097ae1ffd72817c43f9a34bfbba590b2850da7751843",
+  "generated_at": "2026-08-02T19:46:58.409063+00:00",
+  "known_gaps": [
+    "paper signal/return lag is ambiguous; benchmark uses next-bar return",
+    "funding is not modeled",
+    "source used spot data while validation uses futures candles"
+  ],
+  "promotion_eligible": false,
+  "report_payload_sha256": "53867ec9f364f77c2dfb210066c66b04954b933b78d61d5026ad49ae12637464",
+  "results": [
+    {
+      "dataset_hygiene": {
+        "discarded_rows": 360,
+        "gap_count": 1,
+        "gap_policy": "longest_contiguous_1h_block"
+      },
+      "decisions": [
+        {
+          "fast": 7,
+          "segment": 0,
+          "slow": 40,
+          "test_end_ms": 1773791999999,
+          "test_start_ms": 1771372800000,
+          "train_annualized_sharpe": 3.814147773156337,
+          "train_end_ms": 1771372799999,
+          "train_start_ms": 1770768000000
+        },
+        {
+          "fast": 30,
+          "segment": 1,
+          "slow": 100,
+          "test_end_ms": 1776815999999,
+          "test_start_ms": 1774396800000,
+          "train_annualized_sharpe": 0.8342344977920982,
+          "train_end_ms": 1774396799999,
+          "train_start_ms": 1773792000000
+        },
+        {
+          "fast": 15,
+          "segment": 2,
+          "slow": 50,
+          "test_end_ms": 1779839999999,
+          "test_start_ms": 1777420800000,
+          "train_annualized_sharpe": -2.8161802063311376,
+          "train_end_ms": 1777420799999,
+          "train_start_ms": 1776816000000
+        },
+        {
+          "fast": 5,
+          "segment": 3,
+          "slow": 100,
+          "test_end_ms": 1782863999999,
+          "test_start_ms": 1780444800000,
+          "train_annualized_sharpe": 18.423099482127693,
+          "train_end_ms": 1780444799999,
+          "train_start_ms": 1779840000000
+        }
+      ],
+      "input_bars": 3761,
+      "input_end_ms": 1784307599999,
+      "input_start_ms": 1770768000000,
+      "metrics": {
+        "annualized_sharpe": -0.6825110732173658,
+        "bars": 2688,
+        "cost_log_return": 0.129,
+        "gross_compounded_return": 0.0341599427228958,
+        "gross_log_return": 0.033589447608406195,
+        "max_drawdown": -0.23149689702466913,
+        "net_compounded_return": -0.09100033413646302,
+        "net_log_return": -0.09541055239159382,
+        "reversal_count": 64,
+        "turnover_units": 129.0
+      },
+      "symbol": "BTCUSDT",
+      "variant": "train7_test28"
+    },
+    {
+      "dataset_hygiene": {
+        "discarded_rows": 360,
+        "gap_count": 1,
+        "gap_policy": "longest_contiguous_1h_block"
+      },
+      "decisions": [
+        {
+          "fast": 7,
+          "segment": 0,
+          "slow": 40,
+          "test_end_ms": 1772841599999,
+          "test_start_ms": 1771977600000,
+          "train_annualized_sharpe": 5.312890529856021,
+          "train_end_ms": 1771977599999,
+          "train_start_ms": 1770768000000
+        },
+        {
+          "fast": 5,
+          "segment": 1,
+          "slow": 100,
+          "test_end_ms": 1774915199999,
+          "test_start_ms": 1774051200000,
+          "train_annualized_sharpe": 3.8940028288775634,
+          "train_end_ms": 1774051199999,
+          "train_start_ms": 1772841600000
+        },
+        {
+          "fast": 5,
+          "segment": 2,
+          "slow": 200,
+          "test_end_ms": 1776988799999,
+          "test_start_ms": 1776124800000,
+          "train_annualized_sharpe": 1.0550881950224185,
+          "train_end_ms": 1776124799999,
+          "train_start_ms": 1774915200000
+        },
+        {
+          "fast": 10,
+          "segment": 3,
+          "slow": 100,
+          "test_end_ms": 1779062399999,
+          "test_start_ms": 1778198400000,
+          "train_annualized_sharpe": 2.776981652013906,
+          "train_end_ms": 1778198399999,
+          "train_start_ms": 1776988800000
+        },
+        {
+          "fast": 15,
+          "segment": 4,
+          "slow": 40,
+          "test_end_ms": 1781135999999,
+          "test_start_ms": 1780272000000,
+          "train_annualized_sharpe": 0.08201265758830097,
+          "train_end_ms": 1780271999999,
+          "train_start_ms": 1779062400000
+        },
+        {
+          "fast": 15,
+          "segment": 5,
+          "slow": 40,
+          "test_end_ms": 1783209599999,
+          "test_start_ms": 1782345600000,
+          "train_annualized_sharpe": 7.822910141958837,
+          "train_end_ms": 1782345599999,
+          "train_start_ms": 1781136000000
+        }
+      ],
+      "input_bars": 3761,
+      "input_end_ms": 1784307599999,
+      "input_start_ms": 1770768000000,
+      "metrics": {
+        "annualized_sharpe": 0.39930199878339045,
+        "bars": 1440,
+        "cost_log_return": 0.067,
+        "gross_compounded_return": 0.10518270232704663,
+        "gross_log_return": 0.10001066277476171,
+        "max_drawdown": -0.19676934540772606,
+        "net_compounded_return": 0.0335615598166652,
+        "net_log_return": 0.03301066277476174,
+        "reversal_count": 33,
+        "turnover_units": 67.0
+      },
+      "symbol": "BTCUSDT",
+      "variant": "train14_test10"
+    },
+    {
+      "dataset_hygiene": {
+        "discarded_rows": 360,
+        "gap_count": 1,
+        "gap_policy": "longest_contiguous_1h_block"
+      },
+      "decisions": [
+        {
+          "fast": 15,
+          "segment": 0,
+          "slow": 40,
+          "test_end_ms": 1773791999999,
+          "test_start_ms": 1771372800000,
+          "train_annualized_sharpe": 2.2812067683730213,
+          "train_end_ms": 1771372799999,
+          "train_start_ms": 1770768000000
+        },
+        {
+          "fast": 20,
+          "segment": 1,
+          "slow": 100,
+          "test_end_ms": 1776815999999,
+          "test_start_ms": 1774396800000,
+          "train_annualized_sharpe": 5.656829815894571,
+          "train_end_ms": 1774396799999,
+          "train_start_ms": 1773792000000
+        },
+        {
+          "fast": 10,
+          "segment": 2,
+          "slow": 40,
+          "test_end_ms": 1779839999999,
+          "test_start_ms": 1777420800000,
+          "train_annualized_sharpe": -3.0493368675544144,
+          "train_end_ms": 1777420799999,
+          "train_start_ms": 1776816000000
+        },
+        {
+          "fast": 5,
+          "segment": 3,
+          "slow": 150,
+          "test_end_ms": 1782863999999,
+          "test_start_ms": 1780444800000,
+          "train_annualized_sharpe": 12.187736949389526,
+          "train_end_ms": 1780444799999,
+          "train_start_ms": 1779840000000
+        }
+      ],
+      "input_bars": 3761,
+      "input_end_ms": 1784307599999,
+      "input_start_ms": 1770768000000,
+      "metrics": {
+        "annualized_sharpe": -2.16588857805732,
+        "bars": 2688,
+        "cost_log_return": 0.133,
+        "gross_compounded_return": -0.22938845363537308,
+        "gross_log_return": -0.2605708632991316,
+        "max_drawdown": -0.41193766099078444,
+        "net_compounded_return": -0.32535649158180935,
+        "net_log_return": -0.39357086329913166,
+        "reversal_count": 66,
+        "turnover_units": 133.0
+      },
+      "symbol": "ETHUSDT",
+      "variant": "train7_test28"
+    },
+    {
+      "dataset_hygiene": {
+        "discarded_rows": 360,
+        "gap_count": 1,
+        "gap_policy": "longest_contiguous_1h_block"
+      },
+      "decisions": [
+        {
+          "fast": 15,
+          "segment": 0,
+          "slow": 40,
+          "test_end_ms": 1772841599999,
+          "test_start_ms": 1771977600000,
+          "train_annualized_sharpe": 2.4977884428238473,
+          "train_end_ms": 1771977599999,
+          "train_start_ms": 1770768000000
+        },
+        {
+          "fast": 10,
+          "segment": 1,
+          "slow": 100,
+          "test_end_ms": 1774915199999,
+          "test_start_ms": 1774051200000,
+          "train_annualized_sharpe": 3.4857911788203797,
+          "train_end_ms": 1774051199999,
+          "train_start_ms": 1772841600000
+        },
+        {
+          "fast": 7,
+          "segment": 2,
+          "slow": 200,
+          "test_end_ms": 1776988799999,
+          "test_start_ms": 1776124800000,
+          "train_annualized_sharpe": 4.749376082864145,
+          "train_end_ms": 1776124799999,
+          "train_start_ms": 1774915200000
+        },
+        {
+          "fast": 5,
+          "segment": 3,
+          "slow": 40,
+          "test_end_ms": 1779062399999,
+          "test_start_ms": 1778198400000,
+          "train_annualized_sharpe": 0.8856647606143042,
+          "train_end_ms": 1778198399999,
+          "train_start_ms": 1776988800000
+        },
+        {
+          "fast": 7,
+          "segment": 4,
+          "slow": 150,
+          "test_end_ms": 1781135999999,
+          "test_start_ms": 1780272000000,
+          "train_annualized_sharpe": -5.8546066742001335,
+          "train_end_ms": 1780271999999,
+          "train_start_ms": 1779062400000
+        },
+        {
+          "fast": 30,
+          "segment": 5,
+          "slow": 50,
+          "test_end_ms": 1783209599999,
+          "test_start_ms": 1782345600000,
+          "train_annualized_sharpe": 4.397944883341376,
+          "train_end_ms": 1782345599999,
+          "train_start_ms": 1781136000000
+        }
+      ],
+      "input_bars": 3761,
+      "input_end_ms": 1784307599999,
+      "input_start_ms": 1770768000000,
+      "metrics": {
+        "annualized_sharpe": -1.434506742644304,
+        "bars": 1440,
+        "cost_log_return": 0.063,
+        "gross_compounded_return": -0.08536531826089577,
+        "gross_log_return": -0.08923054836002675,
+        "max_drawdown": -0.3950576687981363,
+        "net_compounded_return": -0.1412097347713306,
+        "net_log_return": -0.1522305483600267,
+        "reversal_count": 31,
+        "turnover_units": 63.0
+      },
+      "symbol": "ETHUSDT",
+      "variant": "train14_test10"
+    },
+    {
+      "dataset_hygiene": {
+        "discarded_rows": 360,
+        "gap_count": 1,
+        "gap_policy": "longest_contiguous_1h_block"
+      },
+      "decisions": [
+        {
+          "fast": 20,
+          "segment": 0,
+          "slow": 100,
+          "test_end_ms": 1773791999999,
+          "test_start_ms": 1771372800000,
+          "train_annualized_sharpe": -5.5464204202453455,
+          "train_end_ms": 1771372799999,
+          "train_start_ms": 1770768000000
+        },
+        {
+          "fast": 5,
+          "segment": 1,
+          "slow": 150,
+          "test_end_ms": 1776815999999,
+          "test_start_ms": 1774396800000,
+          "train_annualized_sharpe": 1.27838474944642,
+          "train_end_ms": 1774396799999,
+          "train_start_ms": 1773792000000
+        },
+        {
+          "fast": 30,
+          "segment": 2,
+          "slow": 100,
+          "test_end_ms": 1779839999999,
+          "test_start_ms": 1777420800000,
+          "train_annualized_sharpe": -4.732581842921027,
+          "train_end_ms": 1777420799999,
+          "train_start_ms": 1776816000000
+        },
+        {
+          "fast": 7,
+          "segment": 3,
+          "slow": 40,
+          "test_end_ms": 1782863999999,
+          "test_start_ms": 1780444800000,
+          "train_annualized_sharpe": 14.409786448014884,
+          "train_end_ms": 1780444799999,
+          "train_start_ms": 1779840000000
+        }
+      ],
+      "input_bars": 3761,
+      "input_end_ms": 1784307599999,
+      "input_start_ms": 1770768000000,
+      "metrics": {
+        "annualized_sharpe": -1.2335166071956503,
+        "bars": 2688,
+        "cost_log_return": 0.113,
+        "gross_compounded_return": -0.04865750028114013,
+        "gross_log_return": -0.049881134356247414,
+        "max_drawdown": -0.23887864775475764,
+        "net_compounded_return": -0.15030781837968,
+        "net_log_return": -0.1628811343562474,
+        "reversal_count": 56,
+        "turnover_units": 113.0
+      },
+      "symbol": "BNBUSDT",
+      "variant": "train7_test28"
+    },
+    {
+      "dataset_hygiene": {
+        "discarded_rows": 360,
+        "gap_count": 1,
+        "gap_policy": "longest_contiguous_1h_block"
+      },
+      "decisions": [
+        {
+          "fast": 15,
+          "segment": 0,
+          "slow": 40,
+          "test_end_ms": 1772841599999,
+          "test_start_ms": 1771977600000,
+          "train_annualized_sharpe": -1.8735915066899802,
+          "train_end_ms": 1771977599999,
+          "train_start_ms": 1770768000000
+        },
+        {
+          "fast": 5,
+          "segment": 1,
+          "slow": 40,
+          "test_end_ms": 1774915199999,
+          "test_start_ms": 1774051200000,
+          "train_annualized_sharpe": 4.792982893497334,
+          "train_end_ms": 1774051199999,
+          "train_start_ms": 1772841600000
+        },
+        {
+          "fast": 10,
+          "segment": 2,
+          "slow": 40,
+          "test_end_ms": 1776988799999,
+          "test_start_ms": 1776124800000,
+          "train_annualized_sharpe": -5.127514797895869,
+          "train_end_ms": 1776124799999,
+          "train_start_ms": 1774915200000
+        },
+        {
+          "fast": 20,
+          "segment": 3,
+          "slow": 100,
+          "test_end_ms": 1779062399999,
+          "test_start_ms": 1778198400000,
+          "train_annualized_sharpe": 3.583030917312124,
+          "train_end_ms": 1778198399999,
+          "train_start_ms": 1776988800000
+        },
+        {
+          "fast": 5,
+          "segment": 4,
+          "slow": 100,
+          "test_end_ms": 1781135999999,
+          "test_start_ms": 1780272000000,
+          "train_annualized_sharpe": 5.438216131865917,
+          "train_end_ms": 1780271999999,
+          "train_start_ms": 1779062400000
+        },
+        {
+          "fast": 30,
+          "segment": 5,
+          "slow": 200,
+          "test_end_ms": 1783209599999,
+          "test_start_ms": 1782345600000,
+          "train_annualized_sharpe": 5.419250706198863,
+          "train_end_ms": 1782345599999,
+          "train_start_ms": 1781136000000
+        }
+      ],
+      "input_bars": 3761,
+      "input_end_ms": 1784307599999,
+      "input_start_ms": 1770768000000,
+      "metrics": {
+        "annualized_sharpe": 0.6891967962846034,
+        "bars": 1440,
+        "cost_log_return": 0.067,
+        "gross_compounded_return": 0.13003449771684483,
+        "gross_log_return": 0.1222481612112102,
+        "max_drawdown": -0.12344630445883231,
+        "net_compounded_return": 0.05680283960980792,
+        "net_log_return": 0.055248161211210206,
+        "reversal_count": 33,
+        "turnover_units": 67.0
+      },
+      "symbol": "BNBUSDT",
+      "variant": "train14_test10"
+    }
+  ],
+  "schema": "EMAWalkForwardReferenceReportV1",
+  "source": "arXiv:2602.10785",
+  "stamp": "NOT_PROMOTION_ELIGIBLE"
+}

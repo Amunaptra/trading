@@ -1,0 +1,150 @@
+{
+  "schema_version": "simple_indicator_benchmark_lab_spec_registry_v2",
+  "lab": "simple_indicator_benchmark_lab",
+  "runtime_authority": "NONE",
+  "strategies": [
+    {
+      "strategy_id": "simple_indicator_benchmark_ema_cross_b1_v1",
+      "label": "B1_EMA21_55",
+      "path": "docs/arch/simple_indicator_benchmark_lab/B1EmaCross21x55SpecV1.json",
+      "file_sha256": "26afc3f0e6d190084c9a06e9b9246def361acc0c6d037f29153a44d89267a6b4",
+      "spec_payload_sha256": "8b3d374984c26a93f1b3148f7bea0f8bd8dc7f5e99e7e8d66e8e1fc835f5c5dd",
+      "status": "DEVELOPMENT_FAILED_NOT_PROMOTION_ELIGIBLE",
+      "development_authority": "CLOSED_RESULT_RECORDED",
+      "validation_authority": "CLOSED_PARENT_FAILED",
+      "holdout_authority": "UNTOUCHED_CLOSED",
+      "development_read": true,
+      "validation_read": false,
+      "holdout_read": false,
+      "decision": "DEVELOPMENT_FAILED_PORTFOLIO_NOT_PROMOTION_ELIGIBLE",
+      "result_path": "docs/arch/simple_indicator_benchmark_lab/B1DevelopmentResultV1.md",
+      "outcome_history": [
+        "PREREGISTERED_NOT_YET_MEASURED",
+        "DEVELOPMENT_MEASURED",
+        "DEVELOPMENT_FAILED_PORTFOLIO_NOT_PROMOTION_ELIGIBLE"
+      ]
+    },
+    {
+      "strategy_id": "simple_indicator_benchmark_vortex14_ema200_b2_v1",
+      "label": "B2_VORTEX14_EMA200",
+      "path": "docs/arch/simple_indicator_benchmark_lab/B2Vortex14Ema200SpecV1.json",
+      "file_sha256": "abf87e4739e65838dc0ee43b79cd354e9b7b7870d9d340332a676d74b8910ab8",
+      "spec_payload_sha256": "c516a9e1575a18df6d71557c41bb1141479f7e1409fd1215e68451214d2fb82d",
+      "status": "DEVELOPMENT_FAILED_NOT_PROMOTION_ELIGIBLE",
+      "development_authority": "CLOSED_RESULT_RECORDED",
+      "validation_authority": "CLOSED_PARENT_FAILED",
+      "holdout_authority": "UNTOUCHED_CLOSED",
+      "development_read": true,
+      "validation_read": false,
+      "holdout_read": false,
+      "decision": "DEVELOPMENT_FAILED_PORTFOLIO_NOT_PROMOTION_ELIGIBLE",
+      "result_path": "docs/arch/simple_indicator_benchmark_lab/B2DevelopmentResultV1.md",
+      "outcome_history": [
+        "PREREGISTERED_NOT_YET_MEASURED",
+        "DEVELOPMENT_MEASURED",
+        "DEVELOPMENT_FAILED_PORTFOLIO_NOT_PROMOTION_ELIGIBLE"
+      ]
+    },
+    {
+      "strategy_id": "simple_indicator_benchmark_range_shock_reversion_b3_v1",
+      "label": "B3_RANGE_SHOCK_REVERSION",
+      "path": "docs/arch/simple_indicator_benchmark_lab/B3RangeShockReversionSpecV1.json",
+      "file_sha256": "dd0d90ed8757e276144e13baeda232652fe29963105b3041de2c61b6054020dd",
+      "spec_payload_sha256": "4da5f53e87c55c568896284b4e2a20dfa04ecb142c8884592392a888f0091c00",
+      "status": "DEVELOPMENT_FAIL_RETIRED",
+      "development_authority": "CLOSED_RESULT_RECORDED",
+      "validation_authority": "CLOSED_PARENT_FAILED",
+      "holdout_authority": "UNTOUCHED_CLOSED",
+      "development_read": true,
+      "validation_read": false,
+      "holdout_read": false,
+      "decision": "B3_RANGE_DEVELOPMENT_FAIL",
+      "result_path": "docs/arch/simple_indicator_benchmark_lab/B3DevelopmentResultV1.md",
+      "decision_reasons": [
+        "BASE_FAIL",
+        "STRESS_FAIL",
+        "LEGACY26_FAIL",
+        "BOOTSTRAP_LOWER_BOUND_FAIL",
+        "SYMBOL_CONCENTRATION_FAIL"
+      ],
+      "posthoc_mutation": false,
+      "outcome_history": [
+        "PREREGISTERED_NOT_YET_MEASURED",
+        "DEVELOPMENT_OPENED",
+        "DEVELOPMENT_MEASURED",
+        "DEVELOPMENT_FAIL_RETIRED"
+      ]
+    },
+    {
+      "strategy_id": "simple_indicator_benchmark_long_range_shock_reversion_b4_v1",
+      "hypothesis_id": "HYP-RSR-LONG-0001-V0",
+      "label": "B4_LONG_RANGE_SHOCK_REVERSION_CONFIRMATORY",
+      "path": "docs/arch/simple_indicator_benchmark_lab/B4LongRangeShockReversionSpecV1.json",
+      "file_sha256": "6b97cbd8a239b9c6ea71799c0d3787d4d5199606d97429004ae2333705b89636",
+      "spec_payload_sha256": "51d8064fa66742bdb2ce327f74f8108efa324d1dc3fbf614b0f7d1afa853015c",
+      "status": "PREREGISTRATION_RETIRED_PRE_OUTCOME_PROTOCOL_NONCONFORMANCE",
+      "hypothesis_origin": "POST_HOC_FROM_B3_DEVELOPMENT_SIDE_DECOMPOSITION",
+      "parent_hypothesis": "HYP-RSR-0001-V0",
+      "parent_result": "B3_RANGE_DEVELOPMENT_FAIL",
+      "development_evidence_role": "HYPOTHESIS_GENERATION_ONLY",
+      "development_authority": "PROHIBITED",
+      "validation_authority": "CLOSED_NEVER_READ",
+      "holdout_authority": "UNTOUCHED_CLOSED_NEVER_READ",
+      "development_read": false,
+      "validation_read": false,
+      "holdout_read": false,
+      "runtime_authority": "NONE",
+      "outcome_history": [
+        "B4_PREREGISTERED_CONFIRMATORY_ONLY",
+        "PREREGISTRATION_RETIRED_PRE_OUTCOME_PROTOCOL_NONCONFORMANCE"
+      ],
+      "decision": "SUPERSEDED_BY_B4_V2_PRE_OUTCOME_CANONICAL_PROTOCOL_CORRECTION"
+    },
+    {
+      "strategy_id": "simple_indicator_benchmark_long_range_shock_reversion_b4_v2",
+      "hypothesis_id": "HYP-RSR-LONG-0001-V1",
+      "label": "B4_LONG_RSR_CANONICAL_CONFIRMATORY_V2",
+      "path": "docs/arch/simple_indicator_benchmark_lab/B4LongRangeShockReversionSpecV2.json",
+      "file_sha256": "4be804f16ec62c2284d634b5e6a11ef501dfb1831dd89198608e40d3acb5a8fe",
+      "spec_payload_sha256": "78f8b039b06623a0f7f5e80365bb21411732c0c0c5d52d1bda0cf777497ca25e",
+      "status": "B4_PREREGISTERED_CONFIRMATORY_CAPACITY_BLOCKED",
+      "hypothesis_origin": "POST_HOC_FROM_B3_DEVELOPMENT_SIDE_DECOMPOSITION",
+      "supersedes": "HYP-RSR-LONG-0001-V0_PRE_OUTCOME",
+      "cost_model": "CostModelV1_conservative",
+      "development_authority": "PROHIBITED",
+      "validation_authority": "CLOSED_PREOPEN_CAPACITY_BLOCK",
+      "holdout_authority": "UNTOUCHED_CLOSED",
+      "development_read": false,
+      "validation_read": false,
+      "holdout_read": false,
+      "runtime_authority": "NONE",
+      "capacity_decision": "DO_NOT_OPEN_CURRENT_VALIDATION_INCONCLUSIVE_NEAR_CERTAIN",
+      "expected_validation_campaigns": 49.18292682926829,
+      "canonical_minimum_validation_episodes": 150,
+      "outcome_history": [
+        "B4_PREREGISTERED_CONFIRMATORY_CAPACITY_BLOCKED"
+      ]
+    }
+  ],
+  "invariants": [
+    "Every strategy rule, threshold, exit, cost view and decision gate is frozen and SHA256-sealed before the outcomes it may decide are read.",
+    "Historical sealed specs remain immutable after measurement; current status and append-only outcome_history live in this registry.",
+    "B4 V1 was retired before outcomes for canonical protocol nonconformance; B4 V2 keeps trade mechanics fixed, adopts ResearchProtocolV1/CostModelV1, and leaves Validation/Holdout unread.",
+    "A one-shot confirmatory partition is not opened when outcome-free parent capacity evidence makes its minimum episode gate practically unreachable.",
+    "Validation and Holdout remain closed until explicit later user actions; Holdout additionally requires an independent Validation PASS.",
+    "No listed strategy carries V4, service, timer, exchange, capital or deployment authority."
+  ],
+  "next_research_boundary": {
+    "status": "NO_BUILD_CANDIDATE",
+    "decision_path": "docs/arch/simple_indicator_benchmark_lab/B5NoBuildResearchBoundaryV1.md",
+    "b5_strategy_created": false,
+    "validation_or_holdout_opened": false,
+    "required_before_new_build": [
+      "NOVELTY_GATE_OPERATOR_REVIEW_REQUIRED",
+      "FALSIFIABILITY_CARD",
+      "FROZEN_DATA_AND_COST_SCOPE",
+      "EXPLICIT_OPERATOR_ADR"
+    ]
+  },
+  "sealed_before_own_decision_outcomes": true
+}

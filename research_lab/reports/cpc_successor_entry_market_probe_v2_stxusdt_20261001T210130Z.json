@@ -1,0 +1,1283 @@
+{
+  "bootstrap_receipt_count": 12,
+  "cohort": "MANUAL_SOURCE_PROOF_NOT_V1_FORWARD_COHORT",
+  "completed_at_ms": 1790888707587,
+  "context_clock": "ACTUAL_READ_VISIBILITY_NOT_HISTORICAL_RECEIPT_REPLAY",
+  "context_receipt_cutoff_ms": 1790888496537,
+  "decision_time": 1790888399999,
+  "diagnostic_notional_usdt": 100.0,
+  "economic_validation": false,
+  "eligible_for_execution": false,
+  "exchange_writes": 0,
+  "execution_authority": "NONE",
+  "joins": {
+    "long": {
+      "as_of_ms": 1790888707587,
+      "cost_environment_contract": "PUBLIC_BOOK_WITH_DEMO_FEES_NOT_DEMO_FILL_PROOF",
+      "economic_validation": false,
+      "eligible_for_execution": false,
+      "entry": {
+        "as_of_ms": 1790888707587,
+        "base_close_time": 1790888399999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1790888399999,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "frozen_breakout_level": 0.3799,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_context": {
+          "adx14_1h": 47.87928463933937,
+          "confidence": 0.8052091364512677,
+          "confidence_components": {
+            "direction_strength": 0.4434546755750504,
+            "side_aligned_4h": 1.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.2217273377875252,
+          "dmi14_4h": 0.46770331526834835,
+          "state": "TRENDING"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "long",
+        "status": "WAIT_BREAKOUT",
+        "symbol": "STXUSDT",
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0"
+      },
+      "execution_authority": "NONE",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryMarketJoinV2",
+      "side": "long",
+      "source": {
+        "as_of_ms": 1790888707587,
+        "bars": [
+          {
+            "close": 0.3785,
+            "close_time": 1790885099999,
+            "high": 0.3795,
+            "low": 0.3766,
+            "open": 0.3781,
+            "open_time": 1790884800000
+          },
+          {
+            "close": 0.3787,
+            "close_time": 1790885399999,
+            "high": 0.3795,
+            "low": 0.3774,
+            "open": 0.3786,
+            "open_time": 1790885100000
+          },
+          {
+            "close": 0.3779,
+            "close_time": 1790885699999,
+            "high": 0.3799,
+            "low": 0.3775,
+            "open": 0.3788,
+            "open_time": 1790885400000
+          },
+          {
+            "close": 0.3783,
+            "close_time": 1790885999999,
+            "high": 0.3783,
+            "low": 0.3768,
+            "open": 0.3779,
+            "open_time": 1790885700000
+          },
+          {
+            "close": 0.3783,
+            "close_time": 1790886299999,
+            "high": 0.3789,
+            "low": 0.3779,
+            "open": 0.3783,
+            "open_time": 1790886000000
+          },
+          {
+            "close": 0.3771,
+            "close_time": 1790886599999,
+            "high": 0.3785,
+            "low": 0.3768,
+            "open": 0.3783,
+            "open_time": 1790886300000
+          },
+          {
+            "close": 0.3771,
+            "close_time": 1790886899999,
+            "high": 0.378,
+            "low": 0.3757,
+            "open": 0.3771,
+            "open_time": 1790886600000
+          },
+          {
+            "close": 0.3776,
+            "close_time": 1790887199999,
+            "high": 0.3779,
+            "low": 0.3768,
+            "open": 0.377,
+            "open_time": 1790886900000
+          },
+          {
+            "close": 0.378,
+            "close_time": 1790887499999,
+            "high": 0.3791,
+            "low": 0.3773,
+            "open": 0.3776,
+            "open_time": 1790887200000
+          },
+          {
+            "close": 0.3785,
+            "close_time": 1790887799999,
+            "high": 0.3785,
+            "low": 0.3771,
+            "open": 0.3779,
+            "open_time": 1790887500000
+          },
+          {
+            "close": 0.3782,
+            "close_time": 1790888099999,
+            "high": 0.3789,
+            "low": 0.378,
+            "open": 0.3785,
+            "open_time": 1790887800000
+          },
+          {
+            "close": 0.3776,
+            "close_time": 1790888399999,
+            "high": 0.3785,
+            "low": 0.3763,
+            "open": 0.3782,
+            "open_time": 1790888100000
+          },
+          {
+            "close": 0.3788,
+            "close_time": 1790888699999,
+            "high": 0.3789,
+            "low": 0.377,
+            "open": 0.3776,
+            "open_time": 1790888400000
+          }
+        ],
+        "close_to_receipt_ms": 702,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "latest_close_time": 1790888699999,
+        "latest_received_at_ms": 1790888700701,
+        "market_environment": "binance_usdm_public",
+        "receipts": [
+          {
+            "bar": {
+              "close": 0.3785,
+              "close_time": 1790885099999,
+              "high": 0.3795,
+              "low": 0.3766,
+              "open": 0.3781,
+              "open_time": 1790884800000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790884800000"
+          },
+          {
+            "bar": {
+              "close": 0.3787,
+              "close_time": 1790885399999,
+              "high": 0.3795,
+              "low": 0.3774,
+              "open": 0.3786,
+              "open_time": 1790885100000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885100000"
+          },
+          {
+            "bar": {
+              "close": 0.3779,
+              "close_time": 1790885699999,
+              "high": 0.3799,
+              "low": 0.3775,
+              "open": 0.3788,
+              "open_time": 1790885400000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885400000"
+          },
+          {
+            "bar": {
+              "close": 0.3783,
+              "close_time": 1790885999999,
+              "high": 0.3783,
+              "low": 0.3768,
+              "open": 0.3779,
+              "open_time": 1790885700000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885700000"
+          },
+          {
+            "bar": {
+              "close": 0.3783,
+              "close_time": 1790886299999,
+              "high": 0.3789,
+              "low": 0.3779,
+              "open": 0.3783,
+              "open_time": 1790886000000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886000000"
+          },
+          {
+            "bar": {
+              "close": 0.3771,
+              "close_time": 1790886599999,
+              "high": 0.3785,
+              "low": 0.3768,
+              "open": 0.3783,
+              "open_time": 1790886300000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886300000"
+          },
+          {
+            "bar": {
+              "close": 0.3771,
+              "close_time": 1790886899999,
+              "high": 0.378,
+              "low": 0.3757,
+              "open": 0.3771,
+              "open_time": 1790886600000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886600000"
+          },
+          {
+            "bar": {
+              "close": 0.3776,
+              "close_time": 1790887199999,
+              "high": 0.3779,
+              "low": 0.3768,
+              "open": 0.377,
+              "open_time": 1790886900000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886900000"
+          },
+          {
+            "bar": {
+              "close": 0.378,
+              "close_time": 1790887499999,
+              "high": 0.3791,
+              "low": 0.3773,
+              "open": 0.3776,
+              "open_time": 1790887200000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887200000"
+          },
+          {
+            "bar": {
+              "close": 0.3785,
+              "close_time": 1790887799999,
+              "high": 0.3785,
+              "low": 0.3771,
+              "open": 0.3779,
+              "open_time": 1790887500000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887500000"
+          },
+          {
+            "bar": {
+              "close": 0.3782,
+              "close_time": 1790888099999,
+              "high": 0.3789,
+              "low": 0.378,
+              "open": 0.3785,
+              "open_time": 1790887800000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887800000"
+          },
+          {
+            "bar": {
+              "close": 0.3776,
+              "close_time": 1790888399999,
+              "high": 0.3785,
+              "low": 0.3763,
+              "open": 0.3782,
+              "open_time": 1790888100000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790888100000"
+          },
+          {
+            "bar": {
+              "close": 0.3788,
+              "close_time": 1790888699999,
+              "high": 0.3789,
+              "low": 0.377,
+              "open": 0.3776,
+              "open_time": 1790888400000
+            },
+            "event_time_ms": 1790888700550,
+            "received_at_ms": 1790888700701,
+            "source_ref": "public-ws-kline:STXUSDT:1790888700701:015fbb98672846e1494e4e0423adb4ace4e9d6d2d776683edb62248ddd5c0eca"
+          }
+        ],
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mSourceEvidenceV2",
+        "source_evidence_id": "ac37da87781996c487fb2fa8e946bda603eaff552e11d32ef8a2412d5f5fbbd3",
+        "symbol": "STXUSDT"
+      },
+      "status": "WAIT_BREAKOUT",
+      "symbol": "STXUSDT"
+    },
+    "short": {
+      "as_of_ms": 1790888707587,
+      "cost_environment_contract": "PUBLIC_BOOK_WITH_DEMO_FEES_NOT_DEMO_FILL_PROOF",
+      "economic_validation": false,
+      "eligible_for_execution": false,
+      "entry": {
+        "as_of_ms": 1790888707587,
+        "base_close_time": 1790888399999,
+        "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+        "decision_time": 1790888399999,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "frozen_breakout_level": 0.3757,
+        "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+        "reason_codes": [
+          "no_closed_5m_breakout"
+        ],
+        "regime_context": {
+          "adx14_1h": 47.87928463933937,
+          "confidence": 0.5552091364512677,
+          "confidence_components": {
+            "direction_strength": 0.4434546755750504,
+            "side_aligned_4h": 0.0,
+            "trend_strength": 1.0
+          },
+          "direction": "UP",
+          "dmi14_1h": 0.2217273377875252,
+          "dmi14_4h": 0.46770331526834835,
+          "state": "TRENDING"
+        },
+        "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorEntryWindowV2",
+        "side": "short",
+        "status": "WAIT_BREAKOUT",
+        "symbol": "STXUSDT",
+        "version": "CPCSuccessorClosed5mEntryWindowV2.1.0"
+      },
+      "execution_authority": "NONE",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryMarketJoinV2",
+      "side": "short",
+      "source": {
+        "as_of_ms": 1790888707587,
+        "bars": [
+          {
+            "close": 0.3785,
+            "close_time": 1790885099999,
+            "high": 0.3795,
+            "low": 0.3766,
+            "open": 0.3781,
+            "open_time": 1790884800000
+          },
+          {
+            "close": 0.3787,
+            "close_time": 1790885399999,
+            "high": 0.3795,
+            "low": 0.3774,
+            "open": 0.3786,
+            "open_time": 1790885100000
+          },
+          {
+            "close": 0.3779,
+            "close_time": 1790885699999,
+            "high": 0.3799,
+            "low": 0.3775,
+            "open": 0.3788,
+            "open_time": 1790885400000
+          },
+          {
+            "close": 0.3783,
+            "close_time": 1790885999999,
+            "high": 0.3783,
+            "low": 0.3768,
+            "open": 0.3779,
+            "open_time": 1790885700000
+          },
+          {
+            "close": 0.3783,
+            "close_time": 1790886299999,
+            "high": 0.3789,
+            "low": 0.3779,
+            "open": 0.3783,
+            "open_time": 1790886000000
+          },
+          {
+            "close": 0.3771,
+            "close_time": 1790886599999,
+            "high": 0.3785,
+            "low": 0.3768,
+            "open": 0.3783,
+            "open_time": 1790886300000
+          },
+          {
+            "close": 0.3771,
+            "close_time": 1790886899999,
+            "high": 0.378,
+            "low": 0.3757,
+            "open": 0.3771,
+            "open_time": 1790886600000
+          },
+          {
+            "close": 0.3776,
+            "close_time": 1790887199999,
+            "high": 0.3779,
+            "low": 0.3768,
+            "open": 0.377,
+            "open_time": 1790886900000
+          },
+          {
+            "close": 0.378,
+            "close_time": 1790887499999,
+            "high": 0.3791,
+            "low": 0.3773,
+            "open": 0.3776,
+            "open_time": 1790887200000
+          },
+          {
+            "close": 0.3785,
+            "close_time": 1790887799999,
+            "high": 0.3785,
+            "low": 0.3771,
+            "open": 0.3779,
+            "open_time": 1790887500000
+          },
+          {
+            "close": 0.3782,
+            "close_time": 1790888099999,
+            "high": 0.3789,
+            "low": 0.378,
+            "open": 0.3785,
+            "open_time": 1790887800000
+          },
+          {
+            "close": 0.3776,
+            "close_time": 1790888399999,
+            "high": 0.3785,
+            "low": 0.3763,
+            "open": 0.3782,
+            "open_time": 1790888100000
+          },
+          {
+            "close": 0.3788,
+            "close_time": 1790888699999,
+            "high": 0.3789,
+            "low": 0.377,
+            "open": 0.3776,
+            "open_time": 1790888400000
+          }
+        ],
+        "close_to_receipt_ms": 702,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "latest_close_time": 1790888699999,
+        "latest_received_at_ms": 1790888700701,
+        "market_environment": "binance_usdm_public",
+        "receipts": [
+          {
+            "bar": {
+              "close": 0.3785,
+              "close_time": 1790885099999,
+              "high": 0.3795,
+              "low": 0.3766,
+              "open": 0.3781,
+              "open_time": 1790884800000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790884800000"
+          },
+          {
+            "bar": {
+              "close": 0.3787,
+              "close_time": 1790885399999,
+              "high": 0.3795,
+              "low": 0.3774,
+              "open": 0.3786,
+              "open_time": 1790885100000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885100000"
+          },
+          {
+            "bar": {
+              "close": 0.3779,
+              "close_time": 1790885699999,
+              "high": 0.3799,
+              "low": 0.3775,
+              "open": 0.3788,
+              "open_time": 1790885400000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885400000"
+          },
+          {
+            "bar": {
+              "close": 0.3783,
+              "close_time": 1790885999999,
+              "high": 0.3783,
+              "low": 0.3768,
+              "open": 0.3779,
+              "open_time": 1790885700000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885700000"
+          },
+          {
+            "bar": {
+              "close": 0.3783,
+              "close_time": 1790886299999,
+              "high": 0.3789,
+              "low": 0.3779,
+              "open": 0.3783,
+              "open_time": 1790886000000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886000000"
+          },
+          {
+            "bar": {
+              "close": 0.3771,
+              "close_time": 1790886599999,
+              "high": 0.3785,
+              "low": 0.3768,
+              "open": 0.3783,
+              "open_time": 1790886300000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886300000"
+          },
+          {
+            "bar": {
+              "close": 0.3771,
+              "close_time": 1790886899999,
+              "high": 0.378,
+              "low": 0.3757,
+              "open": 0.3771,
+              "open_time": 1790886600000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886600000"
+          },
+          {
+            "bar": {
+              "close": 0.3776,
+              "close_time": 1790887199999,
+              "high": 0.3779,
+              "low": 0.3768,
+              "open": 0.377,
+              "open_time": 1790886900000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886900000"
+          },
+          {
+            "bar": {
+              "close": 0.378,
+              "close_time": 1790887499999,
+              "high": 0.3791,
+              "low": 0.3773,
+              "open": 0.3776,
+              "open_time": 1790887200000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887200000"
+          },
+          {
+            "bar": {
+              "close": 0.3785,
+              "close_time": 1790887799999,
+              "high": 0.3785,
+              "low": 0.3771,
+              "open": 0.3779,
+              "open_time": 1790887500000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887500000"
+          },
+          {
+            "bar": {
+              "close": 0.3782,
+              "close_time": 1790888099999,
+              "high": 0.3789,
+              "low": 0.378,
+              "open": 0.3785,
+              "open_time": 1790887800000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887800000"
+          },
+          {
+            "bar": {
+              "close": 0.3776,
+              "close_time": 1790888399999,
+              "high": 0.3785,
+              "low": 0.3763,
+              "open": 0.3782,
+              "open_time": 1790888100000
+            },
+            "event_time_ms": 1790888507284,
+            "received_at_ms": 1790888507284,
+            "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790888100000"
+          },
+          {
+            "bar": {
+              "close": 0.3788,
+              "close_time": 1790888699999,
+              "high": 0.3789,
+              "low": 0.377,
+              "open": 0.3776,
+              "open_time": 1790888400000
+            },
+            "event_time_ms": 1790888700550,
+            "received_at_ms": 1790888700701,
+            "source_ref": "public-ws-kline:STXUSDT:1790888700701:015fbb98672846e1494e4e0423adb4ace4e9d6d2d776683edb62248ddd5c0eca"
+          }
+        ],
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mSourceEvidenceV2",
+        "source_evidence_id": "ac37da87781996c487fb2fa8e946bda603eaff552e11d32ef8a2412d5f5fbbd3",
+        "symbol": "STXUSDT"
+      },
+      "status": "WAIT_BREAKOUT",
+      "symbol": "STXUSDT"
+    }
+  },
+  "live_closed_receipt": {
+    "close": "0.3788000",
+    "close_time": 1790888699999,
+    "closed": true,
+    "event_time_ms": 1790888700550,
+    "execution_authority": "NONE",
+    "high": "0.3789000",
+    "low": "0.3770000",
+    "market_environment": "binance_usdm_public",
+    "open": "0.3776000",
+    "open_time": 1790888400000,
+    "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+    "received_at_ms": 1790888700701,
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorClosed5mReceiptV2",
+    "source_ref": "public-ws-kline:STXUSDT:1790888700701:015fbb98672846e1494e4e0423adb4ace4e9d6d2d776683edb62248ddd5c0eca",
+    "symbol": "STXUSDT",
+    "timeframe": "5m"
+  },
+  "max_close_delay_ms": 15000,
+  "policy_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+  "public_stream_url": "wss://fstream.binance.com/market/stream",
+  "raw_market_receipts": {
+    "commission": {
+      "execution_environment": "binance_futures_demo",
+      "observed_at_ms": 1790888707586,
+      "source_ref": "demo-account-commission:STXUSDT:1790888707586",
+      "symbol": "STXUSDT",
+      "taker_rate": "0.000400"
+    },
+    "depth": {
+      "asks": [
+        [
+          "0.3786000",
+          "909"
+        ],
+        [
+          "0.3787000",
+          "4265"
+        ],
+        [
+          "0.3788000",
+          "8207"
+        ],
+        [
+          "0.3789000",
+          "8024"
+        ],
+        [
+          "0.3790000",
+          "11431"
+        ],
+        [
+          "0.3791000",
+          "8276"
+        ],
+        [
+          "0.3792000",
+          "9318"
+        ],
+        [
+          "0.3793000",
+          "11598"
+        ],
+        [
+          "0.3794000",
+          "9094"
+        ],
+        [
+          "0.3795000",
+          "10682"
+        ],
+        [
+          "0.3796000",
+          "7692"
+        ],
+        [
+          "0.3797000",
+          "8560"
+        ],
+        [
+          "0.3798000",
+          "13863"
+        ],
+        [
+          "0.3799000",
+          "12887"
+        ],
+        [
+          "0.3800000",
+          "10590"
+        ],
+        [
+          "0.3801000",
+          "4986"
+        ],
+        [
+          "0.3802000",
+          "16053"
+        ],
+        [
+          "0.3803000",
+          "17487"
+        ],
+        [
+          "0.3804000",
+          "8893"
+        ],
+        [
+          "0.3805000",
+          "8796"
+        ]
+      ],
+      "bids": [
+        [
+          "0.3785000",
+          "62714"
+        ],
+        [
+          "0.3784000",
+          "253"
+        ],
+        [
+          "0.3783000",
+          "1050"
+        ],
+        [
+          "0.3782000",
+          "2763"
+        ],
+        [
+          "0.3781000",
+          "7272"
+        ],
+        [
+          "0.3780000",
+          "5924"
+        ],
+        [
+          "0.3779000",
+          "6637"
+        ],
+        [
+          "0.3778000",
+          "10576"
+        ],
+        [
+          "0.3777000",
+          "6895"
+        ],
+        [
+          "0.3776000",
+          "9772"
+        ],
+        [
+          "0.3775000",
+          "9866"
+        ],
+        [
+          "0.3774000",
+          "2725"
+        ],
+        [
+          "0.3773000",
+          "3854"
+        ],
+        [
+          "0.3772000",
+          "8197"
+        ],
+        [
+          "0.3771000",
+          "10763"
+        ],
+        [
+          "0.3770000",
+          "11541"
+        ],
+        [
+          "0.3769000",
+          "10344"
+        ],
+        [
+          "0.3768000",
+          "16880"
+        ],
+        [
+          "0.3767000",
+          "4977"
+        ],
+        [
+          "0.3766000",
+          "11967"
+        ]
+      ],
+      "exchange_last_update_id": 11712182482882,
+      "market_environment": "binance_usdm_public",
+      "observed_at_ms": 1790888707144,
+      "source_ref": "binance-usdm-public-depth:STXUSDT:1790888702712:1790888707144",
+      "symbol": "STXUSDT"
+    },
+    "quote": {
+      "best_ask": "0.3786000",
+      "best_bid": "0.3785000",
+      "market_environment": "binance_usdm_public",
+      "observed_at_ms": 1790888707144,
+      "source_ref": "binance-usdm-public-depth:STXUSDT:1790888702712:1790888707144",
+      "symbol": "STXUSDT"
+    }
+  },
+  "request_counts": {
+    "demo_commission_read_calls": 1,
+    "public_depth_get_attempts": 1,
+    "public_klines_get_attempts": 1,
+    "public_ws_connections": 1
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "CPCSuccessorEntryMarketLiveProbeV2",
+  "source_receipts": [
+    {
+      "close": "0.3785000",
+      "close_time": 1790885099999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3795000",
+      "low": "0.3766000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3781000",
+      "open_time": 1790884800000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790884800000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3787000",
+      "close_time": 1790885399999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3795000",
+      "low": "0.3774000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3786000",
+      "open_time": 1790885100000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885100000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3779000",
+      "close_time": 1790885699999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3799000",
+      "low": "0.3775000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3788000",
+      "open_time": 1790885400000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885400000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3783000",
+      "close_time": 1790885999999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3783000",
+      "low": "0.3768000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3779000",
+      "open_time": 1790885700000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790885700000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3783000",
+      "close_time": 1790886299999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3789000",
+      "low": "0.3779000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3783000",
+      "open_time": 1790886000000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886000000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3771000",
+      "close_time": 1790886599999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3785000",
+      "low": "0.3768000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3783000",
+      "open_time": 1790886300000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886300000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3771000",
+      "close_time": 1790886899999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3780000",
+      "low": "0.3757000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3771000",
+      "open_time": 1790886600000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886600000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3776000",
+      "close_time": 1790887199999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3779000",
+      "low": "0.3768000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3770000",
+      "open_time": 1790886900000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790886900000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3780000",
+      "close_time": 1790887499999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3791000",
+      "low": "0.3773000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3776000",
+      "open_time": 1790887200000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887200000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3785000",
+      "close_time": 1790887799999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3785000",
+      "low": "0.3771000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3779000",
+      "open_time": 1790887500000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887500000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3782000",
+      "close_time": 1790888099999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3789000",
+      "low": "0.3780000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3785000",
+      "open_time": 1790887800000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790887800000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3776000",
+      "close_time": 1790888399999,
+      "closed": true,
+      "event_time_ms": 1790888507284,
+      "execution_authority": "NONE",
+      "high": "0.3785000",
+      "low": "0.3763000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3782000",
+      "open_time": 1790888100000,
+      "receipt_origin": "REST_BOOTSTRAP_OBSERVED_NOW_NOT_HISTORICAL_RECEIPT",
+      "received_at_ms": 1790888507284,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-rest-klines:STXUSDT:1790888502862:1790888507284:5d769e8b302780648ef5f56c9a6f8c7dd25555172c384e07c41ae01a30db4110:1790888100000",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    },
+    {
+      "close": "0.3788000",
+      "close_time": 1790888699999,
+      "closed": true,
+      "event_time_ms": 1790888700550,
+      "execution_authority": "NONE",
+      "high": "0.3789000",
+      "low": "0.3770000",
+      "market_environment": "binance_usdm_public",
+      "open": "0.3776000",
+      "open_time": 1790888400000,
+      "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+      "received_at_ms": 1790888700701,
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorClosed5mReceiptV2",
+      "source_ref": "public-ws-kline:STXUSDT:1790888700701:015fbb98672846e1494e4e0423adb4ace4e9d6d2d776683edb62248ddd5c0eca",
+      "symbol": "STXUSDT",
+      "timeframe": "5m"
+    }
+  ],
+  "started_at_ms": 1790888496537,
+  "status": "SOURCE_AND_MARKET_CAPTURED",
+  "structures": {
+    "long": {
+      "builder_version": "CPCSuccessorCausalStructureV1.0.0",
+      "closed_bar_only": true,
+      "decision_time": 1790888399999,
+      "execution_authority": "NONE",
+      "liquidity_context": {
+        "quote_volume_24h": 92541441.4876,
+        "source": "sum_last_24_closed_1h_quote_volume"
+      },
+      "momentum": {
+        "decay_ratio": 0.3556652130350914,
+        "directional_acceleration": 0.013358829378246118,
+        "divergence": "NONE"
+      },
+      "movement": {
+        "barrier_close_time": 1790809199999,
+        "barrier_price": 0.3839,
+        "barrier_state": "OBSERVED_CONFIRMED_PIVOT",
+        "impulse_age_bars": 0,
+        "impulse_start_price": 0.3776,
+        "pre_entry_extension_r": 0.0,
+        "remaining_target_space_r": 0.4644186027694591,
+        "risk_atr_multiple": 1.25,
+        "risk_distance": 0.01356534807699638
+      },
+      "quality_codes": [
+        "OK"
+      ],
+      "regime": {
+        "adx14_1h": 47.87928463933937,
+        "confidence": 0.8052091364512677,
+        "confidence_components": {
+          "direction_strength": 0.4434546755750504,
+          "side_aligned_4h": 1.0,
+          "trend_strength": 1.0
+        },
+        "direction": "UP",
+        "dmi14_1h": 0.2217273377875252,
+        "dmi14_4h": 0.46770331526834835,
+        "state": "TRENDING"
+      },
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorCausalStructureV1",
+      "side": "long",
+      "signal_reference": 0.3776,
+      "source_1h_close": 1790888399999,
+      "source_4h_close": 1790884799999,
+      "source_bridge": {
+        "as_of_ms": 1790888496537,
+        "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+        "canonical_bar_count": 1600,
+        "canonicalizer": "CPCFeatureSnapshotV1._bars",
+        "conflict_count": 0,
+        "raw_observation_count": 1603,
+        "required_bar_count": 1600
+      },
+      "status": "EVIDENCE_READY",
+      "symbol": "STXUSDT"
+    },
+    "short": {
+      "builder_version": "CPCSuccessorCausalStructureV1.0.0",
+      "closed_bar_only": true,
+      "decision_time": 1790888399999,
+      "execution_authority": "NONE",
+      "liquidity_context": {
+        "quote_volume_24h": 92541441.4876,
+        "source": "sum_last_24_closed_1h_quote_volume"
+      },
+      "momentum": {
+        "decay_ratio": 0.3556652130350914,
+        "directional_acceleration": -0.013358829378246118,
+        "divergence": "NONE"
+      },
+      "movement": {
+        "barrier_close_time": 1790866799999,
+        "barrier_price": 0.3695,
+        "barrier_state": "OBSERVED_CONFIRMED_PIVOT",
+        "impulse_age_bars": 2,
+        "impulse_start_price": 0.3804,
+        "pre_entry_extension_r": 0.2064082678975383,
+        "remaining_target_space_r": 0.5971096321321588,
+        "risk_atr_multiple": 1.25,
+        "risk_distance": 0.01356534807699638
+      },
+      "quality_codes": [
+        "OK"
+      ],
+      "regime": {
+        "adx14_1h": 47.87928463933937,
+        "confidence": 0.5552091364512677,
+        "confidence_components": {
+          "direction_strength": 0.4434546755750504,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 1.0
+        },
+        "direction": "UP",
+        "dmi14_1h": 0.2217273377875252,
+        "dmi14_4h": 0.46770331526834835,
+        "state": "TRENDING"
+      },
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorCausalStructureV1",
+      "side": "short",
+      "signal_reference": 0.3776,
+      "source_1h_close": 1790888399999,
+      "source_4h_close": 1790884799999,
+      "source_bridge": {
+        "as_of_ms": 1790888496537,
+        "bridge_version": "CPCSuccessorPublicSourceBridgeV1.0.0",
+        "canonical_bar_count": 1600,
+        "canonicalizer": "CPCFeatureSnapshotV1._bars",
+        "conflict_count": 0,
+        "raw_observation_count": 1603,
+        "required_bar_count": 1600
+      },
+      "status": "EVIDENCE_READY",
+      "symbol": "STXUSDT"
+    }
+  },
+  "subscription_acknowledged": true,
+  "symbol": "STXUSDT",
+  "ws_frames_received": 221
+}

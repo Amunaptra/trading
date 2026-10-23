@@ -1,0 +1,737 @@
+{
+  "actual_feed_outage_inferred": false,
+  "all_context_refresh_price_states_equal": true,
+  "all_restart_states_equal": true,
+  "decisions": 34,
+  "earlier_sampled_bars_published_as_new_births": false,
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "implementation_sha256": "8a9da564033cc33e4ce6a84f57a1b78a1a0a198806a40636093a8b0de550e7b4",
+  "price_owned_entry_policy_installed": false,
+  "rows": [
+    {
+      "close_time": 1791894599999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 24,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791894899999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [
+        {
+          "kind": "PARENT_BIRTH",
+          "owner": {
+            "boundary": {
+              "confirmed_at": 1791893699999,
+              "kind": "HIGH",
+              "pivot_at": 1791893099999,
+              "price": 0.001571
+            },
+            "failed_at": null,
+            "first_cross": 1791894899999,
+            "identity": "9bc03650467bebb9efdf31f31642f53e37ca666a58e75e4bfb419d2ac1d8273b",
+            "origin": {
+              "confirmed_at": 1791894599999,
+              "kind": "LOW",
+              "pivot_at": 1791893999999,
+              "price": 0.001555
+            },
+            "peak": 0.001574,
+            "side": "long"
+          },
+          "side": "long"
+        },
+        {
+          "kind": "CHILD_INVALIDATED",
+          "owner": {
+            "boundary": {
+              "confirmed_at": 1791893099999,
+              "kind": "LOW",
+              "pivot_at": 1791892499999,
+              "price": 0.001559
+            },
+            "failed_at": 1791894899999,
+            "failure_reason": "CHILD_ORIGIN_FAILED",
+            "first_cross": 1791893999999,
+            "identity": "cbda61216ca7f079850590756eb73decc1c971332ae99b09f1d086080d3accb4",
+            "origin": {
+              "confirmed_at": 1791893699999,
+              "kind": "HIGH",
+              "pivot_at": 1791893099999,
+              "price": 0.001571
+            },
+            "parent_id": "0d17070b9b2bb4056cbf75db048d2442b3f7851361c969ff3805e4fee46139f1",
+            "peak": 0.001555,
+            "predecessor_id": null,
+            "sequence": 1,
+            "side": "short",
+            "structural_class": "PROGRESSIVE"
+          },
+          "side": "short"
+        }
+      ],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 25,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791895199999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 26,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791895499999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 27,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791895799999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 28,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791896099999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 29,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791896399999,
+      "context_close": 1791892799999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 30,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791896699999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 24,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791896699999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 24,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "NILUSDT"
+    },
+    {
+      "close_time": 1791896699999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 31,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791896999999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [
+        {
+          "kind": "PARENT_BIRTH",
+          "owner": {
+            "boundary": {
+              "confirmed_at": 1791896699999,
+              "kind": "HIGH",
+              "pivot_at": 1791896099999,
+              "price": 1.4918
+            },
+            "failed_at": null,
+            "first_cross": 1791896999999,
+            "identity": "fcc3c3479959f68c16d03194f92ef9654b16610d6ab928d82472702dc2e04bd9",
+            "origin": {
+              "confirmed_at": 1791896999999,
+              "kind": "LOW",
+              "pivot_at": 1791896399999,
+              "price": 1.4856
+            },
+            "peak": 1.4945,
+            "side": "long"
+          },
+          "side": "long"
+        }
+      ],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 25,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791896999999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [
+        {
+          "kind": "PARENT_BIRTH",
+          "owner": {
+            "boundary": {
+              "confirmed_at": 1791895199999,
+              "kind": "HIGH",
+              "pivot_at": 1791894599999,
+              "price": 0.07216
+            },
+            "failed_at": null,
+            "first_cross": 1791896999999,
+            "identity": "32cab35a7e9a88547e0dbd38aa53facf653fae4bc8593df41cf986a75285659f",
+            "origin": {
+              "confirmed_at": 1791896399999,
+              "kind": "LOW",
+              "pivot_at": 1791895799999,
+              "price": 0.0711
+            },
+            "peak": 0.07233,
+            "side": "long"
+          },
+          "side": "long"
+        }
+      ],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 25,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "price_owned_entry_policy_installed": false,
+        "quality": "UNAVAILABLE",
+        "reason": "prior_frozen_references_not_supplied",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE"
+      },
+      "symbol": "NILUSDT"
+    },
+    {
+      "close_time": 1791896999999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 32,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "known_ahead_references": [
+          {
+            "context_close": 1791892799999,
+            "distance_r": "0.0625",
+            "kind": "PRIOR_FROZEN_BASE_BOUNDARY_NOT_CONFIRMED_PIVOT",
+            "observed_at_ms": 1791894601744,
+            "price": "0.001592"
+          },
+          {
+            "distance_r": "2.875",
+            "kind": "LEGACY_CONFIRMED_PIVOT",
+            "price": "0.001637"
+          }
+        ],
+        "known_reference_distance_r": "0.0625",
+        "nearest_known_ahead_reference": {
+          "context_close": 1791892799999,
+          "distance_r": "0.0625",
+          "kind": "PRIOR_FROZEN_BASE_BOUNDARY_NOT_CONFIRMED_PIVOT",
+          "observed_at_ms": 1791894601744,
+          "price": "0.001592"
+        },
+        "no_prior_reference_retired_by_context_clock": true,
+        "price_owned_entry_policy_installed": false,
+        "quality": "OBSERVED_PARTIAL",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE",
+        "supplied_distinct_prior_references": 1
+      },
+      "symbol": "RVNUSDT"
+    },
+    {
+      "close_time": 1791897299999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 26,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791897599999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 27,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791897899999,
+      "context_close": 1791896399999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 28,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "price_owned_entry_policy_installed": false,
+        "quality": "UNAVAILABLE",
+        "reason": "prior_frozen_references_not_supplied",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE"
+      },
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791902099999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 24,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791902399999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 43,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791902399999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [
+        {
+          "kind": "PARENT_BIRTH",
+          "owner": {
+            "boundary": {
+              "confirmed_at": 1791901499999,
+              "kind": "HIGH",
+              "pivot_at": 1791900899999,
+              "price": 0.4149
+            },
+            "failed_at": null,
+            "first_cross": 1791902399999,
+            "identity": "9933a14d6eac007d96a4befea8acde41cac62ab2abf9d1b977e2ff0eb33d4be0",
+            "origin": {
+              "confirmed_at": 1791902099999,
+              "kind": "LOW",
+              "pivot_at": 1791901499999,
+              "price": 0.41
+            },
+            "peak": 0.4169,
+            "side": "long"
+          },
+          "side": "long"
+        }
+      ],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 25,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791902699999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [
+        {
+          "kind": "PARENT_BIRTH",
+          "owner": {
+            "boundary": {
+              "confirmed_at": 1791901799999,
+              "kind": "HIGH",
+              "pivot_at": 1791901199999,
+              "price": 1.4905
+            },
+            "failed_at": null,
+            "first_cross": 1791902699999,
+            "identity": "9b1ab16d11de54f61e9e22016bdc4a7bd29589dfc6960e624dd13517a9f7114c",
+            "origin": {
+              "confirmed_at": 1791902699999,
+              "kind": "LOW",
+              "pivot_at": 1791902099999,
+              "price": 1.4784
+            },
+            "peak": 1.4939,
+            "side": "long"
+          },
+          "side": "long"
+        }
+      ],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 44,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791902699999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 26,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "price_owned_entry_policy_installed": false,
+        "quality": "UNAVAILABLE",
+        "reason": "prior_frozen_references_not_supplied",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE"
+      },
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791902999999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 45,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791902999999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 27,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "price_owned_entry_policy_installed": false,
+        "quality": "UNAVAILABLE",
+        "reason": "prior_frozen_references_not_supplied",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE"
+      },
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791903299999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 46,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791903299999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "INVALIDATED",
+      "price_revision": 28,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791903599999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 47,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791903599999,
+      "context_close": 1791899999999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "INVALIDATED",
+      "price_revision": 29,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791903899999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 48,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791903899999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 30,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "known_ahead_references": [
+          {
+            "distance_r": "6.976190476190476190476190476",
+            "kind": "LEGACY_CONFIRMED_PIVOT",
+            "price": "0.4505"
+          }
+        ],
+        "known_reference_distance_r": "6.976190476190476190476190476",
+        "nearest_known_ahead_reference": {
+          "distance_r": "6.976190476190476190476190476",
+          "kind": "LEGACY_CONFIRMED_PIVOT",
+          "price": "0.4505"
+        },
+        "no_prior_reference_retired_by_context_clock": true,
+        "price_owned_entry_policy_installed": false,
+        "quality": "OBSERVED_PARTIAL",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE",
+        "supplied_distinct_prior_references": 0
+      },
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791904199999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 49,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791904199999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 31,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "known_ahead_references": [
+          {
+            "distance_r": "5.549019607843137254901960784",
+            "kind": "LEGACY_CONFIRMED_PIVOT",
+            "price": "0.4505"
+          }
+        ],
+        "known_reference_distance_r": "5.549019607843137254901960784",
+        "nearest_known_ahead_reference": {
+          "distance_r": "5.549019607843137254901960784",
+          "kind": "LEGACY_CONFIRMED_PIVOT",
+          "price": "0.4505"
+        },
+        "no_prior_reference_retired_by_context_clock": true,
+        "price_owned_entry_policy_installed": false,
+        "quality": "OBSERVED_PARTIAL",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE",
+        "supplied_distinct_prior_references": 0
+      },
+      "symbol": "STXUSDT"
+    },
+    {
+      "close_time": 1791904499999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 50,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791904799999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "WAIT_BREAKOUT",
+      "price_revision": 51,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": null,
+      "symbol": "MOVRUSDT"
+    },
+    {
+      "close_time": 1791905099999,
+      "context_close": 1791903599999,
+      "context_only_births": 0,
+      "earlier_price_history_unknown": true,
+      "genuine_current_price_events": [],
+      "native_status": "ENTRY_WINDOW_OBSERVED",
+      "price_revision": 52,
+      "restarted_owner_equal": true,
+      "stored_reference_coverage": {
+        "admission_rule_changed": false,
+        "coverage_complete": false,
+        "economic_validation": false,
+        "eligible_for_execution": false,
+        "execution_authority": "NONE",
+        "known_ahead_references": [
+          {
+            "context_close": 1791899999999,
+            "distance_r": "0.2210526315789473684210526316",
+            "kind": "PRIOR_FROZEN_BASE_BOUNDARY_NOT_CONFIRMED_PIVOT",
+            "observed_at_ms": 1791902402307,
+            "price": "1.5086"
+          },
+          {
+            "distance_r": "2.784210526315789473684210526",
+            "kind": "LEGACY_CONFIRMED_PIVOT",
+            "price": "1.5573"
+          }
+        ],
+        "known_reference_distance_r": "0.2210526315789473684210526316",
+        "nearest_known_ahead_reference": {
+          "context_close": 1791899999999,
+          "distance_r": "0.2210526315789473684210526316",
+          "kind": "PRIOR_FROZEN_BASE_BOUNDARY_NOT_CONFIRMED_PIVOT",
+          "observed_at_ms": 1791902402307,
+          "price": "1.5086"
+        },
+        "no_prior_reference_retired_by_context_clock": true,
+        "price_owned_entry_policy_installed": false,
+        "quality": "OBSERVED_PARTIAL",
+        "reference_lookup": "INDEXED_NEAREST_PRIOR_NOT_RAW_EVENT_LOG",
+        "runtime_authority": "NONE",
+        "supplied_distinct_prior_references": 1
+      },
+      "symbol": "MOVRUSDT"
+    }
+  ],
+  "runtime_authority": "NONE",
+  "sampled_trace_gap_bars_recovered": 14,
+  "source_sha256": "8cd177ccc4c9107b73a432a53fd8b3004d0d5655389fe1b8cec991e9b385e6bc",
+  "symbols": 4,
+  "temporary_sqlite_only": true
+}

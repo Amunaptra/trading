@@ -1,0 +1,14 @@
+[Unit]
+Description=Grid Lab V2 event-driven paper tracker (Binance public streams, no orders)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/srv/ai-server/trading/grid_lab
+ExecStart=/srv/ai-server/trading/grid_lab/.venv/bin/python /srv/ai-server/trading/grid_lab/scripts/grid_live_tracker_v2.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

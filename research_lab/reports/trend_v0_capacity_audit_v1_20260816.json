@@ -1,0 +1,103 @@
+{
+  "coverage": [
+    {
+      "bars_1h": 4305,
+      "bars_4h": 1077,
+      "first_close": 1770771599999,
+      "last_close": 1786352399999,
+      "symbol": "BTCUSDT"
+    },
+    {
+      "bars_1h": 4305,
+      "bars_4h": 1077,
+      "first_close": 1770771599999,
+      "last_close": 1786352399999,
+      "symbol": "ETHUSDT"
+    },
+    {
+      "bars_1h": 4305,
+      "bars_4h": 1077,
+      "first_close": 1770771599999,
+      "last_close": 1786352399999,
+      "symbol": "SOLUSDT"
+    },
+    {
+      "bars_1h": 4281,
+      "bars_4h": 1071,
+      "first_close": 1770857999999,
+      "last_close": 1786352399999,
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "bars_1h": 4305,
+      "bars_4h": 1077,
+      "first_close": 1770771599999,
+      "last_close": 1786352399999,
+      "symbol": "BNBUSDT"
+    },
+    {
+      "bars_1h": 4281,
+      "bars_4h": 1071,
+      "first_close": 1770857999999,
+      "last_close": 1786352399999,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "bars_1h": 4281,
+      "bars_4h": 1071,
+      "first_close": 1770857999999,
+      "last_close": 1786352399999,
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "bars_1h": 4281,
+      "bars_4h": 1071,
+      "first_close": 1770857999999,
+      "last_close": 1786352399999,
+      "symbol": "LINKUSDT"
+    },
+    {
+      "bars_1h": 4281,
+      "bars_4h": 1071,
+      "first_close": 1770857999999,
+      "last_close": 1786352399999,
+      "symbol": "SUIUSDT"
+    },
+    {
+      "bars_1h": 4281,
+      "bars_4h": 1071,
+      "first_close": 1770857999999,
+      "last_close": 1786352399999,
+      "symbol": "XRPUSDT"
+    }
+  ],
+  "episode_count": 903,
+  "errors": [],
+  "partition_counts": {
+    "development": 576,
+    "holdout": 160,
+    "validation": 167
+  },
+  "purpose": "episode capacity only; no fills, PnL, costs, funding or liquidity rank",
+  "report_payload_sha256": "adcd761b6ce2f5a44b40240f2b1c3d955d145d537dcdc284e248f6c128188368",
+  "schema_version": "TrendV0CapacityAuditV1",
+  "side_counts": {
+    "LONG": 409,
+    "SHORT": 494
+  },
+  "status": "NOT_PROMOTION_ELIGIBLE",
+  "symbols_requested": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "AVAXUSDT",
+    "BNBUSDT",
+    "ADAUSDT",
+    "DOGEUSDT",
+    "LINKUSDT",
+    "SUIUSDT",
+    "XRPUSDT"
+  ],
+  "symbols_with_coverage": 10,
+  "universe_label": "CURRENT-ARCHIVE HISTORICAL SAMPLE; NOT SURVIVORSHIP-FREE"
+}

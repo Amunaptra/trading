@@ -1,0 +1,190 @@
+{
+  "artifacts": [
+    {
+      "bytes": 4448994,
+      "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/btc_eth_unique_trade_1m_vwap.parquet",
+      "sha256": "c2c09144de1685945a9efdc992d5f479e35f9347e2450e36bec3c6e70d29f571"
+    },
+    {
+      "bytes": 30463,
+      "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/btc_eth_long_liquidation_15m_bins.parquet",
+      "sha256": "533efbd02645adb798be8695825fcfc0aa5063bff93a344d5eb0e5fdbfc457a2"
+    },
+    {
+      "bytes": 48723,
+      "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/liquidation_shock_preoutcome_events.json",
+      "sha256": "2412b2992e211041b302738d42666ea04cc00ecf209841ff90377490380f8dc7"
+    }
+  ],
+  "authority": "RESEARCH_ONLY_AUXILIARY_EVENT_STUDY",
+  "compaction": {
+    "duplicate_liquidation_rows": 0,
+    "liquidation_bins": "research_lab/artifacts/liquidation_shock_oi_free_v1/btc_eth_long_liquidation_15m_bins.parquet",
+    "minute_bin_count": 137499,
+    "minute_path": "research_lab/artifacts/liquidation_shock_oi_free_v1/btc_eth_unique_trade_1m_vwap.parquet",
+    "unique_long_liquidation_count": 118239,
+    "unique_trade_count": 25548937
+  },
+  "contract_signature": "LIQUIDATION_SHOCK_OI_FREE_AUXILIARY_CONTRACT_V1_FROZEN",
+  "decision": "PREOUTCOME_STAGE1_COMPLETE_OUTCOMES_SEALED",
+  "development_outcome_access_authorized": false,
+  "development_q99_eligible_events": 8,
+  "development_sample_gate_minimum": 30,
+  "development_sample_gate_pass": false,
+  "event_outcomes_computed": false,
+  "generated_at": "2026-08-30T21:30:28.454127+00:00",
+  "holdout_outcomes_opened": false,
+  "invariants": {
+    "capital_changed": false,
+    "collector_changed": false,
+    "exchange_changed": false,
+    "raw_files_rewritten": false,
+    "v4_changed": false
+  },
+  "label": "LIQUIDATION_SHOCK_OI_UNCLASSIFIED",
+  "oi_joined": false,
+  "payload_sha256": "7ce63f82b82ebcaecc8fbd27cd7da8a55779053af6b3896ddbe9e4b03164d04e",
+  "post_build_verification": {
+    "actual_owner_bytes_match_frozen_metadata": true,
+    "actual_owner_file_bytes": 42759952348,
+    "event_outcomes_computed": false,
+    "event_payload_sha256": "cf9249d46944591011a97bae8b2b65807fc27834d9578528e529ef39f9e4fd04",
+    "final_artifacts_reverified": [
+      {
+        "bytes": 4448994,
+        "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/btc_eth_unique_trade_1m_vwap.parquet",
+        "sha256": "c2c09144de1685945a9efdc992d5f479e35f9347e2450e36bec3c6e70d29f571"
+      },
+      {
+        "bytes": 30463,
+        "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/btc_eth_long_liquidation_15m_bins.parquet",
+        "sha256": "533efbd02645adb798be8695825fcfc0aa5063bff93a344d5eb0e5fdbfc457a2"
+      },
+      {
+        "bytes": 48723,
+        "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/liquidation_shock_preoutcome_events.json",
+        "sha256": "2412b2992e211041b302738d42666ea04cc00ecf209841ff90377490380f8dc7"
+      }
+    ],
+    "holdout_outcomes_opened": false,
+    "metadata_manifest_payload_sha256": "51ef28fe53b7fa9396fd4eb875c63a821e4f57aae7393795e702a5b95ad1c276",
+    "minute_coverage": {
+      "BTC": {
+        "expected_minutes": 68760,
+        "longest_missing_run_minutes": 3,
+        "missing_minutes": 10,
+        "missing_samples_ms": [
+          1756542000000,
+          1756542060000,
+          1757147460000,
+          1757147520000,
+          1757147580000,
+          1757755020000,
+          1757755140000,
+          1758436440000,
+          1758965280000,
+          1758965340000
+        ],
+        "observed_minutes": 68750
+      },
+      "ETH": {
+        "expected_minutes": 68760,
+        "longest_missing_run_minutes": 2,
+        "missing_minutes": 11,
+        "missing_samples_ms": [
+          1756449840000,
+          1756542000000,
+          1756542060000,
+          1757147460000,
+          1757147520000,
+          1757755020000,
+          1757755080000,
+          1758436440000,
+          1758436500000,
+          1758965280000,
+          1758965340000
+        ],
+        "observed_minutes": 68749
+      }
+    },
+    "staging_artifacts": [
+      {
+        "bytes": 404517735,
+        "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/staging/btc_eth_block_tid_rows.parquet",
+        "sha256": "8afc5e2b0b3b27bd6f40ed3f68a6bc4ac256bb480b4598637c245a9c05b6801c"
+      },
+      {
+        "bytes": 6165755,
+        "path": "research_lab/artifacts/liquidation_shock_oi_free_v1/staging/btc_eth_long_liquidation_legs.parquet",
+        "sha256": "e3223b595d7d7d890e0c8a08f20c0a59e8c0c6d2f42e4d415d25963ef82e74c6"
+      }
+    ],
+    "status": "SEALED",
+    "validation_outcomes_opened": false
+  },
+  "research_decision": "NO_OPPORTUNITY_INSUFFICIENT_SAMPLE",
+  "runtime_authority": "NONE",
+  "scan": {
+    "block_dedup_trade_rows": 25548937,
+    "duplicate_trade_legs_within_block": 25548937,
+    "event_source_boundary_tolerance_accepted": 1006,
+    "liquidation_stage": "research_lab/artifacts/liquidation_shock_oi_free_v1/staging/btc_eth_long_liquidation_legs.parquet",
+    "physical_block_rows_read": 52458145,
+    "qualifying_long_liquidation_legs": 118239,
+    "raw_event_legs": 359837099,
+    "selected_block_rows": 51879679,
+    "trade_stage": "research_lab/artifacts/liquidation_shock_oi_free_v1/staging/btc_eth_block_tid_rows.parquet"
+  },
+  "schema_version": "LiquidationShockOIFreePreOutcomeV1",
+  "source_selection": {
+    "logical_owner_files": 515,
+    "partition_manifest_payload_sha256": "5db3b1a36ddb3c40a1b7ad05f8fa2de1f81d8fc73def3d7f4796234287901835",
+    "physical_bytes": 42759952348,
+    "physical_rows_including_nonselected_source_hours": 52458145,
+    "run_end_exclusive": "2025-10-10T03:00:00Z",
+    "run_start_inclusive": "2025-08-23T09:00:00Z",
+    "source_hours": 1146
+  },
+  "split_contract": [
+    {
+      "end": "2025-10-03T00:00:00Z",
+      "name": "DEVELOPMENT",
+      "start": "2025-09-23T00:00:00Z"
+    },
+    {
+      "end": "2025-10-06T00:00:00Z",
+      "name": "VALIDATION",
+      "start": "2025-10-03T00:00:00Z"
+    },
+    {
+      "end": "2025-10-09T00:00:00Z",
+      "name": "HOLDOUT",
+      "start": "2025-10-06T00:00:00Z"
+    }
+  ],
+  "staging_retained_for_audit": true,
+  "strategy_authority": "NONE",
+  "trigger_counts": {
+    "BTC_q95": {
+      "eligible_events": 21,
+      "merged_events": 29,
+      "raw_triggers": 97
+    },
+    "BTC_q99": {
+      "eligible_events": 7,
+      "merged_events": 12,
+      "raw_triggers": 27
+    },
+    "ETH_q95": {
+      "eligible_events": 18,
+      "merged_events": 30,
+      "raw_triggers": 83
+    },
+    "ETH_q99": {
+      "eligible_events": 5,
+      "merged_events": 6,
+      "raw_triggers": 13
+    }
+  },
+  "validation_outcomes_opened": false
+}

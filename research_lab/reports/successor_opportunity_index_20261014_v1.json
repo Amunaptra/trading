@@ -1,0 +1,3801 @@
+{
+  "absence_inferred": false,
+  "all_symbols_at_selected_clocks": true,
+  "captured_at": "2026-10-14T16:26:13.724238+00:00",
+  "clock_selection": "CLOCKS_OF_FROZEN43_EXECUTED_CLOSURES_NOT_OUTCOME_INDEPENDENT",
+  "clocks": [
+    1791905099999,
+    1791907799999,
+    1791915599999,
+    1791916499999,
+    1791917399999,
+    1791917699999,
+    1791918599999,
+    1791920399999,
+    1791920999999,
+    1791921899999,
+    1791922199999,
+    1791922799999,
+    1791924299999,
+    1791926699999,
+    1791928199999,
+    1791929099999,
+    1791929399999,
+    1791929999999,
+    1791931499999,
+    1791932999999,
+    1791933599999,
+    1791934199999,
+    1791934499999,
+    1791934799999,
+    1791936599999,
+    1791937799999,
+    1791941699999,
+    1791942299999,
+    1791943199999,
+    1791944099999,
+    1791947399999,
+    1791950699999,
+    1791951599999
+  ],
+  "counts": {
+    "patterns": 17226,
+    "receipts": 96570
+  },
+  "database": "/tmp/successor_impulse_origin_20261010/successor_opportunity_index_20261014_v1.sqlite3",
+  "database_bytes": 282247168,
+  "database_sha256": "f95e265fdd7941cdfe3b9a8d42f2cf8994f0060ba329663f7308ab2eb86fbaf7",
+  "exchange_requests": 0,
+  "expected_pairs": 17226,
+  "financial_writes": 0,
+  "full_birth_cohort": false,
+  "full_chain_verified": false,
+  "membership": {
+    "added_symbols": [
+      "0GUSDT",
+      "1000000MOGUSDT",
+      "1000BONKUSDT",
+      "1000CATUSDT",
+      "1000CHEEMSUSDT",
+      "1000FLOKIUSDT",
+      "1000LUNCUSDT",
+      "1000PEPEUSDT",
+      "1000RATSUSDT",
+      "1000SATSUSDT",
+      "1000SHIBUSDT",
+      "1000XECUSDT",
+      "1INCHUSDT",
+      "1MBABYDOGEUSDT",
+      "2ZUSDT",
+      "4USDT",
+      "AAVEUSDT",
+      "ACEUSDT",
+      "ACHUSDT",
+      "ACTUSDT",
+      "ACUUSDT",
+      "ADAUSDT",
+      "AEROUSDT",
+      "AEVOUSDT",
+      "AGLDUSDT",
+      "AGTUSDT",
+      "AIAUSDT",
+      "AIGENSYNUSDT",
+      "AINUSDT",
+      "AIOTUSDT",
+      "AIOUSDT",
+      "AIXBTUSDT",
+      "AKEUSDT",
+      "AKTUSDT",
+      "ALCHUSDT",
+      "ALGOUSDT",
+      "ALICEUSDT",
+      "ALLOUSDT",
+      "ALPINEUSDT",
+      "ALTUSDT",
+      "ANIMEUSDT",
+      "ANKRUSDT",
+      "APEUSDT",
+      "API3USDT",
+      "APRUSDT",
+      "APTUSDT",
+      "ARBUSDT",
+      "ARCUSDT",
+      "ARIAUSDT",
+      "ARKMUSDT",
+      "ARKUSDT",
+      "ARPAUSDT",
+      "ARUSDT",
+      "ARXUSDT",
+      "ASRUSDT",
+      "ASTERUSDT",
+      "ASTRUSDT",
+      "ATHUSDT",
+      "ATOMUSDT",
+      "ATUSDT",
+      "AUCTIONUSDT",
+      "AUSDT",
+      "AVAAIUSDT",
+      "AVAUSDT",
+      "AVAXUSDT",
+      "AVNTUSDT",
+      "AWEUSDT",
+      "AXLUSDT",
+      "AXSUSDT",
+      "AZTECUSDT",
+      "B2USDT",
+      "BABYUSDT",
+      "BANANAS31USDT",
+      "BANANAUSDT",
+      "BANDUSDT",
+      "BANKUSDT",
+      "BANUSDT",
+      "BARDUSDT",
+      "BASEDUSDT",
+      "BASUSDT",
+      "BATUSDT",
+      "BBUSDT",
+      "BCHUSDT",
+      "BEAMXUSDT",
+      "BEATUSDT",
+      "BELUSDT",
+      "BERAUSDT",
+      "BICOUSDT",
+      "BIGTIMEUSDT",
+      "BILLUSDT",
+      "BIOUSDT",
+      "BIRBUSDT",
+      "BLESSUSDT",
+      "BLUAIUSDT",
+      "BLURUSDT",
+      "BMTUSDT",
+      "BNBUSDT",
+      "BNTUSDT",
+      "BOMEUSDT",
+      "BRETTUSDT",
+      "BREVUSDT",
+      "BROCCOLI714USDT",
+      "BROCCOLIF3BUSDT",
+      "BRUSDT",
+      "BSBUSDT",
+      "BSVUSDT",
+      "BTCUSDT",
+      "BTRUSDT",
+      "BTWUSDT",
+      "BULLAUSDT",
+      "BUSDT",
+      "C98USDT",
+      "CAKEUSDT",
+      "CAPUSDT",
+      "CARVUSDT",
+      "CATIUSDT",
+      "CCUSDT",
+      "CELOUSDT",
+      "CELRUSDT",
+      "CETUSUSDT",
+      "CFGUSDT",
+      "CFXUSDT",
+      "CGPTUSDT",
+      "CHILLGUYUSDT",
+      "CHIPUSDT",
+      "CHRUSDT",
+      "CHZUSDT",
+      "CKBUSDT",
+      "CLANKERUSDT",
+      "CLOUSDT",
+      "COAIUSDT",
+      "COLLECTUSDT",
+      "COMPUSDT",
+      "COOKIEUSDT",
+      "COTIUSDT",
+      "COWUSDT",
+      "CROSSUSDT",
+      "CRVUSDT",
+      "CTKUSDT",
+      "CTRUSDT",
+      "CTSIUSDT",
+      "CTUSDT",
+      "CUSDT",
+      "CVCUSDT",
+      "CVXUSDT",
+      "CYBERUSDT",
+      "CYSUSDT",
+      "DASHUSDT",
+      "DATAIPUSDT",
+      "DEEPUSDT",
+      "DEXEUSDT",
+      "DIAUSDT",
+      "DODOXUSDT",
+      "DOGEUSDT",
+      "DOGSUSDT",
+      "DOLOUSDT",
+      "DOODUSDT",
+      "DOSUSDT",
+      "DOTUSDT",
+      "DRIFTUSDT",
+      "DUSKUSDT",
+      "DYDXUSDT",
+      "DYMUSDT",
+      "EDENUSDT",
+      "EDGEUSDT",
+      "EDUUSDT",
+      "EGLDUSDT",
+      "EIGENUSDT",
+      "ELSAUSDT",
+      "ENAUSDT",
+      "ENJUSDT",
+      "ENSOUSDT",
+      "ENSUSDT",
+      "EPICUSDT",
+      "ERAUSDT",
+      "ESPORTSUSDT",
+      "ESPUSDT",
+      "ETCUSDT",
+      "ETHFIUSDT",
+      "ETHUSDT",
+      "ETHWUSDT",
+      "EULUSDT",
+      "EVAAUSDT",
+      "FARTCOINUSDT",
+      "FETUSDT",
+      "FFUSDT",
+      "FHEUSDT",
+      "FIDAUSDT",
+      "FIGHTUSDT",
+      "FILUSDT",
+      "FLOCKUSDT",
+      "FLOWUSDT",
+      "FLUIDUSDT",
+      "FLUXUSDT",
+      "FOGOUSDT",
+      "FOLKSUSDT",
+      "FORMUSDT",
+      "FRAXUSDT",
+      "FUSDT",
+      "GALAUSDT",
+      "GASUSDT",
+      "GENIUSUSDT",
+      "GIGGLEUSDT",
+      "GLMUSDT",
+      "GMTUSDT",
+      "GMXUSDT",
+      "GOATUSDT",
+      "GPSUSDT",
+      "GRAMUSDT",
+      "GRASSUSDT",
+      "GRIFFAINUSDT",
+      "GRTUSDT",
+      "GRVTUSDT",
+      "GTCUSDT",
+      "GUAUSDT",
+      "GUNUSDT",
+      "GUSDT",
+      "GWEIUSDT",
+      "HAEDALUSDT",
+      "HANAUSDT",
+      "HBARUSDT",
+      "HEIUSDT",
+      "HEMIUSDT",
+      "HIVEUSDT",
+      "HMSTRUSDT",
+      "HOLOUSDT",
+      "HOMEUSDT",
+      "HOTUSDT",
+      "HUMAUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "HYPEUSDT",
+      "ICNTUSDT",
+      "ICPUSDT",
+      "IDOLUSDT",
+      "IDUSDT",
+      "ILVUSDT",
+      "IMXUSDT",
+      "INITUSDT",
+      "INJUSDT",
+      "INUSDT",
+      "INXUSDT",
+      "IOSTUSDT",
+      "IOTAUSDT",
+      "IOTXUSDT",
+      "IOUSDT",
+      "IRYSUSDT",
+      "JASMYUSDT",
+      "JCTUSDT",
+      "JELLYJELLYUSDT",
+      "JOEUSDT",
+      "JSTUSDT",
+      "JTOUSDT",
+      "JUPUSDT",
+      "KAIAUSDT",
+      "KAITOUSDT",
+      "KASUSDT",
+      "KATUSDT",
+      "KAVAUSDT",
+      "KERNELUSDT",
+      "KGENUSDT",
+      "KITEUSDT",
+      "KMNOUSDT",
+      "KNCUSDT",
+      "KOMAUSDT",
+      "KSMUSDT",
+      "LABUSDT",
+      "LAUSDT",
+      "LAYERUSDT",
+      "LDOUSDT",
+      "LIGHTUSDT",
+      "LINEAUSDT",
+      "LINKUSDT",
+      "LISTAUSDT",
+      "LITUSDT",
+      "LPTUSDT",
+      "LQTYUSDT",
+      "LSKUSDT",
+      "LTCUSDT",
+      "LUMIAUSDT",
+      "LUNA2USDT",
+      "LYNUSDT",
+      "MAGICUSDT",
+      "MAGMAUSDT",
+      "MANAUSDT",
+      "MANTAUSDT",
+      "MANTRAUSDT",
+      "MARSCOINUSDT",
+      "MASKUSDT",
+      "MAVIAUSDT",
+      "MAVUSDT",
+      "MEGAUSDT",
+      "MELANIAUSDT",
+      "MEMEUSDT",
+      "MERLUSDT",
+      "METISUSDT",
+      "METUSDT",
+      "MEUSDT",
+      "MEWUSDT",
+      "MINAUSDT",
+      "MIRAUSDT",
+      "MITOUSDT",
+      "MMTUSDT",
+      "MOCAUSDT",
+      "MONUSDT",
+      "MOODENGUSDT",
+      "MORPHOUSDT",
+      "MOVEUSDT",
+      "MOVRUSDT",
+      "MTLUSDT",
+      "MUBARAKUSDT",
+      "MUSDT",
+      "MYXUSDT",
+      "NAORISUSDT",
+      "NEARUSDT",
+      "NEIROUSDT",
+      "NEOUSDT",
+      "NEWTUSDT",
+      "NIGHTUSDT",
+      "NILUSDT",
+      "NMRUSDT",
+      "NOMUSDT",
+      "NOTUSDT",
+      "NXPCUSDT",
+      "OGNUSDT",
+      "OGUSDT",
+      "ONDOUSDT",
+      "ONEUSDT",
+      "ONGUSDT",
+      "ONTUSDT",
+      "ONUSDT",
+      "OPENUSDT",
+      "OPGUSDT",
+      "OPNUSDT",
+      "OPUSDT",
+      "ORCAUSDT",
+      "ORDERUSDT",
+      "ORDIUSDT",
+      "OUSDT",
+      "PARTIUSDT",
+      "PAXGUSDT",
+      "PENDLEUSDT",
+      "PENGUUSDT",
+      "PEOPLEUSDT",
+      "PHAROSUSDT",
+      "PHAUSDT",
+      "PIEVERSEUSDT",
+      "PIPPINUSDT",
+      "PIXELUSDT",
+      "PLAYUSDT",
+      "PLUMEUSDT",
+      "PNUTUSDT",
+      "POLUSDT",
+      "POLYXUSDT",
+      "PONSUSDT",
+      "POPCATUSDT",
+      "PORTALUSDT",
+      "POWERUSDT",
+      "POWRUSDT",
+      "PRLUSDT",
+      "PROMUSDT",
+      "PROVEUSDT",
+      "PTBUSDT",
+      "PUMPUSDT",
+      "PUNDIXUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "QTUMUSDT",
+      "QUSDT",
+      "RAREUSDT",
+      "RAVEUSDT",
+      "RAYSOLUSDT",
+      "RECALLUSDT",
+      "REDUSDT",
+      "RENDERUSDT",
+      "RESOLVUSDT",
+      "REUSDT",
+      "REZUSDT",
+      "RIFUSDT",
+      "RIVERUSDT",
+      "RLCUSDT",
+      "ROBOUSDT",
+      "RONINUSDT",
+      "ROSEUSDT",
+      "RPLUSDT",
+      "RSRUSDT",
+      "RUNEUSDT",
+      "RVNUSDT",
+      "SAFEUSDT",
+      "SAGAUSDT",
+      "SAHARAUSDT",
+      "SANDUSDT",
+      "SANTOSUSDT",
+      "SAPIENUSDT",
+      "SCRUSDT",
+      "SEIUSDT",
+      "SENTUSDT",
+      "SFPUSDT",
+      "SHELLUSDT",
+      "SIGNUSDT",
+      "SIRENUSDT",
+      "SKLUSDT",
+      "SKRUSDT",
+      "SKYAIUSDT",
+      "SKYUSDT",
+      "SLPUSDT",
+      "SLXUSDT",
+      "SNXUSDT",
+      "SOLUSDT",
+      "SOLVUSDT",
+      "SOMIUSDT",
+      "SONICUSDT",
+      "SOONUSDT",
+      "SOPHUSDT",
+      "SPACEUSDT",
+      "SPELLUSDT",
+      "SPKUSDT",
+      "SPORTFUNUSDT",
+      "SPXUSDT",
+      "SQDUSDT",
+      "SSVUSDT",
+      "STABLEUSDT",
+      "STARUSDT",
+      "STBLUSDT",
+      "STEEMUSDT",
+      "STOUSDT",
+      "STRKUSDT",
+      "STXUSDT",
+      "SUIUSDT",
+      "SUNUSDT",
+      "SUPERUSDT",
+      "SUSDT",
+      "SUSHIUSDT",
+      "SWARMSUSDT",
+      "SXTUSDT",
+      "SYNUSDT",
+      "SYRUPUSDT",
+      "TACUSDT",
+      "TAGUSDT",
+      "TAIKOUSDT",
+      "TAKEUSDT",
+      "TAOUSDT",
+      "TAUSDT",
+      "THETAUSDT",
+      "THEUSDT",
+      "TIAUSDT",
+      "TLMUSDT",
+      "TNSRUSDT",
+      "TOSHIUSDT",
+      "TOWNSUSDT",
+      "TRADOORUSDT",
+      "TRBUSDT",
+      "TREEUSDT",
+      "TRIAUSDT",
+      "TRUMPUSDT",
+      "TRUSTUSDT",
+      "TRUTHUSDT",
+      "TRXUSDT",
+      "TSTUSDT",
+      "TURBOUSDT",
+      "TURTLEUSDT",
+      "TUSDT",
+      "TUTUSDT",
+      "TWTUSDT",
+      "UAIUSDT",
+      "UBUSDT",
+      "UMAUSDT",
+      "UNIUSDT",
+      "USELESSUSDT",
+      "USTCUSDT",
+      "USUALUSDT",
+      "USUSDT",
+      "VANAUSDT",
+      "VELODROMEUSDT",
+      "VELVETUSDT",
+      "VETUSDT",
+      "VIRTUALUSDT",
+      "VTHOUSDT",
+      "VVVUSDT",
+      "WALUSDT",
+      "WAXPUSDT",
+      "WCTUSDT",
+      "WETUSDT",
+      "WIFUSDT",
+      "WLDUSDT",
+      "WLFIUSDT",
+      "WOOUSDT",
+      "WUSDT",
+      "XAIUSDT",
+      "XANUSDT",
+      "XAUTUSDT",
+      "XLMUSDT",
+      "XMRUSDT",
+      "XNYUSDT",
+      "XPINUSDT",
+      "XPLUSDT",
+      "XRPUSDT",
+      "XTZUSDT",
+      "XVGUSDT",
+      "XVSUSDT",
+      "YBUSDT",
+      "YFIUSDT",
+      "YGGUSDT",
+      "ZAMAUSDT",
+      "ZBTUSDT",
+      "ZECUSDT",
+      "ZENUSDT",
+      "ZEREBROUSDT",
+      "ZESTUSDT",
+      "ZETAUSDT",
+      "ZILUSDT",
+      "ZKCUSDT",
+      "ZKPUSDT",
+      "ZKUSDT",
+      "ZORAUSDT",
+      "ZROUSDT",
+      "ZRXUSDT",
+      "\u54c8\u57fa\u7c73USDT",
+      "\u5e01\u5b89\u4eba\u751fUSDT",
+      "\u6211\u8e0f\u9a6c\u6765\u4e86USDT",
+      "\u725b\u6765USDT",
+      "\u9f99\u867eUSDT"
+    ],
+    "demo_checked_at_ms": 1791237612788,
+    "demo_compatible_symbols": [
+      "0GUSDT",
+      "1000000MOGUSDT",
+      "1000BONKUSDT",
+      "1000CATUSDT",
+      "1000CHEEMSUSDT",
+      "1000FLOKIUSDT",
+      "1000LUNCUSDT",
+      "1000PEPEUSDT",
+      "1000RATSUSDT",
+      "1000SATSUSDT",
+      "1000SHIBUSDT",
+      "1000XECUSDT",
+      "1INCHUSDT",
+      "1MBABYDOGEUSDT",
+      "4USDT",
+      "AAVEUSDT",
+      "ACEUSDT",
+      "ACHUSDT",
+      "ACTUSDT",
+      "ACUUSDT",
+      "ADAUSDT",
+      "AEROUSDT",
+      "AEVOUSDT",
+      "AGLDUSDT",
+      "AGTUSDT",
+      "AIAUSDT",
+      "AINUSDT",
+      "AIOTUSDT",
+      "AIOUSDT",
+      "AIXBTUSDT",
+      "AKEUSDT",
+      "AKTUSDT",
+      "ALCHUSDT",
+      "ALGOUSDT",
+      "ALICEUSDT",
+      "ALPINEUSDT",
+      "ALTUSDT",
+      "ANIMEUSDT",
+      "ANKRUSDT",
+      "APEUSDT",
+      "API3USDT",
+      "APRUSDT",
+      "APTUSDT",
+      "ARBUSDT",
+      "ARCUSDT",
+      "ARIAUSDT",
+      "ARKMUSDT",
+      "ARKUSDT",
+      "ARPAUSDT",
+      "ARUSDT",
+      "ASRUSDT",
+      "ASTERUSDT",
+      "ASTRUSDT",
+      "ATHUSDT",
+      "ATOMUSDT",
+      "ATUSDT",
+      "AUCTIONUSDT",
+      "AUSDT",
+      "AVAAIUSDT",
+      "AVAUSDT",
+      "AVAXUSDT",
+      "AVNTUSDT",
+      "AWEUSDT",
+      "AXLUSDT",
+      "AXSUSDT",
+      "AZTECUSDT",
+      "B2USDT",
+      "BABYUSDT",
+      "BANANAS31USDT",
+      "BANANAUSDT",
+      "BANDUSDT",
+      "BANKUSDT",
+      "BANUSDT",
+      "BARDUSDT",
+      "BASUSDT",
+      "BATUSDT",
+      "BBUSDT",
+      "BCHUSDT",
+      "BEAMXUSDT",
+      "BEATUSDT",
+      "BELUSDT",
+      "BERAUSDT",
+      "BICOUSDT",
+      "BIGTIMEUSDT",
+      "BIOUSDT",
+      "BIRBUSDT",
+      "BLESSUSDT",
+      "BLURUSDT",
+      "BMTUSDT",
+      "BNBUSDT",
+      "BNTUSDT",
+      "BOMEUSDT",
+      "BRETTUSDT",
+      "BREVUSDT",
+      "BROCCOLI714USDT",
+      "BROCCOLIF3BUSDT",
+      "BRUSDT",
+      "BSBUSDT",
+      "BSVUSDT",
+      "BTCUSDT",
+      "BTRUSDT",
+      "BULLAUSDT",
+      "BUSDT",
+      "C98USDT",
+      "CAKEUSDT",
+      "CARVUSDT",
+      "CATIUSDT",
+      "CCUSDT",
+      "CELOUSDT",
+      "CELRUSDT",
+      "CETUSUSDT",
+      "CFXUSDT",
+      "CGPTUSDT",
+      "CHILLGUYUSDT",
+      "CHRUSDT",
+      "CHZUSDT",
+      "CKBUSDT",
+      "CLANKERUSDT",
+      "COAIUSDT",
+      "COLLECTUSDT",
+      "COMPUSDT",
+      "COOKIEUSDT",
+      "COTIUSDT",
+      "COWUSDT",
+      "CROSSUSDT",
+      "CRVUSDT",
+      "CTSIUSDT",
+      "CUSDT",
+      "CYBERUSDT",
+      "CYSUSDT",
+      "DASHUSDT",
+      "DEEPUSDT",
+      "DEXEUSDT",
+      "DIAUSDT",
+      "DODOXUSDT",
+      "DOGEUSDT",
+      "DOGSUSDT",
+      "DOLOUSDT",
+      "DOODUSDT",
+      "DOTUSDT",
+      "DRIFTUSDT",
+      "DUSKUSDT",
+      "DYDXUSDT",
+      "DYMUSDT",
+      "EDUUSDT",
+      "EGLDUSDT",
+      "EIGENUSDT",
+      "ENAUSDT",
+      "ENJUSDT",
+      "ENSUSDT",
+      "EPICUSDT",
+      "ERAUSDT",
+      "ESPORTSUSDT",
+      "ESPUSDT",
+      "ETCUSDT",
+      "ETHFIUSDT",
+      "ETHUSDT",
+      "ETHWUSDT",
+      "EULUSDT",
+      "FARTCOINUSDT",
+      "FETUSDT",
+      "FHEUSDT",
+      "FIDAUSDT",
+      "FIGHTUSDT",
+      "FILUSDT",
+      "FLOCKUSDT",
+      "FLOWUSDT",
+      "FLUIDUSDT",
+      "FLUXUSDT",
+      "FOGOUSDT",
+      "FORMUSDT",
+      "FRAXUSDT",
+      "FUSDT",
+      "GALAUSDT",
+      "GASUSDT",
+      "GIGGLEUSDT",
+      "GLMUSDT",
+      "GMTUSDT",
+      "GMXUSDT",
+      "GOATUSDT",
+      "GPSUSDT",
+      "GRASSUSDT",
+      "GRIFFAINUSDT",
+      "GRTUSDT",
+      "GTCUSDT",
+      "GUAUSDT",
+      "GUNUSDT",
+      "GUSDT",
+      "GWEIUSDT",
+      "HAEDALUSDT",
+      "HANAUSDT",
+      "HBARUSDT",
+      "HEIUSDT",
+      "HEMIUSDT",
+      "HIVEUSDT",
+      "HMSTRUSDT",
+      "HOLOUSDT",
+      "HOMEUSDT",
+      "HOTUSDT",
+      "HUMAUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "HYPEUSDT",
+      "ICNTUSDT",
+      "IDOLUSDT",
+      "IDUSDT",
+      "ILVUSDT",
+      "IMXUSDT",
+      "INITUSDT",
+      "INJUSDT",
+      "INUSDT",
+      "INXUSDT",
+      "IOSTUSDT",
+      "IOTAUSDT",
+      "IOTXUSDT",
+      "IOUSDT",
+      "JASMYUSDT",
+      "JCTUSDT",
+      "JELLYJELLYUSDT",
+      "JOEUSDT",
+      "JSTUSDT",
+      "JTOUSDT",
+      "JUPUSDT",
+      "KAIAUSDT",
+      "KAITOUSDT",
+      "KASUSDT",
+      "KAVAUSDT",
+      "KERNELUSDT",
+      "KITEUSDT",
+      "KMNOUSDT",
+      "KNCUSDT",
+      "KOMAUSDT",
+      "KSMUSDT",
+      "LABUSDT",
+      "LAUSDT",
+      "LAYERUSDT",
+      "LDOUSDT",
+      "LIGHTUSDT",
+      "LINEAUSDT",
+      "LINKUSDT",
+      "LISTAUSDT",
+      "LPTUSDT",
+      "LQTYUSDT",
+      "LSKUSDT",
+      "LTCUSDT",
+      "LUMIAUSDT",
+      "LUNA2USDT",
+      "MAGICUSDT",
+      "MAGMAUSDT",
+      "MANAUSDT",
+      "MANTAUSDT",
+      "MASKUSDT",
+      "MAVUSDT",
+      "MEGAUSDT",
+      "MELANIAUSDT",
+      "MEMEUSDT",
+      "MERLUSDT",
+      "METISUSDT",
+      "METUSDT",
+      "MEUSDT",
+      "MEWUSDT",
+      "MINAUSDT",
+      "MIRAUSDT",
+      "MITOUSDT",
+      "MOCAUSDT",
+      "MONUSDT",
+      "MOODENGUSDT",
+      "MORPHOUSDT",
+      "MOVEUSDT",
+      "MOVRUSDT",
+      "MTLUSDT",
+      "MUBARAKUSDT",
+      "MUSDT",
+      "MYXUSDT",
+      "NAORISUSDT",
+      "NEARUSDT",
+      "NEIROUSDT",
+      "NEOUSDT",
+      "NEWTUSDT",
+      "NIGHTUSDT",
+      "NILUSDT",
+      "NMRUSDT",
+      "NOTUSDT",
+      "NXPCUSDT",
+      "OGNUSDT",
+      "OGUSDT",
+      "ONDOUSDT",
+      "ONEUSDT",
+      "ONGUSDT",
+      "ONTUSDT",
+      "ONUSDT",
+      "OPUSDT",
+      "ORCAUSDT",
+      "ORDERUSDT",
+      "ORDIUSDT",
+      "PARTIUSDT",
+      "PAXGUSDT",
+      "PENDLEUSDT",
+      "PENGUUSDT",
+      "PEOPLEUSDT",
+      "PHAUSDT",
+      "PIPPINUSDT",
+      "PIXELUSDT",
+      "PLAYUSDT",
+      "PLUMEUSDT",
+      "PNUTUSDT",
+      "POLUSDT",
+      "POLYXUSDT",
+      "POPCATUSDT",
+      "PORTALUSDT",
+      "POWERUSDT",
+      "POWRUSDT",
+      "PROMUSDT",
+      "PROVEUSDT",
+      "PTBUSDT",
+      "PUNDIXUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "QTUMUSDT",
+      "QUSDT",
+      "RAREUSDT",
+      "RAVEUSDT",
+      "RAYSOLUSDT",
+      "REDUSDT",
+      "RENDERUSDT",
+      "RESOLVUSDT",
+      "REZUSDT",
+      "RIFUSDT",
+      "RIVERUSDT",
+      "RLCUSDT",
+      "RONINUSDT",
+      "ROSEUSDT",
+      "RPLUSDT",
+      "RSRUSDT",
+      "RUNEUSDT",
+      "RVNUSDT",
+      "SAFEUSDT",
+      "SAGAUSDT",
+      "SAHARAUSDT",
+      "SANDUSDT",
+      "SANTOSUSDT",
+      "SAPIENUSDT",
+      "SCRUSDT",
+      "SEIUSDT",
+      "SENTUSDT",
+      "SFPUSDT",
+      "SHELLUSDT",
+      "SIGNUSDT",
+      "SIRENUSDT",
+      "SKLUSDT",
+      "SKRUSDT",
+      "SKYAIUSDT",
+      "SKYUSDT",
+      "SLPUSDT",
+      "SNXUSDT",
+      "SOLUSDT",
+      "SOLVUSDT",
+      "SONICUSDT",
+      "SOONUSDT",
+      "SOPHUSDT",
+      "SPACEUSDT",
+      "SPELLUSDT",
+      "SPKUSDT",
+      "SPORTFUNUSDT",
+      "SPXUSDT",
+      "SQDUSDT",
+      "SSVUSDT",
+      "STABLEUSDT",
+      "STBLUSDT",
+      "STEEMUSDT",
+      "STOUSDT",
+      "STRKUSDT",
+      "STXUSDT",
+      "SUIUSDT",
+      "SUNUSDT",
+      "SUPERUSDT",
+      "SUSDT",
+      "SUSHIUSDT",
+      "SWARMSUSDT",
+      "SXTUSDT",
+      "SYNUSDT",
+      "SYRUPUSDT",
+      "TACUSDT",
+      "TAGUSDT",
+      "TAIKOUSDT",
+      "TAKEUSDT",
+      "TAOUSDT",
+      "TAUSDT",
+      "THETAUSDT",
+      "THEUSDT",
+      "TIAUSDT",
+      "TNSRUSDT",
+      "TOSHIUSDT",
+      "TOWNSUSDT",
+      "TRADOORUSDT",
+      "TRBUSDT",
+      "TREEUSDT",
+      "TRIAUSDT",
+      "TRUMPUSDT",
+      "TRXUSDT",
+      "TSTUSDT",
+      "TURBOUSDT",
+      "TUSDT",
+      "TUTUSDT",
+      "TWTUSDT",
+      "UBUSDT",
+      "UMAUSDT",
+      "UNIUSDT",
+      "USELESSUSDT",
+      "USTCUSDT",
+      "USUALUSDT",
+      "USUSDT",
+      "VANAUSDT",
+      "VELODROMEUSDT",
+      "VELVETUSDT",
+      "VETUSDT",
+      "VIRTUALUSDT",
+      "VTHOUSDT",
+      "VVVUSDT",
+      "WALUSDT",
+      "WAXPUSDT",
+      "WCTUSDT",
+      "WETUSDT",
+      "WIFUSDT",
+      "WLDUSDT",
+      "WLFIUSDT",
+      "WOOUSDT",
+      "WUSDT",
+      "XAIUSDT",
+      "XANUSDT",
+      "XLMUSDT",
+      "XMRUSDT",
+      "XNYUSDT",
+      "XPINUSDT",
+      "XPLUSDT",
+      "XRPUSDT",
+      "XTZUSDT",
+      "XVGUSDT",
+      "XVSUSDT",
+      "YBUSDT",
+      "YFIUSDT",
+      "YGGUSDT",
+      "ZAMAUSDT",
+      "ZECUSDT",
+      "ZENUSDT",
+      "ZEREBROUSDT",
+      "ZETAUSDT",
+      "ZILUSDT",
+      "ZKPUSDT",
+      "ZKUSDT",
+      "ZORAUSDT",
+      "ZROUSDT",
+      "ZRXUSDT",
+      "\u5e01\u5b89\u4eba\u751fUSDT",
+      "\u6211\u8e0f\u9a6c\u6765\u4e86USDT",
+      "\u725b\u6765USDT"
+    ],
+    "eligible_for_execution": false,
+    "execution_authority": "NONE",
+    "host_weight_limit": 2400,
+    "membership_sha256": "e635170ca058d55968735dfa9d03a9ded84c58bf45ce98fffdc71cb858f28e60",
+    "orders_enabled": false,
+    "retained_symbols": [],
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorCoverageMembershipV2FullUniverse",
+    "selected_at_ms": 1791237612788,
+    "selection": "ALL_CURRENT_PUBLIC_TRADING_USDT_PERPETUAL",
+    "source_received_at_ms": 1791237503067,
+    "symbol_eligibility": {
+      "0GUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000000MOGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000BONKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000CATUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000CHEEMSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000FLOKIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000LUNCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000PEPEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000RATSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000SATSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000SHIBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1000XECUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1INCHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "1MBABYDOGEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "2ZUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "4USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AAVEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ACEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ACHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ACTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ACUUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ADAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AEROUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AEVOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AGLDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AGTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AIGENSYNUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "AINUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AIOTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AIOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AIXBTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AKEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AKTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ALCHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ALGOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ALICEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ALLOUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ALPINEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ALTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ANIMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ANKRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "APEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "API3USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "APRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "APTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARKMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARPAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ARXUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ASRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ASTERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ASTRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ATHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ATOMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ATUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AUCTIONUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AVAAIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AVAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AVAXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AVNTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AWEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AXLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AXSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "AZTECUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "B2USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BABYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BANANAS31USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BANANAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BANDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BANKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BANUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BARDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BASEDUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "BASUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BATUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BCHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BEAMXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BEATUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BELUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BERAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BICOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BIGTIMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BILLUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "BIOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BIRBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BLESSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BLUAIUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "BLURUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BMTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BNBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BNTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BOMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BRETTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BREVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BROCCOLI714USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BROCCOLIF3BUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BSBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BSVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BTCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BTRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BTWUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "BULLAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "BUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "C98USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CAKEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CAPUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CARVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CATIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CELOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CELRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CETUSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CFGUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CFXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CGPTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CHILLGUYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CHIPUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CHRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CHZUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CKBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CLANKERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CLOUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "COAIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "COLLECTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "COMPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "COOKIEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "COTIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "COWUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CROSSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CRVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CTKUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CTRUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CTSIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CVCUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CVXUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "CYBERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "CYSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DASHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DATAIPUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "DEEPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DEXEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DODOXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DOGEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DOGSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DOLOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DOODUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DOSUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "DOTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DRIFTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DUSKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DYDXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "DYMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "EDENUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "EDGEUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "EDUUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "EGLDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "EIGENUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ELSAUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ENAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ENJUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ENSOUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ENSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "EPICUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ERAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ESPORTSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ESPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ETCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ETHFIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ETHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ETHWUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "EULUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "EVAAUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "FARTCOINUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FETUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FFUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "FHEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FIDAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FIGHTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FILUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FLOCKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FLOWUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FLUIDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FLUXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FOGOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FOLKSUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "FORMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FRAXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "FUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GALAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GASUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GENIUSUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "GIGGLEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GLMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GMTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GMXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GOATUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GPSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GRAMUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "GRASSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GRIFFAINUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GRTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GRVTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "GTCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GUAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GUNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "GWEIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HAEDALUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HANAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HBARUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HEIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HEMIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HIVEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HMSTRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HOLOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HOMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HOTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HUMAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HYPERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "HYPEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ICNTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ICPUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "IDOLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ILVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IMXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "INITUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "INJUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "INUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "INXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IOSTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IOTAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IOTXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "IRYSUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "JASMYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "JCTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "JELLYJELLYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "JOEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "JSTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "JTOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "JUPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KAIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KAITOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KASUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KATUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "KAVAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KERNELUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KGENUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "KITEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KMNOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KNCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KOMAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "KSMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LABUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LAYERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LDOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LIGHTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LINEAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LINKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LISTAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LITUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "LPTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LQTYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LSKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LTCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LUMIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LUNA2USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "LYNUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "MAGICUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MAGMAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MANAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MANTAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MANTRAUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "MARSCOINUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "MASKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MAVIAUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "MAVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MEGAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MELANIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MEMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MERLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "METISUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "METUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MEWUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MINAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MIRAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MITOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MMTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "MOCAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MONUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MOODENGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MORPHOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MOVEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MOVRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MTLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MUBARAKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "MYXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NAORISUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NEARUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NEIROUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NEOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NEWTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NIGHTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NILUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NMRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NOMUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "NOTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "NXPCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "OGNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "OGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ONDOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ONEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ONGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ONTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ONUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "OPENUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "OPGUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "OPNUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "OPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ORCAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ORDERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ORDIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "OUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "PARTIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PAXGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PENDLEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PENGUUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PEOPLEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PHAROSUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "PHAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PIEVERSEUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "PIPPINUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PIXELUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PLAYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PLUMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PNUTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "POLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "POLYXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PONSUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "POPCATUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PORTALUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "POWERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "POWRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PRLUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "PROMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PROVEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PTBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PUMPUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "PUNDIXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "PYTHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "QNTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "QTUMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "QUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RAREUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RAVEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RAYSOLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RECALLUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "REDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RENDERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RESOLVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "REUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "REZUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RIFUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RIVERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RLCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ROBOUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "RONINUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ROSEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RPLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RSRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RUNEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "RVNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SAFEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SAGAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SAHARAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SANDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SANTOSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SAPIENUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SCRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SEIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SENTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SFPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SHELLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SIGNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SIRENUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SKLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SKRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SKYAIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SKYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SLPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SLXUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "SNXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SOLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SOLVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SOMIUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "SONICUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SOONUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SOPHUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SPACEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SPELLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SPKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SPORTFUNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SPXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SQDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SSVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "STABLEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "STARUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "STBLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "STEEMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "STOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "STRKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "STXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SUIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SUNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SUPERUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SUSHIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SWARMSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SXTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SYNUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "SYRUPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TACUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TAGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TAIKOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TAKEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TAOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "THETAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "THEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TLMUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "TNSRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TOSHIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TOWNSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TRADOORUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TRBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TREEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TRIAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TRUMPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TRUSTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "TRUTHUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "TRXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TSTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TURBOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TURTLEUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "TUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TUTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "TWTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "UAIUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "UBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "UMAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "UNIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "USELESSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "USTCUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "USUALUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "USUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VANAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VELODROMEUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VELVETUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VETUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VIRTUALUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VTHOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "VVVUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WALUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WAXPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WCTUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WETUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WIFUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WLDUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WLFIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WOOUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "WUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XAIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XANUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XAUTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "XLMUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XMRUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XNYUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XPINUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XPLUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XRPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XTZUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XVGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "XVSUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "YBUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "YFIUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "YGGUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZAMAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZBTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ZECUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZENUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZEREBROUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZESTUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ZETAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZILUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZKCUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "ZKPUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZKUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZORAUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZROUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "ZRXUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "\u54c8\u57fa\u7c73USDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      },
+      "\u5e01\u5b89\u4eba\u751fUSDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "\u6211\u8e0f\u9a6c\u6765\u4e86USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "\u725b\u6765USDT": {
+        "demo_compatibility": "SUPPORTED",
+        "reason_codes": []
+      },
+      "\u9f99\u867eUSDT": {
+        "demo_compatibility": "UNSUPPORTED",
+        "reason_codes": [
+          "demo_symbol_not_tradeable"
+        ]
+      }
+    },
+    "symbols": [
+      "0GUSDT",
+      "1000000MOGUSDT",
+      "1000BONKUSDT",
+      "1000CATUSDT",
+      "1000CHEEMSUSDT",
+      "1000FLOKIUSDT",
+      "1000LUNCUSDT",
+      "1000PEPEUSDT",
+      "1000RATSUSDT",
+      "1000SATSUSDT",
+      "1000SHIBUSDT",
+      "1000XECUSDT",
+      "1INCHUSDT",
+      "1MBABYDOGEUSDT",
+      "2ZUSDT",
+      "4USDT",
+      "AAVEUSDT",
+      "ACEUSDT",
+      "ACHUSDT",
+      "ACTUSDT",
+      "ACUUSDT",
+      "ADAUSDT",
+      "AEROUSDT",
+      "AEVOUSDT",
+      "AGLDUSDT",
+      "AGTUSDT",
+      "AIAUSDT",
+      "AIGENSYNUSDT",
+      "AINUSDT",
+      "AIOTUSDT",
+      "AIOUSDT",
+      "AIXBTUSDT",
+      "AKEUSDT",
+      "AKTUSDT",
+      "ALCHUSDT",
+      "ALGOUSDT",
+      "ALICEUSDT",
+      "ALLOUSDT",
+      "ALPINEUSDT",
+      "ALTUSDT",
+      "ANIMEUSDT",
+      "ANKRUSDT",
+      "APEUSDT",
+      "API3USDT",
+      "APRUSDT",
+      "APTUSDT",
+      "ARBUSDT",
+      "ARCUSDT",
+      "ARIAUSDT",
+      "ARKMUSDT",
+      "ARKUSDT",
+      "ARPAUSDT",
+      "ARUSDT",
+      "ARXUSDT",
+      "ASRUSDT",
+      "ASTERUSDT",
+      "ASTRUSDT",
+      "ATHUSDT",
+      "ATOMUSDT",
+      "ATUSDT",
+      "AUCTIONUSDT",
+      "AUSDT",
+      "AVAAIUSDT",
+      "AVAUSDT",
+      "AVAXUSDT",
+      "AVNTUSDT",
+      "AWEUSDT",
+      "AXLUSDT",
+      "AXSUSDT",
+      "AZTECUSDT",
+      "B2USDT",
+      "BABYUSDT",
+      "BANANAS31USDT",
+      "BANANAUSDT",
+      "BANDUSDT",
+      "BANKUSDT",
+      "BANUSDT",
+      "BARDUSDT",
+      "BASEDUSDT",
+      "BASUSDT",
+      "BATUSDT",
+      "BBUSDT",
+      "BCHUSDT",
+      "BEAMXUSDT",
+      "BEATUSDT",
+      "BELUSDT",
+      "BERAUSDT",
+      "BICOUSDT",
+      "BIGTIMEUSDT",
+      "BILLUSDT",
+      "BIOUSDT",
+      "BIRBUSDT",
+      "BLESSUSDT",
+      "BLUAIUSDT",
+      "BLURUSDT",
+      "BMTUSDT",
+      "BNBUSDT",
+      "BNTUSDT",
+      "BOMEUSDT",
+      "BRETTUSDT",
+      "BREVUSDT",
+      "BROCCOLI714USDT",
+      "BROCCOLIF3BUSDT",
+      "BRUSDT",
+      "BSBUSDT",
+      "BSVUSDT",
+      "BTCUSDT",
+      "BTRUSDT",
+      "BTWUSDT",
+      "BULLAUSDT",
+      "BUSDT",
+      "C98USDT",
+      "CAKEUSDT",
+      "CAPUSDT",
+      "CARVUSDT",
+      "CATIUSDT",
+      "CCUSDT",
+      "CELOUSDT",
+      "CELRUSDT",
+      "CETUSUSDT",
+      "CFGUSDT",
+      "CFXUSDT",
+      "CGPTUSDT",
+      "CHILLGUYUSDT",
+      "CHIPUSDT",
+      "CHRUSDT",
+      "CHZUSDT",
+      "CKBUSDT",
+      "CLANKERUSDT",
+      "CLOUSDT",
+      "COAIUSDT",
+      "COLLECTUSDT",
+      "COMPUSDT",
+      "COOKIEUSDT",
+      "COTIUSDT",
+      "COWUSDT",
+      "CROSSUSDT",
+      "CRVUSDT",
+      "CTKUSDT",
+      "CTRUSDT",
+      "CTSIUSDT",
+      "CTUSDT",
+      "CUSDT",
+      "CVCUSDT",
+      "CVXUSDT",
+      "CYBERUSDT",
+      "CYSUSDT",
+      "DASHUSDT",
+      "DATAIPUSDT",
+      "DEEPUSDT",
+      "DEXEUSDT",
+      "DIAUSDT",
+      "DODOXUSDT",
+      "DOGEUSDT",
+      "DOGSUSDT",
+      "DOLOUSDT",
+      "DOODUSDT",
+      "DOSUSDT",
+      "DOTUSDT",
+      "DRIFTUSDT",
+      "DUSKUSDT",
+      "DYDXUSDT",
+      "DYMUSDT",
+      "EDENUSDT",
+      "EDGEUSDT",
+      "EDUUSDT",
+      "EGLDUSDT",
+      "EIGENUSDT",
+      "ELSAUSDT",
+      "ENAUSDT",
+      "ENJUSDT",
+      "ENSOUSDT",
+      "ENSUSDT",
+      "EPICUSDT",
+      "ERAUSDT",
+      "ESPORTSUSDT",
+      "ESPUSDT",
+      "ETCUSDT",
+      "ETHFIUSDT",
+      "ETHUSDT",
+      "ETHWUSDT",
+      "EULUSDT",
+      "EVAAUSDT",
+      "FARTCOINUSDT",
+      "FETUSDT",
+      "FFUSDT",
+      "FHEUSDT",
+      "FIDAUSDT",
+      "FIGHTUSDT",
+      "FILUSDT",
+      "FLOCKUSDT",
+      "FLOWUSDT",
+      "FLUIDUSDT",
+      "FLUXUSDT",
+      "FOGOUSDT",
+      "FOLKSUSDT",
+      "FORMUSDT",
+      "FRAXUSDT",
+      "FUSDT",
+      "GALAUSDT",
+      "GASUSDT",
+      "GENIUSUSDT",
+      "GIGGLEUSDT",
+      "GLMUSDT",
+      "GMTUSDT",
+      "GMXUSDT",
+      "GOATUSDT",
+      "GPSUSDT",
+      "GRAMUSDT",
+      "GRASSUSDT",
+      "GRIFFAINUSDT",
+      "GRTUSDT",
+      "GRVTUSDT",
+      "GTCUSDT",
+      "GUAUSDT",
+      "GUNUSDT",
+      "GUSDT",
+      "GWEIUSDT",
+      "HAEDALUSDT",
+      "HANAUSDT",
+      "HBARUSDT",
+      "HEIUSDT",
+      "HEMIUSDT",
+      "HIVEUSDT",
+      "HMSTRUSDT",
+      "HOLOUSDT",
+      "HOMEUSDT",
+      "HOTUSDT",
+      "HUMAUSDT",
+      "HUSDT",
+      "HYPERUSDT",
+      "HYPEUSDT",
+      "ICNTUSDT",
+      "ICPUSDT",
+      "IDOLUSDT",
+      "IDUSDT",
+      "ILVUSDT",
+      "IMXUSDT",
+      "INITUSDT",
+      "INJUSDT",
+      "INUSDT",
+      "INXUSDT",
+      "IOSTUSDT",
+      "IOTAUSDT",
+      "IOTXUSDT",
+      "IOUSDT",
+      "IRYSUSDT",
+      "JASMYUSDT",
+      "JCTUSDT",
+      "JELLYJELLYUSDT",
+      "JOEUSDT",
+      "JSTUSDT",
+      "JTOUSDT",
+      "JUPUSDT",
+      "KAIAUSDT",
+      "KAITOUSDT",
+      "KASUSDT",
+      "KATUSDT",
+      "KAVAUSDT",
+      "KERNELUSDT",
+      "KGENUSDT",
+      "KITEUSDT",
+      "KMNOUSDT",
+      "KNCUSDT",
+      "KOMAUSDT",
+      "KSMUSDT",
+      "LABUSDT",
+      "LAUSDT",
+      "LAYERUSDT",
+      "LDOUSDT",
+      "LIGHTUSDT",
+      "LINEAUSDT",
+      "LINKUSDT",
+      "LISTAUSDT",
+      "LITUSDT",
+      "LPTUSDT",
+      "LQTYUSDT",
+      "LSKUSDT",
+      "LTCUSDT",
+      "LUMIAUSDT",
+      "LUNA2USDT",
+      "LYNUSDT",
+      "MAGICUSDT",
+      "MAGMAUSDT",
+      "MANAUSDT",
+      "MANTAUSDT",
+      "MANTRAUSDT",
+      "MARSCOINUSDT",
+      "MASKUSDT",
+      "MAVIAUSDT",
+      "MAVUSDT",
+      "MEGAUSDT",
+      "MELANIAUSDT",
+      "MEMEUSDT",
+      "MERLUSDT",
+      "METISUSDT",
+      "METUSDT",
+      "MEUSDT",
+      "MEWUSDT",
+      "MINAUSDT",
+      "MIRAUSDT",
+      "MITOUSDT",
+      "MMTUSDT",
+      "MOCAUSDT",
+      "MONUSDT",
+      "MOODENGUSDT",
+      "MORPHOUSDT",
+      "MOVEUSDT",
+      "MOVRUSDT",
+      "MTLUSDT",
+      "MUBARAKUSDT",
+      "MUSDT",
+      "MYXUSDT",
+      "NAORISUSDT",
+      "NEARUSDT",
+      "NEIROUSDT",
+      "NEOUSDT",
+      "NEWTUSDT",
+      "NIGHTUSDT",
+      "NILUSDT",
+      "NMRUSDT",
+      "NOMUSDT",
+      "NOTUSDT",
+      "NXPCUSDT",
+      "OGNUSDT",
+      "OGUSDT",
+      "ONDOUSDT",
+      "ONEUSDT",
+      "ONGUSDT",
+      "ONTUSDT",
+      "ONUSDT",
+      "OPENUSDT",
+      "OPGUSDT",
+      "OPNUSDT",
+      "OPUSDT",
+      "ORCAUSDT",
+      "ORDERUSDT",
+      "ORDIUSDT",
+      "OUSDT",
+      "PARTIUSDT",
+      "PAXGUSDT",
+      "PENDLEUSDT",
+      "PENGUUSDT",
+      "PEOPLEUSDT",
+      "PHAROSUSDT",
+      "PHAUSDT",
+      "PIEVERSEUSDT",
+      "PIPPINUSDT",
+      "PIXELUSDT",
+      "PLAYUSDT",
+      "PLUMEUSDT",
+      "PNUTUSDT",
+      "POLUSDT",
+      "POLYXUSDT",
+      "PONSUSDT",
+      "POPCATUSDT",
+      "PORTALUSDT",
+      "POWERUSDT",
+      "POWRUSDT",
+      "PRLUSDT",
+      "PROMUSDT",
+      "PROVEUSDT",
+      "PTBUSDT",
+      "PUMPUSDT",
+      "PUNDIXUSDT",
+      "PYTHUSDT",
+      "QNTUSDT",
+      "QTUMUSDT",
+      "QUSDT",
+      "RAREUSDT",
+      "RAVEUSDT",
+      "RAYSOLUSDT",
+      "RECALLUSDT",
+      "REDUSDT",
+      "RENDERUSDT",
+      "RESOLVUSDT",
+      "REUSDT",
+      "REZUSDT",
+      "RIFUSDT",
+      "RIVERUSDT",
+      "RLCUSDT",
+      "ROBOUSDT",
+      "RONINUSDT",
+      "ROSEUSDT",
+      "RPLUSDT",
+      "RSRUSDT",
+      "RUNEUSDT",
+      "RVNUSDT",
+      "SAFEUSDT",
+      "SAGAUSDT",
+      "SAHARAUSDT",
+      "SANDUSDT",
+      "SANTOSUSDT",
+      "SAPIENUSDT",
+      "SCRUSDT",
+      "SEIUSDT",
+      "SENTUSDT",
+      "SFPUSDT",
+      "SHELLUSDT",
+      "SIGNUSDT",
+      "SIRENUSDT",
+      "SKLUSDT",
+      "SKRUSDT",
+      "SKYAIUSDT",
+      "SKYUSDT",
+      "SLPUSDT",
+      "SLXUSDT",
+      "SNXUSDT",
+      "SOLUSDT",
+      "SOLVUSDT",
+      "SOMIUSDT",
+      "SONICUSDT",
+      "SOONUSDT",
+      "SOPHUSDT",
+      "SPACEUSDT",
+      "SPELLUSDT",
+      "SPKUSDT",
+      "SPORTFUNUSDT",
+      "SPXUSDT",
+      "SQDUSDT",
+      "SSVUSDT",
+      "STABLEUSDT",
+      "STARUSDT",
+      "STBLUSDT",
+      "STEEMUSDT",
+      "STOUSDT",
+      "STRKUSDT",
+      "STXUSDT",
+      "SUIUSDT",
+      "SUNUSDT",
+      "SUPERUSDT",
+      "SUSDT",
+      "SUSHIUSDT",
+      "SWARMSUSDT",
+      "SXTUSDT",
+      "SYNUSDT",
+      "SYRUPUSDT",
+      "TACUSDT",
+      "TAGUSDT",
+      "TAIKOUSDT",
+      "TAKEUSDT",
+      "TAOUSDT",
+      "TAUSDT",
+      "THETAUSDT",
+      "THEUSDT",
+      "TIAUSDT",
+      "TLMUSDT",
+      "TNSRUSDT",
+      "TOSHIUSDT",
+      "TOWNSUSDT",
+      "TRADOORUSDT",
+      "TRBUSDT",
+      "TREEUSDT",
+      "TRIAUSDT",
+      "TRUMPUSDT",
+      "TRUSTUSDT",
+      "TRUTHUSDT",
+      "TRXUSDT",
+      "TSTUSDT",
+      "TURBOUSDT",
+      "TURTLEUSDT",
+      "TUSDT",
+      "TUTUSDT",
+      "TWTUSDT",
+      "UAIUSDT",
+      "UBUSDT",
+      "UMAUSDT",
+      "UNIUSDT",
+      "USELESSUSDT",
+      "USTCUSDT",
+      "USUALUSDT",
+      "USUSDT",
+      "VANAUSDT",
+      "VELODROMEUSDT",
+      "VELVETUSDT",
+      "VETUSDT",
+      "VIRTUALUSDT",
+      "VTHOUSDT",
+      "VVVUSDT",
+      "WALUSDT",
+      "WAXPUSDT",
+      "WCTUSDT",
+      "WETUSDT",
+      "WIFUSDT",
+      "WLDUSDT",
+      "WLFIUSDT",
+      "WOOUSDT",
+      "WUSDT",
+      "XAIUSDT",
+      "XANUSDT",
+      "XAUTUSDT",
+      "XLMUSDT",
+      "XMRUSDT",
+      "XNYUSDT",
+      "XPINUSDT",
+      "XPLUSDT",
+      "XRPUSDT",
+      "XTZUSDT",
+      "XVGUSDT",
+      "XVSUSDT",
+      "YBUSDT",
+      "YFIUSDT",
+      "YGGUSDT",
+      "ZAMAUSDT",
+      "ZBTUSDT",
+      "ZECUSDT",
+      "ZENUSDT",
+      "ZEREBROUSDT",
+      "ZESTUSDT",
+      "ZETAUSDT",
+      "ZILUSDT",
+      "ZKCUSDT",
+      "ZKPUSDT",
+      "ZKUSDT",
+      "ZORAUSDT",
+      "ZROUSDT",
+      "ZRXUSDT",
+      "\u54c8\u57fa\u7c73USDT",
+      "\u5e01\u5b89\u4eba\u751fUSDT",
+      "\u6211\u8e0f\u9a6c\u6765\u4e86USDT",
+      "\u725b\u6765USDT",
+      "\u9f99\u867eUSDT"
+    ],
+    "universe_sha256": "07a5d06c555d7029874e9b39fd9b586bbe1f19d96063a93a13a0c03300f85e48"
+  },
+  "membership_raw_sha256": "225298be2cabe3a7d39717a33625c1a82501857e522864ac740915b12c61fd30",
+  "missing_patterns": [],
+  "parent_sha256": "6cdcecf9ab700f3f23d1069a6e354619c6f2e5325786c9dc0efc4121fe35ee4c",
+  "runtime_authority": "NONE",
+  "scanned_bytes": 1414946715
+}

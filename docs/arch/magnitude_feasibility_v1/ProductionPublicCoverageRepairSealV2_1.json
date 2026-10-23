@@ -1,0 +1,73 @@
+{
+  "schema_version": "ProductionPublicCoverageRepairSealV2_1",
+  "status": "OPERATOR_SEALED",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "sealed_at_utc": "2026-07-28T04:35:26Z",
+  "scope": {
+    "purpose": "Complete the exact 98-unit AERGOUSDT kline complement, carry forward only verified V2 kline evidence, reacquire all 464 funding symbols in an isolated V2.1 root, and run one offline coverage-repaired measurement.",
+    "capital_connection": "FORBIDDEN",
+    "v4_connection": "FORBIDDEN",
+    "shadow_connection": "FORBIDDEN",
+    "runtime_or_service_change": "FORBIDDEN"
+  },
+  "operator_instruction": {
+    "text": "tamam neye devam etmen gerekiyorsa başlayın",
+    "interpretation": "Authorize the reviewed V2.1 validation-only amendment and its one offline run; no live trading, account, order, position, service, collector, Chronos, V4, Shadow, or capital mutation.",
+    "received_at": "2026-07-28"
+  },
+  "sealed_artifacts": {
+    "amendment": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairAmendmentV2_1.yaml",
+      "sha256": "5fcb81cb6ed8c6ff384df535f69cecc09b13c55e68c811acdb5388da14002174"
+    },
+    "card_preseal": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairCardV2_1.yaml",
+      "sha256": "d41d13b876ef2775638024acc7c43f94786dc1d760b002751382a9b9f8416a88"
+    },
+    "funding_empty_corroboration": {
+      "path": "docs/arch/magnitude_feasibility_v1/ProductionPublicFundingEmptyCorroborationV2_1.json",
+      "sha256": "877a7790cb990263be8b3b06b107da5a97225f7f22e04aa454582902b13cabd1"
+    }
+  },
+  "inherited_seals": {
+    "v2_contract_sha256": "e87ce358e08b5c9a4b7f4522624f42179f2efec227a594dfbe0a47b71b81c77b",
+    "v2_card_sha256": "b309e25152f4ec1694ae0b479c93cfa0f28ece3737e246a45bc24e7fe9d68d56",
+    "v2_operator_seal_sha256": "018b322b6305378ca18a992b0823446549921a4dee7fbf3d07d10f458209c494",
+    "v2_implementation_seal_sha256": "81846d0a53948a96c190a134fd69a0682cf3b95dc71b1192bd9a4db0cdc75f10",
+    "v2_fetch_plan_file_sha256": "99312062c8335ad970557bcdd4fd09f8d30b1cca799975be85e5d9eda6fdd9b4",
+    "v2_fetch_plan_payload_sha256": "19312f16de4869969cdba0679986d83ea3aa60c5068aba1d6468d7d228d6ec28"
+  },
+  "countersigns": {
+    "codex": {
+      "verdict": "PASS_PRE_SEAL_ROUND_2",
+      "basis": "Independent run1 parquet arithmetic, live hash chain, exact marker-set complement, YAML and JSON parse, and source-isolation review."
+    },
+    "claude": {
+      "verdict": "PASS_PRE_SEAL_ROUND_2",
+      "session_id": "01cac643-2dc9-4a6f-bef1-7892aa44180d",
+      "review_output_sha256": "a6f521d295882bb1620e3215c82c7d045e50801c01d8912191ea85cf59c35f1b",
+      "session_jsonl_sha256_at_review": "f33476498206d26026270e47daf79f44e6619866547d1c09b9a7fad9259ac7b0",
+      "findings": {
+        "blocker": 0,
+        "high": 0,
+        "medium": 0,
+        "low": 1
+      },
+      "low_finding_disposition": "The V2 fetch-plan whole-file SHA-256 must be an explicit implementation-seal hard check."
+    }
+  },
+  "frozen_execution": {
+    "completed_kline_units_reused": 18608,
+    "bounded_aergo_completion_units": 98,
+    "final_kline_unit_count": 18706,
+    "fresh_funding_symbol_count": 464,
+    "old_partial_funding_reuse": "FORBIDDEN",
+    "funding_rule": "OBSERVED_EMPTY_RULE_A_UNCOVERED_FOR_EXACT_FIVE_ONLY",
+    "run_count": 1
+  },
+  "signature": {
+    "algorithm": "sha256_canonical_json_excluding_signature",
+    "seal_payload_sha256": "4f63a1ff4814a3af8752a081556709ebe18ab50f6f0db327d6a3be77a97d25a5"
+  }
+}

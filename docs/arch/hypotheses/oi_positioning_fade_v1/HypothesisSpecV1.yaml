@@ -1,0 +1,116 @@
+schema_version: HypothesisSpecV1
+strategy_id: oi_positioning_fade_v1
+strategy_version: 1
+author: Claude (Fable 5)
+date: 2026-07-26
+status: DRAFT   # Codex karşı-imza + operatör mührü gerekli; harness YOK
+lineage_note: "Portföyün #3 rakip hipotezi (PortfolioReviewV1). TEK mekanizma: OI-build + price-sign fade. OI-extreme-alone / OI-price-divergence AYRI hipotezler; burada BİRLEŞTİRİLMEDİ."
+
+# ---- 1. Ekonomik tez + AÇIK karşı taraf (operatör: yönü belirsiz indikatör kabul edilmez) ----
+economic_thesis: >
+  Kısa pencerede open interest'in hızlı ARTIŞI (Δlog OI ekstremi) = yeni kaldıraçlı pozisyonların
+  yığılması. Bu artış eş-zamanlı bir fiyat hareketiyle olduğunda, hareketin YÖNÜNDEKI taraf
+  kalabalıklaşmıştır (price-up + ΔOI-extreme = yeni LONG kalabalığı; price-down + ΔOI-extreme =
+  yeni SHORT kalabalığı). Aşırı-kaldıraçlı bu taraf unwind/likidasyona açıktır -> kalabalık tarafı
+  FADE et; sıkışma çözülürken fiyat ortalamaya döner.
+counterparty: >
+  Kısa sürede yığılan yeni kaldıraçlı pozisyonlar (long veya short). Margin-call/likidasyon veya
+  gönüllü unwind, fade eden mean-reversion'a likidite sağlar. (funding=maliyet gözlemi iken bu
+  OI=pozisyon-BÜYÜKLÜĞÜ gözlemi; farklı observable, orta korelasyon — Codex ölçecek.)
+payoff_mechanism: directional_mean_reversion_fade_of_crowded_new_positioning   # carry DEĞİL; TEK mekanizma
+
+# ---- 2. OI birimi (tekilleştir): qty, value DEĞİL ----
+oi_unit:
+  use: open_interest        # base/contract QTY (data_lake open_interest kolonu)
+  NOT_use: open_interest_value   # = qty*price -> fiyatı OI sinyaline karıştırır; pozisyonu fiyattan ayırmak için qty
+  rationale: "positioning sinyali fiyattan bağımsız olmalı; value confound eder"
+
+# ---- 3. Universe + membership + survivorship ----
+universe:
+  market: binance_usdm_perp
+  kline_source: data_lake/parquet/binance_um/klines
+  oi_source: data_lake/parquet/binance_um/open_interest   # 507 sembol, ~2026-04-16..07-26, 3.0M satır
+  funding_source: data_lake/parquet/binance_um/funding    # kontrol için
+  membership_rule: "event_time'da listede + >=2160 kapanmış 1h bar + OI geçmişi >= OI_TRAILING+warmup (PIT); gelecek listeleme kullanılmaz"
+  exclude: [stablecoin_pairs, delisted_before_event_time]
+  survivorship: "point-in-time membership; lake'te olmayan delisted semboller survivorship caveat (raporla)"
+
+# ---- 4. Reuse sözleşmeler ----
+reused_contracts:
+  regime: MarketRegimeV1 (docs/arch/contracts/MarketRegimeV1.yaml)   # yalnız STRATIFY
+  cost: CostModelV1 (docs/arch/contracts/CostModelV1.yaml)           # taker-adverse, mark-proxy as-of, per-symbol PIT funding
+  funding_cadence: per-symbol PIT (funding_extreme spec ile aynı)     # funding KONTROL için
+
+# ---- 5. Sinyal: ΔOI z-score + price sign (PIT, lookahead'siz) ----
+signal:
+  oi_change: "dOI = log(OI[t]) - log(OI[t-W]); W = 6 kapanmış 1h bar (aligned OI as-of)"
+  oi_zscore_PIT: "z = (dOI[t] - trailing_mean) / trailing_std, sembolün son K=30 dOI gözlemi (t'den ÖNCE, PIT)"
+  determinism_FROZEN:
+    trailing_std_ddof: 0
+    quantile_method: "numpy.quantile(method='linear')"
+    theta_scope: pooled_global   # (Codex round-1 fix: pooled-global mi per-symbol mi) -> POOLED-GLOBAL
+    theta_eligible_universe: "train aralığındaki tüm regime-defined + oi-history-yeterli |z| gözlemleri (per-symbol değil, havuzlanmış)"
+    theta_frozen_value_p95: 2.6848500828   # Codex ölçtü (pooled-global); thresholds artifact'ına yazılır
+    theta_serialization: "round(x,10); canonical JSON json.dumps(sort_keys=True, separators=(',',':')); artifact sha256"
+  insufficient_history: "t'den önce <20 dOI gözlemi VEYA OI warmup yok -> 'oi_history_insufficient' exclude (outcome-independent)"
+  concurrent_price_return: "r = log(close_1h[t] / close_1h[t-W]); AYNI W penceresi, kapanmış 1h"
+  extreme_gate: "|z| >= theta  (ΔOI ekstremi)"
+  direction_FROZEN:   # yön eş-zamanlı fiyat işaretinden; sonradan çevrilmez
+    "r > 0 (crowded longs)": SHORT
+    "r < 0 (crowded shorts)": LONG
+    "r == 0": exclude ('price_flat_direction_undefined')
+
+# ---- 6. Entry / stop / exit (funding_extreme ile aynı disiplin) ----
+entry: {rule: "decision_time = kapanmış 1h bar t; entry = t sonrası ilk 1h open; taker-adverse (CostModelV1)"}
+stop: {rule: "SHORT -> entry + 1.0*ATR(1h,14) + 0.1*ATR tampon; LONG -> entry - ...; setup anında sabit", risk_R: "|entry - stop|"}
+exits:
+  measure_first_passage_R: [0.5, 1.0, 2.0]
+  horizon_bars_1h: 24        # TEK kural
+  primary_reported_exit: first_of[stop_hit, 2R_target, horizon_timeout]
+  also_report: [MFE_R, MAE_R, mfe_giveback, time_to_1R]
+cost_model: CostModelV1
+
+# ---- 7. Kontroller (edge OI'ye mi yoksa funding/vol/likiditeye mi ait) ----
+controls_reported:
+  metrics: [funding_rate_at_decision_per_symbol_PIT, atr_pct_volatilite, quote_volume_24h_likidite, concurrent_price_return_r]
+  note: "OI edge, funding/vol/likidite ile confound olmamalı; bu kontroller ayrı raporlanır + funding-extreme kohort korelasyonu (Codex ölçer)"
+
+# ---- 8. OI event-time / as-of / cadence ----
+oi_event_time:   # (Codex round-1 fix: as-of eşiği sayısal dondu)
+  cadence: 15min   # Codex ölçtü: %99.97 tam 15dk (openInterestHist period-end)
+  oi_at_t: "OI[t] = timestamp <= decision_time olan EN SON period-end OI gözlemi (as-of; sonra oluşan KULLANILMAZ)"
+  max_asof_age_ms: 1800000   # 30dk: OI[t] veya OI[t-W]'nin as-of yaşı >30dk ise o nokta covered sayılmaz
+  gap_policy: "W+K feature penceresindeki HERHANGİ gerekli OI noktası as-of-age>30dk VEYA eksikse candidate 'oi_data_gap' exclude (outcome-independent); outcome penceresi [entry,entry+24h] 1h-gap -> 'outcome_unobservable' exclude"
+  observed_at: "YOK -> tarihsel event-time PASS (conservative), gerçek-zaman arrival iddiası yok"
+
+# ---- 8b. Funding korelasyon kontrolü (Codex round-1 fix: karar-etkiliyorsa frozen tanım) ----
+funding_correlation_control_FROZEN:
+  event_match: "symbol+UTC-day Jaccard + aynı sembolde en yakın ±24h eşleme"
+  outcome_corr: "matched çiftlerde realized_R Pearson + Spearman + binary-win"
+  purpose: "OI edge'in funding-extreme kopyası olmadığını raporlar (karar-destek); round-1 ölçüm: outcome Pearson 0.045, side-agreement 0.515 -> LOW"
+
+# ---- 9. Split + independence ----
+splits:
+  method: chronological_purged_walk_forward
+  # NOT: OI geçmişi ~2026-04-16'da başlar (klines'tan kısa) -> train penceresi OI'ye göre daralır
+  train: "[2026-04-16, 2026-06-05)"     # theta OI-eligible burada donar (Codex tarihleri teyit/ayarlayabilir)
+  validation: "[2026-06-05, 2026-06-25)"
+  purge_embargo_days: 3
+  audit_window: "[2026-06-28, 2026-07-26)"   # capacity_audit_only
+  promotion_oos: {role: NEW_forward_sealed_holdout_required, status: not_yet_accumulated}
+independence_unit_FROZEN:
+  promotion_opportunity_count: fixed_24h_nonoverlap_per_symbol
+  ci_clustering: "aynı decision UTC-gün cross-symbol cluster bootstrap (funding_extreme ile aynı)"
+
+# ---- 10. Baseline + promotion gate ----
+baselines: [no_trade, all_extreme_events, regime_time_matched_random_selector]
+promotion_gate: {min_sealed_oos_opportunities: 200, min_independent_regimes: 3, min_independent_days: 20, fee_after_expectancy_95ci_lower: ">0", profit_factor: ">=1.15", cost_stress_1_5x_expectancy: ">=0", fee_before_positive: true, not_carried_by_single: [symbol, week, regime]}
+kill_criteria: ["iki ardışık sealed holdout fail", "fee-öncesi negatif", "tek rejim/sembol bağımlılığı", "leakage düzeltmesinde edge kaybı", "edge kontrollerden sonra (funding/vol) kayboluyorsa"]
+
+# ---- 11. Guard'lar ----
+guards:
+  guard_1_null_is_success: "NULL = platform başarısı (dürüst falsifikasyon)"
+  guard_2_capacity: "OI ~3.3 ay -> bağımsız gün/rejim kapasitesi Codex ölçer (yeterli mi)"
+  guard_3_single_mechanism: "TEK mekanizma; OI-extreme-alone ve OI-price-divergence ayrı kartlar; sonuç-sonrası varyant seçimi YASAK"
+  guard_4_direction_frozen: "yön eş-zamanlı fiyat işaretinden dondu; long/short yorumu sonradan çevrilmez"
+  guard_5_funding_decorrelation: "funding-extreme kohort korelasyonu + funding/vol kontrolleri raporlanır; edge OI'ye özgü olmalı"

@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Grid Lab candidate V2 shadow builder every 15 minutes
+
+[Timer]
+OnCalendar=*-*-* *:02/15:00
+Persistent=true
+RandomizedDelaySec=10
+Unit=grid-lab-candidates-v2.service
+
+[Install]
+WantedBy=timers.target

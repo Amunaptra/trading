@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Collector UI{% endblock %}
+{% block content %}
+<section class="section">
+  <div class="section-head">
+    <h1>WS Collector</h1>
+    <button class="btn" onclick="loadCollector()">Yenile</button>
+  </div>
+  <div class="grid" id="collectorCards"></div>
+</section>
+<section class="section">
+  <div class="section-head">
+    <h2>Freshness</h2>
+    <span class="mini" id="freshInfo"></span>
+  </div>
+  <div class="filters">
+    <input id="search" placeholder="Sembol ara" />
+    <select id="tf"><option value="">TF: Hepsi</option><option>5m</option><option>15m</option><option>1h</option><option>4h</option></select>
+    <select id="only"><option value="">Durum: Hepsi</option><option value="fresh">Fresh</option><option value="stale">Stale</option></select>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Symbol</th><th>TF</th><th>Status</th><th>Msg Age</th><th>Bar Elapsed</th><th>Close</th><th>Volume</th></tr></thead>
+      <tbody id="freshRows"></tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="/static/app.js"></script>
+<script>
+["search","tf","only"].forEach(id => setTimeout(() => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener("input", renderCollector);
+}, 0));
+loadCollector();
+setInterval(loadCollector, 5000);
+</script>
+{% endblock %}

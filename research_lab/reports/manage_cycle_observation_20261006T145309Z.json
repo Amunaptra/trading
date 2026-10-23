@@ -1,0 +1,3453 @@
+{
+  "started_at": "2026-10-06T14:53:09.869300+00:00",
+  "completed_at": "2026-10-06T14:59:09.870497+00:00",
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "samples": [
+    {
+      "at_utc": "2026-10-06T14:53:09.869419+00:00",
+      "phase": 189,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.033,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 43.861,
+        "updated_at": "2026-10-06T14:52:26.012227+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.473,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:11.870583+00:00",
+      "phase": 191,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.034,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 0.439,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.395,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:13.871731+00:00",
+      "phase": 193,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.036,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 2.44,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.332,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:15.872769+00:00",
+      "phase": 195,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.037,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 4.441,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.257,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:17.873607+00:00",
+      "phase": 197,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.037,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 6.442,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.178,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:19.874731+00:00",
+      "phase": 199,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.039,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 8.443,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.115,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:21.875979+00:00",
+      "phase": 201,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.04,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 10.444,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.06,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:23.876705+00:00",
+      "phase": 203,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.041,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 12.445,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.017,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:25.877943+00:00",
+      "phase": 205,
+      "lifecycle_reconcile": {
+        "age_seconds": 23.042,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 14.446,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.958,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:27.879248+00:00",
+      "phase": 207,
+      "lifecycle_reconcile": {
+        "age_seconds": 25.043,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 16.447,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.887,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:29.880398+00:00",
+      "phase": 209,
+      "lifecycle_reconcile": {
+        "age_seconds": 27.044,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 18.448,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.765,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:31.881374+00:00",
+      "phase": 211,
+      "lifecycle_reconcile": {
+        "age_seconds": 29.045,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 20.449,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.717,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:33.882558+00:00",
+      "phase": 213,
+      "lifecycle_reconcile": {
+        "age_seconds": 31.046,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 22.45,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.667,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:35.888937+00:00",
+      "phase": 215,
+      "lifecycle_reconcile": {
+        "age_seconds": 33.053,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 24.457,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.617,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:37.890100+00:00",
+      "phase": 217,
+      "lifecycle_reconcile": {
+        "age_seconds": 35.054,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 26.458,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.542,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:39.891420+00:00",
+      "phase": 219,
+      "lifecycle_reconcile": {
+        "age_seconds": 37.055,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 28.459,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.484,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:41.892285+00:00",
+      "phase": 221,
+      "lifecycle_reconcile": {
+        "age_seconds": 39.056,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 30.46,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.413,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:43.893374+00:00",
+      "phase": 223,
+      "lifecycle_reconcile": {
+        "age_seconds": 41.057,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 32.461,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.342,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:45.894686+00:00",
+      "phase": 225,
+      "lifecycle_reconcile": {
+        "age_seconds": 43.059,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 34.463,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.291,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:47.895860+00:00",
+      "phase": 227,
+      "lifecycle_reconcile": {
+        "age_seconds": 45.06,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 36.464,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.248,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:49.897024+00:00",
+      "phase": 229,
+      "lifecycle_reconcile": {
+        "age_seconds": 47.061,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 38.465,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.217,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:51.898154+00:00",
+      "phase": 231,
+      "lifecycle_reconcile": {
+        "age_seconds": 49.062,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 40.466,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.158,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:53.899457+00:00",
+      "phase": 233,
+      "lifecycle_reconcile": {
+        "age_seconds": 51.063,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 42.467,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.108,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:55.900787+00:00",
+      "phase": 235,
+      "lifecycle_reconcile": {
+        "age_seconds": 53.065,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 44.469,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.041,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:57.902165+00:00",
+      "phase": 237,
+      "lifecycle_reconcile": {
+        "age_seconds": 55.066,
+        "updated_at": "2026-10-06T14:53:02.840433+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 46.47,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.011,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:53:59.903404+00:00",
+      "phase": 239,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.78,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 48.471,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.968,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:01.904758+00:00",
+      "phase": 241,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.781,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 50.473,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.913,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:03.906134+00:00",
+      "phase": 243,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.783,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 52.474,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.519,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:05.907529+00:00",
+      "phase": 245,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.784,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 54.475,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.456,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:07.909012+00:00",
+      "phase": 247,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.785,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 56.477,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.365,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:09.910096+00:00",
+      "phase": 249,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.786,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 58.478,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.231,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:11.911018+00:00",
+      "phase": 251,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.787,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 60.479,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.176,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:13.911895+00:00",
+      "phase": 253,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.788,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 62.48,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.328,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:15.912931+00:00",
+      "phase": 255,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.789,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 64.481,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.261,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:17.914151+00:00",
+      "phase": 257,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.791,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 66.482,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.219,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:19.914964+00:00",
+      "phase": 259,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.791,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 68.483,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.052,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:21.916235+00:00",
+      "phase": 261,
+      "lifecycle_reconcile": {
+        "age_seconds": 22.793,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 70.484,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.029,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:23.917386+00:00",
+      "phase": 263,
+      "lifecycle_reconcile": {
+        "age_seconds": 24.794,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 72.485,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.982,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:25.918571+00:00",
+      "phase": 265,
+      "lifecycle_reconcile": {
+        "age_seconds": 26.795,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 74.487,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.091,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:27.919657+00:00",
+      "phase": 267,
+      "lifecycle_reconcile": {
+        "age_seconds": 28.796,
+        "updated_at": "2026-10-06T14:53:59.121374+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 76.488,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.06,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:29.920741+00:00",
+      "phase": 269,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.293,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 78.489,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.845,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:31.921945+00:00",
+      "phase": 271,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.295,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 80.49,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.803,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:33.926487+00:00",
+      "phase": 273,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.299,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 82.494,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.735,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:35.927643+00:00",
+      "phase": 275,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.3,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 84.496,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.712,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:37.928838+00:00",
+      "phase": 277,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.302,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 86.497,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.85,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:39.929988+00:00",
+      "phase": 279,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.303,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 88.498,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.807,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:41.931138+00:00",
+      "phase": 281,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.304,
+        "updated_at": "2026-10-06T14:54:29.626154+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 90.499,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.764,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:43.932304+00:00",
+      "phase": 283,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.653,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 92.5,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.717,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:45.933295+00:00",
+      "phase": 285,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.654,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 94.501,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.626,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:47.934335+00:00",
+      "phase": 287,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.655,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 96.502,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.503,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:49.935296+00:00",
+      "phase": 289,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.656,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 98.503,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.324,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:51.938357+00:00",
+      "phase": 291,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.659,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 100.506,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.191,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:53.940795+00:00",
+      "phase": 293,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.662,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 102.509,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.046,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:55.941930+00:00",
+      "phase": 295,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.663,
+        "updated_at": "2026-10-06T14:54:43.278684+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 104.51,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.007,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:57.943006+00:00",
+      "phase": 297,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.008,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 106.511,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.92,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:54:59.943768+00:00",
+      "phase": 299,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.009,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 108.512,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.825,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:01.945074+00:00",
+      "phase": 1,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.01,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 110.513,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.746,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:03.946280+00:00",
+      "phase": 3,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.011,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 112.514,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.631,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:05.947046+00:00",
+      "phase": 5,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.012,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 114.515,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.456,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:07.947795+00:00",
+      "phase": 7,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.013,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 116.516,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.353,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:09.948904+00:00",
+      "phase": 9,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.014,
+        "updated_at": "2026-10-06T14:54:56.934846+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 118.517,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.258,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:11.949687+00:00",
+      "phase": 11,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.379,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 120.518,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.155,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:13.950805+00:00",
+      "phase": 13,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.38,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 122.519,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.06,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:15.952201+00:00",
+      "phase": 15,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.381,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 124.52,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.013,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:17.953029+00:00",
+      "phase": 17,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.382,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 126.521,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.35,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:19.954285+00:00",
+      "phase": 19,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.383,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 128.522,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.299,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:21.955581+00:00",
+      "phase": 21,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.385,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 130.524,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.249,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:23.956867+00:00",
+      "phase": 23,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.386,
+        "updated_at": "2026-10-06T14:55:10.570818+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 132.525,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.19,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:25.957805+00:00",
+      "phase": 25,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.691,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 134.526,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.127,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:27.958930+00:00",
+      "phase": 27,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.692,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 136.527,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.068,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:29.959897+00:00",
+      "phase": 29,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.693,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 138.528,
+        "updated_at": "2026-10-06T14:53:11.435306+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.017,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:31.960802+00:00",
+      "phase": 31,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.694,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 0.31,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.958,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:33.962044+00:00",
+      "phase": 33,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.695,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 2.311,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.863,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:35.963168+00:00",
+      "phase": 35,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.696,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 4.312,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.781,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:37.964242+00:00",
+      "phase": 37,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.697,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 6.314,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.082,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:39.965377+00:00",
+      "phase": 39,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.699,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 8.315,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.035,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:41.966686+00:00",
+      "phase": 41,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.7,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 10.316,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.012,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:43.967451+00:00",
+      "phase": 43,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.701,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 12.317,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.965,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:45.968553+00:00",
+      "phase": 45,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.702,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 14.318,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.918,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:47.969961+00:00",
+      "phase": 47,
+      "lifecycle_reconcile": {
+        "age_seconds": 23.703,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 16.319,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.839,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:49.971228+00:00",
+      "phase": 49,
+      "lifecycle_reconcile": {
+        "age_seconds": 25.704,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 18.321,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.785,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:51.972494+00:00",
+      "phase": 51,
+      "lifecycle_reconcile": {
+        "age_seconds": 27.706,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 20.322,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.718,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:53.973406+00:00",
+      "phase": 53,
+      "lifecycle_reconcile": {
+        "age_seconds": 29.707,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 22.323,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.647,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:55.974625+00:00",
+      "phase": 55,
+      "lifecycle_reconcile": {
+        "age_seconds": 31.708,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 24.324,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.584,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:57.975857+00:00",
+      "phase": 57,
+      "lifecycle_reconcile": {
+        "age_seconds": 33.709,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 26.325,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.525,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:55:59.976689+00:00",
+      "phase": 59,
+      "lifecycle_reconcile": {
+        "age_seconds": 35.71,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 28.326,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.498,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:01.977934+00:00",
+      "phase": 61,
+      "lifecycle_reconcile": {
+        "age_seconds": 37.711,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 30.327,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.444,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:03.979218+00:00",
+      "phase": 63,
+      "lifecycle_reconcile": {
+        "age_seconds": 39.712,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 32.329,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.401,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:05.980394+00:00",
+      "phase": 65,
+      "lifecycle_reconcile": {
+        "age_seconds": 41.714,
+        "updated_at": "2026-10-06T14:55:24.267664+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 34.33,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.346,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:07.981591+00:00",
+      "phase": 67,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.247,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 36.331,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.283,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:09.982889+00:00",
+      "phase": 69,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.249,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 38.332,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.225,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:11.984049+00:00",
+      "phase": 71,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.25,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 40.333,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.154,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:13.985291+00:00",
+      "phase": 73,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.251,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 42.335,
+        "updated_at": "2026-10-06T14:55:31.654333+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.067,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:15.986502+00:00",
+      "phase": 75,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.252,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 0.688,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.04,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:17.987848+00:00",
+      "phase": 77,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.254,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 2.69,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.978,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:19.988918+00:00",
+      "phase": 79,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.255,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 4.691,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.955,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:21.990418+00:00",
+      "phase": 81,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.256,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 6.692,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.94,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:23.992179+00:00",
+      "phase": 83,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.258,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 8.694,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.846,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:25.993542+00:00",
+      "phase": 85,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.259,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 10.695,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.799,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:27.994673+00:00",
+      "phase": 87,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.26,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 12.696,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.749,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:29.996261+00:00",
+      "phase": 89,
+      "lifecycle_reconcile": {
+        "age_seconds": 22.262,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 14.698,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.674,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:31.997302+00:00",
+      "phase": 91,
+      "lifecycle_reconcile": {
+        "age_seconds": 24.263,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 16.699,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.643,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:33.998095+00:00",
+      "phase": 93,
+      "lifecycle_reconcile": {
+        "age_seconds": 26.264,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 18.7,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.972,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:35.999030+00:00",
+      "phase": 95,
+      "lifecycle_reconcile": {
+        "age_seconds": 28.265,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 20.701,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.909,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:38.000044+00:00",
+      "phase": 98,
+      "lifecycle_reconcile": {
+        "age_seconds": 30.266,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 22.702,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.858,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:40.001373+00:00",
+      "phase": 100,
+      "lifecycle_reconcile": {
+        "age_seconds": 32.267,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 24.703,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.779,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:42.002133+00:00",
+      "phase": 102,
+      "lifecycle_reconcile": {
+        "age_seconds": 34.268,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 26.704,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.716,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:44.003427+00:00",
+      "phase": 104,
+      "lifecycle_reconcile": {
+        "age_seconds": 36.269,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 28.705,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.625,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:46.004337+00:00",
+      "phase": 106,
+      "lifecycle_reconcile": {
+        "age_seconds": 38.27,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 30.706,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.554,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:48.005084+00:00",
+      "phase": 108,
+      "lifecycle_reconcile": {
+        "age_seconds": 40.271,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 32.707,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.447,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:50.006344+00:00",
+      "phase": 110,
+      "lifecycle_reconcile": {
+        "age_seconds": 42.272,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 34.708,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.38,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:52.010658+00:00",
+      "phase": 112,
+      "lifecycle_reconcile": {
+        "age_seconds": 44.276,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 36.712,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.313,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:54.013287+00:00",
+      "phase": 114,
+      "lifecycle_reconcile": {
+        "age_seconds": 46.279,
+        "updated_at": "2026-10-06T14:56:07.733868+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 38.715,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.259,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:56.014655+00:00",
+      "phase": 116,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.689,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 40.716,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.213,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:56:58.015821+00:00",
+      "phase": 118,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.69,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 42.718,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.15,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:00.016760+00:00",
+      "phase": 120,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.691,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 44.718,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.039,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:02.018229+00:00",
+      "phase": 122,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.692,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 46.72,
+        "updated_at": "2026-10-06T14:56:15.302231+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.996,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:04.019770+00:00",
+      "phase": 124,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.694,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 1.742,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.938,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:06.021268+00:00",
+      "phase": 126,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.695,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 3.743,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.887,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:08.022112+00:00",
+      "phase": 128,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.696,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 5.744,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.852,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:10.022892+00:00",
+      "phase": 130,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.697,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 7.745,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.365,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:12.023946+00:00",
+      "phase": 132,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.698,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 9.746,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.322,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:14.024751+00:00",
+      "phase": 134,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.699,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 11.747,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.263,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:16.025666+00:00",
+      "phase": 136,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.7,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 13.748,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.204,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:18.027031+00:00",
+      "phase": 138,
+      "lifecycle_reconcile": {
+        "age_seconds": 23.701,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 15.749,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.181,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:20.027865+00:00",
+      "phase": 140,
+      "lifecycle_reconcile": {
+        "age_seconds": 25.702,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 17.75,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 2.182,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:22.028793+00:00",
+      "phase": 142,
+      "lifecycle_reconcile": {
+        "age_seconds": 27.703,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 19.751,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.103,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:24.029927+00:00",
+      "phase": 144,
+      "lifecycle_reconcile": {
+        "age_seconds": 29.704,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 21.752,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.9,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:26.031248+00:00",
+      "phase": 146,
+      "lifecycle_reconcile": {
+        "age_seconds": 31.705,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 23.753,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.846,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:28.032508+00:00",
+      "phase": 148,
+      "lifecycle_reconcile": {
+        "age_seconds": 33.707,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 25.755,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.767,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:30.033874+00:00",
+      "phase": 150,
+      "lifecycle_reconcile": {
+        "age_seconds": 35.708,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 27.756,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.668,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:32.035318+00:00",
+      "phase": 152,
+      "lifecycle_reconcile": {
+        "age_seconds": 37.709,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 29.758,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.63,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:34.036047+00:00",
+      "phase": 154,
+      "lifecycle_reconcile": {
+        "age_seconds": 39.71,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 31.758,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.667,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:36.037186+00:00",
+      "phase": 156,
+      "lifecycle_reconcile": {
+        "age_seconds": 41.711,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 33.759,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.58,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:38.038309+00:00",
+      "phase": 158,
+      "lifecycle_reconcile": {
+        "age_seconds": 43.712,
+        "updated_at": "2026-10-06T14:56:54.327430+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 35.76,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.493,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:40.039387+00:00",
+      "phase": 160,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.298,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 37.762,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.314,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:42.040535+00:00",
+      "phase": 162,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.299,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 39.763,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.247,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:44.041624+00:00",
+      "phase": 164,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.3,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 41.764,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.136,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:46.042646+00:00",
+      "phase": 166,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.301,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 43.765,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.061,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:48.043778+00:00",
+      "phase": 168,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.302,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 45.766,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.018,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:50.045082+00:00",
+      "phase": 170,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.304,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 47.767,
+        "updated_at": "2026-10-06T14:57:02.283375+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.92,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:52.046274+00:00",
+      "phase": 172,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.305,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 1.661,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.845,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:54.047310+00:00",
+      "phase": 174,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.306,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 3.662,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.722,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:56.048452+00:00",
+      "phase": 176,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.307,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 5.663,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.235,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:57:58.049727+00:00",
+      "phase": 178,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.308,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 7.664,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.18,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:00.050995+00:00",
+      "phase": 180,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.31,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 9.666,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.05,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:02.052013+00:00",
+      "phase": 182,
+      "lifecycle_reconcile": {
+        "age_seconds": 23.311,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 11.667,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.979,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:04.052794+00:00",
+      "phase": 184,
+      "lifecycle_reconcile": {
+        "age_seconds": 25.311,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 13.667,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.932,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:06.053892+00:00",
+      "phase": 186,
+      "lifecycle_reconcile": {
+        "age_seconds": 27.312,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 15.669,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.793,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:08.054708+00:00",
+      "phase": 188,
+      "lifecycle_reconcile": {
+        "age_seconds": 29.313,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 17.669,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.958,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:10.055500+00:00",
+      "phase": 190,
+      "lifecycle_reconcile": {
+        "age_seconds": 31.314,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 19.67,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.858,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:12.056751+00:00",
+      "phase": 192,
+      "lifecycle_reconcile": {
+        "age_seconds": 33.315,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 21.671,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.768,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:14.057944+00:00",
+      "phase": 194,
+      "lifecycle_reconcile": {
+        "age_seconds": 35.316,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 23.673,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.689,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:16.059247+00:00",
+      "phase": 196,
+      "lifecycle_reconcile": {
+        "age_seconds": 37.318,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 25.674,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.61,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:18.060483+00:00",
+      "phase": 198,
+      "lifecycle_reconcile": {
+        "age_seconds": 39.319,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 27.675,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.587,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:20.061263+00:00",
+      "phase": 200,
+      "lifecycle_reconcile": {
+        "age_seconds": 41.32,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 29.676,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.588,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:22.062228+00:00",
+      "phase": 202,
+      "lifecycle_reconcile": {
+        "age_seconds": 43.321,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 31.677,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.509,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:24.063678+00:00",
+      "phase": 204,
+      "lifecycle_reconcile": {
+        "age_seconds": 45.322,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 33.678,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.467,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:26.064715+00:00",
+      "phase": 206,
+      "lifecycle_reconcile": {
+        "age_seconds": 47.323,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 35.679,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.324,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:28.065819+00:00",
+      "phase": 208,
+      "lifecycle_reconcile": {
+        "age_seconds": 49.324,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 37.68,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.285,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:30.067095+00:00",
+      "phase": 210,
+      "lifecycle_reconcile": {
+        "age_seconds": 51.326,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 39.682,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.426,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:32.068048+00:00",
+      "phase": 212,
+      "lifecycle_reconcile": {
+        "age_seconds": 53.327,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 41.683,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.359,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:34.069218+00:00",
+      "phase": 214,
+      "lifecycle_reconcile": {
+        "age_seconds": 55.328,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 43.684,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.316,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:36.070342+00:00",
+      "phase": 216,
+      "lifecycle_reconcile": {
+        "age_seconds": 57.329,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 45.685,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.201,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:38.071480+00:00",
+      "phase": 218,
+      "lifecycle_reconcile": {
+        "age_seconds": 59.33,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 47.686,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.147,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:40.072769+00:00",
+      "phase": 220,
+      "lifecycle_reconcile": {
+        "age_seconds": 61.331,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 49.687,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.124,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:42.073852+00:00",
+      "phase": 222,
+      "lifecycle_reconcile": {
+        "age_seconds": 63.332,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 51.689,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.033,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:44.074907+00:00",
+      "phase": 224,
+      "lifecycle_reconcile": {
+        "age_seconds": 65.333,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 53.69,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.986,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:46.076023+00:00",
+      "phase": 226,
+      "lifecycle_reconcile": {
+        "age_seconds": 67.335,
+        "updated_at": "2026-10-06T14:57:38.743412+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 55.691,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.907,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:48.077126+00:00",
+      "phase": 228,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.248,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 57.692,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.856,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:50.078338+00:00",
+      "phase": 230,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.25,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 59.693,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.774,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:52.079448+00:00",
+      "phase": 232,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.251,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 61.694,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.739,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:54.082124+00:00",
+      "phase": 234,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.253,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 63.697,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.685,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:56.083333+00:00",
+      "phase": 236,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.255,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 65.698,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.611,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:58:58.084565+00:00",
+      "phase": 238,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.256,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 67.699,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.556,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:59:00.086354+00:00",
+      "phase": 240,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.258,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 69.701,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.482,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:59:02.087168+00:00",
+      "phase": 242,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.258,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 71.702,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.415,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:59:04.088355+00:00",
+      "phase": 244,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.26,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 73.703,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.356,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:59:06.089269+00:00",
+      "phase": 246,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.26,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 75.704,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.309,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:59:08.090526+00:00",
+      "phase": 248,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.262,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 77.705,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.25,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T14:59:09.869414+00:00",
+      "phase": 249,
+      "lifecycle_reconcile": {
+        "age_seconds": 23.041,
+        "updated_at": "2026-10-06T14:58:46.825026+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 79.484,
+        "updated_at": "2026-10-06T14:57:50.388878+00:00",
+        "state": null
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.005,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    }
+  ],
+  "max_age_seconds": {
+    "lifecycle_reconcile": 67.335,
+    "profit_lock_mirror": 138.528,
+    "successor_demo_consumer_v2": 2.182
+  },
+  "overall_goal_complete": false
+}

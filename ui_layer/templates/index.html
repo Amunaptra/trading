@@ -1,0 +1,343 @@
+{% extends "base.html" %}
+{% block title %}Trading Control Hub{% endblock %}
+{% block content %}
+<section class="section hub-hero">
+  <div>
+    <h1>Trading Control Hub</h1>
+    <p class="muted">Execution, research ve collector ekranlari tek noktada.</p>
+  </div>
+  <button class="btn" onclick="loadHub()">Yenile</button>
+</section>
+
+<section class="hub-grid">
+  <a class="hub-card primary" href="{{ links.v4_ui }}" target="_blank">
+    <span class="label">Execution</span>
+    <strong>V4 UI</strong>
+    <span>Canli/demo emir akisi, pozisyonlar, PnL, SL/TP ve telemetry.</span>
+    <em id="v4State">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.v4_decision_lab }}" target="_blank">
+    <span class="label">Execution Intelligence</span>
+    <strong>Decision Lab</strong>
+    <span>Risk karar zinciri, BTC/ETH context ve Shadow-V4 ayrışma raporu.</span>
+    <em>detaylı rapor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.v4_admin }}" target="_blank">
+    <span class="label">Execution</span>
+    <strong>V4 Admin Console</strong>
+    <span>Binance credential, engine bloklari, margin, leverage ve risk ayarlari.</span>
+    <em>sifre korumali</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.shadow_ui }}" target="_blank">
+    <span class="label">Signal Layer</span>
+    <strong>Shadow UI</strong>
+    <span>Ana shadow tracker raporlama, kapananlar, engine performansi.</span>
+    <em id="shadowState">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.research_ui }}" target="_blank">
+    <span class="label">Intelligence</span>
+    <strong>Research UI</strong>
+    <span>Research overlay, policy effectiveness, promotion queue ve LLM rapor alani.</span>
+    <em id="researchState">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.collector_ui }}">
+    <span class="label">Market Data</span>
+    <strong>Collector UI</strong>
+    <span>Symbol/timeframe tazelik durumu ve collector health izleme.</span>
+    <em id="collectorState">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.data_lake_ui }}">
+    <span class="label">Research Lab</span>
+    <strong>Data Lake Lab</strong>
+    <span>JSONL partition mirror, DuckDB smoke raporu ve Parquet örnekleri.</span>
+    <em>read-only lab</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.db_report_lab }}">
+    <span class="label">Migration Lab</span>
+    <strong>DB Report Lab</strong>
+    <span>Legacy raporlar ile DB-backed candidate raporları parity kanıtı için yan yana izlenir.</span>
+    <em>promotion kontrollü</em>
+  </a>
+
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Canli Ozet</h2>
+    <span class="mini" id="hubUpdated">-</span>
+  </div>
+  <div class="grid" id="cards"></div>
+</section>
+
+<section class="section system-health-section">
+  <div class="section-head">
+    <div>
+      <h2>Sistem Sağlığı</h2>
+      <p class="mini">Servisler, timerlar, endpointler ve kritik runtime dosyaları otomatik denetlenir.</p>
+    </div>
+    <button class="btn" onclick="loadSystemHealth()">Yenile</button>
+  </div>
+  <div class="grid" id="systemHealthCards"></div>
+  <div class="health-issues" id="systemHealthIssues">Yükleniyor...</div>
+</section>
+
+<section class="section orchestration-flow-section">
+  <div class="section-head">
+    <div>
+      <h2>Flow Sagligi</h2>
+      <p class="mini">Producer, trigger, input, consumer ve output zinciri. Timer aktif olsa bile akis tikanmasini gosterir.</p>
+    </div>
+    <button class="btn" onclick="loadSystemHealth()">Yenile</button>
+  </div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Flow</th>
+          <th>Path</th>
+          <th>Durum</th>
+          <th>Root Cause</th>
+          <th>Producer</th>
+          <th>Consumer</th>
+          <th>Kanit</th>
+          <th>Fix Hint</th>
+        </tr>
+      </thead>
+      <tbody id="flowHealthRows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section orchestration-activity-section">
+  <div class="section-head">
+    <div>
+      <h2>One-shot Gecmisi</h2>
+      <p class="mini">Kritik zincirlerde son basarili kosu, son skip ve son failure nedeni.</p>
+    </div>
+    <button class="btn" onclick="loadSystemHealth()">Yenile</button>
+  </div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Zincir</th>
+          <th>Durum</th>
+          <th>Son Event</th>
+          <th>Son Success</th>
+          <th>Son Skip</th>
+          <th>Son Failure</th>
+          <th>Not</th>
+        </tr>
+      </thead>
+      <tbody id="oneShotActivityRows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section orchestration-migration-section">
+  <div class="section-head">
+    <div>
+      <h2>Orkestrasyon Yol Haritasi</h2>
+      <p class="mini">Systemd'de kalacak hot path ile sonraki fazda Prefect adayi bounded batch isleri ayirir.</p>
+    </div>
+    <button class="btn" onclick="loadSystemHealth()">Yenile</button>
+  </div>
+  <div class="grid" id="orchestrationPlanCards"></div>
+  <div class="health-issues" id="orchestrationPlanNotes">Yukleniyor...</div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Unit</th>
+          <th>Group</th>
+          <th>Path</th>
+          <th>Class</th>
+          <th>Target</th>
+          <th>Phase</th>
+          <th>Wave</th>
+          <th>Durum</th>
+          <th>Not</th>
+        </tr>
+      </thead>
+      <tbody id="orchestrationPlanRows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section decision-flow-section">
+  <div class="section-head">
+    <div>
+      <h2>Karar Akışı / Sessizlik Teşhisi</h2>
+      <p class="mini">V4 candidate, reject, submit, Chronos/forecast ve pipeline fault nedenlerini tek snapshotta sınıflandırır.</p>
+    </div>
+    <button class="btn" onclick="loadDecisionFlow()">Yenile</button>
+  </div>
+  <div class="grid" id="decisionFlowCards"></div>
+  <div class="mini" id="decisionFlowFiles">Yükleniyor...</div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Family</th>
+          <th>Owner</th>
+          <th>Reason</th>
+          <th>Count</th>
+          <th>Fix Hint</th>
+        </tr>
+      </thead>
+      <tbody id="decisionFlowBlockers"></tbody>
+    </table>
+  </div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Symbol</th>
+          <th>Engine</th>
+          <th>TF</th>
+          <th>Side</th>
+          <th>Entry</th>
+          <th>Chronos/Forecast</th>
+          <th>Age</th>
+          <th>Drift</th>
+        </tr>
+      </thead>
+      <tbody id="decisionFlowCandidates"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section maintenance-section">
+  <div class="section-head">
+    <div>
+      <h2>Veri Bakımı</h2>
+      <p class="mini">Log rotation ve JSONL partition mirror durumu. Canlı kaynak dosyaları değiştirilmez.</p>
+    </div>
+    <button class="btn" onclick="loadMaintenance()">Yenile</button>
+  </div>
+  <div class="grid" id="maintenanceCards"></div>
+  <div class="maintenance-detail" id="maintenanceDetail">Yükleniyor...</div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div>
+      <h2>Pipeline ve Timer Sagligi</h2>
+      <p class="mini">Manuel tetikleme async baslatir; uzun pipeline logunu terminalden izleyebilirsin.</p>
+    </div>
+    <button class="btn" onclick="loadPipelines()">Yenile</button>
+  </div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Pipeline</th>
+          <th>Service</th>
+          <th>Timer</th>
+          <th>Sonuc</th>
+          <th>Log</th>
+          <th>Aksiyon</th>
+        </tr>
+      </thead>
+      <tbody id="pipelineRows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section terminal-section">
+  <div class="section-head">
+    <div>
+      <h2>Canli Log Terminali</h2>
+      <p class="mini" id="terminalSource">Bir pipeline sec.</p>
+    </div>
+    <div class="terminal-controls">
+      <select id="terminalPipeline" onchange="selectPipelineLog(this.value)"></select>
+      <button class="btn" onclick="refreshTerminal()">Log Yenile</button>
+      <button class="btn" onclick="toggleTerminalAuto()" id="terminalAutoBtn">Auto: Kapali</button>
+    </div>
+  </div>
+  <pre id="terminalBox" class="terminal-box">Hazir.</pre>
+</section>
+
+<section class="section critical-services-section">
+  <div class="section-head">
+    <div>
+      <h2>Hayati Servisler</h2>
+      <p class="mini">Execution V4, signal, shadow, collector, research ve bakım servisleri tek bakışta.</p>
+    </div>
+    <button class="btn" onclick="loadCriticalServices()">Yenile</button>
+  </div>
+  <div class="service-summary" id="criticalServiceSummary">Yükleniyor...</div>
+  <div class="critical-service-grid" id="criticalServiceGrid"></div>
+</section>
+
+
+<section class="section sentiment-section">
+  <div class="section-head">
+    <div>
+      <h2>Market Sentiment</h2>
+      <p class="mini">Genel piyasa yonu: Binance futures breadth + research regime + V4 gercek performans. Report-only.</p>
+    </div>
+    <a class="btn" href="{{ links.research_ui }}" target="_blank">Research UI</a>
+  </div>
+  <div class="grid" id="sentimentCards"></div>
+  <div class="sentiment-note" id="sentimentNotes">Yukleniyor...</div>
+</section>
+
+
+<section class="section research-report-section">
+  <div class="section-head">
+    <div>
+      <h2>Research Market Report</h2>
+      <p class="mini">Shadow UI'dan tasinan kompakt piyasa yorumu, drift/retraining ve LLM ozeti.</p>
+    </div>
+    <a class="btn" href="{{ links.research_ui }}" target="_blank">Detay</a>
+  </div>
+  <div class="research-strip" id="researchReportChips"></div>
+  <div class="grid" id="researchReportCards"></div>
+  <div class="research-comment" id="researchReportComment">Yukleniyor...</div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div>
+      <h2>V4 Truth Ozet</h2>
+      <p class="mini">Eski V4 policy truth raporunun kompakt ozeti. Detayli karar analizi Research UI icindeki yeni V4 Real Execution Policy Analysis alaninda.</p>
+    </div>
+    <a class="btn" href="{{ links.research_ui }}" target="_blank">Detay</a>
+  </div>
+  <div class="grid" id="v4TruthCards"></div>
+</section>
+
+<section class="section">
+  <h2>Baglantilar</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Katman</th><th>Adres</th><th>Not</th></tr></thead>
+      <tbody>
+        <tr><td>Execution V4</td><td><a href="{{ links.v4_ui }}" target="_blank">{{ links.v4_ui }}</a></td><td>V4 bagimsiz execution UI</td></tr>
+        <tr><td>Execution Decision Lab</td><td><a href="{{ links.v4_decision_lab }}" target="_blank">{{ links.v4_decision_lab }}</a></td><td>Risk zinciri, BTC/ETH context ve Shadow-V4 ayrışma raporu</td></tr>
+        <tr><td>Execution V4 Admin</td><td><a href="{{ links.v4_admin }}" target="_blank">{{ links.v4_admin }}</a></td><td>Sifre korumali V4 yonetim paneli</td></tr>
+        <tr><td>Shadow</td><td><a href="{{ links.shadow_ui }}" target="_blank">{{ links.shadow_ui }}</a></td><td>Ana shadow dashboard</td></tr>
+        <tr><td>Research UI</td><td><a href="{{ links.research_ui }}" target="_blank">{{ links.research_ui }}</a></td><td>Research intelligence dashboard</td></tr>
+        <tr><td>Data Lake Lab</td><td><a href="{{ links.data_lake_ui }}">{{ links.data_lake_ui }}</a></td><td>Partition mirror ve DuckDB/Parquet test raporu</td></tr>
+        <tr><td>DB Report Lab</td><td><a href="{{ links.db_report_lab }}">{{ links.db_report_lab }}</a></td><td>DB-backed report candidate ve parity izleme ekranı</td></tr>
+        <tr><td>DuckDB Reporting</td><td><a href="{{ links.data_lake_ui }}#duckdb-reporting">{{ links.data_lake_ui }}#duckdb-reporting</a></td><td>Data Lake Lab içindeki DuckDB smoke/reporting bölümü</td></tr>
+        <tr><td>Collector UI</td><td><a href="{{ links.collector_ui }}">{{ links.collector_ui }}</a></td><td>Bu hub icindeki collector ekrani</td></tr>
+        <tr><td>Collector API</td><td><a href="{{ links.collector_api }}" target="_blank">{{ links.collector_api }}</a></td><td>Ham collector API</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="/static/app.js"></script>
+<script>loadHub();</script>
+{% endblock %}

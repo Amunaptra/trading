@@ -1,0 +1,57 @@
+{
+  "authority": "VALIDATION_ONLY",
+  "completed_fetch": {
+    "day_markers": 29747,
+    "http_markers": 29751,
+    "network_refetch": "FORBIDDEN"
+  },
+  "fetch_report_sha256": "c7775591f1c083ec52fba23d6ac3ec8f60d3a48d24c1803a70906250252fd839",
+  "files": {
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityAuditImplementationSealV2_2.json": "8b9c86f02da48acc646ab41bf766483881e5990f529c3f0af4c50f7efdf8d063",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityLedgerAmendmentClaudeReviewV2_2_1.json": "27e459d6f744a5c86c441e704d459ad17fbc046cb395768df44839f9b074f1d7",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityLedgerAmendmentV2_2_1.yaml": "3b086b3fc22846d744f8b7b6da13a3b643366770f1b35680a27ecf4ab9186388",
+    "docs/arch/magnitude_feasibility_v1/ProductionPublicFinalityLedgerSealClaudeReviewV2_2_1.json": "5be1a6a6afa2022f365ec9e46e763edb95b1926ffe3597b0ed3530096b4520f6",
+    "research_lab/validation_harness/magnitude_feasibility_v1/create_finality_ledger_implementation_seal_v2_2_1.py": "0deeb7a7e53c6929bc34e866bacedfe8de28adc9a2cffd92a87f57eb4dbaba10",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2.py": "097ac9a4894b628158a34cc36e3624de99124ecf61b30f166654ec53021b79d7",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/fetch_plan.json": "5115f8213c5d76693ccd8de65d64fdc7a894410054c23c0d6412495c2a05c2e8",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/fetch_report.json": "c7775591f1c083ec52fba23d6ac3ec8f60d3a48d24c1803a70906250252fd839",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/request_ledger.jsonl": "3fc2728e3808c45db8ae0fbae034cf45a491eb1d2b29b576a8544ce130251d83",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/reuse_verification.json": "928c719888cb2477f46f19c61f9df5211f0fcbf313f03b9f5bd11a396bf65011",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/run_meta.json": "1c189877805ae3ecc7d07e06dbf2d3342d7e7ef2eac315a5eba38bd15c590e9c",
+    "research_lab/validation_harness/magnitude_feasibility_v1/finality_audit_v2_2/sealed_plan_verification.json": "23c9dce9fb040cbf510e05e986abb39e2210f96135b82fbbd91d9e03693fa45d",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2.py": "9ab2268faada790ef95623ecab2af984e188c9918c6f77a7c3fbed2925badac0",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_1.py": "b3944cab65a8c50b55e9c00ea0eb51edbfb466d8e928123b5d2610b49ee877dd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_1_1.py": "58d473d72eb474dff10cfbd6df2f10dabffa9cbee671c122daf1afc512f67a6f",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_common_v2_2.py": "5969dd7dfd7fb340ab866e335e9297fe39b62089342ea752bdd6868c9dcb10c0",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_fetch_v2.py": "ea674d7247be85a115dd3a9f23f11b571dc5e979c0d8dd8f6b7d1e8481253fb1",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_fetch_v2_1.py": "7b81cdfd22fa8d8842e619debaff69c1278aef99d4f06f63a9a6367d0c58d50c",
+    "research_lab/validation_harness/magnitude_feasibility_v1/production_public_merge_v2.py": "2e0c9b7a8566e9d61913c1c9a34e0ff0e723b56da30008dcf3ea3103fbf364cd",
+    "research_lab/validation_harness/magnitude_feasibility_v1/tests/test_finality_audit_v2_2.py": "a29f212ee61d99bc803019aeb43153d098c3dc92c3f01106e014ad612c387ecd"
+  },
+  "frozen_scope": {
+    "capital_connection": "FORBIDDEN",
+    "classification_rule_change": false,
+    "corrected_snapshot": "FORBIDDEN",
+    "economic_outcome_calculation": "FORBIDDEN",
+    "old_reader_change": "additive taker_buy_base projection only",
+    "run1_or_run2_replay": "FORBIDDEN",
+    "total_unique_audit_keys": 1878461
+  },
+  "prefetch_implementation_seal_sha256": "8b9c86f02da48acc646ab41bf766483881e5990f529c3f0af4c50f7efdf8d063",
+  "runtime_dependencies": {
+    "httpx": "0.28.1",
+    "numpy": "2.4.4",
+    "pandas": "3.0.3",
+    "pyarrow": "24.0.0",
+    "python": "3.12.3",
+    "pyyaml": "6.0.3"
+  },
+  "schema_version": "ProductionPublicFinalityLedgerImplementationSealV2_2_1",
+  "signature": {
+    "method": "sha256-canonical-json-without-signature",
+    "signer": "OpenAI Codex",
+    "value": "b1fe256ab11701331a172eaf49eaed297288a4b237f714fd3ec61b11cce8024c"
+  },
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "status": "FROZEN_AFTER_FETCH_BEFORE_LEDGER"
+}

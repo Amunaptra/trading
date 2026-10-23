@@ -1,0 +1,16 @@
+{
+  "schema_version": "SuccessorPriceOwnedEntryResearchPolicyV3",
+  "policy_id": "cpc_successor_price_owned_research_20261014",
+  "price_owner_contract": "SuccessorPersistentPriceHierarchyOwnerV3.0.0-research",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false,
+  "gross_target_r": "2",
+  "min_known_reference_distance_r": "2.25",
+  "original_close_deadline_ms": 15000,
+  "stop_basis": "ACTIVE_CHILD_OR_PARENT_CONFIRMED_PRICE_ORIGIN",
+  "target_reference_scope": "OBSERVED_FROZEN_1H_RANGES_AND_CONFIRMED_CONTEXT_PIVOTS",
+  "retest_definition": "SINGLE_BAR_TOUCH_AND_DIRECTIONAL_CLOSE_NOT_CLOSED_CORRECTION_PROOF",
+  "threshold_status": "UNVALIDATED_RESEARCH_POLICY_NOT_LIVE",
+  "notes": "Different explicit source policy, not a silent correctness patch. No age, regime-confidence or peak-recross veto. Fees, liquidity and book joining remain required. New births are not automatically tradeable; active owned retests are not rejected solely for lacking a new birth. Mainnet forbidden."
+}

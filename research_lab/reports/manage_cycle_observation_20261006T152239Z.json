@@ -1,0 +1,4358 @@
+{
+  "started_at": "2026-10-06T15:22:39.901450+00:00",
+  "completed_at": "2026-10-06T15:28:39.902980+00:00",
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "samples": [
+    {
+      "at_utc": "2026-10-06T15:22:39.901534+00:00",
+      "phase": 159,
+      "lifecycle_reconcile": {
+        "age_seconds": 44.53,
+        "updated_at": "2026-10-06T15:21:55.372175+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 32.262,
+        "updated_at": "2026-10-06T15:22:07.642365+00:00",
+        "state": null,
+        "write_status": "LEGACY_CALLER_OWNED_APPLY",
+        "actionable_count": null,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "CALLER_OWNED_LOCK"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.823,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:41.902317+00:00",
+      "phase": 161,
+      "lifecycle_reconcile": {
+        "age_seconds": 46.531,
+        "updated_at": "2026-10-06T15:21:55.372175+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 34.263,
+        "updated_at": "2026-10-06T15:22:07.642365+00:00",
+        "state": null,
+        "write_status": "LEGACY_CALLER_OWNED_APPLY",
+        "actionable_count": null,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "CALLER_OWNED_LOCK"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.752,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:43.903216+00:00",
+      "phase": 163,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.636,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 36.264,
+        "updated_at": "2026-10-06T15:22:07.642365+00:00",
+        "state": null,
+        "write_status": "LEGACY_CALLER_OWNED_APPLY",
+        "actionable_count": null,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "CALLER_OWNED_LOCK"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.692,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:45.904049+00:00",
+      "phase": 165,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.637,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 38.265,
+        "updated_at": "2026-10-06T15:22:07.642365+00:00",
+        "state": null,
+        "write_status": "LEGACY_CALLER_OWNED_APPLY",
+        "actionable_count": null,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "CALLER_OWNED_LOCK"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.637,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:47.905208+00:00",
+      "phase": 167,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.638,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 1.598,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.575,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:49.906812+00:00",
+      "phase": 169,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.64,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 3.6,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.508,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:51.908045+00:00",
+      "phase": 171,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.641,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 5.601,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.469,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:53.909138+00:00",
+      "phase": 173,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.642,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 7.602,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.226,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:55.910294+00:00",
+      "phase": 175,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.644,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 9.604,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.18,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:57.911140+00:00",
+      "phase": 177,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.644,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 11.604,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.137,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:22:59.912256+00:00",
+      "phase": 179,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.646,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 13.606,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.078,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:01.913428+00:00",
+      "phase": 181,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.647,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 15.607,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.023,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:03.914681+00:00",
+      "phase": 183,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.648,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 17.608,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.996,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:05.915481+00:00",
+      "phase": 185,
+      "lifecycle_reconcile": {
+        "age_seconds": 22.649,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 19.609,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.785,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:07.916690+00:00",
+      "phase": 187,
+      "lifecycle_reconcile": {
+        "age_seconds": 24.65,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 21.61,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.742,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:09.917859+00:00",
+      "phase": 189,
+      "lifecycle_reconcile": {
+        "age_seconds": 26.651,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 23.611,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.555,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:11.919140+00:00",
+      "phase": 191,
+      "lifecycle_reconcile": {
+        "age_seconds": 28.652,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 25.612,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.501,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:13.920354+00:00",
+      "phase": 193,
+      "lifecycle_reconcile": {
+        "age_seconds": 30.654,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 27.614,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.45,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:15.921186+00:00",
+      "phase": 195,
+      "lifecycle_reconcile": {
+        "age_seconds": 32.654,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 29.614,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.543,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:17.922458+00:00",
+      "phase": 197,
+      "lifecycle_reconcile": {
+        "age_seconds": 34.656,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 31.616,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.364,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:19.923578+00:00",
+      "phase": 199,
+      "lifecycle_reconcile": {
+        "age_seconds": 36.657,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 33.617,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.265,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:21.924738+00:00",
+      "phase": 201,
+      "lifecycle_reconcile": {
+        "age_seconds": 38.658,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 35.618,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.222,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:23.925514+00:00",
+      "phase": 203,
+      "lifecycle_reconcile": {
+        "age_seconds": 40.659,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 37.619,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.175,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:25.926983+00:00",
+      "phase": 205,
+      "lifecycle_reconcile": {
+        "age_seconds": 42.66,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 39.62,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.109,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:27.928226+00:00",
+      "phase": 207,
+      "lifecycle_reconcile": {
+        "age_seconds": 44.661,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 41.622,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.242,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:29.929438+00:00",
+      "phase": 209,
+      "lifecycle_reconcile": {
+        "age_seconds": 46.663,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 43.623,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.219,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:31.930632+00:00",
+      "phase": 211,
+      "lifecycle_reconcile": {
+        "age_seconds": 48.664,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 45.624,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.008,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:33.931836+00:00",
+      "phase": 213,
+      "lifecycle_reconcile": {
+        "age_seconds": 50.665,
+        "updated_at": "2026-10-06T15:22:43.266384+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 47.625,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.926,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:35.932850+00:00",
+      "phase": 215,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.791,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 49.626,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.835,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:37.933598+00:00",
+      "phase": 217,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.791,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 51.627,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.771,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:39.934792+00:00",
+      "phase": 219,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.793,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 53.628,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.925,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:41.935859+00:00",
+      "phase": 221,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.794,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 55.629,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.822,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:43.936936+00:00",
+      "phase": 223,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.795,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 57.63,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.779,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:45.937655+00:00",
+      "phase": 225,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.795,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 59.631,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.668,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:47.938671+00:00",
+      "phase": 227,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.796,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 61.632,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.609,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:49.939830+00:00",
+      "phase": 229,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.798,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 63.633,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.574,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:51.940958+00:00",
+      "phase": 231,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.799,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 65.634,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.471,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:53.942033+00:00",
+      "phase": 233,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.8,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 67.635,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.42,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:55.943192+00:00",
+      "phase": 235,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.801,
+        "updated_at": "2026-10-06T15:23:34.142565+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 69.636,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.365,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:57.944253+00:00",
+      "phase": 237,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.362,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 71.638,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.29,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:23:59.945426+00:00",
+      "phase": 239,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.363,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 73.639,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.255,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:01.946493+00:00",
+      "phase": 241,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.364,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 75.64,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 3.256,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:03.947460+00:00",
+      "phase": 243,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.365,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 77.641,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.897,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:05.948324+00:00",
+      "phase": 245,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.366,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 79.642,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.842,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:07.949211+00:00",
+      "phase": 247,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.367,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 81.642,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.791,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:09.950415+00:00",
+      "phase": 249,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.368,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 83.644,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.753,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:11.952675+00:00",
+      "phase": 251,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.371,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 85.646,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.695,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:13.954101+00:00",
+      "phase": 253,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.372,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 87.647,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.652,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:15.956222+00:00",
+      "phase": 255,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.374,
+        "updated_at": "2026-10-06T15:23:56.582131+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 89.65,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.586,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:17.957225+00:00",
+      "phase": 257,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.071,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 91.651,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.527,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:19.958304+00:00",
+      "phase": 259,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.072,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 93.652,
+        "updated_at": "2026-10-06T15:22:46.307298+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.48,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:21.959320+00:00",
+      "phase": 261,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.073,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 1.698,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.418,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:23.960415+00:00",
+      "phase": 263,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.075,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 3.699,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.399,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:25.964384+00:00",
+      "phase": 265,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.079,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 5.703,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.335,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:27.965465+00:00",
+      "phase": 267,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.08,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 7.704,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.26,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:29.967936+00:00",
+      "phase": 269,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.082,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 9.706,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.214,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:31.969605+00:00",
+      "phase": 271,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.084,
+        "updated_at": "2026-10-06T15:24:16.888459+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 11.708,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.152,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:33.971069+00:00",
+      "phase": 273,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.105,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 13.709,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.093,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:35.972262+00:00",
+      "phase": 275,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.107,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 15.71,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.043,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:37.973329+00:00",
+      "phase": 277,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.108,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 17.712,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.016,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:39.974245+00:00",
+      "phase": 279,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.109,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 19.712,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.969,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:41.975542+00:00",
+      "phase": 281,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.11,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 21.714,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.902,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:43.976672+00:00",
+      "phase": 283,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.111,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 23.715,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.859,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:45.977730+00:00",
+      "phase": 285,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.112,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 25.716,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.808,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:47.978894+00:00",
+      "phase": 287,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.113,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 27.717,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.737,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:49.980286+00:00",
+      "phase": 289,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.115,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 29.718,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.655,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:51.981125+00:00",
+      "phase": 291,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.115,
+        "updated_at": "2026-10-06T15:24:33.868483+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 31.719,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.572,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:53.982259+00:00",
+      "phase": 293,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.921,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 33.72,
+        "updated_at": "2026-10-06T15:24:20.265959+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.497,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:55.983358+00:00",
+      "phase": 295,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.922,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 0.366,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.418,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:57.984542+00:00",
+      "phase": 297,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.923,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 2.367,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.347,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:24:59.985611+00:00",
+      "phase": 299,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.924,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 4.368,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.264,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:01.986364+00:00",
+      "phase": 1,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.925,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 6.369,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.197,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:03.987163+00:00",
+      "phase": 3,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.926,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 8.37,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.106,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:05.992052+00:00",
+      "phase": 5,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.931,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 10.375,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.079,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:07.993167+00:00",
+      "phase": 7,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.932,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 12.376,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.016,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:09.994590+00:00",
+      "phase": 9,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.933,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 14.377,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 3.017,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:11.995342+00:00",
+      "phase": 11,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.934,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 16.378,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.218,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:13.997510+00:00",
+      "phase": 13,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.936,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 18.38,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.144,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:15.998915+00:00",
+      "phase": 15,
+      "lifecycle_reconcile": {
+        "age_seconds": 22.937,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 20.381,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.102,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:18.000037+00:00",
+      "phase": 18,
+      "lifecycle_reconcile": {
+        "age_seconds": 24.939,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 22.383,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.363,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:20.000882+00:00",
+      "phase": 20,
+      "lifecycle_reconcile": {
+        "age_seconds": 26.939,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 24.383,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.32,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:22.002211+00:00",
+      "phase": 22,
+      "lifecycle_reconcile": {
+        "age_seconds": 28.941,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 26.385,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.209,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:24.003012+00:00",
+      "phase": 24,
+      "lifecycle_reconcile": {
+        "age_seconds": 30.942,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 28.386,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.114,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:26.003880+00:00",
+      "phase": 26,
+      "lifecycle_reconcile": {
+        "age_seconds": 32.942,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 30.386,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.059,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:28.005064+00:00",
+      "phase": 28,
+      "lifecycle_reconcile": {
+        "age_seconds": 34.944,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 32.388,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.208,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:30.006176+00:00",
+      "phase": 30,
+      "lifecycle_reconcile": {
+        "age_seconds": 36.945,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 34.389,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.149,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:32.007024+00:00",
+      "phase": 32,
+      "lifecycle_reconcile": {
+        "age_seconds": 38.946,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 36.39,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.106,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:34.009326+00:00",
+      "phase": 34,
+      "lifecycle_reconcile": {
+        "age_seconds": 40.948,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 38.392,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.008,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:36.010119+00:00",
+      "phase": 36,
+      "lifecycle_reconcile": {
+        "age_seconds": 42.949,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 40.393,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.949,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:38.011524+00:00",
+      "phase": 38,
+      "lifecycle_reconcile": {
+        "age_seconds": 44.95,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 42.394,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.906,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:40.012438+00:00",
+      "phase": 40,
+      "lifecycle_reconcile": {
+        "age_seconds": 46.951,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 44.395,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.875,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:42.013713+00:00",
+      "phase": 42,
+      "lifecycle_reconcile": {
+        "age_seconds": 48.952,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 46.396,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.801,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:44.014626+00:00",
+      "phase": 44,
+      "lifecycle_reconcile": {
+        "age_seconds": 50.953,
+        "updated_at": "2026-10-06T15:24:53.061752+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 48.397,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.726,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:46.017234+00:00",
+      "phase": 46,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.268,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 50.4,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.644,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:48.018511+00:00",
+      "phase": 48,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.27,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 52.401,
+        "updated_at": "2026-10-06T15:24:55.620366+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.59,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:50.019681+00:00",
+      "phase": 50,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.271,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 1.103,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.515,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:52.020925+00:00",
+      "phase": 52,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.272,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 3.104,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.432,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:54.022178+00:00",
+      "phase": 54,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.273,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 5.105,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.401,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:56.023001+00:00",
+      "phase": 56,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.274,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 7.106,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.934,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:25:58.023858+00:00",
+      "phase": 58,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.275,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 9.107,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.839,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:00.025038+00:00",
+      "phase": 60,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.276,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 11.108,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.664,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:02.025900+00:00",
+      "phase": 62,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.277,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 13.109,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.609,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:04.027167+00:00",
+      "phase": 64,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.278,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 15.11,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.458,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:06.028409+00:00",
+      "phase": 66,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.279,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 17.111,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.428,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:08.029719+00:00",
+      "phase": 68,
+      "lifecycle_reconcile": {
+        "age_seconds": 22.281,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 19.113,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.581,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:10.031303+00:00",
+      "phase": 70,
+      "lifecycle_reconcile": {
+        "age_seconds": 24.282,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 21.114,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.459,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:12.032598+00:00",
+      "phase": 72,
+      "lifecycle_reconcile": {
+        "age_seconds": 26.284,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 23.116,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.364,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:14.033866+00:00",
+      "phase": 74,
+      "lifecycle_reconcile": {
+        "age_seconds": 28.285,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 25.117,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.289,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:16.035173+00:00",
+      "phase": 76,
+      "lifecycle_reconcile": {
+        "age_seconds": 30.286,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 27.118,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.223,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:18.037251+00:00",
+      "phase": 78,
+      "lifecycle_reconcile": {
+        "age_seconds": 32.288,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 29.12,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 2.225,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:20.038571+00:00",
+      "phase": 80,
+      "lifecycle_reconcile": {
+        "age_seconds": 34.29,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 31.122,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.834,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:22.040004+00:00",
+      "phase": 82,
+      "lifecycle_reconcile": {
+        "age_seconds": 36.291,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 33.123,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.759,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:24.041066+00:00",
+      "phase": 84,
+      "lifecycle_reconcile": {
+        "age_seconds": 38.292,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 35.124,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.696,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:26.041997+00:00",
+      "phase": 86,
+      "lifecycle_reconcile": {
+        "age_seconds": 40.293,
+        "updated_at": "2026-10-06T15:25:45.749269+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 37.125,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.637,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:28.043331+00:00",
+      "phase": 88,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.267,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 39.126,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.555,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:30.044403+00:00",
+      "phase": 90,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.268,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 41.127,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.088,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:32.045697+00:00",
+      "phase": 92,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.269,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 43.129,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.037,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:34.046892+00:00",
+      "phase": 94,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.27,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 45.13,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.018,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:36.048172+00:00",
+      "phase": 96,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.272,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 47.131,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.872,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:38.049448+00:00",
+      "phase": 98,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.273,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 49.133,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.809,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:40.050653+00:00",
+      "phase": 100,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.274,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 51.134,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.71,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:42.051910+00:00",
+      "phase": 102,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.275,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 53.135,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.867,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:44.052948+00:00",
+      "phase": 104,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.276,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 55.136,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.805,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:46.054193+00:00",
+      "phase": 106,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.278,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 57.137,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.61,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:48.055073+00:00",
+      "phase": 108,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.279,
+        "updated_at": "2026-10-06T15:26:27.779007+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 59.138,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.555,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:50.056129+00:00",
+      "phase": 110,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.988,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 61.139,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.472,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:52.057542+00:00",
+      "phase": 112,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.989,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 63.141,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.437,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:54.058925+00:00",
+      "phase": 114,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.991,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 65.142,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.583,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:56.060527+00:00",
+      "phase": 116,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.992,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 67.144,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.38,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:26:58.062037+00:00",
+      "phase": 118,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.994,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 69.145,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.318,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:00.063802+00:00",
+      "phase": 120,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.995,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 71.147,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.232,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:02.065434+00:00",
+      "phase": 122,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.997,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 73.149,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.169,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:04.066938+00:00",
+      "phase": 124,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.999,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 75.15,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.327,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:06.068345+00:00",
+      "phase": 126,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.0,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 77.151,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.084,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:08.069679+00:00",
+      "phase": 128,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.001,
+        "updated_at": "2026-10-06T15:26:48.069585+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 79.153,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.054,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:10.070939+00:00",
+      "phase": 130,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.639,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 81.154,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.987,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:12.072042+00:00",
+      "phase": 132,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.64,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 83.155,
+        "updated_at": "2026-10-06T15:25:48.919953+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.932,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:14.073152+00:00",
+      "phase": 134,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.641,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 0.933,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.865,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:16.074601+00:00",
+      "phase": 136,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.642,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 2.934,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.791,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:18.076215+00:00",
+      "phase": 138,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.644,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 4.936,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.712,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:20.077520+00:00",
+      "phase": 140,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.645,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 6.937,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.681,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:22.078858+00:00",
+      "phase": 142,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.647,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 8.939,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.615,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:24.080280+00:00",
+      "phase": 144,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.648,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 10.94,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.548,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:26.084439+00:00",
+      "phase": 146,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.652,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 12.944,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.476,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:28.085775+00:00",
+      "phase": 148,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.654,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 14.946,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.43,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:30.087231+00:00",
+      "phase": 150,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.655,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 16.947,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.363,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:32.088535+00:00",
+      "phase": 152,
+      "lifecycle_reconcile": {
+        "age_seconds": 22.656,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 18.948,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 2.365,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:34.089419+00:00",
+      "phase": 154,
+      "lifecycle_reconcile": {
+        "age_seconds": 24.657,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 20.949,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.47,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:36.090714+00:00",
+      "phase": 156,
+      "lifecycle_reconcile": {
+        "age_seconds": 26.659,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 22.951,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.363,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:38.091710+00:00",
+      "phase": 158,
+      "lifecycle_reconcile": {
+        "age_seconds": 28.66,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 24.952,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.308,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:40.092817+00:00",
+      "phase": 160,
+      "lifecycle_reconcile": {
+        "age_seconds": 30.661,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 26.953,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.237,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:42.093650+00:00",
+      "phase": 162,
+      "lifecycle_reconcile": {
+        "age_seconds": 32.662,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 28.954,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.03,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:44.095009+00:00",
+      "phase": 164,
+      "lifecycle_reconcile": {
+        "age_seconds": 34.663,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 30.955,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.203,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:46.095890+00:00",
+      "phase": 166,
+      "lifecycle_reconcile": {
+        "age_seconds": 36.664,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 32.956,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.132,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:48.096706+00:00",
+      "phase": 168,
+      "lifecycle_reconcile": {
+        "age_seconds": 38.665,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 34.957,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.073,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:50.098038+00:00",
+      "phase": 170,
+      "lifecycle_reconcile": {
+        "age_seconds": 40.666,
+        "updated_at": "2026-10-06T15:27:09.434798+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 36.958,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.042,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:52.099299+00:00",
+      "phase": 172,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.952,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 38.959,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.968,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:54.100509+00:00",
+      "phase": 174,
+      "lifecycle_reconcile": {
+        "age_seconds": 2.953,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 40.96,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.905,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:56.101395+00:00",
+      "phase": 176,
+      "lifecycle_reconcile": {
+        "age_seconds": 4.954,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 42.961,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.846,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:27:58.102464+00:00",
+      "phase": 178,
+      "lifecycle_reconcile": {
+        "age_seconds": 6.955,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 44.962,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.767,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:00.103461+00:00",
+      "phase": 180,
+      "lifecycle_reconcile": {
+        "age_seconds": 8.956,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 46.963,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.692,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:02.104504+00:00",
+      "phase": 182,
+      "lifecycle_reconcile": {
+        "age_seconds": 10.957,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 48.964,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.633,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:04.105650+00:00",
+      "phase": 184,
+      "lifecycle_reconcile": {
+        "age_seconds": 12.958,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 50.966,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.562,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:06.110148+00:00",
+      "phase": 186,
+      "lifecycle_reconcile": {
+        "age_seconds": 14.962,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 52.97,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.543,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:08.111194+00:00",
+      "phase": 188,
+      "lifecycle_reconcile": {
+        "age_seconds": 16.963,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 54.971,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.704,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:10.113055+00:00",
+      "phase": 190,
+      "lifecycle_reconcile": {
+        "age_seconds": 18.965,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 56.973,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.633,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:12.114668+00:00",
+      "phase": 192,
+      "lifecycle_reconcile": {
+        "age_seconds": 20.967,
+        "updated_at": "2026-10-06T15:27:51.143570+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 58.975,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.503,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:14.115491+00:00",
+      "phase": 194,
+      "lifecycle_reconcile": {
+        "age_seconds": 1.96,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 60.975,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.46,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:16.116921+00:00",
+      "phase": 196,
+      "lifecycle_reconcile": {
+        "age_seconds": 3.961,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 62.977,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.357,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:18.118164+00:00",
+      "phase": 198,
+      "lifecycle_reconcile": {
+        "age_seconds": 5.963,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 64.978,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.323,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:20.118988+00:00",
+      "phase": 200,
+      "lifecycle_reconcile": {
+        "age_seconds": 7.963,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 66.979,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.224,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:22.120272+00:00",
+      "phase": 202,
+      "lifecycle_reconcile": {
+        "age_seconds": 9.965,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 68.98,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.141,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:24.121567+00:00",
+      "phase": 204,
+      "lifecycle_reconcile": {
+        "age_seconds": 11.966,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 70.981,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.038,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:26.122884+00:00",
+      "phase": 206,
+      "lifecycle_reconcile": {
+        "age_seconds": 13.967,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 72.983,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 1.003,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:28.124276+00:00",
+      "phase": 208,
+      "lifecycle_reconcile": {
+        "age_seconds": 15.969,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 74.984,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.933,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:30.125540+00:00",
+      "phase": 210,
+      "lifecycle_reconcile": {
+        "age_seconds": 17.97,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 76.985,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.874,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:32.126797+00:00",
+      "phase": 212,
+      "lifecycle_reconcile": {
+        "age_seconds": 19.971,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 78.987,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.795,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:34.128077+00:00",
+      "phase": 214,
+      "lifecycle_reconcile": {
+        "age_seconds": 21.973,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 80.988,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.709,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:36.129245+00:00",
+      "phase": 216,
+      "lifecycle_reconcile": {
+        "age_seconds": 23.974,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 82.989,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.662,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:38.130571+00:00",
+      "phase": 218,
+      "lifecycle_reconcile": {
+        "age_seconds": 25.975,
+        "updated_at": "2026-10-06T15:28:12.152523+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 84.99,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.611,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    },
+    {
+      "at_utc": "2026-10-06T15:28:39.901538+00:00",
+      "phase": 219,
+      "lifecycle_reconcile": {
+        "age_seconds": 0.382,
+        "updated_at": "2026-10-06T15:28:39.517356+00:00",
+        "state": null
+      },
+      "profit_lock_mirror": {
+        "age_seconds": 86.761,
+        "updated_at": "2026-10-06T15:27:13.145724+00:00",
+        "state": null,
+        "write_status": "NO_ACTION_REQUIRED",
+        "actionable_count": 0,
+        "private_read_errors": [],
+        "stop_update_count": 0,
+        "publication_mode": "VERSION_CHECKED_READ_PREPARATION"
+      },
+      "successor_demo_consumer_v2": {
+        "age_seconds": 0.33,
+        "updated_at": null,
+        "state": "ACTIVE_DEMO"
+      }
+    }
+  ],
+  "max_age_seconds": {
+    "lifecycle_reconcile": 50.953,
+    "profit_lock_mirror": 93.652,
+    "successor_demo_consumer_v2": 3.256
+  },
+  "overall_goal_complete": false
+}

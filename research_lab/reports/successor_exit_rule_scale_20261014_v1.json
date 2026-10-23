@@ -1,0 +1,100 @@
+{
+  "actual_trade_path_replayed": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "management_module_sha256": "3f14b9e0de1a553aa39cfc5df9af08374d19440beffc0ffdc92191ec922cad01",
+  "policy_snapshot_sha256": "f7e18deca6622ede300e3872240ba851262c9703b7842c503aed31510944fc9a",
+  "position_allocation_or_leverage_simulated": false,
+  "root_stop_cure_proved": false,
+  "rows": [
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "0.5",
+      "protected_gross_r": "0.75",
+      "quantity": "1",
+      "rule": "hard_profit_lock",
+      "side": "long",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "1",
+      "protected_gross_r": "0.75",
+      "quantity": "1",
+      "rule": "hard_profit_lock",
+      "side": "long",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "2",
+      "protected_gross_r": "0.665",
+      "quantity": "1",
+      "rule": "usdt_profit_lock",
+      "side": "long",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "5",
+      "protected_gross_r": "0.416",
+      "quantity": "1",
+      "rule": "usdt_profit_lock",
+      "side": "long",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "0.5",
+      "protected_gross_r": "0.75",
+      "quantity": "1",
+      "rule": "hard_profit_lock",
+      "side": "short",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "1",
+      "protected_gross_r": "0.75",
+      "quantity": "1",
+      "rule": "hard_profit_lock",
+      "side": "short",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "2",
+      "protected_gross_r": "0.665",
+      "quantity": "1",
+      "rule": "usdt_profit_lock",
+      "side": "short",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    },
+    {
+      "entry_notional": "100",
+      "fee_buffer_usdt": "0.08",
+      "initial_cash_risk": "5",
+      "protected_gross_r": "0.416",
+      "quantity": "1",
+      "rule": "usdt_profit_lock",
+      "side": "short",
+      "staged_reason": "missing_tiers",
+      "unrealized_r": "1.2"
+    }
+  ],
+  "synthetic_policy_diagnostic": true
+}

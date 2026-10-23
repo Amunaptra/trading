@@ -1,0 +1,77 @@
+{
+  "costs": {
+    "base_funding": "signed realized Binance PIT funding for LONG",
+    "base_round_trip_bps_ex_funding": 18.0,
+    "stress_funding": "adverse-only realized Binance PIT funding for LONG",
+    "stress_round_trip_bps_ex_funding": 26.0
+  },
+  "entry": {
+    "knowledge_time": "first_trigger_bin_start + 15 minutes",
+    "missing_exact_bar": "event invalid; no interpolation",
+    "price": "Binance 5m bar open exactly at knowledge_time"
+  },
+  "event": {
+    "causal_trigger": "first trigger 15m bin only",
+    "cluster_total_notional_used_for_entry": false,
+    "cohorts": [
+      "q95",
+      "q99"
+    ],
+    "q95_role": "exploratory sensitivity; cannot rewrite the sealed q99 parent result",
+    "side": "LONG after liquidated-user sell flow"
+  },
+  "partition": {
+    "end_exclusive": "2025-10-03T00:00:00Z",
+    "holdout_read": false,
+    "name": "DEVELOPMENT",
+    "start_inclusive": "2025-09-23T00:00:00Z",
+    "validation_read": false
+  },
+  "prohibited": [
+    "Validation or Holdout access",
+    "using later cluster members at first-trigger entry",
+    "threshold or horizon selection hidden from the report",
+    "signal, TradeIntent, V4, exchange or capital mutation"
+  ],
+  "promotion_eligible": false,
+  "reporting": {
+    "all_cohort_horizon_cells": true,
+    "metrics": [
+      "events",
+      "mean and median gross/base/stress bps",
+      "base hit rate and profit factor",
+      "MFE and MAE",
+      "BTC/ETH decomposition",
+      "event-level records"
+    ],
+    "no_composite_pass_score": true,
+    "sample_semantics": "low sample lowers evidence; it is not automatic mechanism falsification"
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "LiquidationShockDevelopmentSurfaceSpecV1",
+  "source": {
+    "assets": [
+      "BTC",
+      "ETH"
+    ],
+    "event_contract": "LIQUIDATION_SHOCK_OI_FREE_AUXILIARY_CONTRACT_V1_FROZEN",
+    "event_path": "research_lab/artifacts/liquidation_shock_oi_free_v1/liquidation_shock_preoutcome_events.json",
+    "event_sha256": "2412b2992e211041b302738d42666ea04cc00ecf209841ff90377490380f8dc7",
+    "execution_price_venue": "Binance USD-M futures",
+    "signal_venue": "Hyperliquid"
+  },
+  "spec_payload_sha256": "12f2b0f827a4ad1a53e0ea51482ab84b24a92665585eefd8bf3251afb97415c6",
+  "status": "FROZEN_BEFORE_DEVELOPMENT_OUTCOME_JOIN",
+  "time_exits": {
+    "minutes_after_entry": [
+      15,
+      30,
+      60,
+      120,
+      360,
+      1440
+    ],
+    "partition_boundary": "exit_time must be strictly before or equal to Development end",
+    "price": "Binance 5m bar open exactly at entry_time + horizon"
+  }
+}

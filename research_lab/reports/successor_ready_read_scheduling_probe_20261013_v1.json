@@ -1,0 +1,83 @@
+{
+  "actual_current_consumer_executed_with_fake_gateway": true,
+  "cases": [
+    {
+      "completed_attempt_statuses": [
+        "PROTECTED_OPEN",
+        "PROTECTED_OPEN"
+      ],
+      "exchange_requests": 0,
+      "first_cycle_entry_sends": 1,
+      "first_fill_protection_drained": true,
+      "hold_ms": 3000,
+      "observed_live_cause_proved": false,
+      "real_exchange_writes": 0,
+      "second_attempted": true,
+      "source_expiry": 3914999,
+      "synthetic_clock": true,
+      "timeline": [
+        {
+          "at": 3900199,
+          "event": "SECOND_READ_READY_DURING_FIRST_PROTECTION",
+          "second_seen": false
+        },
+        {
+          "at": 3903199,
+          "event": "PROTECTION_FINISHED",
+          "symbol": "TEST0USDT"
+        },
+        {
+          "at": 3903199,
+          "event": "FIRST_CYCLE_RETURNED",
+          "second_read_ready": true,
+          "second_seen": false
+        },
+        {
+          "at": 3903199,
+          "event": "PROTECTION_FINISHED",
+          "symbol": "TEST1USDT"
+        }
+      ],
+      "total_entry_sends": 2
+    },
+    {
+      "completed_attempt_statuses": [
+        "PROTECTED_OPEN"
+      ],
+      "exchange_requests": 0,
+      "first_cycle_entry_sends": 1,
+      "first_fill_protection_drained": true,
+      "hold_ms": 16000,
+      "observed_live_cause_proved": false,
+      "real_exchange_writes": 0,
+      "second_attempted": false,
+      "source_expiry": 3914999,
+      "synthetic_clock": true,
+      "timeline": [
+        {
+          "at": 3900199,
+          "event": "SECOND_READ_READY_DURING_FIRST_PROTECTION",
+          "second_seen": false
+        },
+        {
+          "at": 3916199,
+          "event": "PROTECTION_FINISHED",
+          "symbol": "TEST0USDT"
+        },
+        {
+          "at": 3916199,
+          "event": "FIRST_CYCLE_RETURNED",
+          "second_read_ready": true,
+          "second_seen": false
+        }
+      ],
+      "total_entry_sends": 1
+    }
+  ],
+  "consumer_sha256": "ec7e28353f0e5da8bc8b5a13d075337f0e5348de6f9abb819d4a0551828136e4",
+  "financial_changes": 0,
+  "live_failure_attribution_proved": false,
+  "original_protection_not_abandoned": true,
+  "runtime_authority": "NONE",
+  "test_sha256": "8d9fae8a9e70a19cdd4e3ab84ba303abd25cfcc85b77facd19135f501ca7fe1d"
+}

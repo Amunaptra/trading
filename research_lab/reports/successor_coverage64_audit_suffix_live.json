@@ -1,0 +1,40 @@
+{
+  "schema_version": "SuccessorCoverage64CurrentSuffixProofV1",
+  "verified_at_utc": "2026-10-04T23:05:18.134183+00:00",
+  "membership_sha256": "2f6a3bc033618440294e0983d527dcb563b89eead96fd3b9184918da640e5861",
+  "started_at_ms": 1791153455007,
+  "read_bytes": 8388296,
+  "max_read_bytes": 8388608,
+  "verified_generation_rows": 969,
+  "checkpoint_rows": 42661,
+  "checkpoint_hash": "a3ed65b25aafed43bb0130bccb672814c80e731fa8fcb1ef8bf2c9b6c5755afe",
+  "suffix_start_parent_is_opaque": true,
+  "not_full_historical_chain_verification": true,
+  "kinds": {
+    "COVERAGE_STARTED": 1,
+    "CONTEXT_FROZEN": 128,
+    "CONNECTION_OPENED": 1,
+    "SUBSCRIPTION_ACK": 1,
+    "REST_HISTORY_OBSERVATION": 64,
+    "HISTORY_UNAVAILABLE": 6,
+    "LIVE_CLOSED_RECEIPT": 384,
+    "PATTERN_EVALUATION": 384
+  },
+  "receipt_count": 384,
+  "evaluation_count": 384,
+  "close_cohort_symbol_counts": {
+    "1791153599999": 64,
+    "1791153899999": 64,
+    "1791154199999": 64,
+    "1791154499999": 64,
+    "1791154799999": 64,
+    "1791155099999": 64
+  },
+  "close_to_evaluation_ms": {
+    "p95": 3371,
+    "maximum": 3530
+  },
+  "runtime_health": "HEALTHY_SOURCE",
+  "exchange_writes": 0,
+  "economic_validation": false
+}

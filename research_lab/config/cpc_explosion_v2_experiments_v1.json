@@ -1,0 +1,39 @@
+{
+  "schema_version": "CPCExplosionV2ExperimentsConfigV1",
+  "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "enabled": true,
+  "note": "Local-only, zero-network re-evaluator of already-frozen V1 target-path evidence. Reuses the same immutable hypothesis/outcome ledgers as cpc_explosion_v2_cohort.py without reading, importing or writing anything belonging to that evaluator. Three frozen candidates, one axis changed each. FRESH and EXTENDED are mandatory role slices inside every candidate; MATURE and the pooled 'all' direction are always diagnostic-only and never eligible for a winning label. A candidate's activation_cutoff_ms and other parameters are immutable once this file is first deployed with that experiment_id present; changing them requires a new experiment_id, enforced at load time by the runner (see ADR-CPC-EXPLOSION-V2-EXPERIMENT-MATRIX-007).",
+  "selection_gates": {
+    "min_decision_boundaries": 150,
+    "min_forward_span_hours": 720,
+    "chronological_blocks": 6,
+    "max_negative_blocks": 1,
+    "bootstrap_resamples": 2000,
+    "bootstrap_confidence": 0.95
+  },
+  "candidates": [
+    {
+      "experiment_id": "v2_c0_baseline",
+      "description": "Live single-cohort default, replicated here to carry the CI/stability fields the deployed evaluator lacks, without modifying that evaluator.",
+      "minimum_risk_bps": 40.0,
+      "cost_stress_total_bps": 10.0,
+      "activation_cutoff_ms": 1790555639610
+    },
+    {
+      "experiment_id": "v2_c1_risk_floor_50",
+      "description": "Raises the cost-viability risk floor to 50 bps; matches the existing audit's non_mature_risk_50/cost_viable_50 rules.",
+      "minimum_risk_bps": 50.0,
+      "cost_stress_total_bps": 10.0,
+      "activation_cutoff_ms": 1790578505604
+    },
+    {
+      "experiment_id": "v2_c2_cost_stress_15",
+      "description": "Pre-declared harsher cost-stress scenario (15 bps round trip instead of 10) as a robustness check, not tuned to look better.",
+      "minimum_risk_bps": 40.0,
+      "cost_stress_total_bps": 15.0,
+      "activation_cutoff_ms": 1790578505604
+    }
+  ]
+}

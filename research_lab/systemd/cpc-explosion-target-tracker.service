@@ -1,0 +1,12 @@
+[Unit]
+Description=Refresh CPC EXPLOSION target paths every minute on AI host
+After=network-online.target tailscaled.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+Environment=CPC_EXPLOSION_ROOT=/srv/ai-server/trading
+ExecStart=/usr/bin/timeout --signal=TERM --kill-after=5s 50s /srv/ai-server/trading/research_lab/alpha_program_v1/run_cpc_explosion_host_tracker.sh
+TimeoutStartSec=60
+Nice=10

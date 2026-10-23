@@ -1,0 +1,44 @@
+{
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_writer_namespace_20261008T221611Z",
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "staging_tests": 41,
+  "network": "none",
+  "originals": {
+    "successor_writer_namespace.py": null,
+    "test_successor_writer_namespace.py": null,
+    "test_successor_parallel_demo.py": "0735d695b3023cf0678f5a71e920154fb887a66dd11cef312600fd497d2b4fed",
+    "test_successor_frozen_limit_demo.py": "565700f1719454227c103e24974f66c7902ca4c62b08c315143c086f8864af11",
+    "test_successor_tp_limit_capability.py": "0b3f10b51b2b40629ec0168bc011ef5f814451d5440f6513ae4a9867c99557c3"
+  },
+  "hashes": {
+    "successor_writer_namespace.py": "dabf721eadd7cceef21331e571169884117f23918f134822047e24d9d407815e",
+    "test_successor_writer_namespace.py": "f9489a8982310cea3b59cac039fee023d58843ba3afb2585a6f7d23e2bbd8a7f",
+    "test_successor_parallel_demo.py": "1039604b3d5cda3339af2b420d92acac873f83ed1c58198da49091feddc0d3db",
+    "test_successor_frozen_limit_demo.py": "ac69df086d410244ecf64da7cdc5e61a479bf7653cbd8e518f51f13e98707383",
+    "test_successor_tp_limit_capability.py": "38bd956761cfea9295286d4168a1977d7466937fdcd7da65c3fd88dfbd4a1cc3"
+  },
+  "financial_boundary_hashes": {
+    "execution_layer_v4/successor_demo_consumer_v2.py": "ec7e28353f0e5da8bc8b5a13d075337f0e5348de6f9abb819d4a0551828136e4",
+    "execution_layer_v4/successor_demo_gateway_v2.py": "a7c292385d0c0fe3c7f9c49a3e4ee2a716b7a0ca329323a0e546d85c232944c5",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "66ae9cb5230d917090b1bbf8e1b0035579c412cb1d41529c953c6a45bed70aed",
+    "execution_layer_v4/src/successor_demo_transport_v2.py": "36ad483a3559deadb48f78e69f2f5a6e78741786d356eda77096074cf5b05b29",
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_calls": 0,
+  "container_restarts": 0,
+  "installed": true,
+  "passed": true,
+  "readonly_namespace_probes": {
+    "ix-trading-v4-manager-1": {
+      "returncode": 0,
+      "accepted": true,
+      "rejected_namespace": false
+    },
+    "ix-trading-v4-sync-1": {
+      "returncode": 1,
+      "accepted": false,
+      "rejected_namespace": true
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "tests": 43,
+  "skips": 0,
+  "original_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "24267b0ab2e962a839f5c34691da66f42a1fcc81c20727ed2632623d60a985a9",
+    "execution_layer_v4/tests/test_closed_hot_first.py": "b891468e4bc91d15a7874f3659dc59a7ab42a3b73e0332a92a6e3cb57d1761ca"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "4af93e13e07e13ea9efdf27696ab8c0ca2a5ee682daec4c1377f9f23a60a51c0",
+    "execution_layer_v4/tests/test_closed_hot_first.py": "00badf1e63fde9f27d66445e0d433a2aa80a881765f1ed6544e247baad669ff1"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "restarts": 0,
+  "history_rewritten": false,
+  "legacy_interval_seconds_default": 900,
+  "due_attempt_io_isolated": true,
+  "cache_failure_is_hot_only": true,
+  "cache_failure_is_degraded": true,
+  "financial_history_untouched": true
+}

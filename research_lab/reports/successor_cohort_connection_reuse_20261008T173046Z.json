@@ -1,0 +1,732 @@
+{
+  "at_utc": "2026-10-08T17:30:46.586505+00:00",
+  "rounds": [
+    {
+      "label": "COLD_CLIENT",
+      "elapsed_ms": 3188,
+      "account_ready_after_round_ms": 1128,
+      "results": [
+        {
+          "symbol": "TRXUSDT",
+          "facts_ready_after_round_ms": 1619,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1619
+        },
+        {
+          "symbol": "XRPUSDT",
+          "facts_ready_after_round_ms": 1620,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1620
+        },
+        {
+          "symbol": "SOLUSDT",
+          "facts_ready_after_round_ms": 1620,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1620
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "facts_ready_after_round_ms": 1620,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1620
+        },
+        {
+          "symbol": "BNBUSDT",
+          "facts_ready_after_round_ms": 1704,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1704
+        },
+        {
+          "symbol": "SUIUSDT",
+          "facts_ready_after_round_ms": 1908,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1908
+        },
+        {
+          "symbol": "NEARUSDT",
+          "facts_ready_after_round_ms": 1620,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1620
+        },
+        {
+          "symbol": "BCHUSDT",
+          "facts_ready_after_round_ms": 1829,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1829
+        },
+        {
+          "symbol": "ETHUSDT",
+          "facts_ready_after_round_ms": 1633,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1633
+        },
+        {
+          "symbol": "ARBUSDT",
+          "facts_ready_after_round_ms": 3187,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 3187
+        }
+      ],
+      "validated_count": 10,
+      "max_ready_after_round_ms": 3187,
+      "read_metrics": {
+        "requests": 25,
+        "retries": 0,
+        "deadline_exhausted": 0,
+        "dns": {
+          "lookups": 1,
+          "cache_hits": 0,
+          "wait_timeouts": 0,
+          "lookup_failures": 0,
+          "last_lookup_ms": 22,
+          "lookup_inflight": false
+        }
+      }
+    },
+    {
+      "label": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "elapsed_ms": 1180,
+      "account_ready_after_round_ms": 304,
+      "results": [
+        {
+          "symbol": "TRXUSDT",
+          "facts_ready_after_round_ms": 884,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 884
+        },
+        {
+          "symbol": "XRPUSDT",
+          "facts_ready_after_round_ms": 1172,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1172
+        },
+        {
+          "symbol": "SOLUSDT",
+          "facts_ready_after_round_ms": 885,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 885
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "facts_ready_after_round_ms": 1144,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1145
+        },
+        {
+          "symbol": "BNBUSDT",
+          "facts_ready_after_round_ms": 885,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 885
+        },
+        {
+          "symbol": "SUIUSDT",
+          "facts_ready_after_round_ms": 885,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 885
+        },
+        {
+          "symbol": "NEARUSDT",
+          "facts_ready_after_round_ms": 1116,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1116
+        },
+        {
+          "symbol": "BCHUSDT",
+          "facts_ready_after_round_ms": 885,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 885
+        },
+        {
+          "symbol": "ETHUSDT",
+          "facts_ready_after_round_ms": 1179,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 1179
+        },
+        {
+          "symbol": "ARBUSDT",
+          "facts_ready_after_round_ms": 888,
+          "status": "VALIDATED_INITIAL_READS",
+          "ready_after_round_ms": 888
+        }
+      ],
+      "validated_count": 10,
+      "max_ready_after_round_ms": 1179,
+      "read_metrics": {
+        "requests": 50,
+        "retries": 0,
+        "deadline_exhausted": 0,
+        "dns": {
+          "lookups": 1,
+          "cache_hits": 0,
+          "wait_timeouts": 0,
+          "lookup_failures": 0,
+          "last_lookup_ms": 22,
+          "lookup_inflight": false
+        }
+      }
+    }
+  ],
+  "events": [
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/positionSide/dual",
+      "started_after_round_ms": 3,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 941,
+      "finished_after_round_ms": 944
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v3/positionRisk",
+      "started_after_round_ms": 1,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 967,
+      "finished_after_round_ms": 968
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 8,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 988,
+      "finished_after_round_ms": 996
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 6,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 1034,
+      "finished_after_round_ms": 1040
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/openOrders",
+      "started_after_round_ms": 2,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 1056,
+      "finished_after_round_ms": 1058
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v2/account",
+      "started_after_round_ms": 0,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 1127,
+      "finished_after_round_ms": 1127
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 944,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 277,
+      "finished_after_round_ms": 1221
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 968,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 285,
+      "finished_after_round_ms": 1253
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 996,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 287,
+      "finished_after_round_ms": 1283
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1040,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 295,
+      "finished_after_round_ms": 1335
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1058,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 290,
+      "finished_after_round_ms": 1348
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1127,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 290,
+      "finished_after_round_ms": 1417
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1221,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 276,
+      "finished_after_round_ms": 1497
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1253,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 289,
+      "finished_after_round_ms": 1542
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1283,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 284,
+      "finished_after_round_ms": 1567
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/exchangeInfo",
+      "started_after_round_ms": 5,
+      "thread_id": 139725780264640,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 1614,
+      "finished_after_round_ms": 1619
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1335,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 297,
+      "finished_after_round_ms": 1632
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1348,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 291,
+      "finished_after_round_ms": 1639
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1417,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 287,
+      "finished_after_round_ms": 1704
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1497,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 276,
+      "finished_after_round_ms": 1773
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1542,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 287,
+      "finished_after_round_ms": 1829
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1568,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 285,
+      "finished_after_round_ms": 1853
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1619,
+      "thread_id": 139725780264640,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 288,
+      "finished_after_round_ms": 1907
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 1639,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 298,
+      "finished_after_round_ms": 1937
+    },
+    {
+      "round": "COLD_CLIENT",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 1632,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 1553,
+      "finished_after_round_ms": 3185
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v3/positionRisk",
+      "started_after_round_ms": 1,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 279,
+      "finished_after_round_ms": 280
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/openOrders",
+      "started_after_round_ms": 3,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 282,
+      "finished_after_round_ms": 285
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/positionSide/dual",
+      "started_after_round_ms": 4,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 284,
+      "finished_after_round_ms": 288
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v2/account",
+      "started_after_round_ms": 0,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 300,
+      "finished_after_round_ms": 300
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 7,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 295,
+      "finished_after_round_ms": 302
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 8,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 297,
+      "finished_after_round_ms": 305
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 280,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 279,
+      "finished_after_round_ms": 559
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 285,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 290,
+      "finished_after_round_ms": 575
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 288,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 288,
+      "finished_after_round_ms": 576
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 300,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 285,
+      "finished_after_round_ms": 585
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 302,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 291,
+      "finished_after_round_ms": 593
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 305,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 295,
+      "finished_after_round_ms": 600
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 559,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 279,
+      "finished_after_round_ms": 838
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 575,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 285,
+      "finished_after_round_ms": 860
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 576,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 286,
+      "finished_after_round_ms": 862
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/exchangeInfo",
+      "started_after_round_ms": 5,
+      "thread_id": 139725780264640,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 878,
+      "finished_after_round_ms": 883
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 585,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 300,
+      "finished_after_round_ms": 885
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 593,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 294,
+      "finished_after_round_ms": 887
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 600,
+      "thread_id": 139725268571840,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 295,
+      "finished_after_round_ms": 895
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 838,
+      "thread_id": 139725788657344,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 278,
+      "finished_after_round_ms": 1116
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 860,
+      "thread_id": 139725813835456,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 284,
+      "finished_after_round_ms": 1144
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 862,
+      "thread_id": 139725251786432,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 289,
+      "finished_after_round_ms": 1151
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/leverageBracket",
+      "started_after_round_ms": 885,
+      "thread_id": 139725822228160,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 285,
+      "finished_after_round_ms": 1170
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 883,
+      "thread_id": 139725780264640,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 288,
+      "finished_after_round_ms": 1171
+    },
+    {
+      "round": "SAME_CLIENT_REUSED_CONNECTIONS",
+      "path": "/fapi/v1/commissionRate",
+      "started_after_round_ms": 887,
+      "thread_id": 139725797050048,
+      "ok": true,
+      "http_status": 200,
+      "read_attempt_count": 1,
+      "duration_ms": 292,
+      "finished_after_round_ms": 1179
+    }
+  ],
+  "same_gateway_and_http_pool": true,
+  "pool_workers": 7,
+  "distinct_symbols": 10,
+  "exchange_writes": 0,
+  "public_requests": 0,
+  "policy_changed": false,
+  "consumer_changed": false,
+  "signed_params_or_response_payloads_logged": false,
+  "runtime_authority": "NONE",
+  "ten_complete_entries_proven": false,
+  "economic_validation": false
+}

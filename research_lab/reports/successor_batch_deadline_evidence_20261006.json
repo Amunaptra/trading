@@ -1,0 +1,113 @@
+{
+  "economic_validation": false,
+  "ttl_changed": false,
+  "attempts": [
+    {
+      "candidate_id": "c74daa7cc7d873fa32c697e28879daa39de91aba24124b25c5c587d3e189cfd8",
+      "finished_at_ms": 1791297304140,
+      "original_expires_at_ms": 1791297314999,
+      "plan_hash": "bddbeabd271c17b975d05f4f6bfe82501107d2fd4fe240052c50daeb3ee09bdf",
+      "preparation_trace": {
+        "current_stage": "initial_facts_and_account",
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          }
+        ],
+        "started_at_ms": 1791297304140
+      },
+      "status": "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED",
+      "symbol": "API3USDT"
+    },
+    {
+      "candidate_id": "672e1fa818ba9950fbdc7fbce6b2ea5ffb3d357e5a2ba09c1e2df21d6c603bb7",
+      "finished_at_ms": 1791297014369,
+      "original_expires_at_ms": 1791297014999,
+      "plan_hash": "00fb2fc4fa528cd22017b3a377166c25cff0db569baa163aeda9458bf2d07fd0",
+      "preparation_trace": {
+        "current_stage": "final_account",
+        "quote": {
+          "age_ms": 292,
+          "best_ask": "0.2468",
+          "best_bid": "0.2467",
+          "observed_at_ms": 1791297013500,
+          "recovery_reason": "demo_stream_fresh_post_plan_quote_unavailable",
+          "spread_bp": "4.052684903748733535967578521",
+          "spread_limit_bp": "20",
+          "transport": "DEMO_REST_FRESH_RECOVERY"
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          },
+          {
+            "duration_ms": 567,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 575,
+            "stage": "configure"
+          },
+          {
+            "duration_ms": 1,
+            "stage": "final_account"
+          }
+        ],
+        "started_at_ms": 1791297013225
+      },
+      "reason": "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED",
+      "status": "PREPARATION_OR_DISPATCH_ERROR",
+      "symbol": "BANDUSDT"
+    },
+    {
+      "candidate_id": "11e8d670d4a954e78086f17388b2e3f7152e8f1a2b0196fbafe8ec1825ea1e2d",
+      "finished_at_ms": 1791297012988,
+      "original_expires_at_ms": 1791297014999,
+      "plan_hash": "748182d35f8f96fabf8a0edc471267273e6c5d0557c84ef68b95a4b6ac20dd3f",
+      "preparation_trace": {
+        "current_stage": "dispatch_and_protection",
+        "quote": {
+          "age_ms": 230,
+          "best_ask": "0.3354",
+          "best_bid": "0.3353",
+          "observed_at_ms": 1791297010085,
+          "recovery_reason": null,
+          "spread_bp": "2.981959147159683912330401074",
+          "spread_limit_bp": "20",
+          "transport": "DEMO_WEBSOCKET"
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 3677,
+            "stage": "configure"
+          },
+          {
+            "duration_ms": 2192,
+            "stage": "final_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 2628,
+            "stage": "dispatch_and_protection"
+          }
+        ],
+        "started_at_ms": 1791297004445
+      },
+      "status": "PROTECTED_OPEN",
+      "symbol": "API3USDT"
+    }
+  ]
+}

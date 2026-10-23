@@ -1,0 +1,99 @@
+{
+  "elapsed_seconds": 8.76856546199997,
+  "result": {
+    "status": "ok",
+    "rows": 153,
+    "source_sha256": "2e5dd5c67ff1f9d5c85bcda0bd1668e7672e3d2ce069c776a778798f4b00d1ca",
+    "database": "/srv/ai-server/trading/data_lake/duckdb/trading_research.duckdb",
+    "report": "/srv/ai-server/trading/research_lab/reports/v4_closed_trades_db_read_model.json",
+    "parity": {
+      "count_match": true,
+      "outcome_match": true,
+      "latest_20_match": true,
+      "net_pnl_match": true,
+      "full_payload_match": true
+    },
+    "changed_rows": 0,
+    "removed_rows": 0,
+    "reordered_rows": 0
+  },
+  "timings": [
+    {
+      "method": "connect",
+      "seconds": 0.04525502200704068
+    },
+    {
+      "method": "execute",
+      "label": "CREATE SCHEMA IF NOT EXISTS",
+      "seconds": 0.0035869769926648587
+    },
+    {
+      "method": "execute",
+      "label": "CREATE TABLE IF NOT EXISTS",
+      "seconds": 0.0009035219845827669
+    },
+    {
+      "method": "execute",
+      "label": "CREATE TABLE IF NOT EXISTS",
+      "seconds": 0.0008239729795604944
+    },
+    {
+      "method": "execute",
+      "label": "BEGIN TRANSACTION",
+      "seconds": 0.0006926560017745942
+    },
+    {
+      "method": "execute",
+      "label": "SELECT trade_key, source_ordinal, payload_json FROM",
+      "seconds": 0.5423537910101004
+    },
+    {
+      "method": "fetchall",
+      "label": "fetchall",
+      "seconds": 0.0009358449897263199
+    },
+    {
+      "method": "execute",
+      "label": "DELETE FROM lake.v4_closed_trades_materialization",
+      "seconds": 0.3331444319919683
+    },
+    {
+      "method": "execute",
+      "label": "INSERT INTO lake.v4_closed_trades_materialization VALUES (TRUE,",
+      "seconds": 0.6017705829872284
+    },
+    {
+      "method": "execute",
+      "label": "CREATE OR REPLACE VIEW lake.v4_closed_trades_canonical",
+      "seconds": 0.0010978619975503534
+    },
+    {
+      "method": "execute",
+      "label": "CREATE OR REPLACE VIEW lake.v4_successor_strategy_evaluation",
+      "seconds": 0.0011559129925444722
+    },
+    {
+      "method": "execute",
+      "label": "COMMIT",
+      "seconds": 0.02059348300099373
+    },
+    {
+      "method": "execute",
+      "label": "SELECT trade_key, payload_json, materialized_at FROM",
+      "seconds": 0.04395809400011785
+    },
+    {
+      "method": "fetchall",
+      "label": "fetchall",
+      "seconds": 0.0007663000142201781
+    },
+    {
+      "method": "close",
+      "label": "close",
+      "seconds": 7.135233818000415
+    }
+  ],
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "normal_db_materialization": true
+}

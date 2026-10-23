@@ -1,0 +1,128 @@
+schema_version: HypothesisSpecV1
+strategy_id: trend_continuation_pullback_v1
+strategy_version: 1
+author: Claude (Fable 5)
+date: 2026-07-24
+status: DRAFT  # Codex counter-sign + operator seal gerekli; mühürden önce parametreler dondurulmuş sayılmaz
+
+# ---- 1. Ekonomik tez (neden edge var olabilir; kesin değil, hipotez) ----
+economic_thesis: >
+  Kripto USD-M altcoin perp'lerinde güçlü yönlü expansion (trend), geç/counter-trend
+  katılımcıları çeker (fade edenler, tepe/dip yakalamaya çalışanlar). Fiyat kontrollü bir
+  pullback yapıp KAPANMIŞ mumla momentumu reclaim ettiğinde, trende karşı pozisyon almış
+  olanlar sıkışır; stop/likidasyonları continuation'a yakıt olur. Edge = momentum
+  persistence + sıkışmış counter-trend likiditesi.
+counterparty: >
+  (a) Expansion'ı fade eden counter-trend satıcılar/alıcılar; (b) pullback'i "trend bitti"
+  sanıp erken ters giren geç katılımcılar — reclaim'de stop olurlar. Likidite karşı tarafı
+  bu sıkışan emirlerdir.
+payoff_mechanism: directional_continuation_after_reclaim  # carry/spread DEĞİL; saf yön.
+
+# ---- 2. Universe (point-in-time, survivorship-aware) ----
+universe:
+  market: binance_usdm_perp
+  source: data_lake/parquet/binance_um/klines
+  membership_rule: >
+    event_time itibariyle listede olan ve o ana kadar >= 90 gün (>= 2160) kapanmış 1h barı
+    bulunan semboller. Yeni listeleme/kısa geçmiş survivorship'i önlemek için point-in-time
+    filtre; gelecekteki listelenme bilgisi KULLANILMAZ.
+  exclude: [stablecoin_pairs, delisted_before_event_time]
+
+# ---- 3. Timeframe rolleri ----
+timeframes:
+  direction_context: 4h   # yalnız yön filtresi
+  trigger: 1h             # setup + entry
+  note_15m: context_only_not_used_in_v1  # v1 minimal; 15m authority yok
+
+# ---- 4. Özellik formülleri (yalnız KAPANMIŞ barlardan; lookahead yasak) ----
+features:
+  atr_1h: ATR(period=14, timeframe=1h, method=wilder)
+  ema_trend_4h: EMA(period=50, source=close, timeframe=4h)
+  ema_slope_4h: (ema_trend_4h[t] - ema_trend_4h[t-6]) / 6   # son 6x4h eğim
+  swing_high_1h: rolling_max(high, lookback=6, timeframe=1h, closed_only=true)
+  swing_low_1h:  rolling_min(low,  lookback=6, timeframe=1h, closed_only=true)
+
+# ---- 5. Setup mantığı (deterministik; long tanımı, short simetrik) ----
+setup_long:
+  direction_filter:
+    - close_4h > ema_trend_4h
+    - ema_slope_4h > 0
+  expansion:
+    window_bars_1h: 6
+    condition: >
+      son 6 kapanmış 1h barda trend yönünde kümülatif hareket >= 1.5 * atr_1h VE
+      en az bir bar true_range >= 1.5*atr_1h ve o bar yön kapanışlı (close üst %25).
+    expansion_start: expansion penceresinin başındaki low   # long için
+    expansion_peak: expansion penceresindeki en yüksek high
+  pullback:
+    max_bars_1h: 8
+    retrace_zone: [0.30, 0.62]   # (peak - start)'in %30-62'sine geri çekilme
+    hold_condition: pullback boyunca hiçbir 1h close < expansion_start
+    pullback_low: pullback penceresindeki en düşük low
+  trigger:
+    condition: KAPANMIŞ 1h bar close > pullback_öncesi swing_high_1h (reclaim)
+    entry_rule: bir sonraki 1h bar OPEN (pessimistic; taker)
+  invalidation_pre_trigger:
+    - herhangi 1h close < expansion_start
+    - retrace > 0.62 (kontrolsüz pullback)
+    -> setup void, entry yok
+  stop:
+    rule: stop = min(pullback_low, entry - 1.0*atr_1h) - 0.1*atr_1h   # sabit, setup anında
+    risk_R: entry - stop
+  # short: yukarıdakilerin fiyat/eşitsizlik simetriği.
+
+# ---- 6. Exit / ölçüm (tek exit değil; dağılım) ----
+exits:
+  measure_first_passage_R: [0.5, 1.0, 2.0, 3.0]
+  horizon_bars_1h: 24
+  primary_reported_exit: first_of[stop_hit, 2R_target, horizon_timeout]
+  also_report: [MFE_R, MAE_R, mfe_giveback, time_to_1R]
+
+# ---- 7. Maliyet modeli (muhafazakâr; tarihsel spread YOK) ----
+cost_model:
+  version: cost_v1_conservative
+  fill: taker_both_sides   # maker varsayımı YOK
+  fee_rate_per_side: 0.0005   # taker; canlı hesap fee tier'ıyla doğrulanacak
+  spread_bound_per_side_pct: 0.03   # tarihsel bid/ask yok -> muhafazakâr sabit üst sınır
+  slippage_bound_per_side_pct: 0.05
+  funding: held pozisyon funding zamanını geçerse gözlenen funding uygulanır
+  same_bar_tp_sl_policy: pessimistic  # aynı bar TP+SL -> SL önce sayılır
+
+# ---- 8. Split'ler (kronolojik, purged walk-forward; mutable START yok) ----
+splits:
+  method: chronological_purged_walk_forward
+  data_window: [2026-02-11, 2026-07-23]
+  train:       [2026-02-11, 2026-05-20]
+  validation:  [2026-05-20, 2026-06-17]
+  purge_embargo_days: 3
+  sealed_test: [2026-06-20, 2026-07-23]   # ~33 gün; OOS açıldıktan sonra kural değişirse iptal + yeni lineage
+  independence_unit: opportunity_id  # aynı gün korelasyonlu semboller bağımsız sayılmaz
+
+# ---- 9. Baseline'lar (zorunlu) ----
+baselines: [no_trade, all_candidate, regime_time_matched_random_selector]
+
+# ---- 10. Promotion / kill kriterleri (sonuç görülmeden; Codex replay gate) ----
+promotion_gate:
+  min_sealed_oos_opportunities: 200
+  min_independent_regimes: 3
+  min_independent_days: 20
+  fee_after_expectancy_95ci_lower: ">0"
+  profit_factor: ">=1.15"
+  cost_stress_1_5x_expectancy: ">=0"
+  fee_before_positive: true
+  not_carried_by_single: [symbol, week, regime]
+  tail_within_budget: [MAE, drawdown, CVaR]
+kill_criteria:
+  - iki ardışık sealed holdout fail
+  - fee-öncesi negatif
+  - tek rejim/sembol bağımlılığı
+  - leakage düzeltmesinde edge kaybı
+  -> lineage 'rejected'
+
+# ---- 11. Guard'lar (A+/E felsefe koruması) ----
+guards:
+  guard_1_null_is_success: >
+    Bu hipotez #1 seçildi çünkü EN FALSİFİYE-EDİLEBİLİR olan; en yüksek-edge olduğu için
+    DEĞİL. NULL sonuç platformun BAŞARISIDIR (dürüst falsifikasyon), başarısızlığı değil.
+  guard_2_capacity_binding: >
+    Bağlayıcı kısıt gross event değil, sealed-OOS'ta bağımsız gün/rejim. Bkz. FalsifiabilityCardV1.

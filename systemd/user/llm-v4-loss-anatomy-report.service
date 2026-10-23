@@ -1,0 +1,7 @@
+[Unit]
+Description=LLM V4 Loss Anatomy Report
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+ExecStart=/srv/ai-server/trading/research_lab/.venv/bin/python /srv/ai-server/trading/research_lab/scripts/build_llm_v4_loss_anatomy_report.py --hours 48 --worst-limit 20

@@ -1,0 +1,172 @@
+schema_version: FundingCarryMeasurementContractV1
+contract_id: binance_spot_usdm_delta_neutral_carry_v1
+author: Codex (OpenAI)
+date: 2026-08-09
+status: DRAFT_PRESEAL
+authority: MEASUREMENT_SCOPE_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+
+purpose: >
+  Define the minimum point-in-time dataset and accounting needed to falsify a
+  same-symbol Binance Spot long plus USD-M perpetual short funding-carry
+  mechanism. This contract does not authorize ingestion, a harness, V4,
+  exchange writes, or capital.
+
+lineage:
+  prior_scope: docs/arch/hypotheses/funding_carry_v1/ScopeV1.md
+  prior_decision: NO_GO_AT_200_USDT
+  current_decision: REOPEN_FOR_MEASUREMENT_CONTRACT
+  reason: >
+    The operator removed the 200 USDT portfolio limit on 2026-07-30. The old
+    absolute-profit rejection is therefore not binding, but no edge or scale
+    suitability is implied.
+
+mechanism:
+  spot_leg: LONG_SPOT
+  perpetual_leg: SHORT_BINANCE_USDM_PERPETUAL
+  hedge_unit: equal_base_asset_quantity
+  counterparty: leveraged_perpetual_longs_paying_positive_funding
+  price_direction_forecast: FORBIDDEN
+  primary_return_denominator: unlevered_locked_capital
+  unlevered_locked_capital_formula: spot_entry_notional + perpetual_entry_notional
+  leverage_based_profit_inflation: FORBIDDEN
+
+fixed_universe:
+  symbols: [BTCUSDT, ETHUSDT, BNBUSDT, SOLUSDT, XRPUSDT]
+  membership: >
+    Both Binance Spot TRADING and Binance USD-M PERPETUAL TRADING at each
+    decision timestamp. Current exchangeInfo must not be projected backward.
+  expansion: FORBIDDEN_WITHOUT_NEW_SEAL
+
+dataset_contract:
+  event_time_rule: only records with event_time <= decision_time are observable
+  as_of_rule: all joins are backward as-of joins; future rows are forbidden
+  sealed_manifest:
+    required: true
+    fields:
+      - source_url
+      - symbol
+      - partition_date
+      - first_event_time
+      - last_event_time
+      - row_count
+      - source_checksum
+      - local_sha256
+      - ingestion_timestamp
+      - parser_version
+      - timestamp_unit
+  spot:
+    historical_primary: Binance public daily spot archives
+    base_url: https://data.binance.vision/data/spot/daily
+    required_feeds: [klines_1m, aggTrades]
+    timestamp_normalization: >
+      Detect and normalize milliseconds versus microseconds before joins;
+      Binance Spot archive timestamps from 2025 onward may be microseconds.
+    archive_policy: daily_only
+    monthly_archive_use: FORBIDDEN_IN_V1
+    rest_parity_sample:
+      endpoint: https://api.binance.com/api/v3/klines
+      rule: >
+        Deterministically sample at least 30 symbol-days and require exact
+        OHLCV/trade-count parity after timestamp normalization.
+  perpetual:
+    existing_lake: data_lake/parquet/binance_um/klines
+    existing_timeframes_measured: [5m, 15m, 1h, 4h]
+    missing_required_timeframe: 1m
+    historical_primary: Binance public daily USD-M futures archives
+    base_url: https://data.binance.vision/data/futures/um/daily
+    required_feeds: [klines_1m, aggTrades]
+    existing_5m_use: parity_and_gap_cross_check_only
+  funding:
+    existing_lake: data_lake/parquet/binance_um/funding
+    required_fields: [symbol, fundingTime, fundingRate, markPrice]
+    official_endpoint: https://fapi.binance.com/fapi/v1/fundingRate
+    cadence_source: per_symbol_point_in_time_observed_events
+    fixed_8h_assumption: FORBIDDEN
+    special_rate_type: EXCLUDE_AND_REPORT
+  historical_bid_ask:
+    status: ABSENT
+    consequence: >
+      Historical spread, queue position, market impact, and two-leg atomicity
+      cannot be claimed as directly observed. Validation may only proceed under
+      a frozen adverse cost and legging bound.
+
+data_hygiene:
+  dedupe_key:
+    spot_kline: [symbol, open_time]
+    spot_agg_trade: [symbol, aggregate_trade_id]
+    perpetual_kline: [symbol, open_time]
+    perpetual_agg_trade: [symbol, aggregate_trade_id]
+    funding: [symbol, fundingTime, rateType]
+  duplicate_policy: exact_duplicate_keep_one_conflict_fail
+  gap_policy: >
+    Any missing 1m bar in entry, exit, or legging windows makes that opportunity
+    unobservable. Missing expected funding events are funding_uncovered.
+  symbol_mapping: exact_base_asset_and_quote_asset_match
+  survivorship: point_in_time_membership_required
+
+entry_exit_accounting:
+  decision_time: funding settlement timestamp after the third qualifying event
+  entry_reference: first complete 1m open strictly after decision_time
+  exit_reference: first complete 1m open at or after entry_time plus 168 hours
+  holding_horizon: fixed_168h
+  same_symbol_overlap: forbidden
+  quantity:
+    spot_base_qty: q
+    perpetual_base_qty: q
+    hedge_ratio: 1.0
+    rounding: round_down_each_leg_to_exchange_step_size_then_use_min_base_qty
+  funding_cashflow: >
+    Short-perpetual cashflow equals fundingRate times perpetual markPrice times
+    base quantity for events satisfying entry_time < fundingTime <= exit_time.
+  basis_pnl: >
+    Include both spot and perpetual marked PnL; do not report funding cashflow
+    alone as strategy profit.
+
+cost_and_legging_bound:
+  fee_rates_fraction_of_notional:
+    spot_taker_each_fill: 0.001
+    perpetual_taker_each_fill: 0.0005
+  fill_count: 4
+  adverse_spread_slippage_each_fill:
+    spot: 0.0008
+    perpetual: 0.0008
+  cost_stress_multiplier: 1.5
+  leg_sequence: spot_first_then_perpetual
+  fixed_legging_delay_seconds: 60
+  legging_fill_bound: >
+    Spot fills adversely at the entry reference. Perpetual fills at the worse
+    short-entry price observable during the next complete 1m bar. Exit applies
+    the symmetric adverse rule. This is a conservative OHLC bound, not a fill
+    claim.
+  failed_second_leg: >
+    If either leg is unobservable or violates symbol filters, mark legging_failed,
+    charge the first-leg round trip under the adverse bound, and exclude the pair
+    from primary carry metrics while reporting the loss separately.
+
+required_outputs:
+  - dataset_manifest.json
+  - source_parity_report.json
+  - opportunities.jsonl
+  - excluded_opportunities.jsonl
+  - legging_failures.jsonl
+  - costed_results.jsonl
+  - capacity_report.json
+  - validation_report.json
+  - signed_report.json
+  - result_integrity.json
+  - NOT_PROMOTION_ELIGIBLE
+
+invariants:
+  - no_single_leg_result_may_be_counted_as_carry
+  - no_future_funding_rate_may_select_an_entry
+  - funding_cashflow_and_basis_pnl_are_both_required
+  - all_four_fills_are_costed
+  - exclusions_are_outcome_independent_and_reported_once
+  - sealed_outputs_are_immutable
+  - V4_one_way_single_position_is_not_applicable_to_two_leg_parent_execution
+
+official_source_notes:
+  - Binance public data repository documents daily Spot klines and aggTrades with checksums.
+  - Binance Spot REST documents /api/v3/klines and /api/v3/ticker/bookTicker.
+  - Binance USD-M REST documents /fapi/v1/fundingRate with fundingTime, fundingRate, and markPrice.

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Araştırma Telemetrisi</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css?v=20260928-explosion-v2-cohort">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Araştırma Telemetrisi</h1>
+      <div class="sub">Salt-okunur kanıt alanı · işlem, karar ve emir yetkisi yok</div>
+    </div>
+    <div class="top-actions">
+      <a class="pill link-pill" href="/">V4 İşlem Merkezine Dön</a>
+      <span class="pill" id="pageHealth">Yükleniyor</span>
+      <span class="pill">Authority: NONE</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="notice">
+      Patlama araştırması eski CPC motorundan bağımsız olarak devam eder.
+      Eski CPC giriş-kalitesi ve funding NO_VARIATION toplaması durduruldu;
+      kayıtlar arşivde korundu. Yeni motorun ölçümleri ana sayfadaki
+      <a href="/#successor">Yeni Motor</a> panelindedir. Bu sayfa emir yetkisi taşımaz.
+    </section>
+
+    <section class="panel research-panel" id="explosionTelemetry">
+      <div class="panel-head">
+        <div>
+          <h2>Patlama İzleme</h2>
+          <div class="mini">Hacim, fiyat, taker akışı, OI ve sıkışma bileşenlerinin salt-okunur araştırma görünümü</div>
+        </div>
+        <span class="mini" id="explosionUpdated">-</span>
+      </div>
+      <section class="metrics overview-metrics" id="explosionCards"></section>
+      <div class="notice" id="explosionNotice">
+        Buradaki TETİKLENDİ durumu bir işlem sinyali veya execute izni değildir.
+        FRESH / EXTENDED / MATURE yalnız geç giriş riskini anlatır.
+      </div>
+      <div class="table-wrap operator-table">
+        <table>
+          <thead><tr><th>Coin</th><th>Yön</th><th>Skor / Durum</th><th>Giriş Yaşı</th><th>Bileşenler</th><th>Likidite</th><th>Piyasa Uyumu</th></tr></thead>
+          <tbody id="explosionRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel research-panel" id="explosionTargetPath">
+      <div class="panel-head">
+        <div>
+          <h2>Patlama Hedef Yolu</h2>
+          <div class="mini">İleriye dönük araştırma · BRÜT (maliyet kanıtlanmadı) · işlem sinyali değil</div>
+        </div>
+        <span class="mini" id="targetUpdated">-</span>
+      </div>
+      <div class="notice" id="targetNotice">
+        Araştırma amaçlıdır, brüttür (ücret, kayma ve funding yok) ve işlem sinyali değildir.
+        1 ATR = 1R yalnız deneysel bir vekildir; canlı CPC yapısal stopu değildir.
+      </div>
+      <section class="metrics overview-metrics" id="targetCards"></section>
+      <div class="mini" id="targetGeometry">-</div>
+      <div class="table-wrap operator-table">
+        <table>
+          <caption class="mini">Uygun (ELIGIBLE) tetikler — kırılım</caption>
+          <thead><tr><th>Grup</th><th>Hipotez</th><th>Yolu gözlenen</th><th>Gözlenen hedef önce</th><th>Gözlenen stop önce</th><th>Belirsiz</th><th>Açık / Son tam muma kadar ikisi de değil</th><th>Kullanılamaz</th><th>Gözlenen yolda hedef-önce oranı</th></tr></thead>
+          <tbody id="targetBreakdown"></tbody>
+        </table>
+      </div>
+      <div class="notice" id="targetIneligible">-</div>
+      <div class="table-wrap operator-table">
+        <table>
+          <caption class="mini">Son hipotezler (en yeni önce)</caption>
+          <thead><tr><th>Coin</th><th>Yön / Küme</th><th>Giriş</th><th>Stop (1R)</th><th>Hedef (2R)</th><th>Durum / Zaman</th><th>MFE / MAE (R)</th><th>Kontrol noktaları</th></tr></thead>
+          <tbody id="targetRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel research-panel" id="explosionV2Cohort">
+      <div class="panel-head">
+        <div>
+          <h2>Patlama V2 Cohort</h2>
+          <div class="mini">FRESH tespit · EXTENDED doğrulama kanıtı · MATURE negatif kontrol</div>
+        </div>
+        <span class="mini" id="v2Updated">-</span>
+      </div>
+      <div class="notice" id="v2Notice">
+        Salt-okunur araştırmadır; execute yetkisi ve ek Binance isteği yoktur.
+      </div>
+      <section class="metrics overview-metrics" id="v2Cards"></section>
+      <div class="table-wrap operator-table">
+        <table>
+          <caption class="mini">İleriye dönük dondurulmuş kohortlar ve tarihsel tanı satırları</caption>
+          <thead><tr><th>Kapsam</th><th>Rol</th><th>Yön</th><th>Hipotez</th><th>Karar</th><th>Hedef / Stop</th><th>Hedef oranı</th><th>Brüt E[R]</th><th>10bp E[R]</th><th>Karar sınırı</th></tr></thead>
+          <tbody id="v2Rows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel research-panel" id="explosionV2Experiments">
+      <div class="panel-head">
+        <div>
+          <h2>Patlama V2 Parametre Deneyi</h2>
+          <div class="mini">ADR-007 · sabit 3 aday · yalnız FORWARD_FROZEN FRESH/EXTENDED x long/short kapılanır</div>
+        </div>
+        <span class="mini" id="v2ExpUpdated">-</span>
+      </div>
+      <div class="notice" id="v2ExpNotice">
+        Salt-okunur araştırmadır; execute yetkisi ve ek Binance isteği yoktur.
+      </div>
+      <div class="table-wrap operator-table">
+        <table>
+          <caption class="mini">Aday özeti</caption>
+          <thead><tr><th>Aday</th><th>Min risk</th><th>Maliyet stresi</th><th>Aktivasyon</th><th>Sağlık</th><th>Genel durum</th></tr></thead>
+          <tbody id="v2ExpSummaryRows"></tbody>
+        </table>
+      </div>
+      <div class="table-wrap operator-table">
+        <table>
+          <caption class="mini">Forward dondurulmuş kapı sonuçları (yalnız FRESH/EXTENDED x long/short)</caption>
+          <thead><tr><th>Aday</th><th>Rol</th><th>Yön</th><th>Sınır (n)</th><th>Süre (saat)</th><th>Stresli E[R]</th><th>Bootstrap %95</th><th>Negatif blok</th><th>Kapı</th></tr></thead>
+          <tbody id="v2ExpGateRows"></tbody>
+        </table>
+      </div>
+      <div class="table-wrap operator-table">
+        <table>
+          <caption class="mini">Tarihsel tanı ve MATURE/havuz kontrolü — asla kazanan değildir</caption>
+          <thead><tr><th>Aday</th><th>Kapsam</th><th>Rol</th><th>Yön</th><th>Karar</th><th>Brüt E[R]</th><th>Uygunluk</th></tr></thead>
+          <tbody id="v2ExpDiagnosticRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+  <script src="/static/telemetry.js?v=20261001-retired-cpc-telemetry"></script>
+</body>
+</html>

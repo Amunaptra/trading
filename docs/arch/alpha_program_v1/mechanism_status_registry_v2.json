@@ -1,0 +1,41 @@
+{
+  "schema_version": "mechanism_status_registry_v2",
+  "generated_at": "2026-08-17",
+  "runtime_authority": "NONE",
+  "allowed_statuses": [
+    "FALSIFIED_LOCAL", "NON_EVIDENCE_LOCAL", "NO_OPPORTUNITY",
+    "CAPACITY_FAIL", "DATA_UNIDENTIFIED", "PLATFORM_BLOCKED",
+    "EXECUTION_BLOCKED", "PROVENANCE_HOLD", "PROMOTION_ELIGIBLE"
+  ],
+  "counts": {
+    "PROMOTION_ELIGIBLE": 0,
+    "FALSIFIED_LOCAL": 7,
+    "NON_EVIDENCE_LOCAL": 1,
+    "NO_OPPORTUNITY": 1,
+    "CAPACITY_FAIL": 1,
+    "DATA_UNIDENTIFIED": 1,
+    "PLATFORM_BLOCKED": 1,
+    "EXECUTION_BLOCKED": 0,
+    "PROVENANCE_HOLD": 0
+  },
+  "mechanisms": [
+    {"id":"directional.time_series_trend","status":"FALSIFIED_LOCAL","scope":"frozen 1h/4h core-10 Development family"},
+    {"id":"directional.range_reversion","status":"CAPACITY_FAIL","scope":"frozen ATR-normalized family"},
+    {"id":"directional.impulse_failure_retest","status":"NON_EVIDENCE_LOCAL","scope":"no robust Development lead"},
+    {"id":"directional.breakout_volatility_expansion","status":"FALSIFIED_LOCAL","scope":"audited internal and external OOS"},
+    {"id":"cross_sectional.ranked_directional","status":"PLATFORM_BLOCKED","scope":"PIT universe/platform floor"},
+    {"id":"directional.funding_extreme_fade","status":"FALSIFIED_LOCAL","scope":"funding-observable tested family"},
+    {"id":"directional.oi_positioning_fade","status":"FALSIFIED_LOCAL","scope":"limited OI window 2026-04-16..2026-07-26 only","qualifier":"LIMITED_OI_WINDOW"},
+    {"id":"structural.delta_neutral_funding_carry","status":"NO_OPPORTUNITY","scope":"no frozen entry-hurdle crossing in observed window"},
+    {"id":"cross_market.lead_lag_spillover","status":"DATA_UNIDENTIFIED","scope":"source/economics/execution mismatch"},
+    {"id":"temporal.intraday_hour_pair_timing","status":"FALSIFIED_LOCAL","scope":"published seven-pair BTC Development replication"},
+    {"id":"relative_value.btc_factor_neutral_residual_convergence","status":"FALSIFIED_LOCAL","scope":"single frozen core-10 Development run [2025-02-01,2025-12-26)","qualifier":"FAILED_MULTILEG_ECONOMICS"},
+    {"id":"microstructure.aggressor_order_flow_persistence","status":"FALSIFIED_LOCAL","scope":"single frozen core-10 15m Development aggregate-OFI prebuild [2025-02-01,2025-12-26)","qualifier":"FAILED_GROSS_AND_NET_COARSE_EQUIVALENT"}
+  ],
+  "invariants": [
+    "No status grants runtime or V4 authority.",
+    "FALSIFIED_LOCAL is bounded by its recorded universe, horizon and data window.",
+    "Capacity, opportunity, platform and provenance failures are not mechanism falsifications.",
+    "Observed Development outcomes cannot be used for threshold, sign, symbol or horizon mining."
+  ]
+}

@@ -1,0 +1,48 @@
+schema_version: CashAndCarryFalsifiabilityCardV1
+status: DRAFT_FOR_COUNTERSIGN
+authority: VALIDATION_ONLY
+promotion_eligible: false
+
+hypothesis:
+  statement: source-derived positive-funding spot-perpetual carry remains positive after four fills and basis movement on unseen Binance data
+  failure_is_success_for_platform: true
+
+known_source_limitations:
+  - source is not backtest-ready
+  - source opening is operator-selected
+  - historical predicted next funding is unavailable
+  - source has no published performance evidence
+
+required_countersign:
+  source_lineage_ok: PENDING
+  post_publication_window_ok: PENDING
+  spot_event_time_coverage_ok: PENDING
+  perp_event_time_coverage_ok: PENDING
+  funding_event_time_coverage_ok: PENDING
+  point_in_time_universe_ok: PENDING
+  entry_exit_lookahead_free_ok: PENDING
+  four_fill_cost_model_ok: PENDING
+  basis_pnl_and_locked_capital_ok: PENDING
+  sample_capacity_measured: PENDING
+  verdict: PENDING
+  allowed_verdicts:
+    - PASS_VALIDATION_ONLY
+    - MEASUREMENT_BUILD_REQUIRED
+    - INSUFFICIENT_CAPACITY
+    - REJECT
+  countersigner: PENDING
+  countersigned_at: PENDING
+  notes: PENDING
+
+operator_seal:
+  status: NOT_SEALED
+  contract_sha256: PENDING
+  card_preseal_sha256: PENDING
+  funding_rule: settled_event_point_in_time
+  runtime_or_v4_authority: NONE
+
+implementation_guard:
+  spot_ingestion_allowed_before_seal: false
+  harness_allowed_before_seal: false
+  v4_binding_allowed: false
+  exchange_orders_allowed: false

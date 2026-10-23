@@ -1,0 +1,299 @@
+schema_version: FalsifiabilityCardV2
+hypothesis_id: trend_continuation_pullback_v1
+spec_ref: HypothesisSpecV2.yaml  # sha256 c3d0fdd3f2066046163c712b7a3bfa6518254b462a66b6b6a42de7a064753e97
+regime_contract_ref: docs/arch/contracts/MarketRegimeV1.yaml  # sha256 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af
+cost_contract_ref: docs/arch/contracts/CostModelV1.yaml  # sha256 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359
+supersedes_card: FalsifiabilityCardV1 (INSUFFICIENT_CAPACITY — kalıcı kayıt olarak korunur)
+author: Claude (Fable 5)
+date: 2026-07-25
+status_note: DRAFT — Codex karşı-imza + operatör mührü bekliyor
+
+harness_class: validation_only_measurement_harness
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+question_reframed: >
+  v1 kartı "edge falsifiye edilebilir mi"yi sordu -> INSUFFICIENT_CAPACITY (rejim<3, funding eksik).
+  Operatör kararıyla kapsam DEĞİŞTİ: bu kart artık "ÖLÇÜM DÜZENEĞİ dürüstçe kurulabilir mi"yi sorar
+  (validation-only). Edge/promotion falsifiability YENİ forward-sealed OOS'a ERTELENDİ.
+
+validation_targets:
+  dataset_contract:
+    buildable: YES_conservative_bound
+    finding: point-in-time (close_time<=decision_time), sealed as-of snapshot + gap/dedupe + >=2160-bar membership; parquet observed_at taşımaz -> muhafazakâr bound (Codex v1 event-time bulgusu geçerli).
+  regime_measurement:
+    buildable: YES_after_warmup
+    finding: MarketRegimeV1 deterministik + byte-reproducible (TEK algoritma ewm span=50 adjust=False min_periods=50 NATIVE seed, stddev ddof=0, numpy quantile linear, threshold 10dp canonical JSON); warmup öncesi (<56 kapanmış 4h bar, slope t-6, ~Şub 11-20) 'warmup_undefined' -> exclude. "Her zaman hesaplanabilir" DEĞİL; warmup sonrası. Legacy regime_state_machine KAYNAK DEĞİL.
+  cost_model:
+    buildable: YES_conservative
+    finding: CostModelV1 (kesir birim, fee both-sides, spread/slippage bound, funding side/sign/notional formülü, horizon-timeout fill tanımlı).
+  replay_mechanism:
+    buildable: YES
+    finding: next-bar-open taker, same-bar SL-first, first-passage R; decision_time/rolling-endpoint/horizon-fill donduruldu; leakage testleri zorunlu.
+
+deferred_to_promotion:
+  - ">=3 bağımsız rejim: MEVCUT pencere capacity/audit_only; YENİ forward-sealed OOS gerekir"
+  - "funding tam coverage: eksik pozisyonlar exclude/bound; tam coverage promotion öncesi çözülür"
+  - "edge kanıtı: bu koşu edge KANITLAMAZ"
+
+decision:
+  status: PASS_VALIDATION_ONLY
+  reasons:
+    - measurement_apparatus_constructible_under_conservative_contract
+    - MarketRegimeV1_replaces_broken_legacy_classifier
+    - funding_handled_outcome_independent
+    - explicitly_NOT_PROMOTION_ELIGIBLE
+    - promotion_falsifiability_deferred_to_new_forward_sealed_oos
+  guard_1_ack: this_run_is_measurement_validation_not_edge_claim
+  guard_2_ack: capacity_insufficiency_is_why_scope_is_validation_only
+
+codex_countersign_round1_archive:   # 2026-07-25 MEASUREMENT_BUILD_REQUIRED — KALICI KAYIT (round-1)
+  dataset_contract_ok: >-
+    PASS_CONSERVATIVE_BOUND: open_time/close_time anahtarlariyla closed-bar as-of,
+    event-time >=2160-bar membership, symbol+timeframe+open_time dedupe ve gap raporu
+    kurulabilir. Canli tarama: 1h 511 sembol/1,373,199 bar, duplicate=0,
+    close_time-formul hatasi=0; ancak 217 gap ve 3 sayisal schema varyanti var.
+    Parquet observed_at/received_at tasimadigi icin manifest as_of + dosya hash'i,
+    schema-normalizasyonu ve gap exclusion/bound politikasi zorunlu.
+  marketregimev1_deterministic_ok: >-
+    FAIL_SPEC_INCOMPLETE: closed 4h as-of join ve train-only esik ilkesi
+    lookahead'siz kurulabilir; fakat mevcut contract byte-reproducible degil.
+    EMA seed/adjust, quantile interpolation, stddev ddof, warmup/null politikasi,
+    threshold precision/serialization ve threshold-input inclusion sinirlari
+    tanimsiz. BTCUSDT 4h seri 2026-02-11'de basliyor ve train oncesi warmup bar
+    sayisi 0; bu nedenle "HER ZAMAN hesaplanabilir" iddiasi mevcut haliyle dogru degil.
+  cost_model_ok: >-
+    FAIL_SPEC_INCOMPLETE: fee/spread/slippage muhafazakar degerleri var; ancak pct
+    birimi, funding cashflow side/sign/notional formulu, horizon-timeout fill fiyati
+    ve eksik funding davranisi tekil ve yeniden uretilebilir bir maliyet sozlesmesi
+    olarak tamamlanmamis.
+  replay_lookahead_free_ok: >-
+    PASS_CONSERVATIVE_BOUND: trigger yalniz kapanmis 1h barlardan, 4h context son
+    kapanmis barla as-of join, entry sonraki 1h open ve ayni-barda SL-first politikasi
+    lookahead'siz replay'e izin veriyor. Implementasyon oncesi decision_time
+    siniri, rolling-window endpoint'leri ve horizon-timeout fill fiyati dondurulmali.
+  funding_rule_ok: >-
+    FAIL_NOT_OUTCOME_INDEPENDENT_AS_WRITTEN: rule_A "pozisyonun tuttugu funding
+    araligi"ni kullanarak entry aninda exclude iddia ediyor; gercek tutma araligi
+    exit/stop/target sonucundan once bilinemez. Actual-exit araligina gore exclusion
+    outcome-dependent selection yaratabilir. Rule_A ancak entry_time ile sabit
+    max_horizon [entry, entry+24h] coverage maskesine gore, replay sonucundan once
+    uygulanirsa outcome-independent olur; aksi halde frozen rule_B kullanilmali.
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >-
+    Validation-only kapsam ve NOT_PROMOTION_ELIGIBLE muhru dogru. Harness oncesi
+    MarketRegimeV1 determinism ayrintilari, warmup politikasi, CostModelV1'in tam
+    aritmetigi ve funding rule_A'nin fixed-max-horizon coverage tanimi spec/card
+    icinde duzeltilip yeniden hash'lenmeli. Bu karsilim edge, promotion veya sermaye
+    uygunlugu onayi degildir.
+  signed_by: Codex (GPT-5)
+  signed_at: 2026-07-25T02:26:08Z
+
+round1_findings_addressed:   # Claude ikinci-göz: 5 bulgunun tamamı geçerli kabul + düzeltildi
+  marketregimev1: FIXED -> MarketRegimeV1.determinism (ema adjust=False+SMA seed, stddev ddof=0, numpy quantile linear, threshold 10dp) + warmup_policy (min 50 bar, 'warmup_undefined' exclude)
+  cost_model: FIXED -> yeni contracts/CostModelV1.yaml (kesir birim, funding side/sign/notional formülü, horizon-timeout fill = horizon_bar_close adverse, fill fiyatları tanımlı)
+  funding_rule: "FIXED -> rule_A_exclude_FIXED_HORIZON, coverage maskesi sabit [entry, entry+24h] (outcome-independent), gerçek exit'e göre eleme kaldırıldı"
+  dataset: "FIXED -> HypothesisSpecV2.dataset_hygiene (as_of manifest + per-dosya sha256 + schema-normalizasyon + gap_policy feature penceresi gap içeren candidate exclude)"
+  replay: FIXED -> HypothesisSpecV2.replay_frozen (decision_time=reclaim close_time, rolling endpoint konvansiyonu, horizon-timeout fill)
+  cost_contract_ref: docs/arch/contracts/CostModelV1.yaml
+
+codex_countersign_round2_archive:   # 2026-07-25T19:16Z MEASUREMENT_BUILD_REQUIRED — KALICI KAYIT (round-2)
+  dataset_contract_ok: >-
+    PASS_CONSERVATIVE_BOUND: sealed file-list+sha256 manifest, close_time as-of,
+    event-time >=2160 membership, canonical numeric schema, key dedupe ve
+    pre-entry feature-window gap exclusion kurulabilir. Round-1 canli kaniti
+    (1h 511 sembol/1,373,199 bar, duplicate=0, 217 gap, 3 schema varyanti)
+    ile uyumlu. Ancak entry sonrasi 24h outcome yolundaki bar-gap icin ayrica
+    outcome_unobservable politikasi replay sozlesmesine eklenmeli.
+  marketregimev1_deterministic_ok: >-
+    FAIL_ALGORITHM_CONTRADICTION: "pandas ewm(span=50, adjust=False,
+    min_periods=50)" ile "seed=ilk 50 bar SMA" ayni algoritma degil. BTCUSDT
+    4h gercek seride ilk tanimli EMA degerleri 67975.64992679069 ve
+    68020.43800000001 (fark 44.78807320932). Ayrica EMA50 uzerinde t-6 slope
+    ilk kez indeks 55'te tanimlidir; minimum warmup 50 degil 56 kapanmis 4h
+    bardir. Tek algoritma secilip warmup ve canonical JSON serialization
+    dondurulmadan byte-reproducible degil.
+  cost_model_ok: >-
+    FAIL_CONTRACT_CONTRADICTION: taker_both_sides denmesine ragmen target
+    "limit, slippage yok" olarak modelleniyor; bu queue/touch fill belirsizligi
+    ve taker cikis ilkesiyle celisiyor. Stop cikisinda spread uygulanmiyor ve
+    short-stop adverse formulu yazilmamis. Funding notional_at_funding_time
+    mark*qty istiyor, fakat canli funding parquet yalniz
+    [timestamp,funding_rate,symbol,dt], kline parquet de mark_price tasimiyor.
+    Taker exit formulleri ve mark-price proxy/source dondurulmali.
+  replay_lookahead_free_ok: >-
+    PASS_CONSERVATIVE_BOUND_WITH_OPEN_MEASUREMENT_RULE: decision_time,
+    closed-bar endpoint, next-bar-open entry, fixed 24h horizon ve same-bar
+    SL-first lookahead'siz kurulabilir. Ancak target fill semantigi
+    CostModelV1 ile tutarsiz ve entry sonrasi outcome penceresindeki eksik
+    barlar icin fixed-horizon outcome_unobservable/exclude+report kurali yok;
+    bu iki madde harness oncesi dondurulmali.
+  funding_rule_ok: >-
+    PASS_OUTCOME_INDEPENDENT_LOGIC_BUT_COVERAGE_INCOMPLETE:
+    rule_A_exclude_FIXED_HORIZON actual_exit kullanmadigi icin round-1 selection
+    hatasini gideriyor. Fakat "coverage yok" karari icin beklenen funding event
+    takvimi/toleransi tanimsiz; veri adaptif 4h/8h araliklar ve 188h/64h gap
+    ornekleri tasiyor. Entry-time gecmisinden turetilen frozen schedule veya
+    acik konservatif gap-bound tanimlanmadan coverage maskesi reproducible degil.
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >-
+    Kart, round1_findings_addressed.funding_rule satirindaki ikinci tirnaksiz
+    ":" nedeniyle; HypothesisSpecV2 ise dataset_hygiene.duplicate_policy
+    satirindaki ikinci tirnaksiz ":" nedeniyle mevcut round-2 hash'leriyle YAML
+    parse etmiyor. Operator seal oncesi ikisi de makine-okunur hale getirilmeli.
+    Round-1 dataset hygiene, replay zaman sinirlari ve fixed-horizon funding
+    secimi esas olarak duzeltildi.
+    PASS_VALIDATION_ONLY icin: (1) EMA
+    implementasyonu tekillestirilmeli ve warmup=56 yapilmali; (2) CostModelV1
+    tum exitleri taker-adverse olarak tanimlamali veya passive target icin ayri
+    fill-through/queue kontrati kurmali, funding mark kaynagini belirlemeli;
+    (3) funding coverage schedule'i ve outcome-path gap politikasi dondurulmali.
+    Bu imza edge, promotion, sermaye veya operator seal onayi degildir.
+  signed_by: Codex (GPT-5) round-2
+  signed_at: 2026-07-25T19:16:27Z
+
+round2_findings_addressed:   # Claude ikinci-göz: 5 bulgu geçerli + düzeltildi
+  marketregimev1: "TEK algoritma ewm(span=50,adjust=False,min_periods=50) native seed; SMA-seed KALDIRILDI; warmup=56 (slope t-6); canonical JSON serialization"
+  cost_model: "tüm exitler taker-adverse (target dahil, 'limit slippage yok' kaldırıldı); long/short adverse formülleri; mark_price PROXY = funding barının 1h close (donduruldu)"
+  funding_coverage: "expected_funding_schedule_FROZEN (8h UTC 00/08/16, ±1h tolerans); [entry,entry+24h] maskesi reproducible"
+  outcome_path_gap: "gap_policy_outcome_window: [entry,entry+24h]'da eksik 1h bar -> outcome_unobservable exclude+report"
+  yaml_parse: "card funding_rule + spec duplicate_policy tırnaklandı; makine-okunur"
+
+codex_countersign_round3_archive:   # 2026-07-25T19:49Z MEASUREMENT_BUILD_REQUIRED — KALICI KAYIT (round-3; dataset/regime/yaml PASS, funding 2 fix)
+  dataset_contract_ok: >-
+    PASS_CONSERVATIVE_BOUND: sealed file-list+sha256 manifest, close_time as-of,
+    event-time >=2160 membership, canonical numeric schema, key dedupe,
+    feature-window data_gap ve fixed 24h outcome_unobservable kurallari
+    outcome'dan bagimsiz ve yeniden uretilebilir tanimlandi. observed_at
+    bulunmadigi icin onceki conservative-bound caveat'i devam ediyor.
+  marketregimev1_deterministic_ok: >-
+    PASS: tek native pandas ewm(span=50,adjust=False,min_periods=50)
+    algoritmasi, t-6 slope icin ilk tanimli indeks 55/warmup 56, stddev ddof=0,
+    numpy linear quantile, train-only inclusion ve canonical JSON serialization
+    birbiriyle tutarli ve lookahead'siz.
+  cost_model_ok: >-
+    FAIL_EVENT_TIME_MARK_PROXY: fee, tum-entry/exit taker-adverse fiyatlari,
+    long/short formulleri ve horizon fill artik tekil. Fakat funding notional
+    proxy'si "funding_timestamp'i iceren 1h barin close'u"dur; bu close funding
+    olayindan sonra olusur. Canli AIAUSDT 2026-06-01T04:00:00.006Z olayinda
+    proxy close 04:59:59.999Z, yani 3599.993 saniye gelecektir. Son kapanmis
+    1h close (close_time<=funding_timestamp) veya entry-notional gibi
+    lookahead'siz bir proxy dondurulmali.
+  replay_lookahead_free_ok: >-
+    FAIL_COST_EVENT_TIME_ONLY: candidate/feature/rejim/entry/exit replay'i
+    closed-bar as-of, next-bar-open, same-bar SL-first ve fixed-horizon gap
+    kurallariyla lookahead'sizdir. Ancak CostModelV1 funding mark proxy'si
+    gelecekte kapanan bari kullandigi icin net-PnL replay'i butun olarak
+    event-time temiz degildir.
+  funding_rule_ok: >-
+    FAIL_COVERAGE_UNDER_SPECIFIED_FOR_ADAPTIVE_CADENCE: fixed [entry,entry+24h]
+    secimi actual_exit'ten bagimsizdir; fakat sadece 00/08/16 UTC olaylarini
+    beklemek adaptif 4h funding olaylarinin kaybini tespit etmez. Canli parquet:
+    501 sembol, 194188 event; 373 sembolde dominant cadence 4h, 382 sembolde
+    standart 8h saatleri disinda toplam 82995 event var. Eksik bir 04/12/20
+    olayi 8h maske tarafindan covered sayilabilir ve maliyet eksik kalabilir.
+    Per-symbol point-in-time cadence veya muhafazakar missing-event bound
+    dondurulmali.
+  yaml_parse_ok: >-
+    PASS: HypothesisSpecV2, MarketRegimeV1, CostModelV1 ve
+    FalsifiabilityCardV2 canli hash'leriyle PyYAML safe_load testini 4/4 gecti.
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >-
+    Round-2 EMA/warmup, tum-exit adverse, outcome-path gap ve YAML bulgulari
+    kapandi. PASS_VALIDATION_ONLY icin kalan iki baglayici duzeltme funding
+    olcumundedir: mark proxy son kapanmis as-of bara alinmali ve coverage
+    maskesi adaptif per-symbol cadence'i veya frozen conservative bound'u
+    kapsamalidir. Bu imza edge, promotion, sermaye veya operator seal onayi
+    degildir.
+  signed_by: Codex (GPT-5) round-3
+  signed_at: 2026-07-25T19:49:39Z
+
+round3_findings_addressed:   # Claude ikinci-göz: dataset/regime/yaml PASS; iki funding fix uygulandı
+  cost_model_mark_proxy: "FIXED (lookahead) -> mark proxy = SON KAPANMIŞ 1h close, close_time<=funding_timestamp (as-of); funding'den sonra kapanan bar KULLANILMIYOR"
+  replay_event_time: "FIXED (mark_proxy türevi) -> mark proxy as-of olunca net-PnL replay'i tümüyle event-time temiz"
+  funding_cadence: "FIXED -> expected_funding_schedule_PER_SYMBOL_PIT: entry öncesi son 20 event modundan cadence (4h/8h); <5 event -> funding_cadence_unknown exclude; sabit 8h maskesi kaldırıldı"
+
+codex_countersign_round4_archive:   # 2026-07-25T20:03Z MEASUREMENT_BUILD_REQUIRED — KALICI KAYIT (round-4; 4 PASS, kalan tek blocker cross-contract drift)
+  dataset_contract_ok: >-
+    PASS_CARRY_FORWARD_ROUND3: round-3 dataset_contract_ok yeniden acilmadi.
+  marketregimev1_deterministic_ok: >-
+    PASS_CARRY_FORWARD_ROUND3: MarketRegimeV1 hash'i ayni; round-3 PASS korundu.
+  cost_model_ok: >-
+    FAIL_CROSS_CONTRACT_DRIFT_ONLY: mark proxy duzeltmesi PASS; son kapanmis
+    1h close, close_time<=funding_timestamp seciliyor. Canli AIAUSDT kanitinda
+    funding 2026-05-03T20:00:00Z icin secilen close 19:59:59.999Z (1ms once),
+    sonraki 20:59:59.999Z bar kullanilmadi. Ancak CostModelV1.coverage_decision
+    halen "beklenen 8h UTC takvimi" diyor; HypothesisSpecV2 ise per-symbol PIT
+    4h/8h cadence'i authority yapiyor. Muhurlenecek iki kontrat celiskili.
+  replay_lookahead_free_ok: >-
+    PASS: round-3 funding mark lookahead'i giderildi. Funding notional proxy
+    dahil net-PnL replay'i close_time<=funding_timestamp as-of sinirinda.
+  funding_rule_ok: >-
+    FAIL_CROSS_CONTRACT_DRIFT_ONLY: HypothesisSpecV2 per-symbol PIT algoritmasi
+    uygulanabilir ve izole eksik olayi yakaliyor. Canli/sentetik testte AIAUSDT
+    cadence=4h, BTCUSDT cadence=8h bulundu; beklenen sonraki event silindiginde
+    ikisi de missing olarak yakalandi. Fakat CostModelV1'deki eski sabit-8h
+    coverage_decision kaldirilmadan tek source-of-truth yok.
+  yaml_parse_ok: >-
+    PASS_CARRY_FORWARD_ROUND3: 4/4 PyYAML safe_load tekrar gecti.
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >-
+    Round-3'teki iki ekonomik/olcum bulgusu davranis olarak duzeldi. Kalan tek
+    bloklayici dokumansal ama baglayici contract drift: CostModelV1
+    funding_cashflow.coverage_decision, HypothesisSpecV2
+    expected_funding_schedule_PER_SYMBOL_PIT'e referans verecek sekilde
+    guncellenip yeniden hash'lenmeli. Bu imza edge, promotion, sermaye veya
+    operator seal onayi degildir.
+  signed_by: Codex (GPT-5) round-4
+  signed_at: 2026-07-25T20:03:56Z
+
+round4_findings_addressed:   # Claude ikinci-göz: davranış bulguları round-3'te kapandı; kalan tek cross-contract drift düzeltildi
+  cross_contract_drift: "FIXED -> CostModelV1.funding_cashflow.coverage_decision artık TEK source-of-truth olarak HypothesisSpecV2.expected_funding_schedule_PER_SYMBOL_PIT'e referans veriyor; eski sabit-8h ifadesi kaldırıldı. İki sözleşme artık çelişmiyor."
+
+codex_countersign:   # ROUND-5 (round-4 cross-contract drift fix sonrası yeni CostModelV1 hash'i)
+  dataset_contract_ok: >-
+    PASS_CARRY_FORWARD_ROUND4: dataset contract round-3/4 PASS sonucu korundu.
+  marketregimev1_deterministic_ok: >-
+    PASS_CARRY_FORWARD_ROUND4: MarketRegimeV1 hash'i degismedi; determinism ve
+    warmup=56 PASS sonucu korundu.
+  cost_model_ok: >-
+    PASS: CostModelV1 funding_cashflow.coverage_decision artik tek
+    source-of-truth olarak
+    HypothesisSpecV2.funding_handling.expected_funding_schedule_PER_SYMBOL_PIT
+    alanina referans veriyor. Eski sabit-8h coverage ifadesi kaldirildi;
+    mark proxy close_time<=funding_timestamp as-of ve tum-exit taker-adverse
+    kurallariyla tutarli.
+  replay_lookahead_free_ok: >-
+    PASS_CARRY_FORWARD_ROUND4: closed-bar as-of, next-bar-open, same-bar
+    SL-first, fixed-horizon outcome gap ve funding mark as-of kurallari
+    lookahead'sizdir.
+  funding_rule_ok: >-
+    PASS: rule_A fixed [entry,entry+24h] secimi outcome-independent;
+    per-symbol point-in-time 4h/8h cadence tek authority ve CostModelV1 ile
+    cross-contract uyumludur. Round-4 canli/sentetik missing-event kaniti
+    korunur.
+  yaml_parse_ok: >-
+    PASS: HypothesisSpecV2, MarketRegimeV1, CostModelV1 ve
+    FalsifiabilityCardV2 canli hash'leriyle PyYAML safe_load 4/4 gecti; kart
+    icindeki uc contract hash referansi gercek canli hash'lerle eslesti.
+  verdict: PASS_VALIDATION_ONLY
+  notes: >-
+    Validation-only measurement harness kurulabilir. Bu karar yalniz dataset,
+    regime measurement, cost model ve replay mekanizmasinin muhurlenebilir
+    oldugunu soyler. Edge, promotion ve sermaye uygunlugu KANITLAMAZ;
+    NOT_PROMOTION_ELIGIBLE zorunlu cikti damgasi ve yeni forward-sealed OOS
+    gerekliligi devam eder. Harness operator seal olmadan baslatilamaz.
+  signed_by: Codex (GPT-5) round-5
+  signed_at: 2026-07-25T20:09:49Z
+
+operator_seal:
+  specv2_sha256: c3d0fdd3f2066046163c712b7a3bfa6518254b462a66b6b6a42de7a064753e97
+  marketregimev1_sha256: 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af
+  costmodelv1_sha256: 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359
+  cardv2_sha256: b54b4e86d72e7c61a5d24de93e82965784a0352e405271cc115db09cea1a8a7f   # PRE-seal kart durumu (Codex round-5 PASS imzaladığı hâl)
+  funding_rule_frozen: rule_A_exclude_FIXED_HORIZON
+  seal_conditions:   # operatör bağlayıcı ek koşulları
+    - "Excluded (funding_uncovered) pozisyonların SAYISI/ORANI/SEMBOL/CADENCE/ZAMAN'ı ayrı raporlanacak"
+    - "Exclusion oranı yüksekse ana sonuç 'funding_coverage_constrained' olarak işaretlenecek"
+    - "rule_B_bound ana kohort kuralı DEĞİL; sonradan ayrı sensitivity kolu olarak raporlanabilir"
+  scope_binding: "validation_only_measurement_harness; NOT_PROMOTION_ELIGIBLE; harness=5 modül (dataset_manifest, regime_labeler_MarketRegimeV1, candidate_replay, cost_model, evaluator); V4/shadow/sermaye YOK; promotion için yeni forward-sealed OOS gerekir"
+  sealed_at: 2026-07-25
+  signature: "Operatör — operatör onayı ile (karar+koşullar operatör tarafından verildi, Claude transkript etti)"

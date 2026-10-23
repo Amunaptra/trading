@@ -1,0 +1,603 @@
+# Changelog INDEX
+
+# Delta after full backup 20260531_040438
+
+This folder contains changes made after the full backup archive was created.
+Apply after restoring the main backup by copying the contents of the delta files directory over root (/).
+
+Included updates:
+- V4 closed-trade outcome matching for v4t1/v4t2/v4pl client ids.
+- Closed trade list scroll UI.
+- Engine performance table Profit Lock / Other / PL percent accounting fix.
+- Closed trade Trigger/R vs Locked/R split.
+- Closed trade sync now writes trigger_pnl_usdt, trigger_r, and locked values only for profit_lock/be_stop.
+- Current V4 UI/app/config/runtime snapshots needed for dashboard continuity.
+
+
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-taousdt-dust-duplicate-protection-cleanup | 2026-06-03 - V4 TAOUSDT dust / duplicate protection cleanup
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-profit-lock-switched-to-usdt-primary-logic | 2026-06-03 - V4 profit lock switched to USDT-primary logic
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-usdt-profit-lock-net-thresholds | 2026-06-03 - V4 USDT profit lock net thresholds
+- 2026-06-03 | 2026-06.md#2026-06-03-admin-panel-profit-lock-controls | 2026-06-03 - Admin panel profit lock controls
+- 2026-06-03 | 2026-06.md#2026-06-03-max-loss-cap-no-longer-suppresses-positive-risk-boost-entries | 2026-06-03 - Max-loss cap no longer suppresses positive risk boost entries
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-loss-side-stop-lock | 2026-06-03 - V4 loss-side stop lock
+- 2026-06-03 | 2026-06.md#2026-06-03-admin-panel-loss-stop-lock-controls | 2026-06-03 - Admin panel loss stop lock controls
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-open-positions-profit-lock-column | 2026-06-03 - V4 open positions profit lock column
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-pro-scalp-execution-lane-moved-to-strict-only | 2026-06-03 - V4 pro scalp execution lane moved to strict-only
+- 2026-06-03 | 2026-06.md#2026-06-03-mandatory-v4-loss-stop-lock | 2026-06-03 - Mandatory V4 loss stop lock
+- 2026-06-03 | 2026-06.md#2026-06-03-v4-lifecycle-mapping-and-positive-fingerprint-leverage-floor | 2026-06-03 - V4 lifecycle mapping and positive fingerprint leverage floor
+- 2026-06-04 | 2026-06.md#2026-06-04-skip-reduced-risk-5m-pro-scalp-submissions | 2026-06-04 - Skip reduced-risk 5m pro scalp submissions
+- 2026-06-04 | 2026-06.md#2026-06-04-lifecycle-active-protection-filter | 2026-06-04 - Lifecycle active protection filter
+- 2026-06-04 | 2026-06.md#2026-06-04-hub-hayati-servisler-b-l-m | 2026-06-04 - Hub Hayati Servisler BÃ¶lÃ¼mÃ¼
+- 2026-06-04 | 2026-06.md#2026-06-04-04-30-data-lake-risk-router-impact-report | 2026-06-04 04:30 - Data Lake Risk Router Impact Report
+- 2026-06-04 | 2026-06.md#2026-06-04-04-40-data-lake-grafik-sadelestirme | 2026-06-04 04:40 - Data Lake Grafik Sadelestirme
+- 2026-06-04 | 2026-06.md#2026-06-04-04-50-sentiment-aware-unknown-risk-overlay | 2026-06-04 04:50 - Sentiment-Aware Unknown Risk Overlay
+- 2026-06-04 | 2026-06.md#2026-06-04-05-05-dynamic-sl-loss-stop-lock | 2026-06-04 05:05 - Dynamic SL Loss Stop Lock
+- 2026-06-04 | 2026-06.md#2026-06-04-07-20-full-trading-backup-completed | 2026-06-04 07:20 - Full Trading Backup Completed
+- 2026-06-04 | 2026-06.md#2026-06-04-09-46-stop-wave-analysis | 2026-06-04 09:46 - Stop Wave Analysis
+- 2026-06-04 | 2026-06.md#2026-06-04-13-23-market-shock-risk-overlay | 2026-06-04 13:23 - Market Shock Risk Overlay
+- 2026-06-04 | 2026-06.md#2026-06-04-13-23-stop-source-telemetry | 2026-06-04 13:23 - Stop Source Telemetry
+- 2026-06-04 | 2026-06.md#2026-06-04-13-53-runtime-logging-check | 2026-06-04 13:53 - Runtime Logging Check
+- 2026-06-04 | 2026-06.md#2026-06-04-14-00-data-lake-risk-router-dedupe-fix | 2026-06-04 14:00 - Data Lake Risk Router Dedupe Fix
+- 2026-06-04 | 2026-06.md#2026-06-04-v4-btc-eth-anchor-context-risk-routing | 2026-06-04 - V4 BTC/ETH Anchor Context Risk Routing
+- 2026-06-04 | 2026-06.md#2026-06-04-research-data-lake-btc-eth-context-reporting | 2026-06-04 - Research/Data Lake BTC-ETH Context Reporting
+- 2026-06-04 | 2026-06.md#2026-06-04-execution-v4-decision-lab-ui | 2026-06-04 - Execution V4 Decision Lab UI
+- 2026-06-04 | 2026-06.md#2026-06-04-r-primary-profit-lock-activation | 2026-06-04 - R Primary Profit Lock Activation
+- 2026-06-05 | 2026-06.md#2026-06-05-02-35-execution-v4-ui-closed-trades-latest-sort-fix | 2026-06-05 02:35 - Execution V4 UI closed trades latest-sort fix
+- 2026-06-05 | 2026-06.md#2026-06-05-02-55-execution-v4-pre-submit-slippage-guard-and-1-usdt-loss-cap | 2026-06-05 02:55 - Execution V4 pre-submit slippage guard and 1 USDT loss cap
+- 2026-06-05 | 2026-06.md#2026-06-05-03-00-manual-uniusdt-mismatch-flatten | 2026-06-05 03:00 - Manual UNIUSDT mismatch flatten
+- 2026-06-05 | 2026-06.md#2026-06-05-03-05-execution-v4-ui-local-time-display | 2026-06-05 03:05 - Execution V4 UI local time display
+- 2026-06-05 | 2026-06.md#2026-06-05-03-25-execution-v4-boosted-loss-cap-and-stopless-emergency-close | 2026-06-05 03:25 - Execution V4 boosted loss cap and stopless emergency close
+- 2026-06-05 | 2026-06.md#2026-06-05-03-55-phase-1-data-architecture-stabilization-started | 2026-06-05 03:55 - Phase 1 data architecture stabilization started
+- 2026-06-05 | 2026-06.md#2026-06-05-03-58-v4-research-room-light-lock-skip-fix | 2026-06-05 03:58 - V4 research room light lock skip fix
+- 2026-06-05 | 2026-06.md#2026-06-05-04-05-architecture-preparation-drafts-added | 2026-06-05 04:05 - Architecture preparation drafts added
+- 2026-06-05 | 2026-06.md#2026-06-05-09-44-project-operating-prompt-pack-installed | 2026-06-05 09:44 - Project operating prompt pack installed
+- 2026-06-05 | 2026-06.md#2026-06-05-10-25-03-profit-lock-live-position-guard | 2026-06-05 10:25 +03 - Profit-lock live position guard
+- 2026-06-05 | 2026-06.md#2026-06-05-10-40-03-orphan-algo-cleanup-fallback | 2026-06-05 10:40 +03 - Orphan algo cleanup fallback
+- 2026-06-05 | 2026-06.md#2026-06-05-10-53-03-protection-read-stale-handling | 2026-06-05 10:53 +03 - Protection read stale handling
+- 2026-06-05 | 2026-06.md#2026-06-05-11-00-03-xrp-failed-profit-lock-trigger-incident | 2026-06-05 11:00 +03 - XRP failed profit-lock trigger incident
+- 2026-06-05 | 2026-06.md#2026-06-05-11-08-03-failed-active-stop-trigger-guard | 2026-06-05 11:08 +03 - Failed active stop trigger guard
+- 2026-06-05 | 2026-06.md#2026-06-05-v4-health-stale-threshold-calibration | 2026-06-05 V4 health stale threshold calibration
+- 2026-06-05 | 2026-06.md#2026-06-05-v4-closed-sync-latency-investigation | 2026-06-05 V4 closed sync latency investigation
+- 2026-06-05 | 2026-06.md#2026-06-05-data-lake-closed-trades-canonical-snapshot | 2026-06-05 Data lake closed_trades canonical snapshot
+- 2026-06-05 | 2026-06.md#2026-06-05-canonical-duckdb-query-layer | 2026-06-05 Canonical DuckDB query layer
+- 2026-06-05 | 2026-06.md#2026-06-05-canonical-closed-trade-research-chain-fix | 2026-06-05 - Canonical closed-trade research chain fix
+- 2026-06-05 | 2026-06.md#2026-06-05-decisions-jsonl-safe-hot-window-compaction | 2026-06-05 - decisions.jsonl safe hot-window compaction
+- 2026-06-05 | 2026-06.md#2026-06-05-phase-2-runtime-schema-contract-warning-mode-started | 2026-06-05 - Phase 2 runtime schema contract warning mode started
+- 2026-06-05 | 2026-06.md#2026-06-05-phase-2-signal-research-schema-metadata-proof | 2026-06-05 - Phase 2 signal/research schema metadata proof
+- 2026-06-05 | 2026-06.md#2026-06-05-phase-2-v4-jsonl-event-schema-metadata | 2026-06-05 - Phase 2 V4 JSONL event schema metadata
+- 2026-06-05 | 2026-06.md#2026-06-05-v4-ui-positions-fallback-fix | 2026-06-05 - V4 UI positions fallback fix
+- 2026-06-06 | 2026-06.md#2026-06-06-v4-lifecycle-account-fallback-and-emergency-stop-only-ui-stability | 2026-06-06 - V4 lifecycle/account fallback and emergency-stop-only UI stability
+- 2026-06-06 | 2026-06.md#2026-06-06-incident-analysis-v4-market-close-duplicate-side-mismatch-recovery | 2026-06-06 - Incident analysis: V4 market-close duplicate / side-mismatch recovery
+- 2026-06-06 | 2026-06.md#2026-06-06-v4-submit-blocked-during-recovery-positions | 2026-06-06 - V4 submit blocked during recovery positions
+- 2026-06-06 | 2026-06.md#2026-06-06-v4-clean-state-recovery-and-stale-lifecycle-write-contract | 2026-06-06 - V4 clean-state recovery and stale lifecycle write contract
+- 2026-06-06 | 2026-06.md#2026-06-06-data-architecture-check-wrapper-hub-visibility | 2026-06-06 Data Architecture Check Wrapper + Hub Visibility
+- 2026-06-06 | 2026-06.md#2026-06-06-db-migration-phase-3a-v4-closed-trades-parity-gate | 2026-06-06 DB Migration Phase 3A - V4 Closed Trades Parity Gate
+- 2026-06-06 | 2026-06.md#2026-06-06-db-migration-phase-3b-parallel-v4-closed-trades-db-read-model | 2026-06-06 DB Migration Phase 3B - Parallel V4 Closed Trades DB Read Model
+- 2026-06-06 | 2026-06.md#2026-06-06-db-migration-phase-3c-3d-v4-ui-parallel-db-source-selector | 2026-06-06 DB Migration Phase 3C/3D - V4 UI Parallel DB Source Selector
+- 2026-06-06 | 2026-06.md#2026-06-06-v4-ui-top-metrics-source-alignment | 2026-06-06 V4 UI Top Metrics Source Alignment
+- 2026-06-06 | 2026-06.md#2026-06-06-full-layer-db-migration-scope-audit | 2026-06-06 Full Layer DB Migration Scope Audit
+- 2026-06-06 | 2026-06.md#2026-06-06-shadow-db-read-model-phase-1b | 2026-06-06 Shadow DB Read Model Phase 1B
+- 2026-06-06 | 2026-06.md#2026-06-06-shadow-db-canonical-ui-visibility | 2026-06-06 - Shadow DB canonical UI visibility
+- 2026-06-07 | 2026-06.md#2026-06-07-shadow-v4-trace-reason-telemetry | 2026-06-07 - Shadow -> V4 trace reason telemetry
+- 2026-06-07 | 2026-06.md#2026-06-07-v4-decision-history-and-cancel-orphan-account-fallback | 2026-06-07 - V4 decision history and cancel_orphan account fallback
+- 2026-06-07 | 2026-06.md#2026-06-07-research-db-report-coverage-audit | 2026-06-07 - Research DB report coverage audit
+- 2026-06-07 | 2026-06.md#2026-06-07-db-report-migration-architecture-control | 2026-06-07 - DB report migration architecture control
+- 2026-06-07 | 2026-06.md#2026-06-07-db-report-lab-ui | 2026-06-07 - DB Report Lab UI
+- 2026-06-15 | 2026-06.md#2026-06-15-07-35-utc-v4-open-position-memory-and-false-unprotected-fix | 2026-06-15 07:35 UTC - V4 open-position memory and false-unprotected fix
+- 2026-06-15 | 2026-06.md#2026-06-15-empty-snapshot-db-contract-recovery | 2026-06-15 - Empty snapshot DB contract recovery
+- 2026-06-15 | 2026-06.md#2026-06-15-llm-signal-trader-native-no-think-output-recovery | 2026-06-15 - LLM Signal Trader native no-think output recovery
+- 2026-06-15 | 2026-06.md#2026-06-15-llm-signal-trader-5m-candle-open-synchronization | 2026-06-15 - LLM Signal Trader 5m candle-open synchronization
+- 2026-06-15 | 2026-06.md#2026-06-15-system-health-recovery-for-shadow-experimental-chain | 2026-06-15 - System health recovery for shadow/experimental chain
+- 2026-06-15 | 2026-06.md#2026-06-15-clean-start-realignment-to-reset-epoch | 2026-06-15 - Clean-start realignment to reset epoch
+- 2026-06-15 | 2026-06.md#2026-06-15-restore-live-cycles-and-normalize-shadow-position-state-contract | 2026-06-15 - Restore live cycles and normalize shadow position state contract
+- 2026-06-15 | 2026-06.md#2026-06-15-restore-production-movement-after-collector-history-depth-break | 2026-06-15 - Restore production movement after collector history-depth break
+- 2026-06-15 | 2026-06.md#2026-06-15-fill-llm-paper-open-position-mark-fields-on-entry | 2026-06-15 - Fill LLM paper open-position mark fields on entry
+- 2026-06-15 | 2026-06.md#2026-06-15-keep-llm-paper-open-symbols-inside-collector-universe | 2026-06-15 - Keep LLM paper open symbols inside collector universe
+- 2026-06-15 | 2026-06.md#2026-06-15-quarantine-untrusted-llm-paper-closed-trades-after-delayed-marking | 2026-06-15 - Quarantine untrusted LLM paper closed trades after delayed marking
+- 2026-06-15 | 2026-06.md#2026-06-15-keep-v4-risk-reductions-off-leverage-sizing | 2026-06-15 - Keep V4 risk reductions off leverage sizing
+- 2026-06-15 | 2026-06.md#2026-06-15-add-v4-profit-lock-retry-for-binance-transient-busy-errors | 2026-06-15 - Add V4 profit-lock retry for Binance transient busy errors
+- 2026-06-15 | 2026-06.md#2026-06-15-trigger-nomic-project-memory-indexing-on-changelog-changes | 2026-06-15 - Trigger Nomic project memory indexing on changelog changes
+- 2026-06-15 | 2026-06.md#2026-06-15-cpu-only-project-memory-question-and-answer-ui | 2026-06-15 - CPU-only project memory question and answer UI
+- 2026-06-15 | 2026-06.md#2026-06-15-v4-ui-closed-trade-and-price-freshness-recovery | 2026-06-15 - V4 UI closed-trade and price freshness recovery
+- 2026-06-15 | 2026-06.md#2026-06-15-config-driven-v4-slippage-decision-buckets | 2026-06-15 - Config-driven V4 slippage decision buckets
+- 2026-06-15 | 2026-06.md#2026-06-15-llm-paper-trader-risk-policy-discipline | 2026-06-15 - LLM paper trader risk-policy discipline
+- 2026-06-15 | 2026-06.md#2026-06-15-v4-clean-start-decision-report-and-live-1-usdt-loss-lock-tighten | 2026-06-15 - V4 clean-start decision report and live 1 USDT loss-lock tighten
+- 2026-06-15 | 2026-06.md#2026-06-15-separate-v4-stop-lock-semantics-from-profit-lock | 2026-06-15 - Separate V4 stop-lock semantics from profit-lock
+- 2026-06-15 | 2026-06.md#2026-06-15-live-multi-horizon-sentiment-and-v4-fail-safe-validation | 2026-06-15 - Live multi-horizon sentiment and V4 fail-safe validation
+- 2026-06-16 | 2026-06.md#2026-06-16-clean-llm-paper-test-records-for-fresh-skill-policy-validation | 2026-06-16 - Clean LLM paper test records for fresh skill/policy validation
+- 2026-06-16 | 2026-06.md#2026-06-16-sync-llm-paper-entry-acceptance-to-candle-open-windows | 2026-06-16 - Sync LLM paper entry acceptance to candle-open windows
+- 2026-06-16 | 2026-06.md#2026-06-16-promote-15m-long-continuation-telemetry-into-live-v4-execution-policy | 2026-06-16 - Promote 15m long continuation telemetry into live V4 execution policy
+- 2026-06-16 | 2026-06.md#2026-06-16-add-v4-style-profit-lock-behavior-to-llm-signal-lab-and-verify-report | 2026-06-16 - Add V4-style profit lock behavior to LLM signal lab and verify report feed paths
+- 2026-06-16 | 2026-06.md#2026-06-16-add-modular-skill-layer-to-the-existing-llm-signal-trader-lab | 2026-06-16 - Add modular skill layer to the existing LLM signal trader lab
+- 2026-06-16 | 2026-06.md#2026-06-16-continue-llm-lab-phase-3-with-live-skill-backed-sizing-paper-order-an | 2026-06-16 - Continue LLM lab Phase 3 with live skill-backed sizing, paper-order, and journal wiring
+- 2026-06-16 | 2026-06.md#2026-06-16-continue-llm-lab-phase-3c-with-audit-only-lifecycle-skill-parity | 2026-06-16 - Continue LLM lab Phase 3C with audit-only lifecycle skill parity
+- 2026-06-16 | 2026-06.md#2026-06-16-fix-llm-paper-profit-lock-risk-basis-and-oversized-tp-stop-acceptance | 2026-06-16 - Fix LLM paper profit-lock risk basis and oversized TP/stop acceptance
+- 2026-06-16 | 2026-06.md#2026-06-16-add-llm-paper-exposure-guard-for-repeated-same-coin-same-side-entries | 2026-06-16 - Add LLM paper exposure guard for repeated same-coin same-side entries
+- 2026-06-17 | 2026-06.md#2026-06-17-filter-collector-freshness-to-active-universe | 2026-06-17 - Filter collector freshness to active universe
+- 2026-06-17 | 2026-06.md#2026-06-17-cap-market-sentiment-long-risk-under-breadth-and-v4-stress | 2026-06-17 - Cap market sentiment long risk under breadth and V4 stress
+- 2026-06-17 | 2026-06.md#2026-06-17-fix-llm-lab-no-trade-fallback-caused-by-oversized-qwen-prompt-thinkin | 2026-06-17 - Fix LLM Lab no-trade fallback caused by oversized Qwen prompt/thinking output
+- 2026-06-17 | 2026-06.md#2026-06-17-add-v4-long-quality-guard-for-weak-and-late-extension-long-candidates | 2026-06-17 - Add V4 long quality guard for weak and late-extension long candidates
+- 2026-06-17 | 2026-06.md#2026-06-17-fix-v4-higher-timeframe-freshness-gate-to-use-signal-age-instead-of-c | 2026-06-17 - Fix V4 higher-timeframe freshness gate to use signal age instead of candle-open phase
+- 2026-06-17 | 2026-06.md#2026-06-17-fix-llm-lab-4h-paper-open-gate-so-fresh-committee-signals-are-not-ski | 2026-06-17 - Fix LLM lab 4h paper-open gate so fresh committee signals are not skipped by candle-open offset
+- 2026-06-17 | 2026-06.md#2026-06-17-fix-v4-submit-preflight-cross-crossed-margin-alias-block | 2026-06-17 - Fix V4 submit preflight CROSS/CROSSED margin alias block
+- 2026-06-17 | 2026-06.md#2026-06-17-re-enable-v4-profit-lock-stop-updates-after-mirror-only-drift | 2026-06-17 - Re-enable V4 profit-lock stop updates after mirror-only drift
+- 2026-06-17 | 2026-06.md#2026-06-17-restore-llm-lab-unlimited-paper-position-policy | 2026-06-17 - Restore LLM lab unlimited paper-position policy
+- 2026-06-17 | 2026-06.md#2026-06-17-bind-v4-open-position-lifecycle-plans-to-active-order-intent-hash | 2026-06-17 - Bind V4 open-position lifecycle plans to active order intent hash
+- 2026-06-17 | 2026-06.md#2026-06-17-repair-v4-stop-quality-lifecycle-gap-and-duplicate-protection-noise | 2026-06-17 - Repair V4 stop-quality lifecycle gap and duplicate-protection noise
+- 2026-06-17 | 2026-06.md#2026-06-17-restore-v4-stop-re-entry-cooldown-and-block-marketable-limit-entries | 2026-06-17 - Restore V4 stop re-entry cooldown and block marketable LIMIT entries
+- 2026-06-17 | 2026-06.md#2026-06-17-raise-v4-5m-staged-r-profit-lock-tiers | 2026-06-17 - Raise V4 5m staged R profit-lock tiers
+- 2026-06-17 | 2026-06.md#2026-06-17-enable-v4-usdt-profit-lock-and-fix-xpin-4h-tick-level-lock | 2026-06-17 - Enable V4 USDT profit-lock and fix XPIN 4h tick-level lock
+- 2026-06-17 | 2026-06.md#2026-06-17-reconcile-rif-dust-residual-after-tp-fills | 2026-06-17 - Reconcile RIF dust residual after TP fills
+- 2026-06-17 | 2026-06.md#2026-06-17-add-v4-decision-flow-diagnostics-foundation | 2026-06-17 - Add V4 decision-flow diagnostics foundation
+- 2026-06-17 | 2026-06.md#2026-06-17-add-v4-chronos-forecast-contract-audit | 2026-06-17 - Add V4 Chronos/forecast contract audit
+- 2026-06-17 | 2026-06.md#2026-06-17-carry-observe-only-chronos-consensus-contract-into-v4-candidates-and- | 2026-06-17 - Carry observe-only Chronos consensus contract into V4 candidates and intents
+- 2026-06-17 | 2026-06.md#2026-06-17-add-service-registry-snapshot-and-bound-hot-path-systemd-oneshots | 2026-06-17 - Add service registry snapshot and bound hot-path systemd oneshots
+- 2026-06-17 | 2026-06.md#2026-06-17-extend-service-registry-into-dependency-flow-graph | 2026-06-17 - Extend service registry into dependency flow graph
+- 2026-06-17 | 2026-06.md#2026-06-17-add-flow-health-ui-panel-for-orchestration-dependency-graph | 2026-06-17 - Add Flow Health UI panel for orchestration dependency graph
+- 2026-06-18 | 2026-06.md#2026-06-18-restore-collector-coverage-v4-protection-and-health-truthfulness | 2026-06-18 - Restore collector coverage, V4 protection, and health truthfulness
+- 2026-06-18 | 2026-06.md#2026-06-18-stabilize-v4-ui-open-position-display-under-private-rest-flaps | 2026-06-18 - Stabilize V4 UI open-position display under private REST flaps
+- 2026-06-18 | 2026-06.md#2026-06-18-fix-false-critical-flow-health-on-stale-latest-order-intent-json | 2026-06-18 - Fix false-critical flow health on stale `latest_order_intent.json`
+- 2026-06-18 | 2026-06.md#2026-06-18-fix-decision-flow-false-critical-chronos-gaps-and-add-restart-policy- | 2026-06-18 - Fix decision-flow false critical Chronos gaps and add restart-policy audit
+- 2026-06-18 | 2026-06.md#2026-06-18-add-failure-class-and-runbook-visibility-to-orchestration-health | 2026-06-18 - Add failure-class and runbook visibility to orchestration health
+- 2026-06-18 | 2026-06.md#2026-06-18-add-one-shot-chain-activity-history-to-orchestration-registry-and-ui | 2026-06-18 - Add one-shot chain activity history to orchestration registry and UI
+- 2026-06-18 | 2026-06.md#2026-06-18-remove-stale-decision-flow-false-rejects-relax-legacy-schema-false-cr | 2026-06-18 - Remove stale decision-flow false rejects, relax legacy schema false-critical noise, and add orchestration topology manifest
+- 2026-06-18 | 2026-06.md#2026-06-18-speed-up-hub-ui-remote-load-by-removing-client-side-cross-port-probe- | 2026-06-18 - Speed up Hub UI remote load by removing client-side cross-port probe and parallelizing first-wave widgets
+- 2026-06-18 | 2026-06.md#2026-06-18-fix-false-unprotected-v4-state-from-stop-rounding-and-stop-mislabelin | 2026-06-18 - Fix false unprotected V4 state from stop rounding and stop mislabeling on unattributed exchange closes
+- 2026-06-18 | 2026-06.md#2026-06-18-harden-v4-protective-stop-submission-and-remove-false-cooldown-after- | 2026-06-18 - Harden V4 protective stop submission and remove false cooldown after failed emergency market-close
+- 2026-06-18 | 2026-06.md#2026-06-18-expose-orchestration-migration-plan-in-registry-and-hub-ui | 2026-06-18 - Expose orchestration migration plan in registry and Hub UI
+- 2026-06-18 | 2026-06.md#2026-06-18-correct-prefect-candidate-classification-and-add-wave-1-skeleton | 2026-06-18 - Correct Prefect candidate classification and add Wave 1 skeleton
+- 2026-06-18 | 2026-06.md#2026-06-18-add-wave-1-parity-audit-for-systemd-to-prefect-migration-proof | 2026-06-18 - Add Wave 1 parity audit for systemd to Prefect migration proof
+- 2026-06-18 | 2026-06.md#2026-06-18-tighten-demo-collector-kline-poll-and-separate-quote-age-from-kline-c | 2026-06-18 - Tighten demo collector kline poll and separate quote age from kline cache age
+- 2026-06-18 | 2026-06.md#2026-06-18-restore-collector-after-demo-rest-403-and-prevent-false-connected-sta | 2026-06-18 - Restore collector after demo REST 403 and prevent false connected state
+- 2026-06-18 | 2026-06.md#2026-06-18-wave-2-bounded-parity-audit-completed-and-warm-path-migration-scope-t | 2026-06-18 - Wave 2 bounded parity audit completed and warm-path migration scope tightened
+- 2026-06-18 | 2026-06.md#2026-06-18-system-health-audit-prefect-shadow-deployment-proved-end-to-end-on-lo | 2026-06-18 - `system_health_audit` Prefect shadow deployment proved end-to-end on local process pool
+- 2026-06-19 | 2026-06.md#2026-06-19-render-v4-milestone-and-db-read-model-panels | 2026-06-19 - Render V4 milestone and DB read-model panels
+- 2026-06-19 | 2026-06.md#2026-06-19-enforce-v4-max-1-usdt-loss-cap-on-protection-stops | 2026-06-19 - Enforce V4 max 1 USDT loss cap on protection stops
+- 2026-06-19 | 2026-06.md#2026-06-19-expose-v4-max-loss-cap-in-admin-console | 2026-06-19 - Expose V4 max-loss cap in Admin Console
+- 2026-06-19 | 2026-06.md#2026-06-19-align-v4-execution-source-with-signal-layer-tradeable-plans | 2026-06-19 - Align V4 execution source with signal-layer tradeable plans
+- 2026-06-19 | 2026-06.md#2026-06-19-surface-v4-submit-failures-and-stop-repeated-insufficient-margin-atte | 2026-06-19 - Surface V4 submit failures and stop repeated insufficient-margin attempts
+- 2026-06-19 | 2026-06.md#2026-06-19-llm-lab-no-trade-silence-converted-into-controlled-paper-exploration | 2026-06-19 - LLM Lab no-trade silence converted into controlled paper exploration
+- 2026-06-19 | 2026-06.md#2026-06-19-v4-chain-blockage-collector-warmup-guard-submit-cache-ttl-and-false-c | 2026-06-19 - V4 chain blockage: collector warmup guard, submit cache TTL, and false critical cleanup
+- 2026-06-19 | 2026-06.md#2026-06-19-v4-ui-closed-trades-ordering-and-lifetime-pnl-summary-repair | 2026-06-19 - V4 UI closed trades ordering and lifetime PnL summary repair
+- 2026-06-19 | 2026-06.md#2026-06-19-service-timer-professionalization-wave-2-bounded-audit | 2026-06-19 - Service/timer professionalization Wave 2 bounded audit
+- 2026-06-19 | 2026-06.md#2026-06-19-system-health-audit-shadow-run-and-endpoint-retry-hardening | 2026-06-19 - System health audit shadow run and endpoint retry hardening
+- 2026-06-19 | 2026-06.md#2026-06-19-wave-2-runtime-contract-probe-for-deferred-jobs | 2026-06-19 - Wave 2 runtime contract probe for deferred jobs
+- 2026-06-19 | 2026-06.md#2026-06-19-v4-signal-ready-chain-emergency-stop-filter-read-hardening | 2026-06-19 - V4 signal-ready chain emergency-stop filter/read hardening
+- 2026-06-19 | 2026-06.md#2026-06-19-restore-v4-ui-admin-and-decision-lab-routes-after-compact-app-regress | 2026-06-19 - Restore V4 UI admin and decision-lab routes after compact app regression
+- 2026-06-19 | 2026-06.md#2026-06-19-stabilize-collector-watchdog-to-prevent-signal-layer-skip-loops | 2026-06-19 - Stabilize collector watchdog to prevent signal-layer skip loops
+- 2026-06-19 | 2026-06.md#2026-06-19-bind-v4-loss-stop-lock-admin-setting-to-hard-protection-cap | 2026-06-19 - Bind V4 loss-stop-lock admin setting to hard protection cap
+- 2026-06-19 | 2026-06.md#2026-06-19-wave-2-shadow-wrappers-for-experimental-and-llm-lab-cycles | 2026-06-19 - Wave 2 shadow wrappers for experimental and LLM lab cycles
+- 2026-06-19 | 2026-06.md#2026-06-19-wave-2-shadow-wrappers-hardened-against-live-systemd-overlap | 2026-06-19 - Wave 2 shadow wrappers hardened against live systemd overlap
+- 2026-06-19 | 2026-06.md#2026-06-19-wave-2-controlled-shadow-maintenance-runner | 2026-06-19 - Wave 2 controlled shadow maintenance runner
+- 2026-06-19 | 2026-06.md#2026-06-19-fix-v4-transient-protection-stale-state-classification | 2026-06-19 - Fix V4 transient protection stale state classification
+- 2026-06-19 | 2026-06.md#2026-06-19-add-v4-to-service-timer-plan-as-wave-0-hot-path-stabilization | 2026-06-19 - Add V4 to service/timer plan as Wave 0 hot-path stabilization
+- 2026-06-19 | 2026-06.md#2026-06-19-harden-v4-wave-0-hot-path-locking-private-reads-and-closed-sync-bound | 2026-06-19 - Harden V4 Wave 0 hot-path locking, private reads, and closed sync bounds
+- 2026-06-19 | 2026-06.md#2026-06-19-fix-v4-max-loss-cap-breach-on-stopless-open-unprotected-position | 2026-06-19 - Fix V4 max-loss cap breach on stopless/open-unprotected position
+- 2026-06-19 | 2026-06.md#2026-06-19-pause-v4-entries-and-add-max-loss-entry-preflight-after-bless-breach | 2026-06-19 - Pause V4 entries and add max-loss entry preflight after BLESS breach
+- 2026-06-19 | 2026-06.md#2026-06-19-v4-shadow-divergence-audit-after-stopless-loss-incident | 2026-06-19 - V4 shadow divergence audit after stopless loss incident
+- 2026-06-19 | 2026-06.md#2026-06-19-restore-forward-shadow-v4-execution-identity-contract | 2026-06-19 - Restore forward Shadow/V4 execution identity contract
+- 2026-06-19 | 2026-06.md#2026-06-19-add-v4-transfer-contract-runtime-proof | 2026-06-19 - Add V4 transfer contract runtime proof
+- 2026-06-19 | 2026-06.md#2026-06-19-expose-shadow-v4-transfer-contract-in-uis | 2026-06-19 - Expose Shadow/V4 transfer contract in UIs
+- 2026-06-19 | 2026-06.md#2026-06-19-move-shadow-v4-trace-out-of-shadow-ui-and-keep-v4-diagnostics-in-v4-u | 2026-06-19 - Move Shadow/V4 trace out of Shadow UI and keep V4 diagnostics in V4 UI
+- 2026-06-19 | 2026-06.md#2026-06-19-add-per-plan-v4-transfer-dispositions | 2026-06-19 - Add per-plan V4 transfer dispositions
+- 2026-06-19 | 2026-06.md#2026-06-19-non-destructive-v4-trusted-closed-trade-view-reset | 2026-06-19 - Non-destructive V4 trusted closed-trade view reset
+- 2026-06-19 | 2026-06.md#2026-06-19-reopen-v4-submit-after-trusted-reset-and-fix-submit-cache-position-co | 2026-06-19 - Reopen V4 submit after trusted reset and fix submit cache position counting
+- 2026-06-19 | 2026-06.md#2026-06-19-add-v4-live-chain-evidence-checklist-and-enable-profit-lock-stop-upda | 2026-06-19 - Add V4 live-chain evidence checklist and enable profit-lock stop updates
+- 2026-06-19 | 2026-06.md#2026-06-19-fix-signal-layer-trade-policy-identity-loss-before-v4-submit-re-enabl | 2026-06-19 - Fix signal-layer trade policy identity loss before V4 submit re-enable
+- 2026-06-20 | 2026-06.md#2026-06-20-v4-shadow-synchronized-fast-execute-path-and-fixed-leverage-invariant | 2026-06-20 - V4 Shadow-synchronized fast execute path and fixed leverage invariant
+- 2026-06-20 | 2026-06.md#2026-06-20-split-v4-post-submit-protection-out-of-entry-hot-path | 2026-06-20 - Split V4 post-submit protection out of entry hot path
+- 2026-06-20 | 2026-06.md#2026-06-20-operating-rule-memory-first-decisions-before-architecture-execution-c | 2026-06-20 - Operating rule: memory-first decisions before architecture/execution changes
+- 2026-06-20 | 2026-06.md#2026-06-20-restore-v4-ui-manual-close-button-behind-admin-auth | 2026-06-20 - Restore V4 UI manual close button behind admin auth
+- 2026-06-20 | 2026-06.md#2026-06-20-v4-signal-ready-hot-path-latency-reduction | 2026-06-20 - V4 Signal-Ready Hot-Path Latency Reduction
+- 2026-06-20 | 2026-06.md#2026-06-20-shadow-open-event-mirror-queue-for-v4-fast-execute-path | 2026-06-20 - Shadow Open Event Mirror Queue For V4 Fast Execute Path
+- 2026-06-20 | 2026-06.md#2026-06-20-v4-signal-to-submit-hot-path-latency-fix | 2026-06-20 - V4 signal-to-submit hot-path latency fix
+- 2026-06-20 | 2026-06.md#2026-06-20-collector-kline-freeze-universe-bootstrap-collapse-and-signal-layer-s | 2026-06-20 - Collector kline freeze, universe bootstrap collapse, and signal-layer stall recovery
+- 2026-06-20 | 2026-06.md#2026-06-20-v4-post-submit-protection-moved-into-signal-ready-hot-path | 2026-06-20 - V4 post-submit protection moved into signal-ready hot path
+- 2026-06-20 | 2026-06.md#2026-06-20-health-panel-stale-alerts-corrected-and-v4-sync-timer-re-armed | 2026-06-20 - Health panel stale alerts corrected and V4 sync timer re-armed
+- 2026-06-21 | 2026-06.md#2026-06-21-market-sentiment-advice-hardened-against-binance-418-degradation | 2026-06-21 - Market sentiment advice hardened against Binance 418 degradation
+- 2026-06-21 | 2026-06.md#2026-06-21-v4-submit-freeze-root-cause-and-fix | 2026-06-21 V4 submit freeze root cause and fix
+- 2026-06-21 | 2026-06.md#2026-06-21-profit-lock-regression-re-check | 2026-06-21 Profit-lock regression re-check
+- 2026-06-21 | 2026-06.md#2026-06-21-trading-operations-rules-formalized | 2026-06-21 Trading operations rules formalized
+- 2026-06-21 | 2026-06.md#2026-06-21-bsbusdt-residual-tp-immediate-trigger-repair | 2026-06-21 BSBUSDT residual TP immediate-trigger repair
+- 2026-06-21 | 2026-06.md#2026-06-21-operations-rule-update-project-memory-gate | 2026-06-21 Operations rule update - project memory gate
+- 2026-06-21 | 2026-06.md#2026-06-21-homeusdt-failed-active-stop-trigger-repair | 2026-06-21 HOMEUSDT failed active stop trigger repair
+- 2026-06-21 | 2026-06.md#2026-06-21-profit-lock-stop-replacement-safety-change | 2026-06-21 Profit-lock stop replacement safety change
+- 2026-06-22 | 2026-06.md#2026-06-22-llm-lab-approval-moved-from-candle-open-to-candle-close-proximity | 2026-06-22 - LLM lab approval moved from candle open to candle close proximity
+- 2026-06-22 | 2026-06.md#2026-06-22-llm-lab-max-signals-raised-to-10 | 2026-06-22 - LLM lab max signals raised to 10
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-moved-info-panels-to-bottom | 2026-06-22 - V4 dashboard moved info panels to bottom
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-moved-summary-cards-below-panel-content | 2026-06-22 - V4 dashboard moved summary cards below panel content
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-summary-cards-grouped-under-the-main-top-cards | 2026-06-22 - V4 dashboard summary cards grouped under the main top cards
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-summary-band-compacted | 2026-06-22 - V4 dashboard summary band compacted
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-summary-card-titles-restored | 2026-06-22 - V4 dashboard summary card titles restored
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-lower-summary-band-split-out | 2026-06-22 - V4 dashboard lower summary band split out
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-restored-from-clean-backup | 2026-06-22 - V4 dashboard restored from clean backup
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-layout-experiment-rolled-back | 2026-06-22 - V4 dashboard layout experiment rolled back
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-panel-order-fixed-on-live-ui | 2026-06-22 - V4 dashboard panel order fixed on live UI
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-dashboard-closed-table-scroll-restored | 2026-06-22 - V4 dashboard closed table scroll restored
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-max-loss-post-fill-mode-no-longer-blocks-entry | 2026-06-22 - V4 max-loss post-fill mode no longer blocks entry
+- 2026-06-22 | 2026-06.md#2026-06-22-llm-lab-candidate-pool-and-fallback-recovery | 2026-06-22 - LLM lab candidate pool and fallback recovery
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-admin-ui-layout-styles-restored | 2026-06-22 - V4 admin UI layout styles restored
+- 2026-06-22 | 2026-06.md#2026-06-22-closed-trade-attribution-and-stop-market-close-root-cause-fix | 2026-06-22 - Closed trade attribution and stop market-close root cause fix
+- 2026-06-22 | 2026-06.md#2026-06-22-shadow-approved-v4-freshness-source-aligned-to-shadow-open-time | 2026-06-22 - Shadow-approved V4 freshness source aligned to Shadow open time
+- 2026-06-22 | 2026-06.md#2026-06-22-v4-submit-blocks-non-trading-symbols-in-the-actual-binance-submit-env | 2026-06-22 - V4 submit blocks non-TRADING symbols in the actual Binance submit environment
+- 2026-06-22 | 2026-06.md#2026-06-22-llm-lab-ui-closed-net-uses-full-ledger-and-100-usdt-notional-basis | 2026-06-22 - LLM lab UI closed net uses full ledger and 100 USDT notional basis
+- 2026-06-25 | 2026-06.md#2026-06-25-llm-lab-to-v4-execution-safety-mirror-bridge | 2026-06-25 - LLM Lab to V4 execution-safety mirror bridge
+- 2026-06-25 | 2026-06.md#2026-06-25-llm-to-v4-immediate-trigger-fix | 2026-06-25 - LLM to V4 immediate trigger fix
+- 2026-06-25 | 2026-06.md#2026-06-25-shadow-edge-read-model-report-v2 | 2026-06-25 - Shadow edge read-model report v2
+- 2026-06-25 | 2026-06.md#2026-06-25-shadow-mirror-export-gated-by-precomputed-edge-read-model | 2026-06-25 - Shadow mirror export gated by precomputed edge read-model
+- 2026-06-25 | 2026-06.md#2026-06-25-signal-layer-shadow-only-tradeable-flag-cleanup | 2026-06-25 - Signal layer shadow-only tradeable flag cleanup
+- 2026-06-25 | 2026-06.md#2026-06-25-signal-policy-calculates-minimum-net-target-floors-upstream | 2026-06-25 - Signal policy calculates minimum net target floors upstream
+- 2026-06-25 | 2026-06.md#2026-06-25-target-floor-requires-signal-strength-support | 2026-06-25 - Target floor requires signal strength support
+- 2026-06-25 | 2026-06.md#2026-06-25-plan-strength-contract-added-to-signal-layer-plan-generation | 2026-06-25 - Plan strength contract added to signal-layer plan generation
+- 2026-06-25 | 2026-06.md#2026-06-25-architecture-note-evidence-backed-signal-plan-generation-contract | 2026-06-25 - Architecture note: evidence-backed signal plan generation contract
+- 2026-06-26 | 2026-06.md#2026-06-26-collector-universe-opportunity-mix-promotion | 2026-06-26 - Collector universe opportunity mix promotion
+- 2026-06-26 | 2026-06.md#2026-06-26-v4-llm-mirror-submit-tick-size-and-leverage-downshift-fix | 2026-06-26 - V4 LLM mirror submit tick-size and leverage downshift fix
+- 2026-06-26 | 2026-06.md#2026-06-26-signal-layer-rr-percent-viability-replaces-usdt-target-floor | 2026-06-26 - Signal Layer RR/percent viability replaces USDT target floor
+- 2026-06-26 | 2026-06.md#2026-06-26-signal-layer-rr-percent-contract-v2-forecast-impulse-calibration | 2026-06-26 - Signal Layer RR/percent contract v2 forecast impulse calibration
+- 2026-06-26 | 2026-06.md#2026-06-26-signal-layer-tradeable-starvation-report | 2026-06-26 - Signal Layer tradeable starvation report
+- 2026-06-26 | 2026-06.md#2026-06-26-llm-lab-profile-strength-contract | 2026-06-26 - LLM Lab profile strength contract
+- 2026-06-26 | 2026-06.md#2026-06-26-llm-wld-oversold-short-reaction-guard-and-pullback-mirror-preservatio | 2026-06-26 - LLM WLD oversold short reaction guard and pullback mirror preservation
+- 2026-06-26 | 2026-06.md#2026-06-26-wld-reaction-risk-fixed-as-retest-entry-correction-not-block | 2026-06-26 - WLD reaction risk fixed as retest-entry correction, not block
+- 2026-06-26 | 2026-06.md#2026-06-26-shadow-stale-no-tick-max-hold-expiry-fix-for-fidausdt | 2026-06-26 - Shadow stale/no-tick max-hold expiry fix for FIDAUSDT
+- 2026-06-26 | 2026-06.md#2026-06-26-data-check-shadow-expired-entry-parity-fix | 2026-06-26 - Data check shadow expired-entry parity fix
+- 2026-06-26 | 2026-06.md#2026-06-26-trading-signal-postmortem-profile-advice-v3 | 2026-06-26 - Trading signal postmortem profile advice v3
+- 2026-06-26 | 2026-06.md#2026-06-26-llm-signal-contract-and-validator-rejection-observability | 2026-06-26 - LLM signal contract and validator rejection observability
+- 2026-06-26 | 2026-06.md#2026-06-26-agld-late-extension-pullback-and-marketable-limit-guard | 2026-06-26 - AGLD late-extension pullback and marketable-limit guard
+- 2026-06-26 | 2026-06.md#2026-06-26-llm-watch-candidate-trigger-replaces-agld-block-first-response | 2026-06-26 - LLM watch-candidate trigger replaces AGLD block-first response
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-pending-entry-state-machine-for-extreme-moves | 2026-06-27 - LLM pending-entry state machine for extreme moves
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-watch-hot-path-and-reversal-break-trigger | 2026-06-27 - LLM watch hot-path and reversal-break trigger
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-pending-live-evidence-recheck-for-missed-limits | 2026-06-27 - LLM pending live-evidence recheck for missed limits
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-missed-entry-watch-ledger | 2026-06-27 - LLM missed-entry watch ledger
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-early-market-window-vs-extended-follow-up-wait | 2026-06-27 - LLM early market window vs extended follow-up wait
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-extended-move-retest-preservation | 2026-06-27 - LLM extended move retest preservation
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-watch-reversal-break-market-window | 2026-06-27 - LLM watch reversal-break market window
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-pullback-limit-turn-confirmation | 2026-06-27 - LLM pullback LIMIT turn confirmation
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-reaction-risk-retest-no-worse-reprice-guard | 2026-06-27 - LLM reaction-risk retest no-worse-reprice guard
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-paper-entry-state-gated-by-v4-exchange-fill-proof | 2026-06-27 - LLM paper entry state gated by V4/exchange fill proof
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-pending-entry-recheck-and-safe-market-upgrade-path | 2026-06-27 - LLM pending entry recheck and safe market-upgrade path
+- 2026-06-27 | 2026-06.md#2026-06-27-shadow-v4-mirror-export-diagnostics | 2026-06-27 - Shadow -> V4 mirror export diagnostics
+- 2026-06-27 | 2026-06.md#2026-06-27-v4-symbol-settings-service-timeout-alarm-fix | 2026-06-27 - V4 symbol settings service timeout alarm fix
+- 2026-06-27 | 2026-06.md#2026-06-27-signal-layer-5m-context-only-and-1h-shadow-only-horizon | 2026-06-27 - Signal Layer 5m context-only and 1h Shadow-only horizon
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-lab-5m-context-only-1h-horizon-and-pullback-live-volume-proof | 2026-06-27 - LLM Lab 5m context-only, 1h horizon, and pullback live-volume proof
+- 2026-06-27 | 2026-06.md#2026-06-27-llm-pending-pullback-limit-stale-fill-guard | 2026-06-27 - LLM pending pullback LIMIT stale-fill guard
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-watch-candidate-live-scan-closes-selected-candidate-blind-spot | 2026-06-28 - LLM watch-candidate live scan closes selected-candidate blind spot
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-rave-wif-pullback-contract-and-v4-paper-lifecycle-source-of-truth | 2026-06-28 - LLM RAVE/WIF pullback contract and V4 paper lifecycle source-of-truth
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-pending-limit-quote-fallback-recheck | 2026-06-28 - LLM pending LIMIT quote-fallback recheck
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-1h-v4-mirror-contract-and-stale-unexported-pending-cleanup | 2026-06-28 - LLM 1h -> V4 mirror contract and stale unexported pending cleanup
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-submitted-limit-cancel-re-entry-bridge | 2026-06-28 - LLM submitted LIMIT cancel -> re-entry bridge
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-4h-extended-market-breakout-chase-guard | 2026-06-28 - LLM 4h extended MARKET breakout chase guard
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-portalusdt-market-entry-quality-and-v4-telemetry-carry-fix | 2026-06-28 - LLM PORTALUSDT market-entry quality and V4 telemetry carry fix
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-watch-trigger-effective-move-anchor-and-live-impulse-market-entry | 2026-06-28 - LLM watch trigger effective-move anchor and live-impulse market entry
+- 2026-06-28 | 2026-06.md#2026-06-28-llm-pending-limit-1h-ttl-reversal-priority-and-waiting-fill-accountin | 2026-06-28 - LLM pending LIMIT 1h TTL, reversal priority, and waiting-fill accounting
+- 2026-06-28 | 2026-06.md#2026-06-28-shadow-v4-edge-export-loose-profile-fallback | 2026-06-28 - Shadow -> V4 edge export loose-profile fallback
+- 2026-06-28 | 2026-06.md#2026-06-28-shadow-edge-policy-source-switched-to-shadow-closed-rows | 2026-06-28 - Shadow edge policy source switched to Shadow closed rows
+- 2026-06-29 | 2026-06.md#2026-06-29-llm-extended-pullback-stop-reduction-contract-tightening | 2026-06-29 - LLM extended pullback stop-reduction contract tightening
+- 2026-06-29 | 2026-06.md#2026-06-29-v4-stop-anatomy-observational-report | 2026-06-29 - V4 stop anatomy observational report
+- 2026-06-29 | 2026-06.md#2026-06-29-v4-llm-profit-lock-stop-market-fallback-reporting-and-telemetry-norma | 2026-06-29 - V4 LLM profit-lock stop market-fallback reporting and telemetry normalization
+- 2026-06-29 | 2026-06.md#2026-06-29-shadow-owned-structure-stop-contract | 2026-06-29 - Shadow-owned structure stop contract
+- 2026-06-29 | 2026-06.md#2026-06-29-llm-owned-structure-stop-contract | 2026-06-29 - LLM-owned structure stop contract
+- 2026-06-29 | 2026-06.md#2026-06-29-ubusdt-structure-stop-repair-and-stop-quantity-coverage-guard | 2026-06-29 - UBUSDT structure stop repair and stop-quantity coverage guard
+- 2026-06-29 | 2026-06.md#2026-06-29-manual-jctusdt-stop-working-type-correction | 2026-06-29 - Manual JCTUSDT stop working type correction
+- 2026-06-29 | 2026-06.md#2026-06-29-v4-native-signal-execution-disabled-mirror-only-execution-preserved | 2026-06-29 - V4 native Signal execution disabled, mirror-only execution preserved
+- 2026-06-29 | 2026-06.md#2026-06-29-dynamic-profit-lock-counterfactual-reports-for-shadow-and-llm | 2026-06-29 - Dynamic profit-lock counterfactual reports for Shadow and LLM
+- 2026-06-29 | 2026-06.md#2026-06-29-v4-closed-trade-source-labels-preserved-in-db-read-model | 2026-06-29 - V4 closed-trade source labels preserved in DB read model
+- 2026-06-29 | 2026-06.md#2026-06-29-shadow-respects-setup-entry-intent-before-first-fill | 2026-06-29 - Shadow respects setup-entry intent before first fill
+- 2026-06-29 | 2026-06.md#2026-06-29-llm-extended-pullback-quality-proof-for-15m-1h-4h | 2026-06-29 - LLM extended pullback quality proof for 15m/1h/4h
+- 2026-06-29 | 2026-06.md#2026-06-29-signal-layer-pending-entry-watch-and-shadow-runner-measurement | 2026-06-29 - Signal Layer pending-entry watch and Shadow runner measurement
+- 2026-06-29 | 2026-06.md#2026-06-29-v4-pre-submit-structure-stop-validator | 2026-06-29 - V4 pre-submit structure stop validator
+- 2026-06-30 | 2026-06.md#2026-06-30-llm-symbol-repeat-pressure-in-candidate-selection | 2026-06-30 - LLM symbol repeat pressure in candidate selection
+- 2026-06-30 | 2026-06.md#2026-06-30-llm-candidate-selection-expectancy-scoring | 2026-06-30 - LLM candidate selection expectancy scoring
+- 2026-06-30 | 2026-06.md#2026-06-30-v4-llm-mirror-confidence-gate-bypass-for-llm-quality-authority-signal | 2026-06-30 - V4 LLM mirror confidence gate bypass for LLM quality-authority signals
+- 2026-06-30 | 2026-06.md#2026-06-30-llm-expectancy-tier-contract-for-core-mid-noise-trade-quality | 2026-06-30 - LLM expectancy tier contract for core/mid/noise trade quality
+- 2026-07-01 | 2026-07.md#2026-07-01-llm-signal-reactivation-without-broad-blocks | 2026-07-01 - LLM signal reactivation without broad blocks
+- 2026-07-01 | 2026-07.md#2026-07-01-llm-fallback-pending-export-alignment | 2026-07-01 - LLM fallback pending/export alignment
+- 2026-07-01 | 2026-07.md#2026-07-01-llm-early-momentum-stop-contract | 2026-07-01 - LLM early momentum stop contract
+- 2026-07-01 | 2026-07.md#2026-07-01-llm-candidate-quota-protection-and-entry-style-tp2-floors | 2026-07-01 - LLM candidate quota protection and entry-style TP2 floors
+- 2026-07-01 | 2026-07.md#2026-07-01-llm-missed-limit-follow-up-structure-evidence-and-mirror-dedupe | 2026-07-01 - LLM missed LIMIT follow-up structure evidence and mirror dedupe
+- 2026-07-01 | 2026-07.md#2026-07-01-llm-fixed-size-repeat-entry-edge-reset-and-execution-funnel-report | 2026-07-01 - LLM fixed-size repeat-entry edge reset and execution funnel report
+- 2026-07-01 | 2026-07.md#2026-07-01-shadow-target-quality-contract-and-runner-exit-coordination | 2026-07-01 - Shadow target quality contract and runner exit coordination
+- 2026-07-02 | 2026-07.md#2026-07-02-sqlite-vector-db-query-optimization-and-wal-journal-mode-changes | 2026-07-02 - SQLite Vector DB query optimization and WAL journal mode changes
+- 2026-07-02 | 2026-07.md#2026-07-02-shadow-tracker-cpu-and-write-i-o-optimization | 2026-07-02 - Shadow Tracker CPU and write I/O optimization
+- 2026-07-02 | 2026-07.md#2026-07-02-ui-response-latency-and-jsonl-parsing-optimization | 2026-07-02 - UI response latency and JSONL parsing optimization
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-expectancy-threshold-update-and-limit-first-fill-optimization | 2026-07-02 - LLM expectancy threshold update and limit-first fill optimization
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-prompt-truncation-and-weak-volume-reversal-entry-repair | 2026-07-02 - LLM prompt truncation and weak-volume reversal entry repair
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-fallback-trade-authority-removed | 2026-07-02 - LLM fallback trade authority removed
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-market-visibility-and-candle-open-acceptance-repair | 2026-07-02 - LLM market visibility and candle-open acceptance repair
+- 2026-07-02 | 2026-07.md#2026-07-02-project-memory-root-changelog-only-indexing | 2026-07-02 - Project memory root changelog only indexing
+- 2026-07-02 | 2026-07.md#2026-07-02-v4-llm-mirror-structure-stop-authority-alignment | 2026-07-02 - V4 LLM mirror structure-stop authority alignment
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-stale-running-status-and-reversal-retest-watch | 2026-07-02 - LLM stale-running status and reversal retest watch
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-funnel-lifecycle-classification-and-strong-4h-momentum-profile | 2026-07-02 - LLM funnel lifecycle classification and strong 4h momentum profile
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-fallback-no-trade-execution-authority-sealed-at-v4-submit | 2026-07-02 - LLM fallback/no-trade execution authority sealed at V4 submit
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-late-extension-continuation-validator-contradiction-narrowed | 2026-07-02 - LLM late-extension continuation validator contradiction narrowed
+- 2026-07-02 | 2026-07.md#2026-07-02-llm-strategy-contracts-moved-from-hard-blocks-to-telemetry-setup-fami | 2026-07-02 - LLM strategy contracts moved from hard blocks to telemetry, setup-family visibility restored
+- 2026-07-03 | 2026-07.md#2026-07-03-v4-llm-source-label-repair-and-post-entry-invalidation-lifecycle-guar | 2026-07-03 - V4 LLM source-label repair and post-entry invalidation lifecycle guard
+- 2026-07-03 | 2026-07.md#2026-07-03-llm-profile-risk-ceiling-fail-is-hard-again | 2026-07-03 - LLM profile risk-ceiling fail is hard again
+- 2026-07-03 | 2026-07.md#2026-07-03-database-partitioning-compaction-integration-trade-policy-optimizatio | 2026-07-03 - Database partitioning/compaction integration, trade policy optimization, and ws_collector universe filter
+- 2026-07-03 | 2026-07.md#2026-07-03-shadow-commercial-potential-forecast-choke-repair | 2026-07-03 - Shadow commercial-potential forecast choke repair
+- 2026-07-03 | 2026-07.md#2026-07-03-shadow-mirror-direct-to-v4-safety-only-path-restored | 2026-07-03 - Shadow mirror direct-to-V4 safety-only path restored
+- 2026-07-03 | 2026-07.md#2026-07-03-shadow-target-contract-corrected-from-r-only-to-usdt-net-potential | 2026-07-03 - Shadow target contract corrected from R-only to USDT net potential
+- 2026-07-03 | 2026-07.md#2026-07-03-signal-layer-engine-report-audit-and-emergency-rollback | 2026-07-03 - Signal layer engine report audit and emergency rollback
+- 2026-07-03 | 2026-07.md#2026-07-03-admin-ui-llm-and-shadow-mirror-controls-split | 2026-07-03 - Admin UI LLM and Shadow mirror controls split
+- 2026-07-03 | 2026-07.md#2026-07-03-shadow-closed-db-read-model-ui-total-repair | 2026-07-03 - Shadow closed DB read-model UI total repair
+- 2026-07-03 | 2026-07.md#2026-07-03-v4-rejected-tp-profit-lock-algo-recovery | 2026-07-03 - V4 rejected TP/profit-lock algo recovery
+- 2026-07-03 | 2026-07.md#2026-07-03-v4-stop-worse-than-plan-protection-repair | 2026-07-03 - V4 stop-worse-than-plan protection repair
+- 2026-07-03 | 2026-07.md#2026-07-03-v4-side-aware-protection-mismatch-fix | 2026-07-03 - V4 side-aware protection mismatch fix
+- 2026-07-03 | 2026-07.md#2026-07-03-signal-layer-collector-readiness-guard-made-dynamic-for-liquidity-fil | 2026-07-03 - Signal Layer collector readiness guard made dynamic for liquidity-filtered universe
+- 2026-07-03 | 2026-07.md#2026-07-03-llm-continuation-breakout-geometry-hardening | 2026-07-03 - LLM continuation/breakout geometry hardening
+- 2026-07-03 | 2026-07.md#2026-07-03-llm-watch-candidate-pre-signal-structure-geometry-repair | 2026-07-03 - LLM watch-candidate pre-signal structure geometry repair
+- 2026-07-04 | 2026-07.md#2026-07-04-llm-v4-loss-anatomy-report-scheduled-every-2-days-with-archived-runs | 2026-07-04 - LLM V4 loss anatomy report scheduled every 2 days with archived runs
+- 2026-07-04 | 2026-07.md#2026-07-04-llm-v4-loss-anatomy-report-made-reproducible-and-live-refreshed | 2026-07-04 - LLM V4 loss anatomy report made reproducible and live-refreshed
+- 2026-07-04 | 2026-07.md#2026-07-04-v4-admin-profit-lock-timeframe-correction-15m-1h-4h-only | 2026-07-04 - V4 admin profit-lock timeframe correction: 15m / 1h / 4h only
+- 2026-07-04 | 2026-07.md#2026-07-04-v4-usdt-profit-lock-enabled-flag-repair | 2026-07-04 - V4 USDT profit-lock enabled flag repair
+- 2026-07-04 | 2026-07.md#2026-07-04-v4-admin-profit-lock-2h-timeframe-control | 2026-07-04 - V4 admin profit-lock 2h timeframe control
+- 2026-07-05 | 2026-07.md#2026-07-05-fixed-llm-revenge-trading-and-hardened-repeat-entry-logic | 2026-07-05 - Fixed LLM Revenge Trading and Hardened Repeat Entry Logic
+- 2026-07-05 | 2026-07.md#2026-07-05-bypassed-v4-strategic-quality-gates-for-llm-signals | 2026-07-05 - Bypassed V4 Strategic Quality Gates for LLM Signals
+- 2026-07-05 | 2026-07.md#2026-07-05-re-designed-build-research-master-archive-py-to-consume-db-read-model | 2026-07-05 - Re-designed build_research_master_archive.py to consume DB read model
+- 2026-07-05 | 2026-07.md#2026-07-05-user-systemd-timer-elapsed-lock-up-fix-for-v4-closed-trade-sync | 2026-07-05 - User systemd timer elapsed lock-up fix for V4 closed-trade sync
+- 2026-07-05 | 2026-07.md#2026-07-05-v4-ui-and-llm-lab-ui-milestone-summary-alignment | 2026-07-05 - V4 UI and LLM Lab UI milestone summary alignment
+- 2026-07-05 | 2026-07.md#2026-07-05-llm-lab-den-v4-canliya-quality-gate-bypass-yapilandirmasi | 2026-07-05 - LLM Lab'den V4 Canliya Quality Gate Bypass Yapilandirmasi
+- 2026-07-05 | 2026-07.md#2026-07-05-llm-yanlis-yon-short-sinyalleri-kok-neden-onarimi | 2026-07-05 - LLM Yanlis Yon (Short) Sinyalleri Kok Neden Onarimi
+- 2026-07-05 | 2026-07.md#2026-07-05-llm-intikam-trade-i-revenge-trading-ve-tekrar-giris-mantigi-onarimi | 2026-07-05 - LLM Intikam Trade'i (Revenge Trading) ve Tekrar Giris Mantigi Onarimi
+- 2026-07-06 | 2026-07.md#2026-07-06-implemented-llm-lab-ui-v4-active-position-entry-order-sync-fallback-w | 2026-07-06 - Implemented LLM Lab UI - V4 Active Position & Entry Order Sync Fallback (WLFI, XRP, FET, BCH Kapanış Senkronizasyonu)
+- 2026-07-06 | 2026-07.md#2026-07-06-implemented-dynamic-whipsaw-protection-with-rsi-and-volume-exceptions | 2026-07-06 - Implemented Dynamic Whipsaw Protection with RSI and Volume Exceptions
+- 2026-07-06 | 2026-07.md#2026-07-06-dinamik-testere-korumasi-dynamic-whipsaw-protection-ve-rsi-volume-ist | 2026-07-06 - Dinamik Testere Korumasi (Dynamic Whipsaw Protection) ve RSI/Volume Istisnalari
+- 2026-07-06 | 2026-07.md#2026-07-06-v4-skyaiusdt-pipeline-hatasi-temizligi-ve-sistem-saglik-hizalamas | 2026-07-06 - V4 SKYAIUSDT Pipeline Hatasi Temizligi ve Sistem Saglik Hizalaması
+- 2026-07-06 | 2026-07.md#2026-07-06-llm-lab-ui-v4-paper-uyumsuzlu-u-ve-sync-d-zeltmesi | 2026-07-06 - LLM Lab UI - V4 Paper Uyumsuzluğu ve Sync Düzeltmesi
+- 2026-07-06 | 2026-07.md#2026-07-06-v4-ui-kapan-lar-ve-performans-optimizasyonu | 2026-07-06 - V4 UI Kapanışlar ve Performans Optimizasyonu
+- 2026-07-07 | 2026-07.md#2026-07-07-v4-erken-stop-market-fallback-mekanizmalarinin-iptali | 2026-07-07 - V4 Erken Stop (Market Fallback) Mekanizmalarinin Iptali
+- 2026-07-08 | 2026-07.md#2026-07-08-v4-research-oom-repair-and-llm-fallback-authority-seal | 2026-07-08 - V4 research OOM repair and LLM fallback authority seal
+- 2026-07-08 | 2026-07.md#2026-07-08-v4-ui-recent-closed-trades-source-oscillation-repair | 2026-07-08 - V4 UI recent closed trades source-oscillation repair
+- 2026-07-08 | 2026-07.md#2026-07-08-fear-and-greed-sentiment-decision-integration | 2026-07-08 - Fear and Greed sentiment decision integration
+- 2026-07-09 | 2026-07.md#2026-07-09-llm-lab-model-gecisi-qwen3-6-35b-gemma4-12b-gpu-sigma-ve-bellek-baski | 2026-07-09 - LLM Lab model gecisi: qwen3.6:35b -> gemma4:12b (GPU sigma ve bellek baskisi cozumu)
+- 2026-07-09 | 2026-07.md#2026-07-09-experimental-5m-scalp-shadow-kalintilarinin-arsivlenmesi | 2026-07-09 - Experimental (5m scalp) shadow kalintilarinin arsivlenmesi
+- 2026-07-09 | 2026-07.md#2026-07-09-sentiment-guvenilirlik-paketi-bagimsiz-timer-fail-loud-cycle-kripto-o | 2026-07-09 - Sentiment guvenilirlik paketi: bagimsiz timer, fail-loud cycle, kripto-only evren
+- 2026-07-09 | 2026-07.md#2026-07-09-fallback-stop-denetimi-kismi-dolum-stop-resize-bugu-ve-etiket-dursutl | 2026-07-09 - Fallback stop denetimi: kismi dolum stop-resize bugu ve etiket dursutlugu
+- 2026-07-09 | 2026-07.md#2026-07-09-profit-lock-merdiveni-r-hizali-yeniden-tasarim-kazanan-hasadi-buyutme | 2026-07-09 - Profit lock merdiveni R-hizali yeniden tasarim (kazanan hasadi buyutme)
+- 2026-07-09 | 2026-07.md#2026-07-09-stop-sonrasi-tekrar-giris-rif-zinciri-denetimi-kacak-zaten-muhurlu-ko | 2026-07-09 - Stop-sonrasi tekrar giris (RIF zinciri) denetimi: kacak zaten muhurlu, kod degisikligi YOK
+- 2026-07-09 | 2026-07.md#2026-07-09-server-project-root-cleanup-phase1 | 2026-07-09 - Server project-root cleanup phase1
+- 2026-07-09 | 2026-07.md#2026-07-09-llm-mirror-execution-safety-minimum-stop-mesafesi-tabani | 2026-07-09 - LLM mirror execution-safety: minimum stop mesafesi tabani
+- 2026-07-09 | 2026-07.md#2026-07-09-llm-invalidation-guard-varsayilan-kapali-muhru | 2026-07-09 - llm_invalidation_guard varsayilan-kapali muhru
+- 2026-07-09 | 2026-07.md#2026-07-09-rejim-filtreli-grid-bot-plani-kayda-alindi-yan-proje-planlandi | 2026-07-09 - Rejim-filtreli grid bot plani kayda alindi (yan proje, PLANLANDI)
+- 2026-07-09 | 2026-07.md#2026-07-09-server-project-root-cleanup-phase2 | 2026-07-09 - Server project-root cleanup phase2
+- 2026-07-09 | 2026-07.md#2026-07-09-shadow-kazanc-anatomisi-duzeni-komisyon-muhasebesi-r-hizali-cikis-mer | 2026-07-09 - Shadow kazanc anatomisi duzeni: komisyon muhasebesi + R-hizali cikis merdiveni + epoch damgasi
+- 2026-07-09 | 2026-07.md#2026-07-09-collector-evreni-hareket-kovalari-icin-ikincil-havuz-pro-siklik-daral | 2026-07-09 - Collector evreni: hareket kovalari icin ikincil havuz (pro-siklik daralma cozumu)
+- 2026-07-09 | 2026-07.md#2026-07-09-changelog-imza-konvansiyonu | 2026-07-09 - Changelog imza konvansiyonu
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-lab-v0a-kuruldu-ayri-kol-eligibility-only-emir-yok | 2026-07-09 - Grid Lab V0a kuruldu (ayri kol, eligibility-only, emir yok)
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-lab-tam-tavsiye-sinyali-advice-v1-okuma-ui-i-port-8750 | 2026-07-09 - Grid Lab: tam tavsiye sinyali (advice_v1) + okuma UI'i (port 8750)
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-lab-ui-v2-kendini-anlatan-panel-tailscale-erisimi | 2026-07-09 - Grid Lab UI v2: kendini anlatan panel + Tailscale erisimi
+- 2026-07-09 | 2026-07.md#2026-07-09-local-clean-sync-workspace-prepared | 2026-07-09 - Local clean sync workspace prepared
+- 2026-07-09 | 2026-07.md#2026-07-09-reboot-sonrasi-v4-sync-timer-elapsed-kilidi-tekrar-kurtarma-boot-mumh | 2026-07-09 - Reboot sonrasi v4-sync timer elapsed kilidi (tekrar) - kurtarma + boot mumhuru
+- 2026-07-09 | 2026-07.md#2026-07-09-risk-normalize-boyutlandirma-marjin-sabit-kaldirac-degisken-kanama-du | 2026-07-09 - Risk-normalize boyutlandirma: marjin sabit, kaldirac degisken (kanama durdurma)
+- 2026-07-09 | 2026-07.md#2026-07-09-boyut-carpani-faktor-analizi-raporu-degisiklik-yok-karar-kaydi | 2026-07-09 - Boyut carpani faktor analizi raporu (degisiklik yok, karar kaydi)
+- 2026-07-09 | 2026-07.md#2026-07-09-trading-hub-temizligi-experimental-kaldirildi-llm-lab-grid-lab-eklend | 2026-07-09 - Trading Hub temizligi: experimental kaldirildi, LLM Lab + Grid Lab eklendi
+- 2026-07-09 | 2026-07.md#2026-07-09-hub-v4-karti-0-open-hatasi-health-endpoint-ine-sayaclar-eklendi | 2026-07-09 - Hub V4 karti '0 open' hatasi: health endpoint'ine sayaclar eklendi
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-lab-telegram-bildirici-gunluk-top-5-gun-ici-degisim-guncellemesi | 2026-07-09 - Grid Lab Telegram bildirici (gunluk top-5 + gun ici degisim guncellemesi)
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-advice-gercek-adim-raporlama-butce-turevli-seviye-tavani | 2026-07-09 - Grid advice: gercek adim raporlama + butce-turevli seviye tavani
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-advice-maks-zarar-cifte-sayim-duzeltmesi-marjin-alani | 2026-07-09 - Grid advice maks-zarar cifte sayim duzeltmesi + marjin alani
+- 2026-07-09 | 2026-07.md#2026-07-09-grid-lab-v0b-lite-tavsiye-takipcisi-ui-tavsiye-karnesi | 2026-07-09 - Grid Lab V0b-lite: tavsiye takipcisi + UI Tavsiye Karnesi
+- 2026-07-09 | 2026-07.md#2026-07-09-missing-stop-order-alarmi-incelemesi-pozisyon-guvendeydi-gozlem-gecik | 2026-07-09 - missing_stop_order alarmi incelemesi: pozisyon guvendeydi, gozlem gecikmesiydi + ILK risk-normalize giris kaniti
+- 2026-07-09 | 2026-07.md#2026-07-09-v4-manage-yavas-api-darbogazinin-cozumu-adim-butceleri-servis-timeout | 2026-07-09 - v4_manage yavas-API darbogazinin cozumu: adim butceleri + servis timeout hizalamasi
+- 2026-07-09 | 2026-07.md#2026-07-09-profit-lock-1h-profil-bugu-1h-pozisyonlar-staged-merdivene-hic-girmiy | 2026-07-09 - Profit lock 1h profil bugu: 1h pozisyonlar staged merdivene HIC girmiyormus
+- 2026-07-10 | 2026-07.md#2026-07-10-grid-lab-ui-rehber-sayfa-sonuna-tasindi-karne-kolon-aciklamalari | 2026-07-10 - Grid Lab UI: rehber sayfa sonuna tasindi + karne kolon aciklamalari
+- 2026-07-10 | 2026-07.md#2026-07-10-mfe-peak-r-telemetrisi-profit-lock-mirror-closed-trade-kaydi | 2026-07-10 - MFE (peak_r) telemetrisi: profit lock mirror + closed trade kaydi
+- 2026-07-10 | 2026-07.md#2026-07-10-relaxed-shadow-lane-sinyal-shadow-acligi-cozumu-canliya-kapali-arasti | 2026-07-10 - Relaxed shadow lane: sinyal/shadow acligi cozumu (canliya kapali arastirma hatti)
+- 2026-07-10 | 2026-07.md#2026-07-10-duzeltme-relaxed-shadow-lane-canli-sizintisi-kapatildi-operator-tespi | 2026-07-10 - DUZELTME: relaxed shadow lane canli sizintisi kapatildi (operator tespiti)
+- 2026-07-11 | 2026-07.md#2026-07-11-llm-watch-terfisi-kohort-analizi-olcum-karari-kod-davranisi-degismedi | 2026-07-11 - LLM watch-terfisi kohort analizi + olcum karari (kod davranisi degismedi)
+- 2026-07-11 | 2026-07.md#2026-07-11-yeniden-yapilanma-adim-1-3-canli-hat-kisiti-gercek-maker-first | 2026-07-11 - YENIDEN YAPILANMA ADIM 1-3: canli hat kisiti + gercek maker-first
+- 2026-07-11 | 2026-07.md#2026-07-11-grid-v0b-tracker-artimli-watermark-gercek-seviye-simulatoru-ldo-bug-f | 2026-07-11 - Grid V0b tracker: artimli watermark + gercek seviye simulatoru (LDO bug fixi)
+- 2026-07-11 | 2026-07.md#2026-07-11-telegram-gunluk-ozete-v0b-karne-blogu | 2026-07-11 - Telegram gunluk ozete V0b karne blogu
+- 2026-07-12 | 2026-07.md#2026-07-12-grid-karnesi-eski-kapanislarin-v0b-yeniden-hesabi-giris-skoru-kolonu | 2026-07-12 - Grid karnesi: eski kapanislarin V0b yeniden hesabi + giris skoru kolonu
+- 2026-07-12 | 2026-07.md#2026-07-12-watch-hatti-kok-neden-analizi-secici-kapi-blanket-kesinti-yerine-v4st | 2026-07-12 - Watch hatti kok neden analizi + secici kapi (blanket kesinti yerine) + v4stopfix etiketi
+- 2026-07-12 | 2026-07.md#2026-07-12-llm-lab-paper-v4-senkron-kok-neden-fixi-orphan-acik-pozisyon-telafisi | 2026-07-12 - LLM lab paper<->V4 senkron kok neden fixi: orphan acik pozisyon telafisi
+- 2026-07-13 | 2026-07.md#2026-07-13-v4-admin-ui-gunicorn-worker-timeout-crash-loop-fixi-veri-gorunmeme-so | 2026-07-13 - V4 admin UI: gunicorn worker timeout crash-loop fixi (veri gorunmeme sorunu)
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-karnesi-acik-envanter-bekleyen-fill-gorunurlugu | 2026-07-13 - Grid karnesi: acik envanter (bekleyen fill) gorunurlugu
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-takip-motoru-mum-replay-emekli-gercek-zamanli-canli-fiyat-motoru | 2026-07-13 - Grid takip motoru: mum-replay EMEKLI, gercek zamanli canli fiyat motoru (V1)
+- 2026-07-13 | 2026-07.md#2026-07-13-ws-collector-canli-demo-geri-alindi-operator-demo-hizalamama-haberim- | 2026-07-13 - ws_collector CANLI->DEMO geri alindi (operator: 'demo hizalamama haberim olmadan geri donulmus')
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-data-source-etiket-duzeltmesi-operator-tespiti | 2026-07-13 - Grid data_source etiket duzeltmesi (operator tespiti)
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-takibi-tekrar-canli-fiyata-operator-gercek-piyasa-performansi-go | 2026-07-13 - Grid takibi tekrar CANLI fiyata (operator: gercek piyasa performansi gorunsun)
+- 2026-07-13 | 2026-07.md#2026-07-13-evren-seciminde-20m-kapisi-delinmesi-bugunku-demo-gecisinin-yan-etkis | 2026-07-13 - Evren seciminde 20M kapisi delinmesi (bugunku demo gecisinin yan etkisi) FIX
+- 2026-07-13 | 2026-07.md#2026-07-13-demo-modu-saglik-ban-riski-izleyici-hub-karti-telegram-alarm | 2026-07-13 - Demo modu saglik/ban-riski izleyici (hub karti + Telegram alarm)
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-dokunu-kolonu-sal-n-m-yaniltici-metrik-3-kez-karistirdi | 2026-07-13 - Grid 'Dokunuş' kolonu -> 'Salınım' (yaniltici metrik, 3. kez karistirdi)
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-karne-grid-profit-unrealized-pnl-modeli-binance-mimarisi-durustl | 2026-07-13 - Grid karne: Grid Profit + Unrealized PnL modeli (Binance mimarisi, durustluk)
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-daemon-orneklem-15s-5s-fill-rt-fidelitesi | 2026-07-13 - Grid daemon orneklem 15s->5s (fill/RT fidelitesi)
+- 2026-07-13 | 2026-07.md#2026-07-13-grid-ui-salinim-kaldirildi-grid-a-k-long-a-k-short-tamamlanan-rt-geld | 2026-07-13 - Grid UI: Salinim kaldirildi, Grid/Açık Long/Açık Short/Tamamlanan(RT) geldi
+- 2026-07-13 | 2026-07.md#2026-07-13-15-05-03-grid-lab-takip-motoru-denetimi-v2-duzeltme-plani-raporlandi- | 2026-07-13 15:05 +03 - Grid Lab takip motoru denetimi + V2 duzeltme plani (RAPORLANDI/PLANLANDI; kod degisikligi yok)
+- 2026-07-13 | 2026-07.md#2026-07-13-15-50-03-grid-lab-v2-event-driven-paper-sidecar-canliya-alindi-v1-ui- | 2026-07-13 15:50 +03 - Grid Lab V2 event-driven paper sidecar canliya alindi (V1/UI kesimi yok)
+- 2026-07-13 | 2026-07.md#2026-07-13-19-17-03-grid-lab-v2-icin-ayri-salt-okunur-ui-canliya-alindi-port-875 | 2026-07-13 19:17 +03 - Grid Lab V2 icin ayri salt-okunur UI canliya alindi (port 8751)
+- 2026-07-13 | 2026-07.md#2026-07-13-19-41-03-v2-ui-tavsiye-sinyalleri-sade-anlamlandirma-ledger-filtre-ka | 2026-07-13 19:41 +03 - V2 UI tavsiye sinyalleri + sade anlamlandirma + Ledger filtre kaliciligi
+- 2026-07-13 | 2026-07.md#2026-07-13-19-59-03-v2-event-ledger-teknik-kodlari-insan-okunur-ad-ve-aciklamaya | 2026-07-13 19:59 +03 - V2 Event Ledger teknik kodlari insan-okunur ad ve aciklamaya cevrildi
+- 2026-07-13 | 2026-07.md#2026-07-13-20-07-03-grid-lab-tavsiye-listesi-uretim-mantigi-denetimi-rapor-plan- | 2026-07-13 20:07 +03 - Grid Lab tavsiye listesi uretim mantigi denetimi (RAPOR/PLAN; kod degisikligi yok)
+- 2026-07-13 | 2026-07.md#2026-07-13-20-51-03-grid-candidate-v2-canli-kanitli-shadow-uretici-ui-v1-tracker | 2026-07-13 20:51 +03 - Grid candidate V2 canli-kanitli shadow uretici + UI (V1/tracker kesimi yok)
+- 2026-07-13 | 2026-07.md#2026-07-13-21-49-03-grid-candidate-v2-collector-sahipligi-duzeltmesi-20-51-kaydi | 2026-07-13 21:49 +03 - Grid candidate V2 collector sahipligi duzeltmesi (20:51 kaydini supersede eder)
+- 2026-07-13 | 2026-07.md#2026-07-13-21-58-03-chronos-collector-besleme-sahipligi-denetimi-degisiklik-yok | 2026-07-13 21:58 +03 - Chronos collector besleme sahipligi denetimi (degisiklik yok)
+- 2026-07-13 | 2026-07.md#2026-07-13-22-27-03-demo-collector-91s-kline-turu-ve-kalici-warn-kok-neden-onari | 2026-07-13 22:27 +03 - Demo collector 91s kline turu ve kalici WARN kok neden onarimi
+- 2026-07-13 | 2026-07.md#2026-07-13-23-12-03-grid-candidate-v2-gercek-v2-tracker-cutover-v1-kohort-legacy | 2026-07-13 23:12 +03 - Grid Candidate V2 -> gercek V2 tracker cutover; V1 kohort legacy dondurma
+- 2026-07-14 | 2026-07.md#2026-07-14-12-49-03-grid-v2-neutral-rejim-bozulmasi-erken-telegram-alarmi | 2026-07-14 12:49 +03 - Grid V2 neutral rejim bozulmasi erken Telegram alarmi
+- 2026-07-14 | 2026-07.md#2026-07-14-13-35-03-grid-v2-tavsiye-listesini-her-yeni-epoch-ta-telegram-a-gonde | 2026-07-14 13:35 +03 - Grid V2 tavsiye listesini her yeni epoch'ta Telegram'a gonderme
+- 2026-07-14 | 2026-07.md#2026-07-14-14-01-03-grid-v2-telegram-tavsiye-mesaji-gorsel-okunabilirlik-duzeltm | 2026-07-14 14:01 +03 - Grid V2 Telegram tavsiye mesaji gorsel okunabilirlik duzeltmesi
+- 2026-07-14 | 2026-07.md#2026-07-14-14-12-03-opencode-harici-ajan-critic-entegrasyonu-sistemden-komple-ka | 2026-07-14 14:12 +03 - Opencode harici ajan/critic entegrasyonu sistemden komple kaldirildi (lokal-LLM-only)
+- 2026-07-14 | 2026-07.md#2026-07-14-14-38-03-llm-faz-1-15m-islem-timeframe-inden-cikarildi-context-olarak | 2026-07-14 14:38 +03 - LLM Faz 1: 15m islem timeframe'inden cikarildi (context olarak korundu)
+- 2026-07-14 | 2026-07.md#2026-07-14-15-35-03-fix-b-counter-trend-continuation-hard-block-parti-sacma-long | 2026-07-14 15:35 +03 - Fix B: counter-trend continuation HARD block (PARTI sacma-long kok neden)
+- 2026-07-14 | 2026-07.md#2026-07-14-15-54-03-tp1-r-floor-hard-ileri-test-donmasi-tuning-dur-olc | 2026-07-14 15:54 +03 - tp1_r floor hard + ILERI-TEST donmasi (tuning dur, olc)
+- 2026-07-15 | 2026-07.md#2026-07-15-00-15-03-operator-review-i-llm-fix-lerindeki-olcum-sozlesme-hatalari- | 2026-07-15 00:15 +03 - Operator review'i: LLM fix'lerindeki olcum/sozlesme hatalari duzeltildi (tuning DEGIL)
+- 2026-07-15 | 2026-07.md#2026-07-15-01-05-03-llm-kayip-fix-tamamlama-canonical-evaluator-pending-cancel-t | 2026-07-15 01:05 +03 - LLM kayip fix tamamlama: canonical evaluator, pending cancel testi ve paper fill-state mutabakati
+- 2026-07-15 | 2026-07.md#2026-07-15-23-56-03-llm-ileri-test-kapanis-olcumu-v3-observed-mae-binance-fundin | 2026-07-15 23:56 +03 - LLM ileri-test kapanis olcumu v3: observed MAE, Binance funding ve stop taxonomy
+- 2026-07-16 | 2026-07.md#2026-07-16-07-52-03-hafiza-faz1-llm-stable-config-kilit-freeze-reset | 2026-07-16 07:52 +03 - Hafiza Faz1 + LLM stable-config KILIT + freeze reset
+- 2026-07-16 | 2026-07.md#2026-07-16-11-15-03-trading-control-hub-bos-veri-gorunumu-bounded-shadow-head-re | 2026-07-16 11:15 +03 - Trading Control Hub bos-veri gorunumu: bounded Shadow head read-model
+- 2026-07-17 | 2026-07.md#2026-07-17-00-45-03-grid-v2-canli-durum-ve-sonuc-denetimi-read-only-kod-config-d | 2026-07-17 00:45 +03 - Grid V2 canli durum ve sonuc denetimi (READ-ONLY; kod/config degismedi)
+- 2026-07-22 | 2026-07.md#2026-07-22-18-25-03-grid-v2-acik-paper-kohortu-operator-kapamasi | 2026-07-22 18:25 +03 - Grid V2 acik paper kohortu operator kapamasi
+- 2026-07-22 | 2026-07.md#2026-07-22-19-32-03-llm-ileri-test-durum-denetimi-tek-oturum-yogunlasmasi-ve-olc | 2026-07-22 19:32 +03 - LLM ileri-test durum denetimi: tek-oturum yogunlasmasi ve olcum bosluklari
+- 2026-07-22 | 2026-07.md#2026-07-22-grid-v1-emekliye-ayrildi | 2026-07-22 -- Grid v1 emekliye ayrildi
+- 2026-07-22 | 2026-07.md#2026-07-22-grid-v2-sertlestirme-brr-likidasyon-faz-b | 2026-07-22 -- Grid v2 sertlestirme + BRR/likidasyon (Faz B)
+- 2026-07-22 | 2026-07.md#2026-07-22-22-20-03-llm-prompt-tradeable-timeframe-coverage-onarimi-15m-context- | 2026-07-22 22:20 +03 - LLM prompt tradeable-timeframe coverage onarimi (15m context, 1h/4h islem)
+- 2026-07-22 | 2026-07.md#2026-07-22-23-58-03-gemma-8k-context-json-truncation-onarimi | 2026-07-22 23:58 +03 - Gemma 8k context JSON truncation onarimi
+- 2026-07-22 | 2026-07.md#2026-07-22-grid-v2-shadow-karnesi-yeniden-baslatildi-faz-c | 2026-07-22 -- Grid v2 shadow karnesi yeniden baslatildi (Faz C)
+- 2026-07-23 | 2026-07.md#2026-07-23-10-50-03-llm-frekans-dususu-ve-restart-soguk-baslangic-denetimi-read- | 2026-07-23 10:50 +03 - LLM frekans dususu ve restart soguk-baslangic denetimi (READ-ONLY)
+- 2026-07-23 | 2026-07.md#2026-07-23t10-11-51z-llm-cold-start-watch-rehydrate-ve-24s-execution-funnel-read | 2026-07-23T10:11:51Z - LLM cold-start watch rehydrate ve 24s execution funnel read-model
+- 2026-07-23 | 2026-07.md#2026-07-23t10-39-23z-v4-llm-kapanis-sync-timer-elapsed-kok-neden-onarimi | 2026-07-23T10:39:23Z - V4/LLM kapanis sync timer elapsed kok neden onarimi
+- 2026-07-23 | 2026-07.md#2026-07-23t18-33-55z-llm-son-10-kapanis-derin-denetimi-strateji-authority-bozulm | 2026-07-23T18:33:55Z - LLM son 10 kapanis derin denetimi: strateji-authority bozulmasi ve DEXE protection identity yarisi (READ-ONLY)
+- 2026-07-24 | 2026-07.md#2026-07-24-llm-karar-motoru-genel-yasayabilirlik-denetimi-mevcut-alpha-tezi-basa | 2026-07-24 - LLM karar motoru genel yasayabilirlik denetimi: mevcut alpha tezi basarisiz
+- 2026-07-24 | 2026-07.md#2026-07-24-llm-research-stack-v2-ciddi-yeniden-yapilanma-plani | 2026-07-24 - LLM Research Stack V2 ciddi yeniden yapilanma plani
+- 2026-07-25 | 2026-07.md#2026-07-25t21-01-27z-trend-continuation-pullback-v2-validation-only-harness-oper | 2026-07-25T21:01:27Z - Trend continuation/pullback V2 validation-only harness (operator-sealed)
+- 2026-07-26 | 2026-07.md#2026-07-26t08-10-22z-funding-extreme-mean-reversion-v1-codex-round-1-counter-sig | 2026-07-26T08:10:22Z - Funding-extreme mean-reversion V1 Codex round-1 counter-signature
+- 2026-07-26 | 2026-07.md#2026-07-26t09-45-02z-funding-extreme-mean-reversion-v1-codex-round-2-countersign | 2026-07-26T09:45:02Z - funding_extreme_mean_reversion_v1 Codex ROUND-2 countersign
+- 2026-07-26 | 2026-07.md#2026-07-26t15-26-59z-funding-extreme-mean-reversion-v1-validation-only-harness | 2026-07-26T15:26:59Z - Funding-extreme mean-reversion V1 validation-only harness
+- 2026-07-26 | 2026-07.md#2026-07-26-16-31-utc-oi-positioning-fade-v1-codex-countersign-measurement-build- | 2026-07-26 16:31 UTC - OI positioning fade v1 Codex countersign: MEASUREMENT_BUILD_REQUIRED
+- 2026-07-26 | 2026-07.md#2026-07-26-17-01-utc-oi-positioning-fade-v1-codex-round-2-countersign-pass | 2026-07-26 17:01 UTC - OI positioning fade v1 Codex ROUND-2 countersign PASS
+- 2026-07-26 | 2026-07.md#2026-07-26-18-15-utc-oi-positioning-fade-v1-sealed-validation-only-harness | 2026-07-26 18:15 UTC - OI positioning fade v1 sealed validation-only harness
+- 2026-07-26 | 2026-07.md#2026-07-26-programdecisionv1-kar-programi-no-go-platform-floor | 2026-07-26 - ProgramDecisionV1: kar-programi NO-GO / platform-floor
+- 2026-07-26 | 2026-07.md#2026-07-26-23-48-utc-alpha-discovery-v1-sinirli-arastirma-yeniden-acilisi-ve-imp | 2026-07-26 23:48 UTC - Alpha Discovery V1 sinirli arastirma yeniden-acilisi ve ImplementationBriefV1
+- 2026-07-27 | 2026-07.md#2026-07-27-programdecisionv1-uygulama-llm-lab-grid-v2-emekliligi-yeni-authority- | 2026-07-27 - ProgramDecisionV1 uygulama: LLM Lab + Grid V2 emekliligi (yeni authority kesildi, PNUT korundu)
+- 2026-07-27 | 2026-07.md#2026-07-27-00-26-03-ollama-gpu-recovery-2-dakika-idle-model-unload | 2026-07-27 00:26 +03 - Ollama GPU recovery + 2 dakika idle model unload
+- 2026-07-27 | 2026-07.md#2026-07-27-llm-lineage-terminal-operator-acik-pozisyonlari-kapatti-v4-temiz | 2026-07-27 - LLM lineage TERMINAL: operator acik pozisyonlari kapatti, V4 temiz
+- 2026-07-27 | 2026-07.md#2026-07-27-gorsel-uretim-flux-2-klein-4b-canli-kurulum-firered-tam-kaldirma | 2026-07-27 - Gorsel uretim: FLUX.2 Klein 4B canli kurulum + FireRed tam kaldirma
+- 2026-07-27 | 2026-07.md#2026-07-27-00-18-utc-alpha-discovery-v1-stage-0-olcum-omurgasi-tamamlandi | 2026-07-27 00:18 UTC - Alpha Discovery V1 Stage 0 olcum omurgasi tamamlandi
+- 2026-07-27 | 2026-07.md#2026-07-27-forge-neo-flux-2-klein-4b-yan-yana-kurulum | 2026-07-27 - Forge Neo FLUX.2 Klein 4B yan yana kurulum
+- 2026-07-27 | 2026-07.md#2026-07-27-06-39-utc-alpha-discovery-v1-stage-1-2-nihai-scorecard | 2026-07-27 06:39 UTC - Alpha Discovery V1 Stage 1/2 nihai scorecard
+- 2026-07-27 | 2026-07.md#2026-07-27-forge-neo-flux-2-modul-secimi-duzeltmesi | 2026-07-27 - Forge Neo FLUX.2 modul secimi duzeltmesi
+- 2026-07-27 | 2026-07.md#2026-07-27-z-image-turbo-bf16-comfyui-kurulumu | 2026-07-27 - Z-Image Turbo BF16 ComfyUI kurulumu
+- 2026-07-27 | 2026-07.md#2026-07-27-08-40-utc-alpha-discovery-ranksymmetryrepairv1-ve-round-4-yeniden-olc | 2026-07-27 08:40 UTC - Alpha Discovery RankSymmetryRepairV1 ve Round-4 yeniden olcum
+- 2026-07-27 | 2026-07.md#2026-07-27-08-50-utc-round-4-post-run-ikinci-hesap-ve-kayit-sayisi-duzeltmesi | 2026-07-27 08:50 UTC - Round-4 post-run ikinci hesap ve kayit sayisi duzeltmesi
+- 2026-07-27 | 2026-07.md#2026-07-27t12-12-00z-magnitudefeasibilityv1-signed-offline-audit | 2026-07-27T12:12:00Z — MagnitudeFeasibilityV1 signed offline audit
+- 2026-07-27 | 2026-07.md#2026-07-27t14-27-00z-datacoveragerepairv1-demo-kaynak-kapasitesi-falsifikasyonu | 2026-07-27T14:27:00Z — DataCoverageRepairV1 demo kaynak kapasitesi falsifikasyonu
+- 2026-07-27 | 2026-07.md#2026-07-27t14-35-00z-claude-sonrasi-endpoint-probe-kanit-sertlestirmesi | 2026-07-27T14:35:00Z — Claude sonrasi endpoint-probe kanit sertlestirmesi
+- 2026-07-27 | 2026-07.md#2026-07-27t15-16-00z-magnitudefeasibility-production-public-veri-kokeni-duzeltme | 2026-07-27T15:16:00Z - MagnitudeFeasibility production-public veri kokeni duzeltmesi
+- 2026-07-27 | 2026-07.md#2026-07-27t15-36-00z-productionpubliccoveragerepairv2-pre-seal-adversaryal-kapan | 2026-07-27T15:36:00Z - ProductionPublicCoverageRepairV2 pre-seal adversaryal kapanis
+- 2026-07-27 | 2026-07.md#2026-07-27t23-52-25z-productionpubliccoveragerepairv2-fail-closed-funding-bulgus | 2026-07-27T23:52:25Z - ProductionPublicCoverageRepairV2 fail-closed funding bulgusu
+- 2026-07-28 | 2026-07.md#2026-07-28-productionpubliccoveragerepairv2-operator-muhru | 2026-07-28 - ProductionPublicCoverageRepairV2 operator muhru
+- 2026-07-28 | 2026-07.md#2026-07-28-forge-neo-flux-secim-ve-styles-ui-kalici-duzeltmesi | 2026-07-28 - Forge Neo FLUX secim ve Styles UI kalici duzeltmesi
+- 2026-07-28 | 2026-07.md#2026-07-28-forge-neo-entegre-styles-koleksiyonu | 2026-07-28 - Forge Neo entegre Styles koleksiyonu
+- 2026-07-28 | 2026-07.md#2026-07-28t04-35-26z-productionpubliccoveragerepairv2-1-operator-muhru | 2026-07-28T04:35:26Z - ProductionPublicCoverageRepairV2.1 operator muhru
+- 2026-07-28 | 2026-07.md#2026-07-28t05-29-11z-productionpubliccoveragerepairv2-1-implementation-seal | 2026-07-28T05:29:11Z - ProductionPublicCoverageRepairV2.1 implementation seal
+- 2026-07-28 | 2026-07.md#2026-07-28t05-34-00z-v2-1-bounded-aergo-fetch-fail-closed-header-bulgusu | 2026-07-28T05:34:00Z - V2.1 bounded AERGO fetch fail-closed header bulgusu
+- 2026-07-28 | 2026-07.md#2026-07-28t05-51-01z-v2-1-1-header-resume-addendum-pre-seal-pass | 2026-07-28T05:51:01Z - V2.1.1 header/resume addendum pre-seal PASS
+- 2026-07-28 | 2026-07.md#2026-07-28t06-39-49z-v2-1-1-implementation-seal-pre-fetch-pass | 2026-07-28T06:39:49Z - V2.1.1 implementation seal / pre-fetch PASS
+- 2026-07-28 | 2026-07.md#2026-07-28t07-06-04z-v2-1-1-merge-source-conflict-run2-durduruldu | 2026-07-28T07:06:04Z - V2.1.1 merge SOURCE_CONFLICT / run2 durduruldu
+- 2026-07-28 | 2026-07.md#2026-07-28t07-31-32z-v2-2-population-wide-finality-audit-pre-seal-pass | 2026-07-28T07:31:32Z - V2.2 population-wide finality audit pre-seal PASS
+- 2026-07-28 | 2026-07.md#2026-07-28t11-29-29z-v2-2-finality-audit-operator-seal | 2026-07-28T11:29:29Z - V2.2 finality audit operator seal
+- 2026-07-28 | 2026-07.md#2026-07-28t12-02-01z-v2-2-implementation-seal-pre-fetch-pass | 2026-07-28T12:02:01Z - V2.2 implementation seal / pre-fetch PASS
+- 2026-07-28 | 2026-07.md#2026-07-28t14-48-50z-v2-2-population-finality-audit-pass | 2026-07-28T14:48:50Z - V2.2 population finality audit PASS
+- 2026-07-28 | 2026-07.md#2026-07-28t15-31-37z-v2-3-correction-contract-pre-seal-pass | 2026-07-28T15:31:37Z - V2.3 correction contract pre-seal PASS
+- 2026-07-28 | 2026-07.md#2026-07-28t17-38-26z-v2-3-correction-operator-seal | 2026-07-28T17:38:26Z - V2.3 correction operator seal
+- 2026-07-29 | 2026-07.md#2026-07-29t16-10-00z-v2-3-corrected-run1-closure-and-architecture-evidence | 2026-07-29T16:10:00Z - V2.3 corrected run1 closure and architecture evidence
+- 2026-07-29 | 2026-07.md#2026-07-29t19-25-00z-sweep-reclaim-fvg-strategy-engine-v1-demo-activation | 2026-07-29T19:25:00Z - Sweep/Reclaim + FVG Strategy Engine V1 demo activation
+- 2026-07-29 | 2026-07.md#2026-07-29t23-24-34z-strategy-engine-icin-ayri-canli-izleme-sayfasi | 2026-07-29T23:24:34Z - Strategy Engine icin ayri canli izleme sayfasi
+- 2026-07-29 | 2026-07.md#2026-07-29t23-34-46z-hub-emekli-servis-ve-ui-baglantilari-temizligi | 2026-07-29T23:34:46Z - Hub emekli servis ve UI baglantilari temizligi
+- 2026-07-30 | 2026-07.md#2026-07-30-01-35-03-ws-collector-dynamic-universe-cadence-gap-root-cause-repair | 2026-07-30 01:35 +03 - WS collector dynamic-universe cadence gap root-cause repair
+- 2026-07-30 | 2026-07.md#2026-07-30t04-20-25z-hub-system-health-aktif-mimari-sozlesmesi-onarimi | 2026-07-30T04:20:25Z - Hub System Health aktif mimari sozlesmesi onarimi
+- 2026-07-30 | 2026-07.md#2026-07-30-09-55-03-strategy-engine-v2-5m-execution-guard-ve-exact-hash-entry-re | 2026-07-30 09:55 +03 - Strategy Engine v2: 5m execution guard ve exact-hash entry revocation
+- 2026-07-30 | 2026-07.md#2026-07-30-15-28-03-00-price-action-strategy-portfolio-v1-canli-deploy | 2026-07-30 15:28 +03:00 - Price Action Strategy Portfolio V1 canli deploy
+- 2026-07-30 | 2026-07.md#2026-07-30-16-03-03-00-breakout-motorlari-v4-binance-demo-execution-yetkisi | 2026-07-30 16:03 +03:00 - Breakout motorlari V4 Binance Demo execution yetkisi
+- 2026-07-30 | 2026-07.md#2026-07-30-17-10-03-00-strategy-exit-policy-v2-kapali-altyapi-deploy | 2026-07-30 17:10 +03:00 - Strategy Exit Policy V2 kapali altyapi deploy
+- 2026-07-30 | 2026-07.md#2026-07-30-17-22-03-00-strategy-trail-shadow-telemetry-v1 | 2026-07-30 17:22 +03:00 - Strategy trail shadow telemetry V1
+- 2026-07-30 | 2026-07.md#2026-07-30-17-30-03-00-yeni-strategy-engine-sinyallerini-telegram-a-gonderme | 2026-07-30 17:30 +03:00 - Yeni Strategy Engine sinyallerini Telegram'a gonderme
+- 2026-07-30 | 2026-07.md#2026-07-30-17-51-03-00-fixed-tp-vs-no-tp-trail-paired-shadow-ledger | 2026-07-30 17:51 +03:00 - Fixed-TP vs no-TP trail paired shadow ledger
+- 2026-07-30 | 2026-07.md#2026-07-30-18-40-03-00-strategy-atr-mfe-exit-ownership-ve-xmr-stale-plan-onarimi | 2026-07-30 18:40 +03:00 - Strategy ATR/MFE exit ownership ve XMR stale-plan onarimi
+- 2026-07-30 | 2026-07.md#2026-07-30-18-54-03-00-strategy-engine-20-25-30-usdt-dinamik-marjin-sizing | 2026-07-30 18:54 +03:00 - Strategy Engine 20/25/30 USDT dinamik marjin sizing
+- 2026-07-30 | 2026-07.md#2026-07-30-18-57-03-00-strategy-dynamic-margin-slot-siniri-10 | 2026-07-30 18:57 +03:00 - Strategy dynamic-margin slot siniri 10
+- 2026-07-30 | 2026-07.md#2026-07-30-19-00-03-00-200-usdt-referans-sermaye-siniri-kaldirildi | 2026-07-30 19:00 +03:00 - 200 USDT referans sermaye siniri kaldirildi
+- 2026-07-30 | 2026-07.md#2026-07-30-19-17-03-00-global-10x-leverage-tavanli-dogal-notional-sizing | 2026-07-30 19:17 +03:00 - Global 10x leverage tavanli dogal notional sizing
+- 2026-07-30 | 2026-07.md#2026-07-30-20-40-03-00-breakout-strategy-owned-immediate-entry-faz-1 | 2026-07-30 20:40 +03:00 - Breakout strategy-owned immediate entry Faz-1
+- 2026-07-30 | 2026-07.md#2026-07-30-21-12-03-00-breakout-bounded-ioc-5m-execution-stop-faz-2 | 2026-07-30 21:12 +03:00 - Breakout bounded IOC + 5m execution stop Faz-2
+- 2026-07-30 | 2026-07.md#2026-07-30-21-22-03-00-faz-2-adversaryal-hotfix | 2026-07-30 21:22 +03:00 - Faz-2 adversaryal hotfix
+- 2026-07-30 | 2026-07.md#2026-07-30-21-27-03-00-passive-gtx-contract-conflict-closure | 2026-07-30 21:27 +03:00 - Passive GTX contract conflict closure
+- 2026-07-30 | 2026-07.md#2026-07-30-21-49-03-00-kapali-llm-paper-evren-pinlerinin-kaldirilmasi | 2026-07-30 21:49 +03:00 - Kapali LLM paper evren pinlerinin kaldirilmasi
+- 2026-07-31 | 2026-07.md#2026-07-31-10-24-03-00-sweep-fvg-kayip-kok-nedeni-ve-sizing-mfe-yetki-onarimi | 2026-07-31 10:24 +03:00 - Sweep/FVG kayip kok nedeni ve sizing/MFE yetki onarimi
+- 2026-07-31 | 2026-07.md#2026-07-31-11-16-03-00-sweep-giris-karari-ve-breakout-ioc-self-lock-onarimi | 2026-07-31 11:16 +03:00 - Sweep giris karari ve breakout IOC self-lock onarimi
+- 2026-07-31 | 2026-07.md#2026-07-31-12-01-03-00-v4-candidate-ui-semantik-ayrimi | 2026-07-31 12:01 +03:00 - V4 candidate UI semantik ayrimi
+- 2026-07-31 | 2026-07.md#2026-07-31-12-15-03-00-giggleusdt-gecis-hareketi-kok-neden-incelemesi | 2026-07-31 12:15 +03:00 - GIGGLEUSDT gecis hareketi kok neden incelemesi
+- 2026-07-31 | 2026-07.md#2026-07-31-12-20-03-00-mubarakusdt-gec-evren-kabul-kok-neden-incelemesi | 2026-07-31 12:20 +03:00 - MUBARAKUSDT gec evren kabul kok neden incelemesi
+- 2026-07-31 | 2026-07.md#2026-07-31-13-32-03-00-erken-hotset-ve-15m-regime-transition-impulse-demo-deploy | 2026-07-31 13:32 +03:00 - Erken hotset ve 15m regime-transition impulse demo deploy
+- 2026-07-31 | 2026-07.md#2026-07-31-14-14-03-00-collector-80-kapanmis-4h-bar-kapasite-onarimi | 2026-07-31 14:14 +03:00 - Collector 80 kapanmis 4h bar kapasite onarimi
+- 2026-07-31 | 2026-07.md#2026-07-31-17-22-03-v4-dynamic-leverage-prepare-json-truncation-onarimi | 2026-07-31 17:22 +03 - V4 dynamic leverage prepare JSON truncation onarimi
+- 2026-08-01 | 2026-08.md#2026-08-01-11-20-03-strategy-hacim-mfe-ve-motor-baskilama-salt-okunur-denetimi | 2026-08-01 11:20 +03 - Strategy hacim, MFE ve motor baskilama salt-okunur denetimi
+- 2026-08-01 | 2026-08.md#2026-08-01-11-32-03-impulse-motoru-hacim-source-onarimina-kadar-gozlem-moduna-al | 2026-08-01 11:32 +03 - Impulse motoru hacim-source onarimina kadar gozlem moduna alindi
+- 2026-08-01 | 2026-08.md#2026-08-01-11-42-03-impulse-demo-public-point-in-time-source-auditi | 2026-08-01 11:42 +03 - Impulse Demo/public point-in-time source auditi
+- 2026-08-01 | 2026-08.md#2026-08-01-12-00-03-public-only-impulse-shadow-bootstrap | 2026-08-01 12:00 +03 - Public-only impulse shadow bootstrap
+- 2026-08-01 | 2026-08.md#2026-08-01-public-shadow-impulse-incremental-cache-event-ledger-validation-only | 2026-08-01 - Public Shadow Impulse Incremental Cache + Event Ledger (VALIDATION_ONLY)
+- 2026-08-01 | 2026-08.md#2026-08-01-public-shadow-impulse-paper-lifecycle-timer-validation-only | 2026-08-01 - Public Shadow Impulse Paper Lifecycle + Timer (VALIDATION_ONLY)
+- 2026-08-01 | 2026-08.md#2026-08-01-13-35-03-public-shadow-real-latency-admission-repair | 2026-08-01 13:35 +03 - Public Shadow Real-Latency Admission Repair
+- 2026-08-01 | 2026-08.md#2026-08-01-14-16-03-v4-kapanis-tablosu-net-maliyet-gorunurlugu | 2026-08-01 14:16 +03 - V4 kapanis tablosu net maliyet gorunurlugu
+- 2026-08-01 | 2026-08.md#2026-08-01-15-31-03-v4-strategy-trail-ekonomik-net-kar-tabani | 2026-08-01 15:31 +03 - V4 strategy trail ekonomik net-kar tabani
+- 2026-08-01 | 2026-08.md#2026-08-01-15-31-03-bnb-submit-ack-dayan-kliligi-ve-eksik-intent-onarimi | 2026-08-01 15:31 +03 - BNB submit ACK dayanıkliligi ve eksik intent onarimi
+- 2026-08-01 | 2026-08.md#2026-08-01-22-45-03-strategy-exit-counterfactual-v1-ve-impulse-trail-v2-demo-haz | 2026-08-01 22:45 +03 - Strategy exit counterfactual V1 ve impulse trail v2 Demo hazirligi
+- 2026-08-02 | 2026-08.md#2026-08-02-01-16-03-strategy-public-signal-demo-execution-source-ayrimi-ve-fiyat | 2026-08-02 01:16 +03 - Strategy public-signal / Demo-execution source ayrimi ve fiyat rebase V1
+- 2026-08-02 | 2026-08.md#2026-08-02-01-58-03-public-strategy-ilk-frekans-ve-near-miss-denetimi | 2026-08-02 01:58 +03 - Public Strategy ilk frekans ve near-miss denetimi
+- 2026-08-02 | 2026-08.md#2026-08-02-03-13-03-v4-ui-aktif-kapanis-kapsami-emekli-llm-arsiv-ayrimi | 2026-08-02 03:13 +03 - V4 UI aktif kapanis kapsami / emekli LLM arsiv ayrimi
+- 2026-08-02 | 2026-08.md#2026-08-02-13-25-03-impulse-v1-ham-ledger-yeniden-degerlendirme-ve-aktif-emeklil | 2026-08-02 13:25 +03 - Impulse V1 ham-ledger yeniden degerlendirme ve aktif emeklilik
+- 2026-08-02 | 2026-08.md#2026-08-02-14-10-03-impulse-disi-strategy-kapanis-kohort-denetimi | 2026-08-02 14:10 +03 - Impulse disi Strategy kapanis kohort denetimi
+- 2026-08-02 | 2026-08.md#2026-08-02-17-55-03-dorduncu-strategy-motoru-pre-build-falsifikasyonu | 2026-08-02 17:55 +03 - Dorduncu Strategy motoru pre-build falsifikasyonu
+- 2026-08-02 | 2026-08.md#2026-08-02-22-05-03-mevcut-breakout-motorlari-sealed-exact-signal-replay-v1 | 2026-08-02 22:05 +03 - Mevcut breakout motorlari sealed exact signal replay V1
+- 2026-08-02 | 2026-08.md#2026-08-02-21-05z-2026-08-03-00-05-03-continuation-giris-kok-neden-tani-ve-execu | 2026-08-02 21:05Z / 2026-08-03 00:05 +03 - Continuation giris kok-neden tani ve execution containment
+- 2026-08-02 | 2026-08.md#2026-08-02-21-25z-2026-08-03-00-25-03-failure-reversal-v2-offline-mekanizma-dene | 2026-08-02 21:25Z / 2026-08-03 00:25 +03 - Failure-Reversal V2 offline mekanizma deneyi
+- 2026-08-02 | 2026-08.md#2026-08-02-21-35z-2026-08-03-00-35-03-continuation-motoru-tam-emeklilik | 2026-08-02 21:35Z / 2026-08-03 00:35 +03 - Continuation motoru tam emeklilik
+- 2026-08-02 | 2026-08.md#2026-08-02-19-00z-22-00-03-islem-frekansi-kok-neden-ve-son-fill-duzeltmesi | 2026-08-02 19:00Z / 22:00 +03 - Islem frekansi kok-neden ve son-fill duzeltmesi
+- 2026-08-02 | 2026-08.md#2026-08-02-19-55z-22-55-03-dis-kaynakli-ema-walk-forward-referans-benchmark-v1 | 2026-08-02 19:55Z / 22:55 +03 - Dis kaynakli EMA walk-forward referans benchmark V1
+- 2026-08-02 | 2026-08.md#2026-08-02-23-26-03-00-external-btc-atr-breakout-post-publication-oos-falsificat | 2026-08-02 23:26 +03:00 - External BTC ATR breakout post-publication OOS falsification
+- 2026-08-02 | 2026-08.md#2026-08-02-23-43-03-external-source-acquisition-round-2-ve-funding-carry-yeniden | 2026-08-02 23:43 +03 - External source acquisition round 2 ve funding-carry yeniden acma karari
+- 2026-08-05 | 2026-08.md#2026-08-05-02-01-03-changelog-aylik-shard-mimarisi-ve-otomatik-hafiza-tetik-kanu | 2026-08-05 02:01 +03 - Changelog aylik shard mimarisi ve otomatik hafiza tetik kanunu
+- 2026-08-05 | 2026-08.md#2026-08-05-02-32-03-price-action-strateji-portfoyu-tam-emeklilik-4-motor-kapatil | 2026-08-05 02:32 +03 - Price Action strateji portfoyu tam emeklilik (4 motor kapatildi, V4 dokunulmadi)
+- 2026-08-05 | 2026-08.md#2026-08-05-16-34-03-para-kazandiran-sistem-temeli-yol-haritasi-5-faz-decompositi | 2026-08-05 16:34 +03 - Para-kazandiran sistem temeli yol haritasi (5-faz decomposition, Faz 0 basliyor)
+- 2026-08-05 | 2026-08.md#2026-08-05-18-18-03-faz-0-hub-temizligi-emekli-strategy-engine-shadow-kart-nav-l | 2026-08-05 18:18 +03 - Faz 0 hub temizligi: emekli Strategy Engine + Shadow kart/nav linkleri kaldirildi
+- 2026-08-05 | 2026-08.md#2026-08-05-18-20-03-faz-0-tamamlandi-shadow-emekli-teyidi-kirli-closed-trade-ars | 2026-08-05 18:20 +03 - Faz 0 tamamlandi: shadow emekli teyidi + kirli closed-trade arsiv snapshot
+- 2026-08-06 | 2026-08.md#2026-08-06-01-08-03-signal-layer-llm-motor-emeklilik-denetimi-calismyor-teyidi | 2026-08-06 01:08 +03 - Signal-layer + LLM motor emeklilik denetimi (calismyor teyidi)
+- 2026-08-06 | 2026-08.md#2026-08-06-01-23-03-faz-1-backtest-harness-reuse-audit-90-hazir-savas-testli | 2026-08-06 01:23 +03 - Faz 1 backtest harness reuse-audit: %90 hazir, savas-testli
+- 2026-08-06 | 2026-08.md#2026-08-06-01-55-03-faz-1-generic-backtest-runner-regime-konsolidasyon-tasarimi- | 2026-08-06 01:55 +03 - Faz 1 generic backtest runner + regime konsolidasyon tasarimi (taslak)
+- 2026-08-06 | 2026-08.md#2026-08-06-01-57-03-faz-1-karar-tam-seal-seremonisi-b-her-backtest-kosusu-operat | 2026-08-06 01:57 +03 - Faz 1 karar: tam seal seremonisi (B) - her backtest kosusu operator-seal verify
+- 2026-08-06 | 2026-08.md#2026-08-06-02-02-03-faz-1-generic-backtest-runner-implementasyon-plani-6-task-td | 2026-08-06 02:02 +03 - Faz 1 generic backtest runner implementasyon plani (6 task TDD parity)
+- 2026-08-06 | 2026-08.md#2026-08-06-07-27-03-faz-1-generic-runner-task-1-4-kuruldu-ve-yesil-tdd | 2026-08-06 07:27 +03 - Faz 1 generic runner: Task 1-4 kuruldu ve yesil (TDD)
+- 2026-08-06 | 2026-08.md#2026-08-06-10-12-03-faz-1-tamamlandi-generic-backtest-runner-6-6-task-parity-gen | 2026-08-06 10:12 +03 - FAZ 1 TAMAMLANDI: generic backtest runner (6/6 task, parity generic==direct)
+- 2026-08-06 | 2026-08.md#2026-08-06-11-14-03-faz-2-rejim-filtresi-tasarimi-regimegatev1-spec-onay | 2026-08-06 11:14 +03 - Faz 2 rejim filtresi tasarimi (RegimeGateV1) spec onaylandi
+- 2026-08-06 | 2026-08.md#2026-08-06-11-32-03-faz-2-regimegatev1-implementasyon-plani-5-gorev-tdd | 2026-08-06 11:32 +03 - Faz 2 RegimeGateV1 implementasyon plani (5 gorev TDD, parity-korumali)
+- 2026-08-06 | 2026-08.md#2026-08-06-21-05-03-faz-2-regimegatev1-kuruldu-5-gorev-tdd-edge-kosullama-telemetry-only | 2026-08-06 21:05 +03 - Faz 2 RegimeGateV1 kuruldu (5 gorev TDD) + edge-koşullama kosusu: TELEMETRY_ONLY
+- 2026-08-06 | 2026-08.md#2026-08-06-21-12-03-faz-2-regimegatev1-final-whole-branch-review-ready-to-merge | 2026-08-06 21:12 +03 - Faz 2 RegimeGateV1 final whole-branch review: READY TO MERGE
+- 2026-08-08 | 2026-08.md#2026-08-08-17-55-03-post-shard-audit-generic-runner-seal-binding-ve-nomic-recent-retrieval-onarimi | 2026-08-08 17:55 +03 - Post-shard audit: generic runner seal binding ve Nomic recent retrieval onarimi
+- 2026-08-09 | 2026-08.md#2026-08-09-13-50-03-faz-3-aday-secimi-ve-pre-seal-kapasite-karsiligi | 2026-08-09 13:50 +03 - Faz 3 aday secimi ve pre-seal kapasite karsiligi
+- 2026-08-09 | 2026-08.md#2026-08-09-16-02-03-faz-3-operator-muhru-coordinated-participation-validation-only | 2026-08-09 16:02 +03 - Faz 3 operator muhru: coordinated participation validation-only
+- 2026-08-09 | 2026-08.md#2026-08-09-16-34-03-faz-3-sealed-validation-coordinated-participation-falsifiye | 2026-08-09 16:34 +03 - Faz 3 sealed validation: coordinated participation falsifiye
+- 2026-08-09 | 2026-08.md#2026-08-09-18-25-03-cpc-exclusion-raporlama-onarimi-ve-funding-carry-measurement-contract | 2026-08-09 18:25 +03 - CPC exclusion raporlama onarimi ve funding-carry measurement contract
+- 2026-08-09 | 2026-08.md#2026-08-09-23-37-03-funding-carry-measurement-build-prebuild-ekonomik-kapida-reddedildi | 2026-08-09 23:37 +03 - Funding-carry measurement-build prebuild ekonomik kapida reddedildi
+- 2026-08-10 | 2026-08.md#2026-08-10-07-22-03-harici-strateji-edinimi-round-3-build-adayi-cikmadi | 2026-08-10 07:22 +03 - Harici strateji edinimi Round 3: build adayi cikmadi
+- 2026-08-10 | 2026-08.md#2026-08-10-12-24-03-project-zero-kalici-cekirdek-temizligi | 2026-08-10 12:24 +03 - Project Zero kalici cekirdek temizligi
+- 2026-08-10 | 2026-08.md#2026-08-10-12-54-03-project-zero-eski-cikti-ve-runtime-veri-reseti | 2026-08-10 12:54 +03 - Project Zero eski cikti ve runtime veri reseti
+- 2026-08-10 | 2026-08.md#2026-08-10-13-01-03-project-zero-ui-temizligi-ve-trading-hub-emekliligi | 2026-08-10 13:01 +03 - Project Zero UI temizligi ve Trading Hub emekliligi
+- 2026-08-10 | 2026-08.md#2026-08-10-13-25-03-project-zero-final-sunucu-kok-temizligi | 2026-08-10 13:25 +03 - Project Zero final sunucu kok temizligi
+- 2026-08-11 | 2026-08.md#2026-08-11-02-04-03-pilot-runtime-v0-kapali-mod-demo-readiness-servisi | 2026-08-11 02:04 +03 - Pilot Runtime v0 kapali-mod Demo readiness servisi
+- 2026-08-11 | 2026-08.md#2026-08-11-02-07-03-pilot-runtime-v0-canli-observe-only-strateji-dongusu | 2026-08-11 02:07 +03 - Pilot Runtime v0 canli observe-only strateji dongusu
+- 2026-08-11 | 2026-08.md#2026-08-11-02-16-03-pilot-demo-gateway-ve-iki-anahtarli-arm-preflight | 2026-08-11 02:16 +03 - Pilot Demo gateway ve iki anahtarli arm preflight
+- 2026-08-11 | 2026-08.md#2026-08-11-08-48-03-v4-symbol-settings-crash-onarimi-ve-pilot-sol-execution-scope | 2026-08-11 08:48 +03 - V4 symbol-settings crash onarimi ve Pilot SOL execution scope
+- 2026-08-11 | 2026-08.md#2026-08-11-17-10-03-pilot-sol-kalici-setup-ve-fail-closed-intent-hatti | 2026-08-11 17:10 +03 - Pilot SOL kalici setup ve fail-closed intent hatti
+- 2026-08-11 | 2026-08.md#2026-08-11-19-28-03-pilot-restart-recovery-ve-dogal-sol-armed-kaniti | 2026-08-11 19:28 +03 - Pilot restart recovery ve dogal SOL ARMED kaniti
+- 2026-08-11 | 2026-08.md#2026-08-11-19-45-03-pilot-10x-20x-bounded-leverage-policy | 2026-08-11 19:45 +03 - Pilot 10x-20x bounded leverage policy
+- 2026-08-11 | 2026-08.md#2026-08-11-21-36-03-projectedliquidationv1-model-only-canli-preflight | 2026-08-11 21:36 +03 - ProjectedLiquidationV1 model-only canli preflight
+- 2026-08-11 | 2026-08.md#2026-08-11-21-47-03-ilk-sol-demo-liquidation-parite-kalibrasyonu | 2026-08-11 21:47 +03 - Ilk SOL Demo liquidation parite kalibrasyonu
+- 2026-08-11 | 2026-08.md#2026-08-11-21-51-03-sol-10x-short-parite-ve-calibration-journal | 2026-08-11 21:51 +03 - SOL 10x SHORT parite ve calibration journal
+- 2026-08-11 | 2026-08.md#2026-08-11-22-03-03-sol-20x-parite-matrisi-ve-liquidation-calibration-seal | 2026-08-11 22:03 +03 - SOL 20x parite matrisi ve liquidation calibration seal
+- 2026-08-11 | 2026-08.md#2026-08-11-22-10-03-calibration-seal-final-guard-entegrasyonu | 2026-08-11 22:10 +03 - Calibration seal Final Guard entegrasyonu
+- 2026-08-11 | 2026-08.md#2026-08-11-22-45-03-recovery-first-demo-execution-runner | 2026-08-11 22:45 +03 - Recovery-first Demo execution runner
+- 2026-08-11 | 2026-08.md#2026-08-11-22-54-03-pilot-otomatik-demo-execute-first-aktivasyonu | 2026-08-11 22:54 +03 - Pilot otomatik Demo execute-first aktivasyonu
+- 2026-08-11 | 2026-08.md#2026-08-11-23-54-03-v4-ui-temizligi-ve-pilot-izleme-ekrani | 2026-08-11 23:54 +03 - V4 UI temizligi ve Pilot izleme ekrani
+- 2026-08-13 | 2026-08.md#2026-08-13-ioc-v2-yeniden-denetimi-ve-policy-cohort-analitigi | 2026-08-13 - IOC v2 yeniden denetimi ve policy-cohort analitigi
+- 2026-08-13 | 2026-08.md#2026-08-13-bounded-decision-funnel-ve-final-guard-gorunurlugu | 2026-08-13 - Bounded decision-funnel ve final-guard gorunurlugu
+- 2026-08-13 | 2026-08.md#2026-08-13-pilot-hot-cycle-latency-kok-neden-duzeltmesi | 2026-08-13 - Pilot hot-cycle latency kok neden duzeltmesi
+- 2026-08-13 | 2026-08.md#2026-08-13-paralel-read-path-ve-ilk-dusuk-gecikmeli-dogal-v2-fill | 2026-08-13 - Paralel read path ve ilk dusuk-gecikmeli dogal v2 fill
+- 2026-08-13 | 2026-08.md#2026-08-13-trader-quality-v2-baglayici-demo-karar-yolu | 2026-08-13 - Trader-quality v2 baglayici Demo karar yolu
+- 2026-08-13 | 2026-08.md#2026-08-13-pilot-frozen-thesis-ve-dogrudan-demo-canary-hazirligi | 2026-08-13 - Pilot frozen thesis ve dogrudan Demo canary hazirligi
+# 2026-08-14 - PILOT_FROZEN_THESIS_CAUSAL_LEVELS_ALPHA_STAMP_STAGE1
+
+- Frozen thesis, causal protected/reclaim levels and AlphaValidityStamp stage 1.
+
+# 2026-08-14 - PILOT_FROZEN_THESIS_V1_DIRECT_DEMO_CANARY_ENABLED
+
+- Acceptance passed; bounded direct Binance Futures Demo canary enabled.
+
+# 2026-08-14 - PILOT_FROZEN_THESIS_CLASSIC_P0_REPAIR_HALTED
+
+- Classic cross-check P0 repairs; new Pilot entry halted pending acceptance.
+
+# 2026-08-14 - PILOT_FROZEN_THESIS_V1_CLASSIC_APPROVED_DEMO_CANARY_RESUME
+
+- Final Classic approval and bounded Binance Futures Demo canary resume.
+- 2026-09-02 | 2026-09.md#2026-09-02---truenas-trading-runtime-cutover-verified | TrueNAS trading runtime cutover verified
+- 2026-09-02 | 2026-09.md#2026-09-02---truenas-runtime-health-telegram-alerts-enabled | TrueNAS runtime health Telegram alerts enabled
+- 2026-09-02 | 2026-09.md#2026-09-02---perpetual-spot-basis-prebuild-economics-gate-closed | Perpetual-spot basis prebuild economics gate closed

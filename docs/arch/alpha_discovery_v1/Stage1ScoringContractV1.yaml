@@ -1,0 +1,158 @@
+{
+  "schema_version": "Stage1ScoringContractV1",
+  "status": "FROZEN_BEFORE_SCORECARD",
+  "authority": "Alpha Discovery V1 operator-limited offline research",
+  "promotion_eligibility": "NOT_PROMOTION_ELIGIBLE",
+  "discovery_as_of_exclusive": "2026-07-27T00:00:00Z",
+  "timeframes": ["15m", "1h", "4h"],
+  "target": {
+    "name": "forward_log_return_4",
+    "entry": "next_bar_open",
+    "exit": "fourth_bar_close",
+    "gap_policy": "exclude_outcome_path_gap"
+  },
+  "families": {
+    "relative_strength_continuation": {
+      "formula": "mean",
+      "terms": [
+        {"column": "multi_horizon_momentum_rank", "coefficient": 1.0},
+        {"column": "relative_btc_12_rank", "coefficient": 1.0},
+        {"column": "relative_universe_12_rank", "coefficient": 1.0}
+      ],
+      "multi_horizon_momentum": "mean(return_4,return_12,return_24)"
+    },
+    "residual_mean_reversion": {
+      "formula": "mean",
+      "terms": [
+        {"column": "btc_residual_1_rank", "coefficient": -1.0}
+      ]
+    },
+    "volume_confirmed_participation": {
+      "formula": "price_direction_times_positive_confirmation",
+      "price_anchor": "return_4_rank",
+      "confirmation_scale": "unit_rank=(mean_rank+1)/2",
+      "confirmation_terms": [
+        {"column": "quote_volume_log_rank", "coefficient": 1.0},
+        {"column": "quote_volume_z48_rank", "coefficient": 1.0},
+        {"column": "trade_count_z48_rank", "coefficient": 1.0}
+      ],
+      "confirmation_required": "all_terms_defined"
+    },
+    "taker_flow_confirmation": {
+      "formula": "mean",
+      "terms": [
+        {"column": "taker_imbalance_rank", "coefficient": 1.0},
+        {"column": "taker_imbalance_change_rank", "coefficient": 1.0}
+      ],
+      "zero_volume_policy": "exclude"
+    },
+    "volatility_expansion": {
+      "formula": "price_direction_times_positive_confirmation",
+      "price_anchor": "return_4_rank",
+      "confirmation_scale": "unit_rank=(mean_rank+1)/2",
+      "confirmation_terms": [
+        {"column": "atr_pct14_rank", "coefficient": 1.0},
+        {"column": "realized_vol24_rank", "coefficient": 1.0},
+        {"column": "range_expansion_rank", "coefficient": 1.0}
+      ],
+      "confirmation_required": "all_terms_defined"
+    },
+    "positioning_confirmation": {
+      "formula": "price_direction_times_positive_oi_confirmation",
+      "price_anchor": "return_4_rank",
+      "oi_rank": "oi_change_6h_z30_rank",
+      "oi_raw": "oi_change_6h",
+      "oi_required": "oi_raw_strictly_positive_and_contiguous_15m_history",
+      "confirmation_scale": "unit_rank=(oi_rank+1)/2",
+      "funding_veto": {
+        "column": "funding_z30",
+        "absolute_threshold": 2.0,
+        "condition": "sign(funding_z30)==sign(price_anchor)"
+      }
+    }
+  },
+  "family_eligibility": {
+    "global": {
+      "membership": "at_least_2160_closed_1h_bars_as_of_decision",
+      "minimum_family_symbols_per_cross_section": 50,
+      "partial_mean": "forbidden",
+      "imputation": "forbidden",
+      "btc_alignment": "exact_same_close_time_only"
+    },
+    "relative_strength_continuation": ["regular_25", "btc_regular_13"],
+    "residual_mean_reversion": ["regular_62", "btc_regular_62"],
+    "volume_confirmed_participation": ["regular_49"],
+    "taker_flow_confirmation": ["regular_5", "quote_volume_strictly_positive"],
+    "volatility_expansion": ["regular_26"],
+    "positioning_confirmation": [
+      "regular_5",
+      "oi_asof_age_lte_30m",
+      "oi_regular_6h",
+      "funding_asof_age_lte_9h",
+      "funding_z30_defined"
+    ]
+  },
+  "folds": {
+    "A": {
+      "train": ["2026-05-20T00:00:00Z", "2026-06-05T00:00:00Z"],
+      "purge": ["2026-06-05T00:00:00Z", "2026-06-09T00:00:00Z"],
+      "validation": ["2026-06-09T00:00:00Z", "2026-06-20T00:00:00Z"]
+    },
+    "B": {
+      "train": ["2026-05-20T00:00:00Z", "2026-06-20T00:00:00Z"],
+      "purge": ["2026-06-20T00:00:00Z", "2026-06-24T00:00:00Z"],
+      "validation": ["2026-06-24T00:00:00Z", "2026-07-08T00:00:00Z"]
+    },
+    "C": {
+      "train": ["2026-05-20T00:00:00Z", "2026-07-08T00:00:00Z"],
+      "purge": ["2026-07-08T00:00:00Z", "2026-07-12T00:00:00Z"],
+      "validation": ["2026-07-12T00:00:00Z", "2026-07-25T00:00:00Z"]
+    }
+  },
+  "selector": {
+    "threshold_fit_unit": "all_train_family_eligible_row_absolute_scores",
+    "threshold_quantile": 0.9,
+    "quantile_method": "numpy_linear",
+    "candidate_condition": "validation_top1_absolute_score_gte_train_threshold",
+    "side": "sign(score)",
+    "tie_break": "absolute_score_desc_then_symbol_asc",
+    "zero_score": "NO_TRADE",
+    "funding_uncovered_selected_top1": "exclude_without_replacement",
+    "independence_grid": "UTC_anchored_holding_interval"
+  },
+  "statistics": {
+    "ic": "per_decision_time_spearman",
+    "ic_hac": {
+      "model": "intercept_only",
+      "kernel": "Bartlett",
+      "max_lag_bars": 3,
+      "fold_boundary_covariance": "forbidden",
+      "finite_sample_correction": false
+    },
+    "p_value": "one_sided_normal_from_newey_west_t",
+    "bh_family": "all_6_families_times_3_timeframes",
+    "unmeasurable_hypothesis_p": 1.0,
+    "bh_q": 0.1,
+    "weekly_positive_rule": "UTC_ISO_week_mean_rank_ic_strictly_positive",
+    "weekly_minimum_ic_observations": 1,
+    "economic_ci": "UTC_day_cluster_bootstrap_10000_seed_1701"
+  },
+  "fold_rules": {
+    "threshold_fit": "separate_per_fold_family_timeframe",
+    "train_row_rule": "decision_time_in_train_and_exit_time_strictly_before_train_end",
+    "validation_row_rule": "decision_time_in_validation_and_exit_time_strictly_before_validation_end",
+    "purge_usage": "decision_rows_forbidden_for_fit_and_evaluation",
+    "causal_history_across_purge": "allowed_without_fitted_state",
+    "market_regime_thresholds": "global_frozen_MarketRegimeV1_not_refit_per_fold"
+  },
+  "regime": {
+    "contract": "MarketRegimeV1",
+    "contract_sha256": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af"
+  },
+  "cost": {
+    "contract": "CostModelV1",
+    "contract_sha256": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359",
+    "funding_rule": "rule_A_exclude_FIXED_HORIZON"
+  },
+  "proves_not": ["edge", "promotion", "capital_eligibility", "live_readiness"]
+}

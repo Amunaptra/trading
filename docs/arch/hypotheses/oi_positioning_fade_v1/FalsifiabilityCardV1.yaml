@@ -1,0 +1,176 @@
+schema_version: FalsifiabilityCardV1
+hypothesis_id: oi_positioning_fade_v1
+spec_ref: HypothesisSpecV1.yaml  # sha256 87a57c73f3c9e9f6058c1e5453cc8cb7db525a53083560782f3a07cada3b1ca5
+author: Claude (Fable 5)
+date: 2026-07-26
+status_note: DRAFT — Codex karşı-imza + operatör mührü bekliyor
+
+economic_thesis: "Kısa pencerede Δlog(OI) ekstremi = yeni kaldıraç yığılması; eş-zamanlı fiyat işareti kalabalık tarafı belirler; fade et. price-up+ΔOI-ext -> SHORT, price-down+ΔOI-ext -> LONG."
+counterparty_and_payment: "Sıkışan yeni kaldıraçlı pozisyonlar (long/short); unwind/likidasyon fade'e likidite. OI=pozisyon-büyüklüğü gözlemi (funding=maliyet gözleminden farklı observable)."
+payoff_mechanism: directional_mean_reversion_fade   # TEK mekanizma; carry değil
+single_mechanism_ack: "OI-extreme-alone ve OI-price-divergence AYRI kartlar; burada birleştirilmedi (post-hoc varyant seçimi yasak)"
+direction_frozen_ack: "yön eş-zamanlı fiyat işaretinden dondu; sonuç sonrası long/short çevrilmez"
+
+required_observables:
+  - name: open_interest_qty
+    source: "data_lake/parquet/binance_um/open_interest (507 sembol, ~2026-04-16..07-26, 3.0M satir)"
+    event_time_semantics: "OI[t]/OI[t-W] yalnız timestamp<=decision_time (as-of); observed_at YOK"
+    resolution: CODEX_CONFIRM   # OI snapshot cadence (~dk)
+    coverage: CODEX_CONFIRM     # OI event-time coverage + gap
+    direct_or_proxy: direct     # OI qty literal positioning gözlemi
+  - name: closed_1h_ohlcv
+    source: "klines 1h"
+    event_time_semantics: "concurrent return r + entry next-1h-open; close_time<=decision_time"
+    resolution: 1h
+    direct_or_proxy: direct
+  - name: closed_4h_ohlcv_for_regime
+    source: "klines 4h -> MarketRegimeV1"
+    direct_or_proxy: direct
+  - name: funding_rate_control
+    source: "funding parquet (per-symbol PIT)"
+    event_time_semantics: "kontrol: OI edge funding-extreme kopyası mı"
+    direct_or_proxy: direct
+  - name: bid_ask_spread_depth
+    source: "YOK"
+    direct_or_proxy: proxy   # cost conservative bound (CostModelV1)
+
+execution_dependencies:
+  queue_position: NO
+  partial_fill: NO
+  latency: LOW
+  cross_venue_legging: NO
+  borrow_or_transfer: NO
+  account_fee_tier: MATTERS
+  v4_applicability: YES   # tek-yön/tek-pozisyon -> V4 one-way BOTH
+
+identifiability:
+  entry_observable_without_lookahead: YES   # OI/price PIT as-of, entry next-1h-open, yön eş-zamanlı fiyattan
+  exit_order_resolvable: YES
+  same_bar_ambiguity_policy: pessimistic_sl_first
+  counterfactual_fill_model: "next_bar_open_taker + CostModelV1 conservative bound"
+
+cost_completeness:
+  reuse: CostModelV1
+  net_test_possible_under_bound: YES
+
+sample_capacity:
+  data_window_OI: "[2026-04-16, 2026-07-26] (~3.3 ay; klines'tan KISA)"
+  binding_risk: "OI kısa geçmiş -> train/val/audit split daha dar; bağımsız olay/gün/rejim yeterli mi"
+  CODEX_MEASURE: ["# bağımsız ΔOI-extreme olay (fixed-24h-nonoverlap; train/val/audit)", "# ayrı MarketRegimeV1 rejim", "# bağımsız UTC gün", "# sembol", "OI cadence + event-time coverage", "V4 uygulanabilirlik", "funding-extreme kohort event+outcome korelasyonu"]
+
+domain_gap:
+  demo_vs_live: LOW_for_this_class   # OI + yönlü taker; mikroyapı değil
+  historical_vs_realtime: LOW
+  proxy_sensitivity: "cost spread/slippage proxy -> 1.5x stress zorunlu"
+
+funding_correlation_caveat: "GÜNCEL (Codex round-1 ÖLÇTÜ): funding-extreme'e korelasyon LOW (outcome Pearson 0.045, side-agreement 0.515 ~rastgele). Benim 'orta' önyargım çürütüldü; OI bağımsız bilgi katıyor. Tanım funding_correlation_control_FROZEN'da dondu."
+
+pre_registered_falsifier: >
+  Sealed-OOS'ta (yeni forward fold): fee-sonrası beklenti %95 alt GA <=0, VEYA PF<1.15,
+  VEYA edge tek rejim/sembol/haftaca taşınıyor, VEYA 1.5x cost-stress<0, VEYA edge
+  funding/vol kontrollerinden sonra kayboluyor -> REJECTED. Fallback: breakout_reclaim_v1.
+
+decision:
+  status: PASS_CONSERVATIVE_BOUND   # OI sinyali doğrudan gözlenir; fill maliyeti conservative bound
+  signal_observability: PASS_OBSERVABLE   # OI qty literal positioning
+  capacity_flag: CAPACITY_SUFFICIENT_PROMOTION_NEEDS_PRISTINE_OOS   # Codex round-1 ÖLÇTÜ: olay 1341/1600/1756, rejim 6/8/8, gün 25/20/28 -> yeterli
+  reasons:
+    - oi_qty_direct_positioning_signal_no_queue
+    - direction_frozen_from_concurrent_price
+    - single_mechanism_no_post_hoc_variant
+    - v4_single_direction_applicable
+    - cost_conservative_bound_reused_CostModelV1
+    - LOW_correlation_to_funding_extreme_measured_pearson_0.045
+
+codex_countersign_round1_archive:   # 2026-07-26T16:31Z MEASUREMENT_BUILD_REQUIRED — KALICI KAYIT (round-1; tüm ana eksenler PASS, funding-corr LOW, 2 determinism freeze)
+  oi_event_time_coverage_ok: "PASS_CONSERVATIVE_EVENT_TIME: Binance openInterestHist timestamp period-end'dir; replay yalnız timestamp<=kapalı-1h decision_time kullandığında lookahead yok. observed_at yok; bu nedenle tarihsel event-time PASS, gerçek-zaman arrival-time iddiası yok. 30dk as-of bound ile train/validation/audit coverage sırasıyla %59.4271/%93.2319/%99.7551; düşük train coverage geç başlayan sembol/OI arşivinden ve outcome-independent exclusion ile ele alınabilir."
+  oi_cadence_ok: "PASS_MEASURED_15M: 2,997,922 satır/506 sembol; ard arda farkların %99.972743'ü tam 15dk, >30dk gap %0.004471, duplicate=3, invalid/nonpositive=0. Kapalı-1h as-of yaşı p50/p95=899,999ms; 227 karar 1,799,999ms."
+  sample_capacity_measured:
+    measurement_assumptions: "latest OI period-end<=decision_time; max_asof_age=30dk; W+K feature penceresinin tamamı covered; pooled-global train |z| p95 theta=2.6848500828; fixed-24h-nonoverlap-per-symbol"
+    train: {events: 1341, outcome_observable: 1330, regimes: 6, independent_utc_days: 25, symbols: 224}
+    validation: {events: 1600, outcome_observable: 1558, regimes: 8, independent_utc_days: 20, symbols: 300}
+    audit: {events: 1756, outcome_observable: 1580, regimes: 8, independent_utc_days: 28, symbols: 310}
+    verdict: "PASS_CAPACITY under measured conservative assumptions; ~3.3 aylık arşiv promotion OOS değildir ama validation-only ölçüm kapasitesi min gün/rejim/olay eşiklerini aşıyor."
+  funding_extreme_correlation:
+    cohort_scope: "OI validation+audit ile sealed funding-extreme validation+audit; event=symbol+UTC-day Jaccard, ayrıca aynı sembolde en yakın +/-24h eşleme; outcome=realized_R"
+    event_symbol_day_jaccard: 0.1123262702
+    oi_symbol_day_overlap_rate: 0.1571064372
+    nearest_24h_match_rate: 0.2622689611
+    matched_n: 823
+    side_agreement_rate: 0.5151883354
+    outcome_pearson_R: 0.0450898384
+    outcome_spearman_R: 0.0746033457
+    binary_win_correlation: 0.0337906402
+    verdict: "LOW_CORRELATION: bu ölçümde funding-extreme'in kopyası değil. Ancak eşleme/korelasyon tanımı spec'te frozen olmadığı için sonuç provisional control'dur."
+  v4_applicability_ok: "PASS_MECHANICAL_ONLY: tek sembol/tek yön LONG veya SHORT, next-open taker, sabit stop ve tek pozisyon; canlı settings one_way_mode_only=true ve Binance positionSide=BOTH ile uyumlu. Mevcut V4'te OI lane/authority yok; countersign canlı bağlama yetkisi vermez."
+  direction_determinism_ok: "PASS_FORMULA: r=log(close[t]/close[t-6]) yalnız kapanmış 1h barlardan; r>0 SHORT, r<0 LONG, r=0 exclude ve entry sonraki 1h open. Yönü sonuç-sonrası değiştirecek dal yok."
+  verdict: MEASUREMENT_BUILD_REQUIRED
+  notes: >
+    Veri, kapasite, funding-dekorrelasyon, V4 mekanik uyumluluk ve yön formülü PASS.
+    Mühür/harness öncesi Spec round-2'de kod-belirleyici iki nokta tekilleştirilmeli:
+    (1) OI[t] tam olarak latest period-end timestamp<=decision_time ve izin verilen max_asof_age/gap
+    eşiği sayısal olarak dondurulmalı; W+K feature gap tanımı da aynı eşiğe bağlanmalı.
+    (2) theta p95'in pooled-global mi per-symbol mi olduğu, eligible evreni ve thresholds artifact
+    serialization/hash kuralı dondurulmalı. Ayrıca funding korelasyon kontrolü karar etkiliyorsa
+    symbol-day/eşleme/outcome korelasyon tanımı frozen yapılmalı. Bu bulgular kapasite reddi değil;
+    deterministik/reproducible harness sözleşmesi eksiğidir. Runtime/config/harness değiştirilmedi.
+  signed_by: "Codex (OpenAI), independent live-data countersign"
+  signed_at: "2026-07-26T16:31:00Z"
+
+round1_findings_addressed:   # Claude ikinci-göz: tüm ana eksenler PASS; 2 determinism freeze + funding-corr tanımı donduruldu
+  oi_asof_threshold: "FROZEN -> oi_event_time.max_asof_age_ms=1800000 (30dk); OI[t]=latest period-end<=decision_time; W+K feature-gap aynı 30dk eşiğine bağlı (oi_data_gap exclude); cadence=15min"
+  theta_freeze: "FROZEN -> theta_scope=pooled_global, theta_frozen_value_p95=2.6848500828, eligible=train pooled |z|, canonical JSON serialization"
+  funding_corr_definition: "FROZEN -> funding_correlation_control_FROZEN (symbol-day Jaccard + nearest-24h + Pearson/Spearman/binary); round-1 outcome Pearson 0.045 -> LOW (bağımsız)"
+  note: "Codex: kapasite reddi değil, deterministik/reproducible harness sözleşmesi eksiğiydi; kapatıldı"
+
+codex_countersign:   # ROUND-2 (2 determinism freeze sonrası yeni hash)
+  oi_event_time_coverage_ok: "PASS_ROUND2_FROZEN: OI[t]=latest period-end timestamp<=decision_time; max_asof_age_ms=1800000. OI[t], OI[t-W] veya W+K içindeki gerekli herhangi bir nokta >30dk stale/eksikse outcome-independent oi_data_gap exclude. Bu tanım closed-1h decision as-of ile lookahead'sizdir; observed_at olmadığı için yalnız tarihsel event-time iddiasıdır."
+  oi_cadence_ok: "PASS_ROUND2_FROZEN_15MIN: cadence=15min, round-1 canlı ölçümü %99.972743 exact-15m ve >30dk gap %0.004471. Cadence ile 30dk as-of/gap politikası aynı sözleşmede tutarlı."
+  theta_determinism_ok: "PASS_ROUND2_FROZEN: theta_scope=pooled_global; train'deki regime-defined + OI-history-yeterli |z| havuzu; ddof=0; numpy linear p95; frozen value=2.6848500828; round(10)+canonical sorted compact JSON+artifact sha256. Per-symbol seçim yolu kapalı."
+  sample_capacity_measured:
+    status: "ROUND1_PASS_UNCHANGED"
+    train: {events: 1341, regimes: 6, independent_utc_days: 25, symbols: 224}
+    validation: {events: 1600, regimes: 8, independent_utc_days: 20, symbols: 300}
+    audit: {events: 1756, regimes: 8, independent_utc_days: 28, symbols: 310}
+    verdict: "PASS_CAPACITY_FOR_VALIDATION_ONLY; pristine forward promotion OOS hâlâ yok."
+  funding_extreme_correlation:
+    status: "ROUND1_LOW_CORRELATION_PASS_UNCHANGED"
+    frozen_definition: "validation+audit OI/funding kohortları; symbol+UTC-day Jaccard + aynı sembolde nearest +/-24h; matched realized_R Pearson/Spearman/binary-win"
+    event_symbol_day_jaccard: 0.1123262702
+    matched_n: 823
+    side_agreement_rate: 0.5151883354
+    outcome_pearson_R: 0.0450898384
+    outcome_spearman_R: 0.0746033457
+    binary_win_correlation: 0.0337906402
+    verdict: "LOW_CORRELATION; funding-extreme kopyası değil."
+  v4_applicability_ok: "ROUND1_PASS_UNCHANGED_MECHANICAL_ONLY: tek-yön/tek-pozisyon V4 one-way BOTH ile uyumlu; OI lane/authority yok ve bu countersign canlı bağlama yetkisi vermez."
+  direction_determinism_ok: "ROUND1_PASS_UNCHANGED: closed 1h r>0 SHORT, r<0 LONG, r=0 exclude; entry sonraki 1h open. Yön frozen ve lookahead'siz."
+  verdict: PASS_CONSERVATIVE_BOUND
+  notes: >
+    ROUND-2 yalnız round-1 determinism bulgularını yeniden açmadan doğruladı.
+    30dk as-of/gap ve 15dk cadence, pooled-global frozen theta=2.6848500828 ile
+    funding event+outcome korelasyon tanımı artık spec'te tekil ve reproducible.
+    Signal doğrudan observable; verdict'in CONSERVATIVE_BOUND olmasının nedeni
+    tarihsel spread/depth olmadan CostModelV1 proxy maliyet/fill bound'ının sürmesidir.
+    Bu imza validation-only harness için sözleşme yeterliliğini onaylar; operator_seal
+    olmadan harness, V4/Shadow bağlantısı, runtime/config veya sermaye aksiyonu yetkilendirmez.
+  signed_by: "Codex (OpenAI), ROUND-2 independent contract countersign"
+  signed_at: "2026-07-26T17:01:00Z"
+
+operator_seal:
+  spec_sha256: 87a57c73f3c9e9f6058c1e5453cc8cb7db525a53083560782f3a07cada3b1ca5
+  card_preseal_sha256: 5d580c442ea5650a63d37352f63411d10596b1e5e74869137cf9d36dc8a05480   # PRE-seal (Codex round-2 PASS imzaladığı hâl)
+  reused_sealed_contracts: {MarketRegimeV1: 767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af, CostModelV1: 27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359}
+  funding_rule_frozen: rule_A_exclude_FIXED_HORIZON
+  authority: VALIDATION_ONLY
+  verdict: PASS_CONSERVATIVE_BOUND
+  seal_conditions:
+    - "Eksik funding coverage ayrı exclusion raporu (sayı/oran/sembol/cadence/zaman)"
+    - "OI oi_data_gap / oi_history_insufficient exclusion'ları da ayrı raporlanır"
+    - "NOT_PROMOTION_ELIGIBLE; harness offline validation; V4/Shadow/sermaye YOK"
+    - "Promotion için pristine YENİ forward-sealed OOS ZORUNLU"
+    - "funding-extreme kohort korelasyonu raporda tutulur (LOW; bağımsızlık kanıtı)"
+  scope_binding: "validation_only_measurement_harness; reuse dataset_manifest+regime_labeler(MarketRegimeV1)+cost_model(CostModelV1)+evaluator+replay + YENİ OI-dataset + OI-signal modülü"
+  post_seal_card_sha256_recorded_in: SEAL_RECORD.json
+  sealed_at: 2026-07-26
+  signature: "Operatör — operatör onayı ile (karar+koşullar operatör tarafından verildi, Claude transkript etti)"

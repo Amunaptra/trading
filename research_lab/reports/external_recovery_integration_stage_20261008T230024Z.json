@@ -1,0 +1,22 @@
+{
+  "backup": "/mnt/SlotEng/Project/trading/backups/external_recovery_integration_stage_20261008T230024Z",
+  "passed": true,
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "network": "none",
+  "canonical_code_changed": false,
+  "exchange_writes": 0,
+  "ledger_writes": 0,
+  "local_sources": {
+    "execution_layer_v4/successor_demo_gateway_v2.py": "9f1eaeddeb26bdb08e13c1fd713ca2a71a2827d5d736e7a4e4d7b2f3157acde1",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "999cb1b91db394e32e47dec633646cefef0a8ee1779c748e18a58b07424024d9",
+    "execution_layer_v4/src/successor_reservations_v2.py": "9ae685d81c87b0018d923799240e6d394ebc446f204421eceaf239f39affaa60",
+    "execution_layer_v4/src/successor_external_close_v2.py": "b4847f4426060e087c8d18ae0e7eb35dbbb22356dae29db16dfab717a8672e1c",
+    "execution_layer_v4/tests/test_successor_external_close_v2.py": "cff7f6d909b196dff9eb0e88dab11502d2188fa43b57f5dc4b2176a649d30ae5",
+    "execution_layer_v4/tests/test_successor_external_reader_v2.py": "25e59ce0214239d78eddc1b0736ce00f4719baf68834d7b6af3566295edabfec",
+    "execution_layer_v4/tests/test_successor_external_recovery_v2.py": "275166f1812c012b2c774fdad65c095add150b0a090a7cf6888cd8bee291d3f4",
+    "execution_layer_v4/tests/test_successor_exit_race_v2.py": "ac80108c3f6ed2980eaeb94a339e478d66bb1eae4173594d9a62aec99e9f4b4b"
+  },
+  "result_lines": [
+    "EXACT_RESULT 106 0 True"
+  ]
+}

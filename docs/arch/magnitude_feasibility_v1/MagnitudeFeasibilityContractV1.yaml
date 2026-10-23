@@ -1,0 +1,166 @@
+{
+  "schema_version": "MagnitudeFeasibilityContractV1",
+  "status": "FROZEN_BEFORE_RUN",
+  "authority": "operator-approved demo-only offline base-rate measurement",
+  "operator_authorization": "2026-07-27: Binance and V4 confirmed demo; continue without real capital",
+  "promotion_eligibility": "NOT_PROMOTION_ELIGIBLE",
+  "capital_connection": "FORBIDDEN",
+  "objective": {
+    "question": "Does the PIT-eligible Binance UM universe contain enough cost-bound price paths to reach +1 USDT before -1 USDT at fixed 200 USDT notional?",
+    "claim_type": "ORACLE_UPPER_BOUND_NOT_EXECUTABLE",
+    "proves_not": [
+      "direction_selection_edge",
+      "candidate_edge",
+      "live_readiness",
+      "capital_suitability",
+      "one_usdt_average_expectancy"
+    ]
+  },
+  "data": {
+    "source": "research_lab/validation_harness/magnitude_feasibility_v1/input_snapshot",
+    "snapshot_policy": "immutable pre-run copy; live collector parquet append drift is forbidden during the audit",
+    "snapshot_created": "2026-07-27 before any successful result run",
+    "start": "2026-02-11T00:00:00Z",
+    "as_of_exclusive": "2026-07-27T00:00:00Z",
+    "closed_bars_only": true,
+    "membership": "at_least_2160_closed_1h_bars_as_of_decision",
+    "minimum_symbols_per_anchor": 50,
+    "stable_base_and_non_usdt": "exclude",
+    "gap_policy": "exclude_pair_without_imputation",
+    "baseline_manifest": {
+      "path": "docs/arch/magnitude_feasibility_v1/InputSnapshotManifestV1.json",
+      "file_sha256": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+      "payload_sha256": "87e189322803656b97298de16e58e201f9f8cd0d2238e3d8c082f5e8c875d84d",
+      "file_count": 12963,
+      "total_bytes": 1972725072
+    }
+  },
+  "economics": {
+    "planned_notional_usdt": 200.0,
+    "capital_interpretation": "one_position_at_a_time",
+    "target_net_usdt": 1.0,
+    "loss_barrier_net_usdt": -1.0,
+    "cost_contract": "CostModelV1",
+    "cost_contract_sha256": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359",
+    "cost_stress_multiplier": 1.5,
+    "funding_rule": "rule_A_exclude_FIXED_HORIZON",
+    "funding_ledger": "single_conservative_ledger_sum_min(cashflow,0); favorable funding is zero for barrier and final net",
+    "funding_passage_order": "events in (entry_time,hit_bar_close_time] apply before barrier; hit timestamp proxy is hit bar close_time",
+    "final_net": "same single conservative funding ledger; no separate actual-funding outcome ledger"
+  },
+  "cohorts": {
+    "15m_to_1h": {
+      "decision_clock": "15m",
+      "path_bar": "15m",
+      "holding_bars": 4,
+      "horizon_ms": 3600000,
+      "independence_step_ms": 3600000
+    },
+    "1h_to_4h": {
+      "decision_clock": "1h",
+      "path_bar": "1h",
+      "holding_bars": 4,
+      "horizon_ms": 14400000,
+      "independence_step_ms": 14400000
+    }
+  },
+  "entry": {
+    "decision_time": "closed decision bar close_time",
+    "entry_ref": "next path bar open",
+    "strict_rule": "entry_time > decision_time",
+    "quantity": "200 / raw_entry_open",
+    "leverage_optimization": "forbidden"
+  },
+  "outcome": {
+    "paired_sides": ["long", "short"],
+    "primary_label": "target_before_loss_barrier",
+    "secondary_labels": ["loss_before_target", "timeout"],
+    "same_bar_target_and_loss": "LOSS_FIRST",
+    "intrabar_costed_net_formula": "quantity=200/raw_open; adverse entry and exit fills; taker fee both fills; conservative funding ledger; evaluate favorable and adverse OHLC extremes",
+    "barrier_exit_reference": "solve the frozen costed-net formula for exactly +1 or -1 USDT under funding known through hit-bar close",
+    "timeout_exit": "horizon_last_bar_close_with_adverse_market_fill",
+    "mfe_mae_scope": "entry_through_policy_exit_only",
+    "mfe_mae_hit_bar": "loss bar excludes favorable extreme and records MAE=-1; target bar excludes adverse extreme and records MFE=+1; later bars forbidden",
+    "mfe_mae_units": ["net_usdt_ex_favorable_funding", "fraction_of_planned_notional"],
+    "post_exit_path": "forbidden",
+    "oracle_pair": "either paired side target_before_loss; never executable or independent",
+    "oracle_cycle": "any eligible symbol oracle_pair at the anchor; upper-bound availability only"
+  },
+  "regime": {
+    "contract": "MarketRegimeV1",
+    "contract_sha256": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af",
+    "threshold_source": "alpha_discovery_v1 Round-4 frozen thresholds",
+    "threshold_file_sha256": "cbc55683bcfde041791859ade6d6b5c27bc94cbcfe943c1384befd198ad98a84",
+    "threshold_payload_sha256": "584943a7b3dc3f41f6173debc10e6ad20c5ffab30efc2a8c59bc50740a062bfb",
+    "refit": "forbidden",
+    "join": "last closed BTCUSDT 4h regime as-of decision_time"
+  },
+  "independence": {
+    "anchor_rule": "(decision_time + 1) modulo independence_step_ms == 0",
+    "paired_long_short_independent": false,
+    "cross_symbol_independent": false,
+    "bootstrap_cluster": "UTC_day",
+    "concurrent_opportunities": "report distribution; account can hold one position"
+  },
+  "capacity_gates": {
+    "15m_to_1h": {
+      "minimum_independent_anchors": 200,
+      "minimum_utc_days": 20,
+      "minimum_regimes": 3
+    },
+    "1h_to_4h": {
+      "minimum_independent_anchors": 100,
+      "minimum_utc_days": 20,
+      "minimum_regimes": 3
+    },
+    "oracle_pair_conservative_success_rate_minimum": 0.20,
+    "oracle_pair_conservative_success_ci_lower_minimum": 0.15,
+    "oracle_cycle": "diagnostic_only_never_verdict_bearing",
+    "funding_coverage_constrained_rate": 0.10,
+    "total_exclusion_constrained_rate": 0.10
+  },
+  "denominators": {
+    "anchor_eligibility": "at least 50 PIT-membership symbols before outcome/funding/path exclusions",
+    "conditional_pair_rate": "included oracle-pair successes / included pairs",
+    "conservative_pair_rate": "included oracle-pair successes / all attempted eligible pairs; every exclusion is a failure",
+    "verdict_bearing_rate": "conservative_pair_rate",
+    "capacity_anchors": "eligible pre-outcome anchors; excluded pairs never remove an anchor from capacity",
+    "overall_verdict": "PRESENT only when the same cohort conjunctively passes capacity, exclusion, conservative rate and conservative CI gates"
+  },
+  "bootstrap": {
+    "unit": "complete UTC-day clusters with paired sides and symbols kept together",
+    "draws": 10000,
+    "seed": 1701,
+    "statistic": "conservative oracle-pair success mean",
+    "quantiles": [0.025, 0.975],
+    "quantile_method": "numpy linear",
+    "empty_day": "forbidden"
+  },
+  "required_reporting": [
+    "paired opportunities and exclusions",
+    "distinct anchors, UTC days, symbols and regimes",
+    "target-first, loss-first and timeout counts by side",
+    "oracle pair and oracle cycle availability",
+    "UTC-day cluster 95% confidence interval",
+    "first-passage bar p50 and p90",
+    "MFE and MAE p50/p75/p90/p95",
+    "policy-exit net expectancy, profit factor and 1.5x stress by side",
+    "successful symbols per anchor distribution",
+    "membership, path-gap and funding exclusions",
+    "funding coverage constrained flag",
+    "NOT_PROMOTION_ELIGIBLE stamp on every artifact"
+  ],
+  "verdicts": [
+    "MAGNITUDE_SCARCE",
+    "MAGNITUDE_PRESENT_SELECTION_UNPROVEN",
+    "INSUFFICIENT_CAPACITY",
+    "INVALID_LOOKAHEAD",
+    "MEASUREMENT_BUILD_REQUIRED"
+  ],
+  "single_run_policy": {
+    "output_dir": "research_lab/validation_harness/magnitude_feasibility_v1/outputs/run1",
+    "existing_output": "refuse",
+    "implementation_seal": "required CLI sha256 pins contract, card and source files before compute",
+    "post_result_threshold_or_horizon_change": "forbidden_without_new_contract"
+  }
+}

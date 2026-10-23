@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "tests": 18,
+  "skips": 0,
+  "original_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "d6a3b41596b5e71e046376c8e2e357666fc9e19c0cedd5b1b9718d82b026c927",
+    "execution_layer_v4/materialize_closed_trades_duckdb.py": "9756bff1cc2e0e4df7eb3538de16ebe6b001512f87d44f564770ff7bf4fe16f1",
+    "execution_layer_v4/ui/app.py": "c428a183f8e5bc70a9b5a44d9940ac4f4f8d79d4b872e1b466eca32ad1d05b85",
+    "execution_layer_v4/tests/test_successor_close_publish_priority.py": "b24aa96176c9848936de610836304d61c8fd4da0e89eec1257f97efdc9be72ca",
+    "execution_layer_v4/tests/test_ui_closed_source_scope.py": "31b1a02040cc45ac3d65c5e127a8287c049d12f96e7fc63cd28fb7a6c962774a",
+    "execution_layer_v4/tests/test_materialize_closed_trades_duckdb.py": "cb77737d271fc0863d0472100aea78279615704ac2fdfa01f125182e2e168e36"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/sync_closed_trades_once.py": "0429507d4518392db80175af7d46c013d727e1e29fe422734ec9e4a42999ba8f",
+    "execution_layer_v4/materialize_closed_trades_duckdb.py": "8f2dae390f3220c9962a39327421e4172b9aafc2b61a56ea225039181dbdb715",
+    "execution_layer_v4/ui/app.py": "edf7fc8f784882697ec5b7c1c6d1e89c1cea5b11c39a8a499c24215a3d4f8320",
+    "execution_layer_v4/tests/test_successor_close_publish_priority.py": "61489b494cab803f72c32ddb9a1e22810c585b74b96a0d9e16a751a3000b7fec",
+    "execution_layer_v4/tests/test_ui_closed_source_scope.py": "8bb09313d5d93554c4cb75e7d8c614e925ab43cff63431ed5b6f7c2a2ad58e9b",
+    "execution_layer_v4/tests/test_materialize_closed_trades_duckdb.py": "cb77737d271fc0863d0472100aea78279615704ac2fdfa01f125182e2e168e36"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "history_rewritten": false,
+  "ui_worker_reload_required": true
+}

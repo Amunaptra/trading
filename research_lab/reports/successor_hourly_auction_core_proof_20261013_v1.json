@@ -1,0 +1,363 @@
+{
+  "continuous_universe_owner_implemented": false,
+  "contract_sha256": "0e9bceec4a83599761a8c6f2b03e220fdc48b769b714d03ada9bb9fd4ee59b09",
+  "economic_cohort_implemented": false,
+  "financial_changes": 0,
+  "live_source_implemented": false,
+  "module_sha256": "df372d0a01b32d174e9755a9bbe3550ae52735446ee9eb1540ef03b71b5a8f5f",
+  "runtime_authority": "NONE",
+  "skips": 0,
+  "synthetic_witnesses": [
+    {
+      "escape": {
+        "observation": null,
+        "state": {
+          "center": "105.0",
+          "escape_side": "up",
+          "escaped_at": 53999999,
+          "excursion": 114.0,
+          "formed_at": 50399999,
+          "identity": "b274f9bc4005b6e12b970e3f685d89e5cc911ea95c3edfa67ea96a08bc4d0a82",
+          "last": {
+            "close": 112.0,
+            "close_time": 53999999,
+            "high": 114.0,
+            "low": 111.0,
+            "open": 112.0
+          },
+          "lower": 100.0,
+          "phase": "CLOSED_ESCAPE_OBSERVED",
+          "returned_at": null,
+          "symbol": "TESTUSDT",
+          "turns": [
+            {
+              "confirmed_at": 17999999,
+              "kind": "HIGH",
+              "pivot_at": 10799999,
+              "price": 110.0
+            },
+            {
+              "confirmed_at": 28799999,
+              "kind": "LOW",
+              "pivot_at": 21599999,
+              "price": 100.0
+            },
+            {
+              "confirmed_at": 39599999,
+              "kind": "HIGH",
+              "pivot_at": 32399999,
+              "price": 108.0
+            },
+            {
+              "confirmed_at": 50399999,
+              "kind": "LOW",
+              "pivot_at": 43199999,
+              "price": 102.0
+            }
+          ],
+          "upper": 110.0
+        }
+      },
+      "returned": {
+        "observation": {
+          "clock_basis": "CLOSED1H_SOURCE_PRICE_OBSERVATION_NOT_EXECUTABLE_RECEIPT_OR_FILL",
+          "economic_validation": false,
+          "eligible_for_execution": false,
+          "entry_reference": "109.0",
+          "executable": false,
+          "execution_authority": "NONE",
+          "gross_target_r": "0.8",
+          "observation_id": "bfc3148b111074b27b63eb91e8ac6dccda24909e062a39ec76ef8693494bc387",
+          "orders_enabled": false,
+          "price_evidence_id": "576abf17ee70e9a150d7d0a7ce750f1ed244ada98310f552cd66ee1cc72ca990",
+          "range_center": "105.0",
+          "range_identity": "b274f9bc4005b6e12b970e3f685d89e5cc911ea95c3edfa67ea96a08bc4d0a82",
+          "range_lower": "100.0",
+          "range_upper": "110.0",
+          "risk_distance": "5.0",
+          "runtime_authority": "NONE",
+          "schema_version": "SuccessorClosed1hFailedAuctionPriceObservationV1",
+          "side": "short",
+          "source_as_of_ms": 57599999,
+          "source_escaped_at": 53999999,
+          "source_formed_at": 50399999,
+          "source_returned_at": 57599999,
+          "source_timeframe": "1h",
+          "source_version": "SuccessorClosed1hFailedRangeEscapeV1.0.0-research",
+          "stop_price": "114.0",
+          "symbol": "TESTUSDT",
+          "target_mode": "FROZEN_RANGE_INTERIOR_NOT_2R",
+          "target_price": "105.0"
+        },
+        "state": {
+          "center": "105.0",
+          "escape_side": "up",
+          "escaped_at": 53999999,
+          "excursion": 114.0,
+          "formed_at": 50399999,
+          "identity": "b274f9bc4005b6e12b970e3f685d89e5cc911ea95c3edfa67ea96a08bc4d0a82",
+          "last": {
+            "close": 109.0,
+            "close_time": 57599999,
+            "high": 113.0,
+            "low": 107.0,
+            "open": 109.0
+          },
+          "lower": 100.0,
+          "phase": "FIRST_INSIDE_RETURN_PRICE_OBSERVATION",
+          "returned_at": 57599999,
+          "symbol": "TESTUSDT",
+          "turns": [
+            {
+              "confirmed_at": 17999999,
+              "kind": "HIGH",
+              "pivot_at": 10799999,
+              "price": 110.0
+            },
+            {
+              "confirmed_at": 28799999,
+              "kind": "LOW",
+              "pivot_at": 21599999,
+              "price": 100.0
+            },
+            {
+              "confirmed_at": 39599999,
+              "kind": "HIGH",
+              "pivot_at": 32399999,
+              "price": 108.0
+            },
+            {
+              "confirmed_at": 50399999,
+              "kind": "LOW",
+              "pivot_at": 43199999,
+              "price": 102.0
+            }
+          ],
+          "upper": 110.0
+        }
+      },
+      "sealed_range": {
+        "center": "105.0",
+        "escape_side": null,
+        "escaped_at": null,
+        "excursion": null,
+        "formed_at": 50399999,
+        "identity": "b274f9bc4005b6e12b970e3f685d89e5cc911ea95c3edfa67ea96a08bc4d0a82",
+        "last": {
+          "close": 105.0,
+          "close_time": 50399999,
+          "high": 106.0,
+          "low": 104.0,
+          "open": 105.0
+        },
+        "lower": 100.0,
+        "phase": "WAIT_FIRST_CLOSED_ESCAPE",
+        "returned_at": null,
+        "symbol": "TESTUSDT",
+        "turns": [
+          {
+            "confirmed_at": 17999999,
+            "kind": "HIGH",
+            "pivot_at": 10799999,
+            "price": 110.0
+          },
+          {
+            "confirmed_at": 28799999,
+            "kind": "LOW",
+            "pivot_at": 21599999,
+            "price": 100.0
+          },
+          {
+            "confirmed_at": 39599999,
+            "kind": "HIGH",
+            "pivot_at": 32399999,
+            "price": 108.0
+          },
+          {
+            "confirmed_at": 50399999,
+            "kind": "LOW",
+            "pivot_at": 43199999,
+            "price": 102.0
+          }
+        ],
+        "upper": 110.0
+      }
+    },
+    {
+      "escape": {
+        "observation": null,
+        "state": {
+          "center": "105.0",
+          "escape_side": "down",
+          "escaped_at": 53999999,
+          "excursion": 96.0,
+          "formed_at": 50399999,
+          "identity": "2f1a46c4de1e917a4edafe42ee8edf37c51da77772d80b76120fb16401be9f5c",
+          "last": {
+            "close": 98.0,
+            "close_time": 53999999,
+            "high": 99.0,
+            "low": 96.0,
+            "open": 98.0
+          },
+          "lower": 100.0,
+          "phase": "CLOSED_ESCAPE_OBSERVED",
+          "returned_at": null,
+          "symbol": "TESTUSDT",
+          "turns": [
+            {
+              "confirmed_at": 17999999,
+              "kind": "LOW",
+              "pivot_at": 10799999,
+              "price": 100.0
+            },
+            {
+              "confirmed_at": 28799999,
+              "kind": "HIGH",
+              "pivot_at": 21599999,
+              "price": 110.0
+            },
+            {
+              "confirmed_at": 39599999,
+              "kind": "LOW",
+              "pivot_at": 32399999,
+              "price": 102.0
+            },
+            {
+              "confirmed_at": 50399999,
+              "kind": "HIGH",
+              "pivot_at": 43199999,
+              "price": 108.0
+            }
+          ],
+          "upper": 110.0
+        }
+      },
+      "returned": {
+        "observation": {
+          "clock_basis": "CLOSED1H_SOURCE_PRICE_OBSERVATION_NOT_EXECUTABLE_RECEIPT_OR_FILL",
+          "economic_validation": false,
+          "eligible_for_execution": false,
+          "entry_reference": "101.0",
+          "executable": false,
+          "execution_authority": "NONE",
+          "gross_target_r": "0.8",
+          "observation_id": "fb46cef98c1a463fb2815d14718cdb9fe0e9476d8df14fdf7be1acdd4de51040",
+          "orders_enabled": false,
+          "price_evidence_id": "7e68c3b60d714f23a99361ff56818f8d67e653b3c65487fcb5001b335a4903d5",
+          "range_center": "105.0",
+          "range_identity": "2f1a46c4de1e917a4edafe42ee8edf37c51da77772d80b76120fb16401be9f5c",
+          "range_lower": "100.0",
+          "range_upper": "110.0",
+          "risk_distance": "5.0",
+          "runtime_authority": "NONE",
+          "schema_version": "SuccessorClosed1hFailedAuctionPriceObservationV1",
+          "side": "long",
+          "source_as_of_ms": 57599999,
+          "source_escaped_at": 53999999,
+          "source_formed_at": 50399999,
+          "source_returned_at": 57599999,
+          "source_timeframe": "1h",
+          "source_version": "SuccessorClosed1hFailedRangeEscapeV1.0.0-research",
+          "stop_price": "96.0",
+          "symbol": "TESTUSDT",
+          "target_mode": "FROZEN_RANGE_INTERIOR_NOT_2R",
+          "target_price": "105.0"
+        },
+        "state": {
+          "center": "105.0",
+          "escape_side": "down",
+          "escaped_at": 53999999,
+          "excursion": 96.0,
+          "formed_at": 50399999,
+          "identity": "2f1a46c4de1e917a4edafe42ee8edf37c51da77772d80b76120fb16401be9f5c",
+          "last": {
+            "close": 101.0,
+            "close_time": 57599999,
+            "high": 103.0,
+            "low": 97.0,
+            "open": 101.0
+          },
+          "lower": 100.0,
+          "phase": "FIRST_INSIDE_RETURN_PRICE_OBSERVATION",
+          "returned_at": 57599999,
+          "symbol": "TESTUSDT",
+          "turns": [
+            {
+              "confirmed_at": 17999999,
+              "kind": "LOW",
+              "pivot_at": 10799999,
+              "price": 100.0
+            },
+            {
+              "confirmed_at": 28799999,
+              "kind": "HIGH",
+              "pivot_at": 21599999,
+              "price": 110.0
+            },
+            {
+              "confirmed_at": 39599999,
+              "kind": "LOW",
+              "pivot_at": 32399999,
+              "price": 102.0
+            },
+            {
+              "confirmed_at": 50399999,
+              "kind": "HIGH",
+              "pivot_at": 43199999,
+              "price": 108.0
+            }
+          ],
+          "upper": 110.0
+        }
+      },
+      "sealed_range": {
+        "center": "105.0",
+        "escape_side": null,
+        "escaped_at": null,
+        "excursion": null,
+        "formed_at": 50399999,
+        "identity": "2f1a46c4de1e917a4edafe42ee8edf37c51da77772d80b76120fb16401be9f5c",
+        "last": {
+          "close": 105.0,
+          "close_time": 50399999,
+          "high": 106.0,
+          "low": 104.0,
+          "open": 105.0
+        },
+        "lower": 100.0,
+        "phase": "WAIT_FIRST_CLOSED_ESCAPE",
+        "returned_at": null,
+        "symbol": "TESTUSDT",
+        "turns": [
+          {
+            "confirmed_at": 17999999,
+            "kind": "LOW",
+            "pivot_at": 10799999,
+            "price": 100.0
+          },
+          {
+            "confirmed_at": 28799999,
+            "kind": "HIGH",
+            "pivot_at": 21599999,
+            "price": 110.0
+          },
+          {
+            "confirmed_at": 39599999,
+            "kind": "LOW",
+            "pivot_at": 32399999,
+            "price": 102.0
+          },
+          {
+            "confirmed_at": 50399999,
+            "kind": "HIGH",
+            "pivot_at": 43199999,
+            "price": 108.0
+          }
+        ],
+        "upper": 110.0
+      }
+    }
+  ],
+  "test_count": 62
+}

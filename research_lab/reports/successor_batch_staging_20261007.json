@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "tests": 253,
+  "skips": 0,
+  "baseline": {
+    "execution_layer_v4/src/successor_dispatch_v2.py": "ade977576082fcbe4b6e97cec305039daed2309c324a9070453b2f19d540ae02"
+  },
+  "hashes": {
+    "execution_layer_v4/src/successor_batch_v2.py": "adaacd94c307c990c6d20e28e85977627d97123431c351f3a79197d535a0d69f",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "1cdc75cf49ffa71ee789b661f4b07737d65e860368f474e2ecbb6aa2b2c654eb",
+    "execution_layer_v4/tests/test_successor_batch_v2.py": "cb24a955c2b77fd4d5360b51494c6d2d093fafc9a9aaba6a413695eb90b487ac"
+  },
+  "modules": [
+    "research_lab.cpc_successor_v1.tests.test_full_universe_core",
+    "research_lab.cpc_successor_v1.tests.test_coverage_worker_v2",
+    "research_lab.cpc_successor_v1.tests.test_coverage_capacity64",
+    "execution_layer_v4.tests.test_successor_full_consumer_v2",
+    "execution_layer_v4.tests.test_successor_full_prefetch_v2",
+    "execution_layer_v4.tests.test_successor_demo_quotes_v2",
+    "tools.test_successor_full_universe_ops",
+    "execution_layer_v4.tests.test_successor_consumer_batch_v2",
+    "execution_layer_v4.tests.test_successor_dispatch_v2",
+    "execution_layer_v4.tests.test_ui_coverage_overview",
+    "tools.test_successor_full_qa_safety",
+    "execution_layer_v4.tests.test_successor_protection_v2",
+    "execution_layer_v4.tests.test_successor_v4_intent_v2",
+    "execution_layer_v4.tests.test_successor_exit_execution_v2",
+    "execution_layer_v4.tests.test_successor_partial_exit_v2",
+    "execution_layer_v4.tests.test_profit_lock_read_preparation",
+    "execution_layer_v4.tests.test_management_position_snapshot",
+    "execution_layer_v4.tests.test_manage_stage_lock_fairness",
+    "execution_layer_v4.tests.test_lifecycle_publication_guard",
+    "execution_layer_v4.tests.test_profit_lock_mirror_tp2_fail_open",
+    "execution_layer_v4.tests.test_management_flat_evidence",
+    "execution_layer_v4.tests.test_successor_stop_moves_v2",
+    "execution_layer_v4.tests.test_successor_management_steps_v2",
+    "execution_layer_v4.tests.test_successor_shared_rules_v2",
+    "execution_layer_v4.tests.test_successor_batch_v2"
+  ],
+  "exchange_writes": 0,
+  "canonical_code_changed": false
+}

@@ -1,0 +1,25 @@
+{
+  "at_utc": "2026-10-08T17:38:33.731291+00:00",
+  "passed": true,
+  "test_count": 3,
+  "phase_side_cases": 6,
+  "recovery_passes_per_case": 2,
+  "boundaries": [
+    "durable_claim_before_entry",
+    "external_commit_before_ack",
+    "external_protection_before_local_commit"
+  ],
+  "network": "none",
+  "exchange": "DISK_FAKE_ONLY",
+  "actual_exchange_crash_acceptance": false,
+  "abrupt_process_exit": true,
+  "exchange_writes": 0,
+  "canonical_runtime_writes": 0,
+  "canonical_code_changed": false,
+  "source_sha256": "66ae9cb5230d917090b1bbf8e1b0035579c412cb1d41529c953c6a45bed70aed",
+  "test_sha256": "0f1a20b180ae40e5a18a84c92788ab3eeed5b8baf38654d3cd8c1ac32ee7ff4e",
+  "image": "sha256:6663a2bcd9cc7f0eab7cca7e994cf9d9515537b5e965f4c3a2efbf0c66b4bfff",
+  "production_process_restarted": false,
+  "returncode": 0,
+  "test_log": "/mnt/SlotEng/Project/trading/backups/successor_process_crash_staging_20261008T173820Z/tests.txt"
+}

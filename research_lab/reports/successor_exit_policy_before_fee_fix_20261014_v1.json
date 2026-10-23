@@ -1,0 +1,212 @@
+{
+  "activation_fields": {
+    "mode": "ACTIVE_DEMO",
+    "orders_enabled": true,
+    "selected_notional_usdt": "100"
+  },
+  "activation_sha256": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a",
+  "captured_at": "2026-10-14T06:20:49.419255+00:00",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "management_module_sha256": "bafbb3b9ac6cd21c204cc0d38428e8ed908ac9d551fbf16062335f497f082ae4",
+  "profit_lock_mirror": {
+    "apply_stop_update": true,
+    "enabled": true,
+    "llm_invalidation_guard": {
+      "enabled": false
+    },
+    "loss_stop_lock": {
+      "enabled": false,
+      "enabled_timeframes": [],
+      "lock_loss_usdt": "1",
+      "min_improve_pct": "0.0001",
+      "min_initial_risk_usdt": "1",
+      "trigger_loss_usdt": "0.8"
+    },
+    "output_path": "/srv/ai-server/trading/execution_layer_v4/runtime/profit_lock_mirror.json",
+    "position_state_paths": [
+      "/srv/ai-server/trading/execution_layer_v4/runtime/positions_state.json",
+      "/srv/ai-server/trading/execution_layer_v4/runtime/positions/*/state.json"
+    ],
+    "report_path": "/srv/ai-server/trading/execution_layer_v4/reports/latest_profit_lock_mirror.json",
+    "staged_r_profit_lock": {
+      "enabled": true,
+      "min_improve_pct": "0.0001",
+      "timeframe_tiers": {
+        "15m": [
+          {
+            "lock_r": "2.2",
+            "name": "15m_runner_lock_3r",
+            "trigger_r": "3"
+          },
+          {
+            "lock_r": "1.2",
+            "name": "15m_tp1_lock_2r",
+            "trigger_r": "2"
+          },
+          {
+            "lock_r": "0.3",
+            "name": "15m_be_guard_1_2r",
+            "trigger_r": "1.2"
+          }
+        ],
+        "1h": [
+          {
+            "lock_r": "2.2",
+            "name": "1h_runner_lock_3r",
+            "trigger_r": "3"
+          },
+          {
+            "lock_r": "1.2",
+            "name": "1h_tp1_lock_2r",
+            "trigger_r": "2"
+          },
+          {
+            "lock_r": "0.3",
+            "name": "1h_be_guard_1_2r",
+            "trigger_r": "1.2"
+          }
+        ],
+        "4h": [
+          {
+            "lock_r": "2.2",
+            "name": "4h_runner_lock_3r",
+            "trigger_r": "3"
+          },
+          {
+            "lock_r": "1.2",
+            "name": "4h_tp1_lock_2r",
+            "trigger_r": "2"
+          },
+          {
+            "lock_r": "0.3",
+            "name": "4h_be_guard_1_2r",
+            "trigger_r": "1.2"
+          }
+        ]
+      }
+    },
+    "strategy_trail": {
+      "economic_floor": {
+        "enabled": true,
+        "exit_adverse_rate": "0.0008",
+        "funding_buffer_usdt": "0.10",
+        "min_net_lock_usdt": "0.25",
+        "taker_fee_rate_per_side": "0.0005"
+      },
+      "enabled": false,
+      "manager_stale_seconds": 150,
+      "shadow_policy": {
+        "activation_r": 1.0,
+        "atr": {
+          "mult": 1.65,
+          "period": 14,
+          "timeframe": "1h"
+        },
+        "floor_tiers": [
+          {
+            "min_mfe_r": 1.0,
+            "protected_r": 0.1
+          },
+          {
+            "min_mfe_r": 1.5,
+            "protected_r": 0.5
+          },
+          {
+            "min_mfe_r": 2.0,
+            "protected_r": 1.0
+          },
+          {
+            "min_mfe_r": 2.5,
+            "protected_r": 1.5
+          },
+          {
+            "min_mfe_r": 3.0,
+            "protected_r": 2.0
+          }
+        ],
+        "manager_stale_seconds": 150,
+        "mfe_giveback": {
+          "lock_ratio": 0.7,
+          "starts_at_r": 4.0
+        },
+        "min_stop_step_r": 0.1,
+        "stale_fallback": "fixed_tp_v1",
+        "time_stop": {
+          "action": "close",
+          "min_progress_r": 0.5,
+          "no_progress_bars": 8
+        }
+      },
+      "shadow_recommendations": false,
+      "strategy_versions": [],
+      "validated": false
+    },
+    "usdt_profit_lock": {
+      "enabled": true,
+      "fee_buffer_usdt_by_timeframe": {
+        "15m": "0.08",
+        "1h": "0.08",
+        "4h": "0.08",
+        "default": "0.08"
+      },
+      "primary": true,
+      "require_min_unrealized_r": false,
+      "timeframe_tiers": {
+        "15m": [
+          {
+            "lock_profit_usdt": "6.5",
+            "name": "15m_big_notional_9_net",
+            "trigger_profit_usdt": "9"
+          },
+          {
+            "lock_profit_usdt": "4.5",
+            "name": "15m_big_notional_7_net",
+            "trigger_profit_usdt": "7"
+          },
+          {
+            "lock_profit_usdt": "2.5",
+            "name": "15m_big_notional_5_net",
+            "trigger_profit_usdt": "5"
+          }
+        ],
+        "1h": [
+          {
+            "lock_profit_usdt": "3",
+            "name": "1h_big_notional_9_net",
+            "trigger_profit_usdt": "3.5"
+          },
+          {
+            "lock_profit_usdt": "2",
+            "name": "1h_big_notional_7_net",
+            "trigger_profit_usdt": "2.75"
+          },
+          {
+            "lock_profit_usdt": "1",
+            "name": "1h_big_notional_5_net",
+            "trigger_profit_usdt": "1.5"
+          }
+        ],
+        "4h": [
+          {
+            "lock_profit_usdt": "3.5",
+            "name": "4h_big_notional_9_net",
+            "trigger_profit_usdt": "4.5"
+          },
+          {
+            "lock_profit_usdt": "2.5",
+            "name": "4h_big_notional_7_net",
+            "trigger_profit_usdt": "3.5"
+          },
+          {
+            "lock_profit_usdt": "1.5",
+            "name": "4h_big_notional_5_net",
+            "trigger_profit_usdt": "2"
+          }
+        ]
+      }
+    }
+  },
+  "runtime_authority": "NONE",
+  "settings_sha256": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690"
+}

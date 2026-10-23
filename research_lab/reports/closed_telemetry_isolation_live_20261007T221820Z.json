@@ -1,0 +1,56 @@
+{
+  "at_utc": "2026-10-07T22:18:20.756111+00:00",
+  "hashes": {
+    "run_sync_once.sh": "a80e30daecd9ae0d0b00ce6b9e2ea7b21af069a9a496174bdd27b0d9a48bd862",
+    "run_sync_telemetry_once.sh": "2f276f9f8824f2ebb32ed722f0e76152fc167ccf7e9f11b399dbed8b303e67bd"
+  },
+  "sync_markers": [
+    "--- STEP_DONE sync_closed_trades_once.py ms=640 2026-10-08T01:15:57,195735790+03:00 ---",
+    "--- STEP_DONE materialize_closed_trades_duckdb.py ms=2222 2026-10-08T01:15:59,421080231+03:00 ---",
+    "--- TELEMETRY_DISPATCHED pid=137615 2026-10-08T01:15:59,422794353+03:00 ---",
+    "=== v4 sync done 2026-10-08T01:15:59+03:00 ===",
+    "=== v4 sync 2026-10-08T01:16:29+03:00 ===",
+    "--- STEP_DONE sync_closed_trades_once.py ms=641 2026-10-08T01:16:30,404460323+03:00 ---",
+    "--- STEP_DONE materialize_closed_trades_duckdb.py ms=1736 2026-10-08T01:16:32,142342626+03:00 ---",
+    "--- TELEMETRY_DISPATCHED pid=137679 2026-10-08T01:16:32,143452185+03:00 ---",
+    "=== v4 sync done 2026-10-08T01:16:32+03:00 ===",
+    "=== v4 sync 2026-10-08T01:17:02+03:00 ===",
+    "--- STEP_DONE sync_closed_trades_once.py ms=656 2026-10-08T01:17:03,133233359+03:00 ---",
+    "--- STEP_DONE materialize_closed_trades_duckdb.py ms=2078 2026-10-08T01:17:05,213931636+03:00 ---",
+    "--- TELEMETRY_DISPATCHED pid=137732 2026-10-08T01:17:05,215193126+03:00 ---",
+    "=== v4 sync done 2026-10-08T01:17:05+03:00 ===",
+    "=== v4 sync 2026-10-08T01:17:35+03:00 ===",
+    "--- STEP_DONE sync_closed_trades_once.py ms=600 2026-10-08T01:17:36,150545573+03:00 ---",
+    "--- STEP_DONE materialize_closed_trades_duckdb.py ms=2079 2026-10-08T01:17:38,231244192+03:00 ---",
+    "--- TELEMETRY_DISPATCHED pid=137775 2026-10-08T01:17:38,232696270+03:00 ---",
+    "=== v4 sync done 2026-10-08T01:17:38+03:00 ===",
+    "=== v4 sync 2026-10-08T01:18:08+03:00 ===",
+    "--- STEP_DONE sync_closed_trades_once.py ms=538 2026-10-08T01:18:09,116356651+03:00 ---",
+    "--- STEP_DONE materialize_closed_trades_duckdb.py ms=2223 2026-10-08T01:18:11,341325409+03:00 ---",
+    "--- TELEMETRY_DISPATCHED pid=137833 2026-10-08T01:18:11,342478713+03:00 ---",
+    "=== v4 sync done 2026-10-08T01:18:11+03:00 ==="
+  ],
+  "telemetry_markers": [
+    "=== v4 telemetry started 2026-10-08T01:15:59+03:00 ===",
+    "--- STEP_DONE sync_recent_fills_once.py ms=25421 2026-10-08T01:16:24,849383730+03:00 ---",
+    "=== v4 telemetry done 2026-10-08T01:16:25+03:00 ===",
+    "=== v4 telemetry started 2026-10-08T01:16:32+03:00 ===",
+    "=== v4 telemetry skipped locked 2026-10-08T01:17:05+03:00 ===",
+    "sync_recent_fills_once.py timeout_or_failed status=124",
+    "--- STEP_DONE sync_recent_fills_once.py ms=45004 2026-10-08T01:17:17,152465993+03:00 ---",
+    "=== v4 telemetry done 2026-10-08T01:17:17+03:00 ===",
+    "=== v4 telemetry started 2026-10-08T01:17:38+03:00 ===",
+    "--- STEP_DONE sync_recent_fills_once.py ms=29200 2026-10-08T01:18:07,438010720+03:00 ---",
+    "=== v4 telemetry done 2026-10-08T01:18:07+03:00 ===",
+    "=== v4 telemetry started 2026-10-08T01:18:11+03:00 ==="
+  ],
+  "activity": {
+    "version": "execution_v4_sync_activity_v1",
+    "updated_at": "2026-10-07T22:18:11.491365+00:00",
+    "stage": "done",
+    "note": "critical_sync_completed_telemetry_independent"
+  },
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "full_stability_proven": false
+}

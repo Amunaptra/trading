@@ -1,0 +1,12 @@
+[Unit]
+Description=CPC EXPLOSION V2 local-only cohort evaluator
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+ExecStart=/usr/bin/timeout --signal=TERM --kill-after=2s 20s /usr/bin/python3 -m research_lab.alpha_program_v1.run_cpc_explosion_v2_cohort_once --root /srv/ai-server/trading --enabled
+TimeoutStartSec=25
+Nice=10
+NoNewPrivileges=true
+RestrictAddressFamilies=AF_UNIX
+

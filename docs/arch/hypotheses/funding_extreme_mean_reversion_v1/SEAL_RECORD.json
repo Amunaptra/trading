@@ -1,0 +1,14 @@
+{
+  "schema_version": "SealRecordV1",
+  "hypothesis_id": "funding_extreme_mean_reversion_v1",
+  "sealed_at": "2026-07-26",
+  "authority": "VALIDATION_ONLY",
+  "verdict": "PASS_CONSERVATIVE_BOUND",
+  "funding_rule_frozen": "rule_A_exclude_FIXED_HORIZON",
+  "spec_sha256": "ff196a5bf0e5986885d6386fb7293eae74a20d0b43d76df15698467daab1feb9",
+  "card_preseal_sha256": "eaab0a3f77d1eab7dfa9d888f9a7a7e2e6b1966e12ad8ac7d0214d58ff57c637",
+  "card_postseal_sha256": "800549d00dc7de5f9d02ca3471ae1ee33d539a73c25168cf5b1c54e9a94b2b9a",
+  "reused_sealed_contracts": {"MarketRegimeV1": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af", "CostModelV1": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359"},
+  "note": "post-seal card hash operatör talimatıyla ayrı kaydedildi (pre-seal ile karışmasın). Mühür yalnız harness kurmaya izin verir; başarı/canlı DEĞİL.",
+  "signature": "Operatör — operatör onayı ile"
+}

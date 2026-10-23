@@ -1,0 +1,92 @@
+{
+  "schema_version": "HyperliquidFreeSourceRecoveryAuditV1",
+  "generated_at": "2026-08-27T22:08:56Z",
+  "authority": "RESEARCH_ONLY_SOURCE_RECOVERY",
+  "runtime_authority": "NONE",
+  "target_heights": [
+    676713999,
+    676714000
+  ],
+  "required_source_contract": "node_fills_by_block fill envelopes with block identity and liquidation metadata",
+  "decision": "NO_FREE_INDEPENDENT_CANONICAL_REPAIR_SOURCE_FOUND",
+  "canonical": false,
+  "free_source_search": {
+    "hub_query": "https://huggingface.co/api/datasets?search=hyperliquid&limit=500&full=true",
+    "hyperliquid_dataset_results": 14,
+    "plausible_candidates": [
+      {
+        "repo": "craftify2221/hyperliquid-fills-raw",
+        "independent_publisher": true,
+        "source_kind": "raw fill parquet",
+        "earliest_observed_partition": "2025-07-29",
+        "target_date": "2025-07-27",
+        "decision": "REJECT_TARGET_DATE_NOT_COVERED"
+      },
+      {
+        "repo": "craftify2221/hyperliquid-builder-liquidation-panel",
+        "independent_publisher": true,
+        "source_kind": "derived account-day panel",
+        "documented_window_start": "2025-07-29",
+        "target_date": "2025-07-27",
+        "decision": "REJECT_DERIVED_AND_TARGET_DATE_NOT_COVERED"
+      },
+      {
+        "repo": "gionuibk/hyperliquid-node-trades",
+        "independent_publisher": false,
+        "source_kind": "node trade parquet",
+        "observed_fields": [
+          "coin",
+          "side",
+          "time",
+          "px",
+          "sz",
+          "hash",
+          "trade_dir_override",
+          "side_info",
+          "_src"
+        ],
+        "missing_required_semantics": [
+          "block_number",
+          "per-account fill direction",
+          "closed_pnl",
+          "fee",
+          "builder",
+          "liquidation"
+        ],
+        "decision": "REJECT_SCHEMA_INSUFFICIENT_AND_NOT_INDEPENDENT"
+      },
+      {
+        "repo": "asiletto81/hyperliquid",
+        "independent_publisher": true,
+        "source_kind": "daily asset contexts",
+        "target_date_object": "asset_ctxs/20250727.csv.lz4",
+        "decision": "REJECT_NOT_FILL_DATA"
+      },
+      {
+        "repo": "GregM/hyperliquid-perp-open-data",
+        "independent_publisher": true,
+        "source_kind": "planned chain-derived market data",
+        "manifest_files": 0,
+        "decision": "REJECT_DATASET_INITIALIZED_BUT_EMPTY"
+      }
+    ]
+  },
+  "official_explorer_probe": {
+    "report": "research_lab/reports/hyperliquid_explorer_recovery_probe_v1_20260827.json",
+    "report_file_sha256": "74ca7bd38f76d69b31437fa7799f7ff6f55d643a09e2bc4c1ff6c56ced329aa8",
+    "decision": "INSUFFICIENT_FOR_FILL_ENVELOPE_RECONSTRUCTION"
+  },
+  "only_remaining_authoritative_target": {
+    "uri": "s3://hl-mainnet-node-data/node_fills_by_block/hourly/20250727/11.lz4",
+    "requester_pays": true,
+    "live_host_aws_identity": "ABSENT",
+    "operator_authorization_required": true
+  },
+  "invariants": {
+    "fills_inferred_or_synthesized": false,
+    "future_outcomes_read": false,
+    "collector_changed": false,
+    "v4_changed": false,
+    "exchange_or_capital_changed": false
+  }
+}

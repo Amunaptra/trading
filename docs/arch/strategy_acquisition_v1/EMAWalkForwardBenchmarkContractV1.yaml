@@ -1,0 +1,50 @@
+schema: EMAWalkForwardBenchmarkContractV1
+authority: VALIDATION_ONLY
+promotion_eligible: false
+runtime_binding: NONE
+source:
+  title: A novel approach to trading strategy parameter optimization, using double out-of-sample data and walk-forward techniques
+  arxiv: "2602.10785"
+  source_market: spot
+  validation_market: binance_usdm_futures
+  reproduction_claim: false
+data:
+  root: data_lake/parquet/binance_um/klines
+  symbols: [BTCUSDT, ETHUSDT, BNBUSDT]
+  timeframe: 1h
+  completed_bars_only: true
+  dedupe_key: open_time
+  gap_policy: longest_contiguous_1h_block
+  gap_constraints:
+    - never_synthesize_missing_bars
+    - never_bridge_a_gap_with_a_train_or_test_segment
+    - report_discarded_bars_and_gap_count
+strategy:
+  ema_algorithm: pandas_ewm_span_adjust_false
+  ema_seed: first_observation
+  fast_periods: [5, 7, 10, 15, 20, 30]
+  slow_periods: [40, 50, 100, 150, 200]
+  direction: "long_if_fast_gte_slow_else_short"
+  signal_timing: "completed_close_t_applies_to_log_return_t_to_t_plus_1"
+  source_ambiguity: "paper_does_not_explicitly_state_signal_return_lag"
+walk_forward:
+  segmentation: non_overlapping_train_plus_test
+  variants:
+    - {name: train7_test28, train_days: 7, test_days: 28}
+    - {name: train14_test10, train_days: 14, test_days: 10}
+  objective: highest_train_annualized_sharpe_after_cost
+  tie_break: [fast_period_ascending, slow_period_ascending]
+  bars_per_day: 24
+cost:
+  log_return_cost_per_unit_turnover: 0.001
+  hold_turnover: 0
+  reversal_turnover: 2
+  funding_modeled: false
+  funding_gap_effect: NOT_PROMOTION_ELIGIBLE
+metrics:
+  periods_per_year: 8760
+  sharpe_ddof: 1
+  outputs: [gross_log_return, net_log_return, annualized_sharpe, max_drawdown, turnover, reversals]
+required_stamps:
+  - VALIDATION_ONLY
+  - NOT_PROMOTION_ELIGIBLE

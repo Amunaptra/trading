@@ -1,0 +1,8 @@
+[Unit]
+Description=RETIRED by architecture v1.2 - legacy V4 signal-ready alpha chain
+
+[Service]
+Type=oneshot
+Environment=V4_LEGACY_SIGNAL_CHAIN_OPERATOR_APPROVED=false
+WorkingDirectory=/srv/ai-server/trading/execution_layer_v4
+ExecStart=/srv/ai-server/trading/execution_layer_v4/run_signal_ready_chain_once.sh

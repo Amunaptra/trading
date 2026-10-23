@@ -1,0 +1,156 @@
+{
+  "at_utc": "2026-10-08T22:21:16.166436+00:00",
+  "passed": true,
+  "environment": "binance_futures_demo",
+  "exchange_writes": 0,
+  "exchange_gets": 15,
+  "request_counts": {
+    "/fapi/v1/order": 10,
+    "/fapi/v1/userTrades": 5
+  },
+  "natural_closures": [
+    {
+      "symbol": "MINAUSDT",
+      "candidate_id": "5f9891c7311016925172e71cc46159eae09f2be9a05cda3529c2966e82e46a3f",
+      "plan_hash": "ff9799bab7939f37d91109e0aae9b9e3340e8f440e0ed05151ba4a7b71274654",
+      "outcome": "stop",
+      "entry_order_id": 206739731,
+      "exit_order_ids": [
+        206749267
+      ],
+      "exact_fill_count": 2,
+      "gross": "-2.14030000",
+      "commission": "0.07881339",
+      "net_excluding_funding": "-2.21911339",
+      "checks": {
+        "realized_pnl": true,
+        "commission": true,
+        "net_excluding_funding": true,
+        "exit_quantity": true,
+        "closure_progress": true,
+        "ui_unique_exact_row": true
+      },
+      "errors": [],
+      "passed": true,
+      "closed_to_db_seconds": 15.69323
+    },
+    {
+      "symbol": "0GUSDT",
+      "candidate_id": "54ad74a2d56b94dad74a71e1d7b79abaaff80807e17aaa0dfc1855c3d58cbd4c",
+      "plan_hash": "38538295fb51a008e992f534ce5068f5e1a9f16664dbde4aacc5336378c60813",
+      "outcome": "profit_lock",
+      "entry_order_id": 272960850,
+      "exit_order_ids": [
+        272982574
+      ],
+      "exact_fill_count": 2,
+      "gross": "0.70200000",
+      "commission": "0.09989460",
+      "net_excluding_funding": "0.60210540",
+      "checks": {
+        "realized_pnl": true,
+        "commission": true,
+        "net_excluding_funding": true,
+        "exit_quantity": true,
+        "closure_progress": true,
+        "ui_unique_exact_row": true
+      },
+      "errors": [],
+      "passed": true,
+      "closed_to_db_seconds": 13.699876
+    },
+    {
+      "symbol": "SEIUSDT",
+      "candidate_id": "14fd124296c87bb733b9f30abd944765e84d7e1f902b46558ec69f6ee9aafb54",
+      "plan_hash": "b8570ff911ccb6eb03b6f7f6a9b0e29742c1337b9d2e5a353ac135fc4968745e",
+      "outcome": "profit_lock",
+      "entry_order_id": 306997621,
+      "exit_order_ids": [
+        307054637
+      ],
+      "exact_fill_count": 2,
+      "gross": "1.21440000",
+      "commission": "0.08027183",
+      "net_excluding_funding": "1.13412817",
+      "checks": {
+        "realized_pnl": true,
+        "commission": true,
+        "net_excluding_funding": true,
+        "exit_quantity": true,
+        "closure_progress": true,
+        "ui_unique_exact_row": true
+      },
+      "errors": [],
+      "passed": true,
+      "closed_to_db_seconds": 40.130843
+    },
+    {
+      "symbol": "QNTUSDT",
+      "candidate_id": "63c61b3730ee5fc87c2c6f33e21afbe3e9c37f268a46027e7bfe631c48aec6d2",
+      "plan_hash": "7f4c0ba171d8911e1846302a7493852ca54acd9cfb78a70cd5344398d24cefd3",
+      "outcome": "tp1",
+      "entry_order_id": 214941437,
+      "exit_order_ids": [
+        214952979
+      ],
+      "exact_fill_count": 2,
+      "gross": "1.38800000",
+      "commission": "0.07590560",
+      "net_excluding_funding": "1.31209440",
+      "checks": {
+        "realized_pnl": true,
+        "commission": true,
+        "net_excluding_funding": true,
+        "exit_quantity": true,
+        "closure_progress": true,
+        "ui_unique_exact_row": true
+      },
+      "errors": [],
+      "passed": true,
+      "closed_to_db_seconds": 12.965082
+    },
+    {
+      "symbol": "OPUSDT",
+      "candidate_id": "a7932dcc8a473a2bb498836a7117c76737fd9c2e4fbd3b0a7e123c0d156e3c53",
+      "plan_hash": "0624aff86c1f167040561683eae3b953c3e31fdcc47c63f9243e3932daf555db",
+      "outcome": "profit_lock",
+      "entry_order_id": 347788167,
+      "exit_order_ids": [
+        347806108
+      ],
+      "exact_fill_count": 2,
+      "gross": "0.50430000",
+      "commission": "0.08008284",
+      "net_excluding_funding": "0.42421716",
+      "checks": {
+        "realized_pnl": true,
+        "commission": true,
+        "net_excluding_funding": true,
+        "exit_quantity": true,
+        "closure_progress": true,
+        "ui_unique_exact_row": true
+      },
+      "errors": [],
+      "passed": true,
+      "closed_to_db_seconds": 22.089067
+    }
+  ],
+  "db_parity": {
+    "ok": true,
+    "status": "ok",
+    "diff": {
+      "count_match": true,
+      "outcome_match": true,
+      "latest_20_match": true,
+      "net_pnl_match": true,
+      "full_payload_match": true
+    },
+    "jsonl_count": 272,
+    "duckdb_count": 272,
+    "jsonl_net_pnl_usdt": "21.26066954",
+    "duckdb_net_pnl_usdt": "21.26066954"
+  },
+  "funding_accounting_proven": false,
+  "partial_exit_acceptance_proven": false,
+  "overall_goal_complete": false
+}

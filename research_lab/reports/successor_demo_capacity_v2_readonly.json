@@ -1,0 +1,54 @@
+{
+  "recorded_at": "2026-10-04T21:09:13.720712+00:00",
+  "host": "192.168.100.197",
+  "environment": "binance_futures_demo",
+  "exchange_writes": 0,
+  "reservations_created": 0,
+  "read_results": {
+    "balance": {
+      "ok": true,
+      "http_status": 200
+    },
+    "positions": {
+      "ok": true,
+      "http_status": 200
+    },
+    "entry_orders": {
+      "ok": true,
+      "http_status": 200
+    },
+    "mode": {
+      "ok": true,
+      "http_status": 200
+    },
+    "brackets": {
+      "ok": true,
+      "http_status": 200
+    }
+  },
+  "read_ages_ms": {
+    "balance": 5204,
+    "positions": 5202,
+    "entry_orders": 5202,
+    "mode": 5201,
+    "brackets": 5200
+  },
+  "reported_open_positions": [],
+  "reported_regular_order_count": 0,
+  "reported_available_usdt": "4908.98454345",
+  "position_mode": "ONE_WAY",
+  "snapshot_eligible_for_reservation": false,
+  "status": "AUTHENTICATED_DEMO_READS_VERIFIED_NOT_AN_ENTRY_PERMISSION",
+  "occupied_symbols": [],
+  "occupied_count": 0,
+  "available_usdt": "4908.98454345",
+  "bracket_symbol": "BTCUSDT",
+  "bracket_count": 10,
+  "first_bracket": [
+    "0",
+    "50000",
+    "0.004",
+    "0.0",
+    "125"
+  ]
+}

@@ -1,0 +1,49 @@
+schema_version: HypothesisSpecV1
+hypothesis_id: breakout_failure_range_reversal_v2
+authority: OFFLINE_DIAGNOSTIC_ONLY
+promotion_eligible: false
+created_at: 2026-08-02T18:15:00Z
+economic_thesis: >-
+  A strong 1h range breakout that closes back inside the broken range with an
+  opposite-colour 15m candle within two closed bars may trap breakout traders
+  and travel toward the old range midpoint before the failed-breakout extreme
+  is retaken.
+frozen_inputs:
+  universe: current_breakout_exact_replay_v1_20260802_universe.json
+  registry: current_breakout_exact_replay_v1_20260802_registry.json
+  settings: current_breakout_exact_replay_v1_20260802_settings.json
+  entry_window: '[2026-05-04, 2026-07-25)'
+  outcome_end: 2026-08-02T12:00:00Z
+entry_contract:
+  breakout: current BreakoutConfig.find_breakout on closed 1h bars
+  confirmation_window: first two closed 15m bars after breakout close
+  trigger_long_breakout: first bearish 15m close strictly below breakout level
+  trigger_short_breakout: first bullish 15m close strictly above breakout level
+  side: opposite breakout side
+  reference_entry: trigger close
+  thesis_stop: failed-breakout path extreme plus 0.10 breakout ATR
+  execution_stop: current closed-5m structure ATR refinement
+  target_1: old range midpoint
+  target_2: opposite old range boundary
+authority_cohorts:
+  core_all: no 4h direction gate
+  not_breakout_aligned: 4h side is neutral or opposite breakout side
+  opposite_only: 4h side equals reversal side; current V1 control
+cost_and_exit:
+  cost_pct: current plan 0.26 percent round trip
+  funding: point-in-time events through exit
+  sizing: current risk-normalized notional
+  exit: current strategy ATR/MFE profit-lock replay
+fixed_splits:
+  train: '[2026-05-04, 2026-06-01)'
+  validation: '[2026-06-01, 2026-07-01)'
+  audit: '[2026-07-01, 2026-07-25)'
+decision_rule:
+  minimum_closed_each_later_split: 30
+  require_validation_and_audit_gross_expectancy_positive: true
+  require_validation_and_audit_net_expectancy_positive: true
+  require_validation_and_audit_profit_factor_min: 1.10
+  require_combined_later_cluster_bootstrap_ci_low_positive: true
+  no_threshold_search: true
+failure_action: do_not_build_runtime_v2
+

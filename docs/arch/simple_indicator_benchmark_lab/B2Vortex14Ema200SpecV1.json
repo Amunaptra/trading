@@ -1,0 +1,147 @@
+{
+  "cost_component_boundary": "commission, spread/slippage-impact and signed funding are kept as distinguishable components (research_lab/alpha_program_v1/cost_model_v2.py); spread is never charged on top of an already-executable fill price",
+  "cost_views_required": [
+    "gross",
+    "cost_model_v2_base",
+    "cost_model_v2_stress",
+    "legacy_26bp_round_trip",
+    "legacy_39bp_round_trip",
+    "break_even_round_trip_bps"
+  ],
+  "data_source": {
+    "funding_root": "data_lake/raw/binance_um/monthly/fundingRate/<SYMBOL>/<SYMBOL>-fundingRate-<YYYY-MM>.zip",
+    "kline_root": "data_lake/raw/binance_um/monthly/klines/<SYMBOL>/1h/<SYMBOL>-1h-<YYYY-MM>.zip",
+    "loader": "research_lab/alpha_program_v1/historical_dataset.py (load_monthly_1h, load_monthly_funding)",
+    "provenance": "official Binance USD-M futures monthly archives, same source as TrendV0"
+  },
+  "entry": {
+    "never_signal_bar_close": true,
+    "reference": "open of the 1h bar immediately after the decision bar"
+  },
+  "excluded_this_phase": [
+    "parameter_grid_search",
+    "post_outcome_symbol_exclusion",
+    "leverage_optimization",
+    "dca_averaging",
+    "trailing_stop",
+    "alternate_exit_rules",
+    "5m_or_1m_variant",
+    "other_timeframes"
+  ],
+  "exits": {
+    "forced_end_of_data_close": {
+      "exit_reason": "FORCED_END_OF_DATA_CLOSE",
+      "price_reference": "close of the last available bar"
+    },
+    "opposite_cross_exit": {
+      "execution": "schedules a full exit at the immediately following bar's open, executed before evaluating that following bar's intrabar high/low",
+      "exit_reason": "OPPOSITE_CROSS_EXIT",
+      "trigger": "an opposite-direction Vortex cross (exact mirror of the entry cross condition, independent of EMA200) detected on a closed bar while the campaign is open, on a bar where neither barrier (target/stop) has already closed the campaign"
+    },
+    "position_model": "single full-size exit per campaign; no partial take-profits",
+    "same_bar_target_vs_stop_rule": "ADVERSE_FIRST: if both the target and the protective stop are touched within the same bar, the full position exits at the protective stop and the target does not fill",
+    "stop": {
+      "exit_reason": "PROTECTIVE_STOP",
+      "fill_price_rule": "exact stop barrier price, not the bar's high/low extreme"
+    },
+    "target": {
+      "exit_reason": "TARGET",
+      "fill_price_rule": "exact target barrier price, not the bar's high/low extreme"
+    }
+  },
+  "indicator": {
+    "atr_period": 14,
+    "atr_semantics": "Wilder RMA: true_range.ewm(alpha=1/14, adjust=False, min_periods=14).mean(); causal",
+    "ema_filter_semantics": "pandas ewm(span=200, adjust=False).mean(); causal, no lookahead",
+    "ema_filter_span": 200,
+    "vortex_period": 14,
+    "vortex_semantics": {
+      "true_range": "TR_t = max(high_t - low_t, abs(high_t - close_{t-1}), abs(low_t - close_{t-1})); causal",
+      "vi_minus": "rolling 14-bar sum(VM-) / rolling 14-bar sum(TR), min_periods=14, causal",
+      "vi_plus": "rolling 14-bar sum(VM+) / rolling 14-bar sum(TR), min_periods=14, causal",
+      "vm_minus": "VM-_t = abs(low_t - high_{t-1}); causal",
+      "vm_plus": "VM+_t = abs(high_t - low_{t-1}); causal"
+    },
+    "warmup_bars": 600,
+    "warmup_rule": "discard signals until 3x ema_filter_span closed bars are available on that symbol"
+  },
+  "lab": "simple_indicator_benchmark_lab",
+  "notional_normalization": "1x notional; leverage excluded from all reported economic returns",
+  "outcomes_observed_before_seal": false,
+  "partitions": {
+    "development": {
+      "days": 328,
+      "end_exclusive": "2025-12-26T00:00:00+00:00",
+      "start_inclusive": "2025-02-01T00:00:00+00:00",
+      "state": "OPEN_FOR_DEVELOPMENT_ONLY"
+    },
+    "holdout": {
+      "days": 109,
+      "end_exclusive": "2026-08-01T00:00:00+00:00",
+      "start_inclusive": "2026-04-14T00:00:00+00:00",
+      "state": "UNTOUCHED_CLOSED"
+    },
+    "reused_from": {
+      "dataset_seal_payload_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+      "schema_version": "TrendV0DatasetSealV1",
+      "source": "docs/arch/alpha_program_v1/TrendV0DatasetSealResultV1.md"
+    },
+    "total_days": 546,
+    "validation": {
+      "days": 109,
+      "end_exclusive": "2026-04-14T00:00:00+00:00",
+      "start_inclusive": "2025-12-26T00:00:00+00:00",
+      "state": "CLOSED_UNTIL_EXPLICIT_LATER_ACTION"
+    }
+  },
+  "position": {
+    "new_signals_ignored_while_campaign_open": true,
+    "no_overlapping_campaign_same_symbol": true,
+    "one_campaign_per_symbol": true
+  },
+  "promotion_eligible": false,
+  "risk": {
+    "atr_stop_multiplier": 1.5,
+    "atr_target_multiplier": 2.25,
+    "stop_distance": "decision-bar ATR14 * 1.5, fixed at entry, never recalculated after entry",
+    "target_distance": "decision-bar ATR14 * 2.25 (= 1.5R), fixed at entry, never recalculated after entry"
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "SimpleIndicatorBenchmarkSpecV1",
+  "signal": {
+    "decision_bar": "the closed bar on which the cross-and-EMA200 condition first evaluates true",
+    "long": "on a closed bar, previous VI+ <= previous VI-, current VI+ > current VI- (a Vortex bullish cross), and close > EMA200",
+    "short": "on a closed bar, previous VI- <= previous VI+, current VI- > current VI+ (a Vortex bearish cross), and close < EMA200"
+  },
+  "spec_payload_sha256": "c516a9e1575a18df6d71557c41bb1141479f7e1409fd1215e68451214d2fb82d",
+  "status": "PREREGISTERED_NOT_YET_MEASURED",
+  "strategy_id": "simple_indicator_benchmark_vortex14_ema200_b2_v1",
+  "symmetry": "SHORT is the exact sign-mirrored image of LONG for signal, entry, exits, stop and target",
+  "timeframe": "1h_closed",
+  "universe": {
+    "label": "FIXED_CURRENT_ARCHIVE_CORE_10_NOT_SURVIVORSHIP_FREE",
+    "source": "research_lab/alpha_program_v1/acquire_official_funding.py::DEFAULT_SYMBOLS",
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ]
+  },
+  "variants": [
+    {
+      "eligibility_filter": "NONE",
+      "variant_id": "RAW"
+    },
+    {
+      "eligibility_filter": "decision bar's causal MarketContextV0.trendiness_state == 'TRENDING' (research_lab/alpha_program_v1/market_context_v0.py, unmodified)",
+      "variant_id": "TREND"
+    }
+  ]
+}

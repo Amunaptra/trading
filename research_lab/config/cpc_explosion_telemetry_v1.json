@@ -1,0 +1,91 @@
+{
+  "schema_version": "CPCExplosionTelemetryConfigV1",
+  "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+  "hypothesis_label": "EXPERIMENTAL_UNVALIDATED_OBSERVATION_HYPOTHESIS",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "note": "Every number below is an observational hypothesis, not a promoted trading rule. Changing weights/thresholds changes config_sha256 stamped on each observation; it never changes CPC eligibility.",
+  "cadence_ms": 300000,
+  "trigger_threshold": 0.70,
+  "track_min_score": 0.50,
+  "weights": {
+    "volume_acceleration": 0.30,
+    "price_impulse": 0.25,
+    "taker_flow_acceleration": 0.20,
+    "oi_acceleration": 0.15,
+    "compression_breakout": 0.10
+  },
+  "windows": {
+    "fetch_bars": 48,
+    "min_bars": 39,
+    "accel_bars": 3,
+    "baseline_bars": 36,
+    "atr_bars": 14,
+    "compression_bars": 12,
+    "rolling_hour_bars": 12
+  },
+  "ramps": {
+    "volume_ratio": {"lo": 1.5, "hi": 6.0},
+    "impulse_atr": {"lo": 1.0, "hi": 4.0},
+    "taker_accel": {"lo": 0.05, "hi": 0.40},
+    "oi_z": {"lo": 1.0, "hi": 5.0},
+    "compression_atr": {"full_at": 2.0, "zero_at": 5.0},
+    "breakout_atr": {"full_at": 1.0}
+  },
+  "floors": {
+    "baseline_quote_volume_per_bar": 1000.0,
+    "oi_scale": 0.001
+  },
+  "oi": {
+    "grid_ms": 300000,
+    "change_steps": 3,
+    "baseline_changes": 24,
+    "min_baseline_changes": 12,
+    "max_sample_age_ms": 900000,
+    "max_tail_bytes": 25165824,
+    "tail_files": 2
+  },
+  "liquidity_divergence": {
+    "normal_min_median_daily_quote_30d": 10000000.0,
+    "current_min_volume_score": 0.5,
+    "current_min_rolling_1h_quote": 2000000.0
+  },
+  "eligibility": {
+    "max_bbo_spread_bps": 20.0,
+    "max_hourly_context_age_ms": 7500000,
+    "max_exchange_info_age_ms": 604800000
+  },
+  "late_entry": {
+    "fresh_max_extension_atr": 1.0,
+    "fresh_max_run_up_60m_atr": 4.0,
+    "extended_max_extension_atr": 2.5,
+    "extended_max_run_up_60m_atr": 8.0
+  },
+  "forward": {
+    "horizons_ms": [300000, 900000, 3600000, 14400000],
+    "retest_tolerance_atr": 0.25,
+    "grace_ms": 1800000,
+    "max_pending_per_cycle": 120
+  },
+  "fetch": {
+    "workers": 32,
+    "pacing_seconds": 0.05,
+    "cycle_deadline_seconds": 150.0,
+    "max_requests_per_cycle": 700,
+    "timeout_seconds": 5.0,
+    "exchange_info_timeout_seconds": 15.0,
+    "exchange_info_attempts": 2,
+    "exchange_info_retry_seconds": 0.5,
+    "settle_ms": 10000,
+    "planned_universe": 560,
+    "assumed_latency_seconds": 5.0
+  },
+  "track": {
+    "max_per_cycle": 10
+  },
+  "read_model": {
+    "top_signals": 20,
+    "recent_observations": 40,
+    "max_reason_keys": 40
+  }
+}

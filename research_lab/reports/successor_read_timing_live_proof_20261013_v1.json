@@ -1,0 +1,33 @@
+{
+  "activation_verified": true,
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_read_timing_20261013T155953Z",
+  "captured_at_ms": 1791907461886,
+  "consumer_sha256": "47bafd47cfc86f61a43750522bc9987782a5afc035f758cf5650906e45abd338",
+  "consumer_started_at_ms": 1791907285476,
+  "current_exchange_protection_freshly_verified": false,
+  "current_reservations": [
+    {
+      "candidate_id": "af7c93d94288c66be5a7be9b32455a1b148f7e62f82dc530247288fdb6919eb7",
+      "recovery_failure": null,
+      "recovery_required": false,
+      "state": "FILLED",
+      "symbol": "BLURUSDT"
+    },
+    {
+      "candidate_id": "addfc0f79a81e109936cc18d19a78eb5041c6d42b4b1564b453922ddff500c6f",
+      "recovery_failure": null,
+      "recovery_required": false,
+      "state": "FILLED",
+      "symbol": "MOVRUSDT"
+    }
+  ],
+  "economic_cure": false,
+  "lifecycle_or_collector_restarted": false,
+  "natural_timing_evidence_observed": false,
+  "new_timed_attempt_samples": [],
+  "no_new_polling_service": true,
+  "no_order_policy_change": true,
+  "original_native_and_configs_unchanged": true,
+  "process_only_counters_reset_expected": true,
+  "state": "ACTIVE_DEMO"
+}

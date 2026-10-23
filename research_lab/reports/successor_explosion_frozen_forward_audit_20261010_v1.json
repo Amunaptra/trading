@@ -1,0 +1,3122 @@
+{
+  "hypotheses": 3097,
+  "terminal_outcomes": 3094,
+  "unresolved": 3,
+  "terminal_states": {
+    "OBSERVED_STOP_FIRST_AFTER_PREFIX": 2198,
+    "AMBIGUOUS_SAME_BAR": 18,
+    "OBSERVED_TARGET_FIRST_AFTER_PREFIX": 874,
+    "OBSERVED_NEITHER_THROUGH_LAST_FULL_BAR": 4
+  },
+  "as_of_retained_evidence": 1790866391487,
+  "source_hashes": {
+    "data_lake/research/cpc_explosion_target_path_v1/hypotheses/date=2026-09-26.jsonl": "394cdfa734c0f7ab57aa0117be3141ffc809cd4751c01a46154faf8cc8a76b6b",
+    "data_lake/research/cpc_explosion_target_path_v1/hypotheses/date=2026-09-27.jsonl": "71f2afbe6b481da4cbd8ff10d10040805ea0b491895cf28a708fc6e5d011dbcc",
+    "data_lake/research/cpc_explosion_target_path_v1/hypotheses/date=2026-09-28.jsonl": "2eb9886a3a2b72221a024ed03e1ac48b135ea179079bcf8e0e2a2db037ca7f33",
+    "data_lake/research/cpc_explosion_target_path_v1/hypotheses/date=2026-09-29.jsonl": "7f10ce6cb7d66084bcc33b60fa4dcc2902b39ecc121af7f3d34d26281df37acc",
+    "data_lake/research/cpc_explosion_target_path_v1/hypotheses/date=2026-09-30.jsonl": "00549a631958359fc9927a92766eca9795815a2e7bdfe45b719e39783bb706a0",
+    "data_lake/research/cpc_explosion_target_path_v1/hypotheses/date=2026-10-01.jsonl": "5ded7bed8c2a71198d87a3c453616a8bf2201d306d8e24618bb19851bdf39395",
+    "data_lake/research/cpc_explosion_target_path_v1/outcomes/date=2026-09-26.jsonl": "7950a6edb158131fda3863db3cd4eff851ffdbe63d2cc6bea6d509c5de009e51",
+    "data_lake/research/cpc_explosion_target_path_v1/outcomes/date=2026-09-27.jsonl": "0e9ec2f03af2c98a26bf1ff866ac362dee29365a1fe286c4aa81873f6a11c98d",
+    "data_lake/research/cpc_explosion_target_path_v1/outcomes/date=2026-09-28.jsonl": "462b1d430a2d2056d487a028ae059a15e9e144355759567c4cad1fafbf021835",
+    "data_lake/research/cpc_explosion_target_path_v1/outcomes/date=2026-09-29.jsonl": "d30500bf10c65b905dd57ecdffae91561b6c39bde211f8533f88f449ebdb3d25",
+    "data_lake/research/cpc_explosion_target_path_v1/outcomes/date=2026-09-30.jsonl": "05208fdee8d24d3d328ee419eec86f63a9c3821f8efb10f01516d4945032468a",
+    "data_lake/research/cpc_explosion_target_path_v1/outcomes/date=2026-10-01.jsonl": "3b3d1574dc7bc49b05760c29a064b8b35254c069116d0c970c1660b03de51c0d",
+    "research_lab/config/cpc_explosion_v2_experiments_v1.json": "4dd079973d4c4311152d0b424688c301648f6e7ef5438b195b0c2372be50654a"
+  },
+  "candidates": [
+    {
+      "schema_version": "CPCExplosionV2ExperimentLatestV1",
+      "runtime_authority": "NONE",
+      "execution_authority": "NONE",
+      "eligible_for_execution": false,
+      "research_only": true,
+      "additional_exchange_requests": 0,
+      "network_access": "NONE",
+      "new_bbo_requests": 0,
+      "new_kline_requests": 0,
+      "experiment_id": "v2_c0_baseline",
+      "config_sha256": "2c5a01ef1bdf226022fa9a023541479eef1d4405b610d13bc0c8866becd2696d",
+      "activation_cutoff_ms": 1790555639610,
+      "params": {
+        "minimum_risk_bps": 40.0,
+        "cost_stress_total_bps": 10.0
+      },
+      "selection_gates": {
+        "min_decision_boundaries": 150,
+        "min_forward_span_hours": 720,
+        "chronological_blocks": 6,
+        "max_negative_blocks": 1,
+        "bootstrap_resamples": 2000,
+        "bootstrap_confidence": 0.95
+      },
+      "updated_at_ms": 1790866391487,
+      "health_state": "HEALTHY",
+      "cohorts": {
+        "FORWARD_FROZEN": {
+          "FRESH": {
+            "all": {
+              "hypotheses": 273,
+              "decided": 270,
+              "target_first": 86,
+              "stop_first": 184,
+              "target_first_rate": 0.31851851851851853,
+              "target_first_rate_wilson95": [
+                0.26582423343582934,
+                0.37630446240869425
+              ],
+              "gross_expectancy_r": -0.044444444444444446,
+              "decision_boundaries": 214,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 105,
+                "cost_stress_expectancy_r": -0.1422757013124824,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 125,
+              "decided": 123,
+              "target_first": 42,
+              "stop_first": 81,
+              "target_first_rate": 0.34146341463414637,
+              "target_first_rate_wilson95": [
+                0.2636013620103963,
+                0.4289281913186044
+              ],
+              "gross_expectancy_r": 0.024390243902439025,
+              "decision_boundaries": 108,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 42,
+                "forward_span_hours": 82.58333333333333,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790560799999,
+                    "end_ms": 1790577299999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": 0.13698640106682944
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790582699999,
+                    "end_ms": 1790645399999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": 0.5454066136234322
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790645699999,
+                    "end_ms": 1790650499999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": -0.30302931509079567
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790662799999,
+                    "end_ms": 1790696399999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": 0.5175577281853484
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790714099999,
+                    "end_ms": 1790828399999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": -0.7498339100164382
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790835599999,
+                    "end_ms": 1790858099999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": -0.761392299729761
+                  }
+                ],
+                "negative_blocks": 3,
+                "cost_stress_expectancy_r": -0.10238413032689749,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.5415471795351803,
+                  0.3267892674853929
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 148,
+              "decided": 147,
+              "target_first": 44,
+              "stop_first": 103,
+              "target_first_rate": 0.29931972789115646,
+              "target_first_rate_wilson95": [
+                0.23116911876124063,
+                0.37769173115845195
+              ],
+              "gross_expectancy_r": -0.10204081632653061,
+              "decision_boundaries": 116,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 65,
+                "forward_span_hours": 85.25,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790555999999,
+                    "end_ms": 1790579999999,
+                    "boundaries": 10,
+                    "n": 11,
+                    "mean_r": 0.46707150574411993
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790584799999,
+                    "end_ms": 1790610899999,
+                    "boundaries": 11,
+                    "n": 11,
+                    "mean_r": 0.22824284982794005
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790630399999,
+                    "end_ms": 1790685599999,
+                    "boundaries": 11,
+                    "n": 12,
+                    "mean_r": -0.6663977335142385
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790694299999,
+                    "end_ms": 1790763899999,
+                    "boundaries": 11,
+                    "n": 11,
+                    "mean_r": -0.08100132907000962
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790765999999,
+                    "end_ms": 1790812499999,
+                    "boundaries": 11,
+                    "n": 19,
+                    "mean_r": -0.38363310861712735
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790814599999,
+                    "end_ms": 1790862899999,
+                    "boundaries": 11,
+                    "n": 11,
+                    "mean_r": -0.34706954595063805
+                  }
+                ],
+                "negative_blocks": 4,
+                "cost_stress_expectancy_r": -0.16461498106440997,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.5204599249988994,
+                  0.2382079332124785
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            }
+          },
+          "EXTENDED": {
+            "all": {
+              "hypotheses": 586,
+              "decided": 582,
+              "target_first": 170,
+              "stop_first": 412,
+              "target_first_rate": 0.2920962199312715,
+              "target_first_rate_wilson95": [
+                0.2566121883604151,
+                0.33030677007733555
+              ],
+              "gross_expectancy_r": -0.12371134020618557,
+              "decision_boundaries": 378,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 178,
+                "cost_stress_expectancy_r": -0.30746233442600773,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 301,
+              "decided": 298,
+              "target_first": 83,
+              "stop_first": 215,
+              "target_first_rate": 0.2785234899328859,
+              "target_first_rate_wilson95": [
+                0.23069277615275213,
+                0.3319915531778543
+              ],
+              "gross_expectancy_r": -0.1644295302013423,
+              "decision_boundaries": 222,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 95,
+                "forward_span_hours": 84.0,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790562599999,
+                    "end_ms": 1790610299999,
+                    "boundaries": 15,
+                    "n": 15,
+                    "mean_r": -0.5541152141636959
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790612399999,
+                    "end_ms": 1790656499999,
+                    "boundaries": 16,
+                    "n": 16,
+                    "mean_r": -0.6207147649260475
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790662499999,
+                    "end_ms": 1790730599999,
+                    "boundaries": 16,
+                    "n": 17,
+                    "mean_r": -0.3278339833470285
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790733899999,
+                    "end_ms": 1790762399999,
+                    "boundaries": 16,
+                    "n": 20,
+                    "mean_r": -0.30134155864713685
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790765699999,
+                    "end_ms": 1790821799999,
+                    "boundaries": 16,
+                    "n": 20,
+                    "mean_r": 0.022200586761561458
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790822099999,
+                    "end_ms": 1790864999999,
+                    "boundaries": 16,
+                    "n": 17,
+                    "mean_r": -0.6626710411700136
+                  }
+                ],
+                "negative_blocks": 5,
+                "cost_stress_expectancy_r": -0.38728161243593734,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.6303132010703127,
+                  -0.13447993914512732
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 285,
+              "decided": 284,
+              "target_first": 87,
+              "stop_first": 197,
+              "target_first_rate": 0.30633802816901406,
+              "target_first_rate_wilson95": [
+                0.25560669638132966,
+                0.36223848669036046
+              ],
+              "gross_expectancy_r": -0.08098591549295775,
+              "decision_boundaries": 182,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 90,
+                "forward_span_hours": 85.58333333333333,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790555999999,
+                    "end_ms": 1790568299999,
+                    "boundaries": 15,
+                    "n": 21,
+                    "mean_r": -0.3158513719809718
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790573999999,
+                    "end_ms": 1790605199999,
+                    "boundaries": 15,
+                    "n": 18,
+                    "mean_r": -0.02029746253981879
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790605799999,
+                    "end_ms": 1790647799999,
+                    "boundaries": 15,
+                    "n": 25,
+                    "mean_r": 0.02746421514914478
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790648999999,
+                    "end_ms": 1790700599999,
+                    "boundaries": 15,
+                    "n": 20,
+                    "mean_r": -0.4261478639162902
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790702399999,
+                    "end_ms": 1790795999999,
+                    "boundaries": 15,
+                    "n": 18,
+                    "mean_r": -0.03299412021192467
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790801399999,
+                    "end_ms": 1790864099999,
+                    "boundaries": 15,
+                    "n": 19,
+                    "mean_r": -0.7049178459881762
+                  }
+                ],
+                "negative_blocks": 5,
+                "cost_stress_expectancy_r": -0.23819767169011838,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.48948783701033705,
+                  0.022381824563789482
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            }
+          },
+          "MATURE": {
+            "all": {
+              "hypotheses": 1137,
+              "decided": 1127,
+              "target_first": 277,
+              "stop_first": 850,
+              "target_first_rate": 0.24578527062999111,
+              "target_first_rate_wilson95": [
+                0.2215398214494166,
+                0.2717578503590108
+              ],
+              "gross_expectancy_r": -0.2626441881100266,
+              "decision_boundaries": 500,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 281,
+                "cost_stress_expectancy_r": -0.47944586931710764,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 597,
+              "decided": 588,
+              "target_first": 148,
+              "stop_first": 440,
+              "target_first_rate": 0.25170068027210885,
+              "target_first_rate_wilson95": [
+                0.2183108559181366,
+                0.2883137719309491
+              ],
+              "gross_expectancy_r": -0.24489795918367346,
+              "decision_boundaries": 334,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 177,
+                "cost_stress_expectancy_r": -0.43360564919506694,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 540,
+              "decided": 539,
+              "target_first": 129,
+              "stop_first": 410,
+              "target_first_rate": 0.23933209647495363,
+              "target_first_rate_wilson95": [
+                0.2052363763025325,
+                0.27711708908962157
+              ],
+              "gross_expectancy_r": -0.2820037105751391,
+              "decision_boundaries": 195,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 111,
+                "cost_stress_expectancy_r": -0.5274899461757849,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          }
+        },
+        "HISTORICAL_DIAGNOSTIC": {
+          "FRESH": {
+            "all": {
+              "hypotheses": 146,
+              "decided": 145,
+              "target_first": 58,
+              "stop_first": 87,
+              "target_first_rate": 0.4,
+              "target_first_rate_wilson95": [
+                0.3238355156466203,
+                0.4813262972664363
+              ],
+              "gross_expectancy_r": 0.2,
+              "decision_boundaries": 100,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 39,
+                "cost_stress_expectancy_r": -0.3694396814980609,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 62,
+              "decided": 62,
+              "target_first": 23,
+              "stop_first": 39,
+              "target_first_rate": 0.3709677419354839,
+              "target_first_rate_wilson95": [
+                0.26157165984141106,
+                0.4954203587653947
+              ],
+              "gross_expectancy_r": 0.11290322580645161,
+              "decision_boundaries": 48,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 14,
+                "cost_stress_expectancy_r": -0.6220123597500419,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 84,
+              "decided": 83,
+              "target_first": 35,
+              "stop_first": 48,
+              "target_first_rate": 0.42168674698795183,
+              "target_first_rate_wilson95": [
+                0.32123014901825364,
+                0.5290717669497665
+              ],
+              "gross_expectancy_r": 0.26506024096385544,
+              "decision_boundaries": 56,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 26,
+                "cost_stress_expectancy_r": -0.23008923832455425,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          },
+          "EXTENDED": {
+            "all": {
+              "hypotheses": 318,
+              "decided": 318,
+              "target_first": 110,
+              "stop_first": 208,
+              "target_first_rate": 0.34591194968553457,
+              "target_first_rate_wilson95": [
+                0.2957515491997817,
+                0.3997507010103187
+              ],
+              "gross_expectancy_r": 0.03773584905660377,
+              "decision_boundaries": 174,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 65,
+                "cost_stress_expectancy_r": 0.05980607951302889,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 164,
+              "decided": 164,
+              "target_first": 58,
+              "stop_first": 106,
+              "target_first_rate": 0.35365853658536583,
+              "target_first_rate_wilson95": [
+                0.2845998945251093,
+                0.42941593721716204
+              ],
+              "gross_expectancy_r": 0.06097560975609756,
+              "decision_boundaries": 121,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 49,
+                "cost_stress_expectancy_r": 0.11758569274508718,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 154,
+              "decided": 154,
+              "target_first": 52,
+              "stop_first": 102,
+              "target_first_rate": 0.33766233766233766,
+              "target_first_rate_wilson95": [
+                0.2677309182760858,
+                0.4154955269584369
+              ],
+              "gross_expectancy_r": 0.012987012987012988,
+              "decision_boundaries": 79,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 18,
+                "cost_stress_expectancy_r": -0.10136863108166,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          },
+          "MATURE": {
+            "all": {
+              "hypotheses": 555,
+              "decided": 549,
+              "target_first": 157,
+              "stop_first": 392,
+              "target_first_rate": 0.2859744990892532,
+              "target_first_rate_wilson95": [
+                0.24976469362856424,
+                0.32515864786377724
+              ],
+              "gross_expectancy_r": -0.14207650273224043,
+              "decision_boundaries": 211,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 79,
+                "cost_stress_expectancy_r": -0.22664216991514488,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 247,
+              "decided": 242,
+              "target_first": 75,
+              "stop_first": 167,
+              "target_first_rate": 0.30991735537190085,
+              "target_first_rate_wilson95": [
+                0.25500247748437166,
+                0.3707726035726411
+              ],
+              "gross_expectancy_r": -0.07024793388429752,
+              "decision_boundaries": 149,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 58,
+                "cost_stress_expectancy_r": -0.09514678195699466,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 308,
+              "decided": 307,
+              "target_first": 82,
+              "stop_first": 225,
+              "target_first_rate": 0.2671009771986971,
+              "target_first_rate_wilson95": [
+                0.22070940998424937,
+                0.3192489966500208
+              ],
+              "gross_expectancy_r": -0.1986970684039088,
+              "decision_boundaries": 91,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 22,
+                "cost_stress_expectancy_r": -0.5066000926647551,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "CPCExplosionV2ExperimentLatestV1",
+      "runtime_authority": "NONE",
+      "execution_authority": "NONE",
+      "eligible_for_execution": false,
+      "research_only": true,
+      "additional_exchange_requests": 0,
+      "network_access": "NONE",
+      "new_bbo_requests": 0,
+      "new_kline_requests": 0,
+      "experiment_id": "v2_c1_risk_floor_50",
+      "config_sha256": "74e9b97120e68b78a21678f68e9f74aeb5fe3b0992980681f10d8510967f5de3",
+      "activation_cutoff_ms": 1790578505604,
+      "params": {
+        "minimum_risk_bps": 50.0,
+        "cost_stress_total_bps": 10.0
+      },
+      "selection_gates": {
+        "min_decision_boundaries": 150,
+        "min_forward_span_hours": 720,
+        "chronological_blocks": 6,
+        "max_negative_blocks": 1,
+        "bootstrap_resamples": 2000,
+        "bootstrap_confidence": 0.95
+      },
+      "updated_at_ms": 1790866391487,
+      "health_state": "HEALTHY",
+      "cohorts": {
+        "FORWARD_FROZEN": {
+          "FRESH": {
+            "all": {
+              "hypotheses": 253,
+              "decided": 250,
+              "target_first": 78,
+              "stop_first": 172,
+              "target_first_rate": 0.312,
+              "target_first_rate_wilson95": [
+                0.25777888902447976,
+                0.3719112315858073
+              ],
+              "gross_expectancy_r": -0.064,
+              "decision_boundaries": 197,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 59,
+                "cost_stress_expectancy_r": 0.01529900013055889,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 118,
+              "decided": 116,
+              "target_first": 39,
+              "stop_first": 77,
+              "target_first_rate": 0.33620689655172414,
+              "target_first_rate_wilson95": [
+                0.25671507566401175,
+                0.42619933163759405
+              ],
+              "gross_expectancy_r": 0.008620689655172414,
+              "decision_boundaries": 101,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 20,
+                "forward_span_hours": 76.41666666666667,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790582999999,
+                    "end_ms": 1790610299999,
+                    "boundaries": 3,
+                    "n": 3,
+                    "mean_r": 0.8521782550272561
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790619299999,
+                    "end_ms": 1790646299999,
+                    "boundaries": 3,
+                    "n": 3,
+                    "mean_r": -0.15325356498002055
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790646899999,
+                    "end_ms": 1790649599999,
+                    "boundaries": 4,
+                    "n": 4,
+                    "mean_r": -0.38721865528417676
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790650499999,
+                    "end_ms": 1790690099999,
+                    "boundaries": 3,
+                    "n": 3,
+                    "mean_r": 0.8571106360149434
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790729399999,
+                    "end_ms": 1790828399999,
+                    "boundaries": 3,
+                    "n": 3,
+                    "mean_r": -0.11788794090763055
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790837699999,
+                    "end_ms": 1790858099999,
+                    "boundaries": 4,
+                    "n": 4,
+                    "mean_r": -0.4167331151491737
+                  }
+                ],
+                "negative_blocks": 4,
+                "cost_stress_expectancy_r": 0.05493175368651217,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.5535674930178954,
+                  0.6624503162585144
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 135,
+              "decided": 134,
+              "target_first": 39,
+              "stop_first": 95,
+              "target_first_rate": 0.291044776119403,
+              "target_first_rate_wilson95": [
+                0.22081369559742847,
+                0.3729224670991266
+              ],
+              "gross_expectancy_r": -0.12686567164179105,
+              "decision_boundaries": 106,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 40,
+                "forward_span_hours": 78.58333333333333,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790579999999,
+                    "end_ms": 1790600999999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": 0.8516739076170691
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790603999999,
+                    "end_ms": 1790649299999,
+                    "boundaries": 7,
+                    "n": 8,
+                    "mean_r": 0.0033838576628091865
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790650499999,
+                    "end_ms": 1790698799999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": -0.6957020635493182
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790699699999,
+                    "end_ms": 1790768399999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": 0.8504555169459502
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790772599999,
+                    "end_ms": 1790814599999,
+                    "boundaries": 7,
+                    "n": 11,
+                    "mean_r": -0.5959952251280726
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790835299999,
+                    "end_ms": 1790862899999,
+                    "boundaries": 7,
+                    "n": 7,
+                    "mean_r": 0.15454492104707418
+                  }
+                ],
+                "negative_blocks": 2,
+                "cost_stress_expectancy_r": -0.0023155570054203484,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.44007333599784093,
+                  0.4822357105476419
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            }
+          },
+          "EXTENDED": {
+            "all": {
+              "hypotheses": 550,
+              "decided": 546,
+              "target_first": 159,
+              "stop_first": 387,
+              "target_first_rate": 0.29120879120879123,
+              "target_first_rate_wilson95": [
+                0.25466511591492746,
+                0.33066989958387305
+              ],
+              "gross_expectancy_r": -0.12637362637362637,
+              "decision_boundaries": 355,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 97,
+                "cost_stress_expectancy_r": -0.4027217748434726,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 296,
+              "decided": 293,
+              "target_first": 81,
+              "stop_first": 212,
+              "target_first_rate": 0.2764505119453925,
+              "target_first_rate_wilson95": [
+                0.22838347211714433,
+                0.33030351008391673
+              ],
+              "gross_expectancy_r": -0.17064846416382254,
+              "decision_boundaries": 217,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 51,
+                "forward_span_hours": 76.58333333333333,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790589299999,
+                    "end_ms": 1790610299999,
+                    "boundaries": 8,
+                    "n": 8,
+                    "mean_r": -0.36709377250411646
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790612399999,
+                    "end_ms": 1790651699999,
+                    "boundaries": 9,
+                    "n": 9,
+                    "mean_r": -0.16426744361661783
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790654699999,
+                    "end_ms": 1790733899999,
+                    "boundaries": 8,
+                    "n": 8,
+                    "mean_r": -0.7799161178898326
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790742299999,
+                    "end_ms": 1790777399999,
+                    "boundaries": 9,
+                    "n": 11,
+                    "mean_r": -0.07783654516714701
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790779199999,
+                    "end_ms": 1790819999999,
+                    "boundaries": 8,
+                    "n": 9,
+                    "mean_r": -0.1566608653601027
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790821799999,
+                    "end_ms": 1790864999999,
+                    "boundaries": 9,
+                    "n": 9,
+                    "mean_r": -1.1461276404437666
+                  }
+                ],
+                "negative_blocks": 6,
+                "cost_stress_expectancy_r": -0.4302923086069369,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.7633975246489243,
+                  -0.058563725917089714
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 254,
+              "decided": 253,
+              "target_first": 78,
+              "stop_first": 175,
+              "target_first_rate": 0.308300395256917,
+              "target_first_rate_wilson95": [
+                0.25461916200394524,
+                0.3677159530301212
+              ],
+              "gross_expectancy_r": -0.07509881422924901,
+              "decision_boundaries": 164,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 49,
+                "forward_span_hours": 79.0,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790579699999,
+                    "end_ms": 1790605199999,
+                    "boundaries": 8,
+                    "n": 9,
+                    "mean_r": 0.17482884311215074
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790605799999,
+                    "end_ms": 1790644799999,
+                    "boundaries": 8,
+                    "n": 13,
+                    "mean_r": 0.23441824852902385
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790645399999,
+                    "end_ms": 1790672099999,
+                    "boundaries": 8,
+                    "n": 9,
+                    "mean_r": -0.4787589714816512
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790672999999,
+                    "end_ms": 1790702399999,
+                    "boundaries": 8,
+                    "n": 9,
+                    "mean_r": -1.1617771659838192
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790721299999,
+                    "end_ms": 1790802599999,
+                    "boundaries": 8,
+                    "n": 9,
+                    "mean_r": -0.50301881691886
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790812199999,
+                    "end_ms": 1790864099999,
+                    "boundaries": 9,
+                    "n": 9,
+                    "mean_r": -0.7997729274580032
+                  }
+                ],
+                "negative_blocks": 4,
+                "cost_stress_expectancy_r": -0.3770526572016265,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.7145320816417363,
+                  -0.03367696006353232
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            }
+          },
+          "MATURE": {
+            "all": {
+              "hypotheses": 1057,
+              "decided": 1047,
+              "target_first": 261,
+              "stop_first": 786,
+              "target_first_rate": 0.2492836676217765,
+              "target_first_rate_wilson95": [
+                0.2240285550309432,
+                0.2763718187902602
+              ],
+              "gross_expectancy_r": -0.2521489971346705,
+              "decision_boundaries": 470,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 174,
+                "cost_stress_expectancy_r": -0.41915481460592724,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 588,
+              "decided": 579,
+              "target_first": 146,
+              "stop_first": 433,
+              "target_first_rate": 0.25215889464594127,
+              "target_first_rate_wilson95": [
+                0.21850006085041182,
+                0.2890847280204619
+              ],
+              "gross_expectancy_r": -0.24352331606217617,
+              "decision_boundaries": 325,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 116,
+                "cost_stress_expectancy_r": -0.36648963235967524,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 469,
+              "decided": 468,
+              "target_first": 115,
+              "stop_first": 353,
+              "target_first_rate": 0.24572649572649571,
+              "target_first_rate_wilson95": [
+                0.20889604361296296,
+                0.28669724190533413
+              ],
+              "gross_expectancy_r": -0.26282051282051283,
+              "decision_boundaries": 173,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 62,
+                "cost_stress_expectancy_r": -0.5007216212556101,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          }
+        },
+        "HISTORICAL_DIAGNOSTIC": {
+          "FRESH": {
+            "all": {
+              "hypotheses": 166,
+              "decided": 165,
+              "target_first": 66,
+              "stop_first": 99,
+              "target_first_rate": 0.4,
+              "target_first_rate_wilson95": [
+                0.3283453206340665,
+                0.47620505324628915
+              ],
+              "gross_expectancy_r": 0.2,
+              "decision_boundaries": 117,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 39,
+                "cost_stress_expectancy_r": -0.28355116631127475,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 69,
+              "decided": 69,
+              "target_first": 26,
+              "stop_first": 43,
+              "target_first_rate": 0.37681159420289856,
+              "target_first_rate_wilson95": [
+                0.27183529027019365,
+                0.4947811356604423
+              ],
+              "gross_expectancy_r": 0.13043478260869565,
+              "decision_boundaries": 55,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 13,
+                "cost_stress_expectancy_r": -0.5005609592036522,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 97,
+              "decided": 96,
+              "target_first": 40,
+              "stop_first": 56,
+              "target_first_rate": 0.4166666666666667,
+              "target_first_rate_wilson95": [
+                0.32311561071330697,
+                0.5166303205963058
+              ],
+              "gross_expectancy_r": 0.25,
+              "decision_boundaries": 66,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 27,
+                "cost_stress_expectancy_r": -0.175046269865086,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          },
+          "EXTENDED": {
+            "all": {
+              "hypotheses": 354,
+              "decided": 354,
+              "target_first": 121,
+              "stop_first": 233,
+              "target_first_rate": 0.3418079096045198,
+              "target_first_rate_wilson95": [
+                0.2943328228989611,
+                0.3926794076874325
+              ],
+              "gross_expectancy_r": 0.025423728813559324,
+              "decision_boundaries": 197,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 49,
+                "cost_stress_expectancy_r": 0.15164341562331995,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 169,
+              "decided": 169,
+              "target_first": 60,
+              "stop_first": 109,
+              "target_first_rate": 0.35502958579881655,
+              "target_first_rate_wilson95": [
+                0.28683999540488736,
+                0.42966320738957275
+              ],
+              "gross_expectancy_r": 0.0650887573964497,
+              "decision_boundaries": 126,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 30,
+                "cost_stress_expectancy_r": 0.2987868473045909,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 185,
+              "decided": 185,
+              "target_first": 61,
+              "stop_first": 124,
+              "target_first_rate": 0.32972972972972975,
+              "target_first_rate_wilson95": [
+                0.2660532852951154,
+                0.40033353254969495
+              ],
+              "gross_expectancy_r": -0.010810810810810811,
+              "decision_boundaries": 97,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 20,
+                "cost_stress_expectancy_r": -0.03841685029832171,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          },
+          "MATURE": {
+            "all": {
+              "hypotheses": 635,
+              "decided": 629,
+              "target_first": 173,
+              "stop_first": 456,
+              "target_first_rate": 0.27503974562798095,
+              "target_first_rate_wilson95": [
+                0.24158842221387172,
+                0.31122216556371624
+              ],
+              "gross_expectancy_r": -0.17488076311605724,
+              "decision_boundaries": 241,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 72,
+                "cost_stress_expectancy_r": -0.1982253687110471,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 256,
+              "decided": 251,
+              "target_first": 77,
+              "stop_first": 174,
+              "target_first_rate": 0.30677290836653387,
+              "target_first_rate_wilson95": [
+                0.2529921020910772,
+                0.3663790926553437
+              ],
+              "gross_expectancy_r": -0.0796812749003984,
+              "decision_boundaries": 158,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 41,
+                "cost_stress_expectancy_r": -0.07936322949621226,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 379,
+              "decided": 378,
+              "target_first": 96,
+              "stop_first": 282,
+              "target_first_rate": 0.25396825396825395,
+              "target_first_rate_wilson95": [
+                0.2127141991814271,
+                0.3001726398369041
+              ],
+              "gross_expectancy_r": -0.23809523809523808,
+              "decision_boundaries": 113,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 32,
+                "cost_stress_expectancy_r": -0.3067516697332876,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "schema_version": "CPCExplosionV2ExperimentLatestV1",
+      "runtime_authority": "NONE",
+      "execution_authority": "NONE",
+      "eligible_for_execution": false,
+      "research_only": true,
+      "additional_exchange_requests": 0,
+      "network_access": "NONE",
+      "new_bbo_requests": 0,
+      "new_kline_requests": 0,
+      "experiment_id": "v2_c2_cost_stress_15",
+      "config_sha256": "e41c5a1859eaa7d1ac9679aaa984ba29da41e518e92026618bf4d1cfaf6554b6",
+      "activation_cutoff_ms": 1790578505604,
+      "params": {
+        "minimum_risk_bps": 40.0,
+        "cost_stress_total_bps": 15.0
+      },
+      "selection_gates": {
+        "min_decision_boundaries": 150,
+        "min_forward_span_hours": 720,
+        "chronological_blocks": 6,
+        "max_negative_blocks": 1,
+        "bootstrap_resamples": 2000,
+        "bootstrap_confidence": 0.95
+      },
+      "updated_at_ms": 1790866391487,
+      "health_state": "HEALTHY",
+      "cohorts": {
+        "FORWARD_FROZEN": {
+          "FRESH": {
+            "all": {
+              "hypotheses": 253,
+              "decided": 250,
+              "target_first": 78,
+              "stop_first": 172,
+              "target_first_rate": 0.312,
+              "target_first_rate_wilson95": [
+                0.25777888902447976,
+                0.3719112315858073
+              ],
+              "gross_expectancy_r": -0.064,
+              "decision_boundaries": 197,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 89,
+                "cost_stress_expectancy_r": -0.29372997978786103,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 118,
+              "decided": 116,
+              "target_first": 39,
+              "stop_first": 77,
+              "target_first_rate": 0.33620689655172414,
+              "target_first_rate_wilson95": [
+                0.25671507566401175,
+                0.42619933163759405
+              ],
+              "gross_expectancy_r": 0.008620689655172414,
+              "decision_boundaries": 101,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 35,
+                "forward_span_hours": 76.5,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790582699999,
+                    "end_ms": 1790610299999,
+                    "boundaries": 5,
+                    "n": 5,
+                    "mean_r": 0.5307855681656062
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790619299999,
+                    "end_ms": 1790647199999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": -0.7491666737861467
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790647799999,
+                    "end_ms": 1790680199999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": 1.2408398115754038
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790680499999,
+                    "end_ms": 1790729399999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": -0.2785076523955204
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790747099999,
+                    "end_ms": 1790835599999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": -1.2744171270779912
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790837699999,
+                    "end_ms": 1790858099999,
+                    "boundaries": 6,
+                    "n": 6,
+                    "mean_r": -0.7791625687531258
+                  }
+                ],
+                "negative_blocks": 4,
+                "cost_stress_expectancy_r": -0.23967306919417858,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.7404201491180067,
+                  0.26063749739989134
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 135,
+              "decided": 134,
+              "target_first": 39,
+              "stop_first": 95,
+              "target_first_rate": 0.291044776119403,
+              "target_first_rate_wilson95": [
+                0.22081369559742847,
+                0.3729224670991266
+              ],
+              "gross_expectancy_r": -0.12686567164179105,
+              "decision_boundaries": 106,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 56,
+                "forward_span_hours": 78.58333333333333,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790579999999,
+                    "end_ms": 1790604299999,
+                    "boundaries": 9,
+                    "n": 9,
+                    "mean_r": 0.43948482070064354
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790606999999,
+                    "end_ms": 1790654399999,
+                    "boundaries": 9,
+                    "n": 10,
+                    "mean_r": -0.3280155742153045
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790660399999,
+                    "end_ms": 1790732099999,
+                    "boundaries": 10,
+                    "n": 10,
+                    "mean_r": -0.6285359137028744
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790746499999,
+                    "end_ms": 1790772599999,
+                    "boundaries": 9,
+                    "n": 9,
+                    "mean_r": 0.07195731404276298
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790774099999,
+                    "end_ms": 1790814599999,
+                    "boundaries": 9,
+                    "n": 17,
+                    "mean_r": -0.7407961858877042
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790831099999,
+                    "end_ms": 1790862899999,
+                    "boundaries": 10,
+                    "n": 10,
+                    "mean_r": -0.3428369730407751
+                  }
+                ],
+                "negative_blocks": 4,
+                "cost_stress_expectancy_r": -0.3228375470306131,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.7081699682699101,
+                  0.1356250382909694
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            }
+          },
+          "EXTENDED": {
+            "all": {
+              "hypotheses": 550,
+              "decided": 546,
+              "target_first": 159,
+              "stop_first": 387,
+              "target_first_rate": 0.29120879120879123,
+              "target_first_rate_wilson95": [
+                0.25466511591492746,
+                0.33066989958387305
+              ],
+              "gross_expectancy_r": -0.12637362637362637,
+              "decision_boundaries": 355,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 159,
+                "cost_stress_expectancy_r": -0.39677692422970534,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 296,
+              "decided": 293,
+              "target_first": 81,
+              "stop_first": 212,
+              "target_first_rate": 0.2764505119453925,
+              "target_first_rate_wilson95": [
+                0.22838347211714433,
+                0.33030351008391673
+              ],
+              "gross_expectancy_r": -0.17064846416382254,
+              "decision_boundaries": 217,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 92,
+                "forward_span_hours": 77.16666666666667,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790587199999,
+                    "end_ms": 1790613299999,
+                    "boundaries": 15,
+                    "n": 15,
+                    "mean_r": -0.8265034418804063
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790616299999,
+                    "end_ms": 1790662799999,
+                    "boundaries": 15,
+                    "n": 15,
+                    "mean_r": -0.6834779108326574
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790663699999,
+                    "end_ms": 1790734499999,
+                    "boundaries": 16,
+                    "n": 17,
+                    "mean_r": -0.43990698472612744
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790738399999,
+                    "end_ms": 1790765699999,
+                    "boundaries": 15,
+                    "n": 19,
+                    "mean_r": -0.19833446523230977
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790771699999,
+                    "end_ms": 1790821799999,
+                    "boundaries": 15,
+                    "n": 19,
+                    "mean_r": -0.15578594169487706
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790822099999,
+                    "end_ms": 1790864999999,
+                    "boundaries": 16,
+                    "n": 17,
+                    "mean_r": -0.7587124441079616
+                  }
+                ],
+                "negative_blocks": 6,
+                "cost_stress_expectancy_r": -0.48778959129894134,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.7513394498823639,
+                  -0.2222659838261652
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 254,
+              "decided": 253,
+              "target_first": 78,
+              "stop_first": 175,
+              "target_first_rate": 0.308300395256917,
+              "target_first_rate_wilson95": [
+                0.25461916200394524,
+                0.3677159530301212
+              ],
+              "gross_expectancy_r": -0.07509881422924901,
+              "decision_boundaries": 164,
+              "gates": {
+                "eligibility": "CANDIDATE_ELIGIBLE",
+                "cost_ready_decision_boundaries": 74,
+                "forward_span_hours": 79.0,
+                "chronological_blocks": [
+                  {
+                    "block": 1,
+                    "start_ms": 1790579699999,
+                    "end_ms": 1790604299999,
+                    "boundaries": 12,
+                    "n": 15,
+                    "mean_r": -0.2807571879877477
+                  },
+                  {
+                    "block": 2,
+                    "start_ms": 1790604599999,
+                    "end_ms": 1790644499999,
+                    "boundaries": 12,
+                    "n": 16,
+                    "mean_r": 0.6272871952880695
+                  },
+                  {
+                    "block": 3,
+                    "start_ms": 1790644799999,
+                    "end_ms": 1790689499999,
+                    "boundaries": 13,
+                    "n": 19,
+                    "mean_r": -0.7794115599009729
+                  },
+                  {
+                    "block": 4,
+                    "start_ms": 1790694299999,
+                    "end_ms": 1790729099999,
+                    "boundaries": 12,
+                    "n": 17,
+                    "mean_r": -0.22884534406719886
+                  },
+                  {
+                    "block": 5,
+                    "start_ms": 1790738999999,
+                    "end_ms": 1790802599999,
+                    "boundaries": 12,
+                    "n": 15,
+                    "mean_r": -0.11088151569364128
+                  },
+                  {
+                    "block": 6,
+                    "start_ms": 1790812199999,
+                    "end_ms": 1790864099999,
+                    "boundaries": 13,
+                    "n": 17,
+                    "mean_r": -0.9094380905768334
+                  }
+                ],
+                "negative_blocks": 5,
+                "cost_stress_expectancy_r": -0.3030062975523107,
+                "cost_stress_cluster_bootstrap95": [
+                  -0.5560104377940257,
+                  -0.012751591336314684
+                ],
+                "passes_gates": false,
+                "reasons": [
+                  "insufficient_decision_boundaries",
+                  "insufficient_forward_span",
+                  "too_many_negative_blocks",
+                  "bootstrap_ci_not_above_zero"
+                ]
+              }
+            }
+          },
+          "MATURE": {
+            "all": {
+              "hypotheses": 1057,
+              "decided": 1047,
+              "target_first": 261,
+              "stop_first": 786,
+              "target_first_rate": 0.2492836676217765,
+              "target_first_rate_wilson95": [
+                0.2240285550309432,
+                0.2763718187902602
+              ],
+              "gross_expectancy_r": -0.2521489971346705,
+              "decision_boundaries": 470,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 255,
+                "cost_stress_expectancy_r": -0.5505008653470306,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 588,
+              "decided": 579,
+              "target_first": 146,
+              "stop_first": 433,
+              "target_first_rate": 0.25215889464594127,
+              "target_first_rate_wilson95": [
+                0.21850006085041182,
+                0.2890847280204619
+              ],
+              "gross_expectancy_r": -0.24352331606217617,
+              "decision_boundaries": 325,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 169,
+                "cost_stress_expectancy_r": -0.5241780167697079,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 469,
+              "decided": 468,
+              "target_first": 115,
+              "stop_first": 353,
+              "target_first_rate": 0.24572649572649571,
+              "target_first_rate_wilson95": [
+                0.20889604361296296,
+                0.28669724190533413
+              ],
+              "gross_expectancy_r": -0.26282051282051283,
+              "decision_boundaries": 173,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 92,
+                "cost_stress_expectancy_r": -0.5854869299118264,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          }
+        },
+        "HISTORICAL_DIAGNOSTIC": {
+          "FRESH": {
+            "all": {
+              "hypotheses": 166,
+              "decided": 165,
+              "target_first": 66,
+              "stop_first": 99,
+              "target_first_rate": 0.4,
+              "target_first_rate_wilson95": [
+                0.3283453206340665,
+                0.47620505324628915
+              ],
+              "gross_expectancy_r": 0.2,
+              "decision_boundaries": 117,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 55,
+                "cost_stress_expectancy_r": -0.2827994532689302,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 69,
+              "decided": 69,
+              "target_first": 26,
+              "stop_first": 43,
+              "target_first_rate": 0.37681159420289856,
+              "target_first_rate_wilson95": [
+                0.27183529027019365,
+                0.4947811356604423
+              ],
+              "gross_expectancy_r": 0.13043478260869565,
+              "decision_boundaries": 55,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 21,
+                "cost_stress_expectancy_r": -0.47782345316518676,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 97,
+              "decided": 96,
+              "target_first": 40,
+              "stop_first": 56,
+              "target_first_rate": 0.4166666666666667,
+              "target_first_rate_wilson95": [
+                0.32311561071330697,
+                0.5166303205963058
+              ],
+              "gross_expectancy_r": 0.25,
+              "decision_boundaries": 66,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 35,
+                "cost_stress_expectancy_r": -0.16778529948395837,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          },
+          "EXTENDED": {
+            "all": {
+              "hypotheses": 354,
+              "decided": 354,
+              "target_first": 121,
+              "stop_first": 233,
+              "target_first_rate": 0.3418079096045198,
+              "target_first_rate_wilson95": [
+                0.2943328228989611,
+                0.3926794076874325
+              ],
+              "gross_expectancy_r": 0.025423728813559324,
+              "decision_boundaries": 197,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 84,
+                "cost_stress_expectancy_r": -0.13421147435916211,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 169,
+              "decided": 169,
+              "target_first": 60,
+              "stop_first": 109,
+              "target_first_rate": 0.35502958579881655,
+              "target_first_rate_wilson95": [
+                0.28683999540488736,
+                0.42966320738957275
+              ],
+              "gross_expectancy_r": 0.0650887573964497,
+              "decision_boundaries": 126,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 52,
+                "cost_stress_expectancy_r": 0.010816909411898492,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 185,
+              "decided": 185,
+              "target_first": 61,
+              "stop_first": 124,
+              "target_first_rate": 0.32972972972972975,
+              "target_first_rate_wilson95": [
+                0.2660532852951154,
+                0.40033353254969495
+              ],
+              "gross_expectancy_r": -0.010810810810810811,
+              "decision_boundaries": 97,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 34,
+                "cost_stress_expectancy_r": -0.33229902292451313,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          },
+          "MATURE": {
+            "all": {
+              "hypotheses": 635,
+              "decided": 629,
+              "target_first": 173,
+              "stop_first": 456,
+              "target_first_rate": 0.27503974562798095,
+              "target_first_rate_wilson95": [
+                0.24158842221387172,
+                0.31122216556371624
+              ],
+              "gross_expectancy_r": -0.17488076311605724,
+              "decision_boundaries": 241,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 105,
+                "cost_stress_expectancy_r": -0.4629550178617946,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "long": {
+              "hypotheses": 256,
+              "decided": 251,
+              "target_first": 77,
+              "stop_first": 174,
+              "target_first_rate": 0.30677290836653387,
+              "target_first_rate_wilson95": [
+                0.2529921020910772,
+                0.3663790926553437
+              ],
+              "gross_expectancy_r": -0.0796812749003984,
+              "decision_boundaries": 158,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 66,
+                "cost_stress_expectancy_r": -0.2179891240390638,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            },
+            "short": {
+              "hypotheses": 379,
+              "decided": 378,
+              "target_first": 96,
+              "stop_first": 282,
+              "target_first_rate": 0.25396825396825395,
+              "target_first_rate_wilson95": [
+                0.2127141991814271,
+                0.3001726398369041
+              ],
+              "gross_expectancy_r": -0.23809523809523808,
+              "decision_boundaries": 113,
+              "gates": {
+                "eligibility": "DIAGNOSTIC_ONLY",
+                "cost_ready_decision_boundaries": 41,
+                "cost_stress_expectancy_r": -0.6867510196257709,
+                "passes_gates": false,
+                "reasons": [
+                  "pooled_or_control_never_eligible"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "summary": [
+    {
+      "experiment": "v2_c0_baseline",
+      "role": "FRESH",
+      "side": "long",
+      "all_decided": 123,
+      "all_gross_r": 0.024390243902439025,
+      "cost_ready_n": 42,
+      "cost_ready_gross_r": 0.07142857142857142,
+      "cost_ready_stress_r": -0.10238413032689749,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 42,
+        "forward_span_hours": 82.58333333333333,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790560799999,
+            "end_ms": 1790577299999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": 0.13698640106682944
+          },
+          {
+            "block": 2,
+            "start_ms": 1790582699999,
+            "end_ms": 1790645399999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": 0.5454066136234322
+          },
+          {
+            "block": 3,
+            "start_ms": 1790645699999,
+            "end_ms": 1790650499999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": -0.30302931509079567
+          },
+          {
+            "block": 4,
+            "start_ms": 1790662799999,
+            "end_ms": 1790696399999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": 0.5175577281853484
+          },
+          {
+            "block": 5,
+            "start_ms": 1790714099999,
+            "end_ms": 1790828399999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": -0.7498339100164382
+          },
+          {
+            "block": 6,
+            "start_ms": 1790835599999,
+            "end_ms": 1790858099999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": -0.761392299729761
+          }
+        ],
+        "negative_blocks": 3,
+        "cost_stress_expectancy_r": -0.10238413032689749,
+        "cost_stress_cluster_bootstrap95": [
+          -0.5415471795351803,
+          0.3267892674853929
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c0_baseline",
+      "role": "FRESH",
+      "side": "short",
+      "all_decided": 147,
+      "all_gross_r": -0.10204081632653061,
+      "cost_ready_n": 75,
+      "cost_ready_gross_r": 0.0,
+      "cost_ready_stress_r": -0.16461498106440997,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 65,
+        "forward_span_hours": 85.25,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790555999999,
+            "end_ms": 1790579999999,
+            "boundaries": 10,
+            "n": 11,
+            "mean_r": 0.46707150574411993
+          },
+          {
+            "block": 2,
+            "start_ms": 1790584799999,
+            "end_ms": 1790610899999,
+            "boundaries": 11,
+            "n": 11,
+            "mean_r": 0.22824284982794005
+          },
+          {
+            "block": 3,
+            "start_ms": 1790630399999,
+            "end_ms": 1790685599999,
+            "boundaries": 11,
+            "n": 12,
+            "mean_r": -0.6663977335142385
+          },
+          {
+            "block": 4,
+            "start_ms": 1790694299999,
+            "end_ms": 1790763899999,
+            "boundaries": 11,
+            "n": 11,
+            "mean_r": -0.08100132907000962
+          },
+          {
+            "block": 5,
+            "start_ms": 1790765999999,
+            "end_ms": 1790812499999,
+            "boundaries": 11,
+            "n": 19,
+            "mean_r": -0.38363310861712735
+          },
+          {
+            "block": 6,
+            "start_ms": 1790814599999,
+            "end_ms": 1790862899999,
+            "boundaries": 11,
+            "n": 11,
+            "mean_r": -0.34706954595063805
+          }
+        ],
+        "negative_blocks": 4,
+        "cost_stress_expectancy_r": -0.16461498106440997,
+        "cost_stress_cluster_bootstrap95": [
+          -0.5204599249988994,
+          0.2382079332124785
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c0_baseline",
+      "role": "EXTENDED",
+      "side": "long",
+      "all_decided": 298,
+      "all_gross_r": -0.1644295302013423,
+      "cost_ready_n": 105,
+      "cost_ready_gross_r": -0.2,
+      "cost_ready_stress_r": -0.38728161243593734,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 95,
+        "forward_span_hours": 84.0,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790562599999,
+            "end_ms": 1790610299999,
+            "boundaries": 15,
+            "n": 15,
+            "mean_r": -0.5541152141636959
+          },
+          {
+            "block": 2,
+            "start_ms": 1790612399999,
+            "end_ms": 1790656499999,
+            "boundaries": 16,
+            "n": 16,
+            "mean_r": -0.6207147649260475
+          },
+          {
+            "block": 3,
+            "start_ms": 1790662499999,
+            "end_ms": 1790730599999,
+            "boundaries": 16,
+            "n": 17,
+            "mean_r": -0.3278339833470285
+          },
+          {
+            "block": 4,
+            "start_ms": 1790733899999,
+            "end_ms": 1790762399999,
+            "boundaries": 16,
+            "n": 20,
+            "mean_r": -0.30134155864713685
+          },
+          {
+            "block": 5,
+            "start_ms": 1790765699999,
+            "end_ms": 1790821799999,
+            "boundaries": 16,
+            "n": 20,
+            "mean_r": 0.022200586761561458
+          },
+          {
+            "block": 6,
+            "start_ms": 1790822099999,
+            "end_ms": 1790864999999,
+            "boundaries": 16,
+            "n": 17,
+            "mean_r": -0.6626710411700136
+          }
+        ],
+        "negative_blocks": 5,
+        "cost_stress_expectancy_r": -0.38728161243593734,
+        "cost_stress_cluster_bootstrap95": [
+          -0.6303132010703127,
+          -0.13447993914512732
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c0_baseline",
+      "role": "EXTENDED",
+      "side": "short",
+      "all_decided": 284,
+      "all_gross_r": -0.08098591549295775,
+      "cost_ready_n": 121,
+      "cost_ready_gross_r": -0.05785123966942149,
+      "cost_ready_stress_r": -0.23819767169011838,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 90,
+        "forward_span_hours": 85.58333333333333,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790555999999,
+            "end_ms": 1790568299999,
+            "boundaries": 15,
+            "n": 21,
+            "mean_r": -0.3158513719809718
+          },
+          {
+            "block": 2,
+            "start_ms": 1790573999999,
+            "end_ms": 1790605199999,
+            "boundaries": 15,
+            "n": 18,
+            "mean_r": -0.02029746253981879
+          },
+          {
+            "block": 3,
+            "start_ms": 1790605799999,
+            "end_ms": 1790647799999,
+            "boundaries": 15,
+            "n": 25,
+            "mean_r": 0.02746421514914478
+          },
+          {
+            "block": 4,
+            "start_ms": 1790648999999,
+            "end_ms": 1790700599999,
+            "boundaries": 15,
+            "n": 20,
+            "mean_r": -0.4261478639162902
+          },
+          {
+            "block": 5,
+            "start_ms": 1790702399999,
+            "end_ms": 1790795999999,
+            "boundaries": 15,
+            "n": 18,
+            "mean_r": -0.03299412021192467
+          },
+          {
+            "block": 6,
+            "start_ms": 1790801399999,
+            "end_ms": 1790864099999,
+            "boundaries": 15,
+            "n": 19,
+            "mean_r": -0.7049178459881762
+          }
+        ],
+        "negative_blocks": 5,
+        "cost_stress_expectancy_r": -0.23819767169011838,
+        "cost_stress_cluster_bootstrap95": [
+          -0.48948783701033705,
+          0.022381824563789482
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c0_baseline",
+      "role": "MATURE",
+      "side": "long",
+      "all_decided": 588,
+      "all_gross_r": -0.24489795918367346,
+      "cost_ready_n": 218,
+      "cost_ready_gross_r": -0.25688073394495414,
+      "cost_ready_stress_r": -0.43360564919506694,
+      "gates": {
+        "eligibility": "DIAGNOSTIC_ONLY",
+        "cost_ready_decision_boundaries": 177,
+        "cost_stress_expectancy_r": -0.43360564919506694,
+        "passes_gates": false,
+        "reasons": [
+          "pooled_or_control_never_eligible"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c0_baseline",
+      "role": "MATURE",
+      "side": "short",
+      "all_decided": 539,
+      "all_gross_r": -0.2820037105751391,
+      "cost_ready_n": 208,
+      "cost_ready_gross_r": -0.33653846153846156,
+      "cost_ready_stress_r": -0.5274899461757849,
+      "gates": {
+        "eligibility": "DIAGNOSTIC_ONLY",
+        "cost_ready_decision_boundaries": 111,
+        "cost_stress_expectancy_r": -0.5274899461757849,
+        "passes_gates": false,
+        "reasons": [
+          "pooled_or_control_never_eligible"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c1_risk_floor_50",
+      "role": "FRESH",
+      "side": "long",
+      "all_decided": 116,
+      "all_gross_r": 0.008620689655172414,
+      "cost_ready_n": 20,
+      "cost_ready_gross_r": 0.2,
+      "cost_ready_stress_r": 0.05493175368651217,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 20,
+        "forward_span_hours": 76.41666666666667,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790582999999,
+            "end_ms": 1790610299999,
+            "boundaries": 3,
+            "n": 3,
+            "mean_r": 0.8521782550272561
+          },
+          {
+            "block": 2,
+            "start_ms": 1790619299999,
+            "end_ms": 1790646299999,
+            "boundaries": 3,
+            "n": 3,
+            "mean_r": -0.15325356498002055
+          },
+          {
+            "block": 3,
+            "start_ms": 1790646899999,
+            "end_ms": 1790649599999,
+            "boundaries": 4,
+            "n": 4,
+            "mean_r": -0.38721865528417676
+          },
+          {
+            "block": 4,
+            "start_ms": 1790650499999,
+            "end_ms": 1790690099999,
+            "boundaries": 3,
+            "n": 3,
+            "mean_r": 0.8571106360149434
+          },
+          {
+            "block": 5,
+            "start_ms": 1790729399999,
+            "end_ms": 1790828399999,
+            "boundaries": 3,
+            "n": 3,
+            "mean_r": -0.11788794090763055
+          },
+          {
+            "block": 6,
+            "start_ms": 1790837699999,
+            "end_ms": 1790858099999,
+            "boundaries": 4,
+            "n": 4,
+            "mean_r": -0.4167331151491737
+          }
+        ],
+        "negative_blocks": 4,
+        "cost_stress_expectancy_r": 0.05493175368651217,
+        "cost_stress_cluster_bootstrap95": [
+          -0.5535674930178954,
+          0.6624503162585144
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c1_risk_floor_50",
+      "role": "FRESH",
+      "side": "short",
+      "all_decided": 134,
+      "all_gross_r": -0.12686567164179105,
+      "cost_ready_n": 45,
+      "cost_ready_gross_r": 0.13333333333333333,
+      "cost_ready_stress_r": -0.0023155570054203484,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 40,
+        "forward_span_hours": 78.58333333333333,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790579999999,
+            "end_ms": 1790600999999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": 0.8516739076170691
+          },
+          {
+            "block": 2,
+            "start_ms": 1790603999999,
+            "end_ms": 1790649299999,
+            "boundaries": 7,
+            "n": 8,
+            "mean_r": 0.0033838576628091865
+          },
+          {
+            "block": 3,
+            "start_ms": 1790650499999,
+            "end_ms": 1790698799999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": -0.6957020635493182
+          },
+          {
+            "block": 4,
+            "start_ms": 1790699699999,
+            "end_ms": 1790768399999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": 0.8504555169459502
+          },
+          {
+            "block": 5,
+            "start_ms": 1790772599999,
+            "end_ms": 1790814599999,
+            "boundaries": 7,
+            "n": 11,
+            "mean_r": -0.5959952251280726
+          },
+          {
+            "block": 6,
+            "start_ms": 1790835299999,
+            "end_ms": 1790862899999,
+            "boundaries": 7,
+            "n": 7,
+            "mean_r": 0.15454492104707418
+          }
+        ],
+        "negative_blocks": 2,
+        "cost_stress_expectancy_r": -0.0023155570054203484,
+        "cost_stress_cluster_bootstrap95": [
+          -0.44007333599784093,
+          0.4822357105476419
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c1_risk_floor_50",
+      "role": "EXTENDED",
+      "side": "long",
+      "all_decided": 293,
+      "all_gross_r": -0.17064846416382254,
+      "cost_ready_n": 54,
+      "cost_ready_gross_r": -0.2777777777777778,
+      "cost_ready_stress_r": -0.4302923086069369,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 51,
+        "forward_span_hours": 76.58333333333333,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790589299999,
+            "end_ms": 1790610299999,
+            "boundaries": 8,
+            "n": 8,
+            "mean_r": -0.36709377250411646
+          },
+          {
+            "block": 2,
+            "start_ms": 1790612399999,
+            "end_ms": 1790651699999,
+            "boundaries": 9,
+            "n": 9,
+            "mean_r": -0.16426744361661783
+          },
+          {
+            "block": 3,
+            "start_ms": 1790654699999,
+            "end_ms": 1790733899999,
+            "boundaries": 8,
+            "n": 8,
+            "mean_r": -0.7799161178898326
+          },
+          {
+            "block": 4,
+            "start_ms": 1790742299999,
+            "end_ms": 1790777399999,
+            "boundaries": 9,
+            "n": 11,
+            "mean_r": -0.07783654516714701
+          },
+          {
+            "block": 5,
+            "start_ms": 1790779199999,
+            "end_ms": 1790819999999,
+            "boundaries": 8,
+            "n": 9,
+            "mean_r": -0.1566608653601027
+          },
+          {
+            "block": 6,
+            "start_ms": 1790821799999,
+            "end_ms": 1790864999999,
+            "boundaries": 9,
+            "n": 9,
+            "mean_r": -1.1461276404437666
+          }
+        ],
+        "negative_blocks": 6,
+        "cost_stress_expectancy_r": -0.4302923086069369,
+        "cost_stress_cluster_bootstrap95": [
+          -0.7633975246489243,
+          -0.058563725917089714
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c1_risk_floor_50",
+      "role": "EXTENDED",
+      "side": "short",
+      "all_decided": 253,
+      "all_gross_r": -0.07509881422924901,
+      "cost_ready_n": 58,
+      "cost_ready_gross_r": -0.22413793103448276,
+      "cost_ready_stress_r": -0.3770526572016265,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 49,
+        "forward_span_hours": 79.0,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790579699999,
+            "end_ms": 1790605199999,
+            "boundaries": 8,
+            "n": 9,
+            "mean_r": 0.17482884311215074
+          },
+          {
+            "block": 2,
+            "start_ms": 1790605799999,
+            "end_ms": 1790644799999,
+            "boundaries": 8,
+            "n": 13,
+            "mean_r": 0.23441824852902385
+          },
+          {
+            "block": 3,
+            "start_ms": 1790645399999,
+            "end_ms": 1790672099999,
+            "boundaries": 8,
+            "n": 9,
+            "mean_r": -0.4787589714816512
+          },
+          {
+            "block": 4,
+            "start_ms": 1790672999999,
+            "end_ms": 1790702399999,
+            "boundaries": 8,
+            "n": 9,
+            "mean_r": -1.1617771659838192
+          },
+          {
+            "block": 5,
+            "start_ms": 1790721299999,
+            "end_ms": 1790802599999,
+            "boundaries": 8,
+            "n": 9,
+            "mean_r": -0.50301881691886
+          },
+          {
+            "block": 6,
+            "start_ms": 1790812199999,
+            "end_ms": 1790864099999,
+            "boundaries": 9,
+            "n": 9,
+            "mean_r": -0.7997729274580032
+          }
+        ],
+        "negative_blocks": 4,
+        "cost_stress_expectancy_r": -0.3770526572016265,
+        "cost_stress_cluster_bootstrap95": [
+          -0.7145320816417363,
+          -0.03367696006353232
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c1_risk_floor_50",
+      "role": "MATURE",
+      "side": "long",
+      "all_decided": 579,
+      "all_gross_r": -0.24352331606217617,
+      "cost_ready_n": 127,
+      "cost_ready_gross_r": -0.2204724409448819,
+      "cost_ready_stress_r": -0.36648963235967524,
+      "gates": {
+        "eligibility": "DIAGNOSTIC_ONLY",
+        "cost_ready_decision_boundaries": 116,
+        "cost_stress_expectancy_r": -0.36648963235967524,
+        "passes_gates": false,
+        "reasons": [
+          "pooled_or_control_never_eligible"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c1_risk_floor_50",
+      "role": "MATURE",
+      "side": "short",
+      "all_decided": 468,
+      "all_gross_r": -0.26282051282051283,
+      "cost_ready_n": 82,
+      "cost_ready_gross_r": -0.34146341463414637,
+      "cost_ready_stress_r": -0.5007216212556101,
+      "gates": {
+        "eligibility": "DIAGNOSTIC_ONLY",
+        "cost_ready_decision_boundaries": 62,
+        "cost_stress_expectancy_r": -0.5007216212556101,
+        "passes_gates": false,
+        "reasons": [
+          "pooled_or_control_never_eligible"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c2_cost_stress_15",
+      "role": "FRESH",
+      "side": "long",
+      "all_decided": 116,
+      "all_gross_r": 0.008620689655172414,
+      "cost_ready_n": 35,
+      "cost_ready_gross_r": 0.02857142857142857,
+      "cost_ready_stress_r": -0.23967306919417858,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 35,
+        "forward_span_hours": 76.5,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790582699999,
+            "end_ms": 1790610299999,
+            "boundaries": 5,
+            "n": 5,
+            "mean_r": 0.5307855681656062
+          },
+          {
+            "block": 2,
+            "start_ms": 1790619299999,
+            "end_ms": 1790647199999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": -0.7491666737861467
+          },
+          {
+            "block": 3,
+            "start_ms": 1790647799999,
+            "end_ms": 1790680199999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": 1.2408398115754038
+          },
+          {
+            "block": 4,
+            "start_ms": 1790680499999,
+            "end_ms": 1790729399999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": -0.2785076523955204
+          },
+          {
+            "block": 5,
+            "start_ms": 1790747099999,
+            "end_ms": 1790835599999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": -1.2744171270779912
+          },
+          {
+            "block": 6,
+            "start_ms": 1790837699999,
+            "end_ms": 1790858099999,
+            "boundaries": 6,
+            "n": 6,
+            "mean_r": -0.7791625687531258
+          }
+        ],
+        "negative_blocks": 4,
+        "cost_stress_expectancy_r": -0.23967306919417858,
+        "cost_stress_cluster_bootstrap95": [
+          -0.7404201491180067,
+          0.26063749739989134
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c2_cost_stress_15",
+      "role": "FRESH",
+      "side": "short",
+      "all_decided": 134,
+      "all_gross_r": -0.12686567164179105,
+      "cost_ready_n": 65,
+      "cost_ready_gross_r": -0.07692307692307693,
+      "cost_ready_stress_r": -0.3228375470306131,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 56,
+        "forward_span_hours": 78.58333333333333,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790579999999,
+            "end_ms": 1790604299999,
+            "boundaries": 9,
+            "n": 9,
+            "mean_r": 0.43948482070064354
+          },
+          {
+            "block": 2,
+            "start_ms": 1790606999999,
+            "end_ms": 1790654399999,
+            "boundaries": 9,
+            "n": 10,
+            "mean_r": -0.3280155742153045
+          },
+          {
+            "block": 3,
+            "start_ms": 1790660399999,
+            "end_ms": 1790732099999,
+            "boundaries": 10,
+            "n": 10,
+            "mean_r": -0.6285359137028744
+          },
+          {
+            "block": 4,
+            "start_ms": 1790746499999,
+            "end_ms": 1790772599999,
+            "boundaries": 9,
+            "n": 9,
+            "mean_r": 0.07195731404276298
+          },
+          {
+            "block": 5,
+            "start_ms": 1790774099999,
+            "end_ms": 1790814599999,
+            "boundaries": 9,
+            "n": 17,
+            "mean_r": -0.7407961858877042
+          },
+          {
+            "block": 6,
+            "start_ms": 1790831099999,
+            "end_ms": 1790862899999,
+            "boundaries": 10,
+            "n": 10,
+            "mean_r": -0.3428369730407751
+          }
+        ],
+        "negative_blocks": 4,
+        "cost_stress_expectancy_r": -0.3228375470306131,
+        "cost_stress_cluster_bootstrap95": [
+          -0.7081699682699101,
+          0.1356250382909694
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c2_cost_stress_15",
+      "role": "EXTENDED",
+      "side": "long",
+      "all_decided": 293,
+      "all_gross_r": -0.17064846416382254,
+      "cost_ready_n": 102,
+      "cost_ready_gross_r": -0.20588235294117646,
+      "cost_ready_stress_r": -0.48778959129894134,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 92,
+        "forward_span_hours": 77.16666666666667,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790587199999,
+            "end_ms": 1790613299999,
+            "boundaries": 15,
+            "n": 15,
+            "mean_r": -0.8265034418804063
+          },
+          {
+            "block": 2,
+            "start_ms": 1790616299999,
+            "end_ms": 1790662799999,
+            "boundaries": 15,
+            "n": 15,
+            "mean_r": -0.6834779108326574
+          },
+          {
+            "block": 3,
+            "start_ms": 1790663699999,
+            "end_ms": 1790734499999,
+            "boundaries": 16,
+            "n": 17,
+            "mean_r": -0.43990698472612744
+          },
+          {
+            "block": 4,
+            "start_ms": 1790738399999,
+            "end_ms": 1790765699999,
+            "boundaries": 15,
+            "n": 19,
+            "mean_r": -0.19833446523230977
+          },
+          {
+            "block": 5,
+            "start_ms": 1790771699999,
+            "end_ms": 1790821799999,
+            "boundaries": 15,
+            "n": 19,
+            "mean_r": -0.15578594169487706
+          },
+          {
+            "block": 6,
+            "start_ms": 1790822099999,
+            "end_ms": 1790864999999,
+            "boundaries": 16,
+            "n": 17,
+            "mean_r": -0.7587124441079616
+          }
+        ],
+        "negative_blocks": 6,
+        "cost_stress_expectancy_r": -0.48778959129894134,
+        "cost_stress_cluster_bootstrap95": [
+          -0.7513394498823639,
+          -0.2222659838261652
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c2_cost_stress_15",
+      "role": "EXTENDED",
+      "side": "short",
+      "all_decided": 253,
+      "all_gross_r": -0.07509881422924901,
+      "cost_ready_n": 99,
+      "cost_ready_gross_r": -0.030303030303030304,
+      "cost_ready_stress_r": -0.3030062975523107,
+      "gates": {
+        "eligibility": "CANDIDATE_ELIGIBLE",
+        "cost_ready_decision_boundaries": 74,
+        "forward_span_hours": 79.0,
+        "chronological_blocks": [
+          {
+            "block": 1,
+            "start_ms": 1790579699999,
+            "end_ms": 1790604299999,
+            "boundaries": 12,
+            "n": 15,
+            "mean_r": -0.2807571879877477
+          },
+          {
+            "block": 2,
+            "start_ms": 1790604599999,
+            "end_ms": 1790644499999,
+            "boundaries": 12,
+            "n": 16,
+            "mean_r": 0.6272871952880695
+          },
+          {
+            "block": 3,
+            "start_ms": 1790644799999,
+            "end_ms": 1790689499999,
+            "boundaries": 13,
+            "n": 19,
+            "mean_r": -0.7794115599009729
+          },
+          {
+            "block": 4,
+            "start_ms": 1790694299999,
+            "end_ms": 1790729099999,
+            "boundaries": 12,
+            "n": 17,
+            "mean_r": -0.22884534406719886
+          },
+          {
+            "block": 5,
+            "start_ms": 1790738999999,
+            "end_ms": 1790802599999,
+            "boundaries": 12,
+            "n": 15,
+            "mean_r": -0.11088151569364128
+          },
+          {
+            "block": 6,
+            "start_ms": 1790812199999,
+            "end_ms": 1790864099999,
+            "boundaries": 13,
+            "n": 17,
+            "mean_r": -0.9094380905768334
+          }
+        ],
+        "negative_blocks": 5,
+        "cost_stress_expectancy_r": -0.3030062975523107,
+        "cost_stress_cluster_bootstrap95": [
+          -0.5560104377940257,
+          -0.012751591336314684
+        ],
+        "passes_gates": false,
+        "reasons": [
+          "insufficient_decision_boundaries",
+          "insufficient_forward_span",
+          "too_many_negative_blocks",
+          "bootstrap_ci_not_above_zero"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c2_cost_stress_15",
+      "role": "MATURE",
+      "side": "long",
+      "all_decided": 579,
+      "all_gross_r": -0.24352331606217617,
+      "cost_ready_n": 210,
+      "cost_ready_gross_r": -0.2571428571428571,
+      "cost_ready_stress_r": -0.5241780167697079,
+      "gates": {
+        "eligibility": "DIAGNOSTIC_ONLY",
+        "cost_ready_decision_boundaries": 169,
+        "cost_stress_expectancy_r": -0.5241780167697079,
+        "passes_gates": false,
+        "reasons": [
+          "pooled_or_control_never_eligible"
+        ]
+      }
+    },
+    {
+      "experiment": "v2_c2_cost_stress_15",
+      "role": "MATURE",
+      "side": "short",
+      "all_decided": 468,
+      "all_gross_r": -0.26282051282051283,
+      "cost_ready_n": 158,
+      "cost_ready_gross_r": -0.2974683544303797,
+      "cost_ready_stress_r": -0.5854869299118264,
+      "gates": {
+        "eligibility": "DIAGNOSTIC_ONLY",
+        "cost_ready_decision_boundaries": 92,
+        "cost_stress_expectancy_r": -0.5854869299118264,
+        "passes_gates": false,
+        "reasons": [
+          "pooled_or_control_never_eligible"
+        ]
+      }
+    }
+  ],
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "economic_validation": false,
+  "collection_restarted": false,
+  "scope": "ARCHIVED_PREDECLARED_FORWARD_PRICE_PATHS_NOT_CURRENT_MARKET_OR_EXECUTED_PNL",
+  "blind_prefix_retained": true,
+  "implementation_sha256": "bdb3a362cc08de5f50202f2f7a55279dfc066bd21e5caaafae5a96f7ddaed720"
+}

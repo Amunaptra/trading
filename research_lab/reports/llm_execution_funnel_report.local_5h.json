@@ -1,0 +1,64 @@
+{
+  "schema_version": "llm_execution_funnel_report_v1",
+  "generated_at": "2026-07-02T12:42:46.599979+00:00",
+  "cutoff": "2026-07-02T07:42:46.599979+00:00",
+  "hours": 5.0,
+  "sources": {
+    "signal_events": "D:\\gravity\\trading\\research_lab\\rooms\\llm_signal_trader_lab\\runtime\\llm_signal_events.jsonl",
+    "skip_events": "D:\\gravity\\trading\\research_lab\\rooms\\llm_signal_trader_lab\\runtime\\llm_skip_events.jsonl",
+    "order_intents": "D:\\gravity\\trading\\execution_layer_v4\\runtime\\order_intents.jsonl",
+    "closed_trades": "D:\\gravity\\trading\\execution_layer_v4\\runtime\\closed_trades.jsonl"
+  },
+  "funnel": {
+    "snapshots": 0,
+    "snapshots_with_signals": 0,
+    "signals": 0,
+    "order_intents": 0,
+    "submit_failures": 0,
+    "open_orders": 0,
+    "open_positions": 0,
+    "exchange_canceled": 0,
+    "closed": 0,
+    "closed_net_pnl_usdt": 0,
+    "closed_commission_usdt": 0,
+    "fill_to_close_rate_pct": 0.0,
+    "signal_to_intent_rate_pct": 0.0
+  },
+  "intent_status_counts": [],
+  "recent_intent_lifecycle": [],
+  "submit_failure_reasons": [],
+  "latest_candidate_selection": {
+    "selected_by_timeframe": {
+      "15m": 0,
+      "1h": 0,
+      "4h": 0
+    },
+    "expectancy_selection": {
+      "enabled": true,
+      "core_tp2_net_usdt": 5.0,
+      "mid_tp2_net_usdt": 1.5,
+      "selected_by_tier": {
+        "core": 0,
+        "mid": 0,
+        "noise": 0,
+        "disabled": 0
+      },
+      "top_selected": []
+    },
+    "symbol_repeat_pressure": {
+      "enabled": true,
+      "lookback_hours": 72.0,
+      "min_count": 2,
+      "tracked_symbols": 0,
+      "selected_with_pressure": 0,
+      "top_repeat_stats": []
+    }
+  },
+  "by_timeframe": {},
+  "by_symbol_intents": [],
+  "by_symbol_closed": [],
+  "top_signal_without_close_keys": [],
+  "skip_reasons": [],
+  "validator_reasons": [],
+  "recent_closed": []
+}

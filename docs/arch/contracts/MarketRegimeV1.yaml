@@ -1,0 +1,82 @@
+schema_version: MarketRegimeV1
+contract_id: market_regime_v1
+purpose: >
+  Deterministik, lookahead'siz, HER ZAMAN hesaplanabilir piyasa-rejim etiketleyici.
+  Legacy regime_state_machine (research çıktısı, %100 insufficient_data, eksik timeline
+  memory'ye bağlı) YERİNE geçer ve hipotez sonuçlarını stratifiye etmek + rejim-çeşitliliği
+  kapasitesini ölçmek için tek rejim ekseni olur. Reusable: birden çok hipotez aynı sözleşmeyi kullanır.
+author: Claude (Fable 5)
+date: 2026-07-25
+status: DRAFT  # Codex karşı-imza + operatör mührü gerekli
+
+basis:
+  series: BTCUSDT           # piyasa proxy'si; alt'lar yüksek korelasyon -> tek market-wide rejim timeline
+  timeframe: 4h             # rejim yavaş değişken; 4h gürültüyü azaltır
+  source: data_lake/parquet/binance_um/klines
+  closed_bars_only: true    # yalnız close_time <= decision_time
+
+trend_classifier:
+  ema_period: 50
+  slope_lookback_bars: 6    # 6x4h = 1 gün
+  slope_formula: (ema50[t] - ema50[t-6]) / ema50[t-6]
+  labels:
+    up:    slope >= theta_up   AND close > ema50
+    down:  slope <= -theta_down AND close < ema50
+    range: aksi hâlde
+  thresholds:
+    theta_up:   TRAIN_PCT60_ABS_SLOPE    # train döneminde |slope| 60. persentili; DONDURULUR
+    theta_down: TRAIN_PCT60_ABS_SLOPE    # simetrik
+    note: eşikler yalnız train [2026-02-11..2026-05-20]'de hesaplanır, hash'lenir, sonradan OYNANMAZ
+
+volatility_classifier:
+  measure: stddev(log_return_4h, window=30)   # göreli realized vol
+  buckets:
+    low:    rv <= train_tercile_33
+    normal: train_tercile_33 < rv <= train_tercile_67
+    high:   rv > train_tercile_67
+  thresholds:
+    train_tercile_33: FROZEN_FROM_TRAIN
+    train_tercile_67: FROZEN_FROM_TRAIN
+
+regime_label:
+  formula: "{trend}_{vol}"       # up_low, up_normal, up_high, range_low, range_normal, range_high, down_low, down_normal, down_high
+  cardinality_max: 9
+  join_to_decision: her 1h decision_time'a, o ana kadar KAPANMIŞ son 4h barın rejimi as-of join edilir (lookahead yok)
+
+diversity_gate:
+  independence_unit: distinct_regime_label_x_calendar_day   # aynı gün korelasyonlu event'ler bağımsız rejim sayılmaz
+  promotion_requirement: ">=3 distinct regime, sonuç tek rejimce taşınmıyor"   # promotion için (validation-only'de zorunlu değil)
+  validation_only_use: sonuçları rejim başına STRATIFİYE et; >=3 şartı yok
+
+determinism:  # (Codex round-1+2 düzeltmesi) byte-reproducibility; TEK algoritma
+  ema:
+    algorithm: "pandas.Series(close).ewm(span=50, adjust=False, min_periods=50).mean()"
+    seeding: "ewm adjust=False NATIVE recursive seeding (y0=x0, yt=a*xt+(1-a)*y_{t-1}, a=2/51); AYRI SMA-seed YOK (round-2 çelişkisi kaldırıldı)"
+    first_defined_index: 49   # min_periods=50 -> index 0..48 NaN, EMA index 49'dan (50. bar) itibaren tanımlı
+  slope:
+    formula: "(ema50[t] - ema50[t-6]) / ema50[t-6]"
+    first_defined_index: 55   # ema50[t-6] tanımlı olmalı -> t-6>=49 -> t>=55 (56. bar)
+  stddev: "numpy.std(ddof=0) of last 30 closed 4h log-returns (log(close_t/close_{t-1}))"
+  quantile_interpolation: "numpy.quantile(method='linear')"
+  threshold_precision: "değerler round(x,10); canonical JSON: json.dumps(sort_keys=True, separators=(',',':')); artifact sha256 mühürlenir"
+  threshold_input_inclusion: "yalnız close_time in [2026-02-11T00:00Z, 2026-05-20T00:00Z) VE regime-defined (index>=55) barlar eşik tahmininde"
+  rng: "yok (tamamen deterministik)"
+
+warmup_policy:  # (Codex round-2: EEMA index 49 + slope t-6 -> ilk regime index 55 = 56. bar)
+  min_closed_4h_bars_required: 56   # DÜZELTİLDİ (50 değil): slope ilk kez 56. barda tanımlı
+  before_warmup: "regime_label = 'warmup_undefined' (index 0..54)"
+  handling: "warmup_undefined decision_time'lar HEM eşik tahmininden HEM değerlendirmeden EXCLUDE; ayrı sayılır"
+  note: "ilk 56x4h ≈ 9.3 gün (Şub 11-20) undefined; bias yok çünkü eşikler yalnız tanımlı barlardan, exclusion tutarlı"
+
+frozen_thresholds_artifact:
+  path: docs/arch/contracts/MarketRegimeV1.thresholds.json   # train'den üretilecek; hash mühürlenecek
+  contents: [theta_up, theta_down, train_tercile_33, train_tercile_67, train_window, n_defined_bars, produced_from_code_commit]
+  produced_when: harness'ın ilk modülü (regime labeler) train'de eşikleri hesaplayıp dondurur
+  rule: eşikler bir kez dondurulur; değişiklik = MarketRegimeV2
+
+invariants:
+  - yalnız kapanmış barlardan; gelecek veri join'i yok
+  - eşikler train-only; OOS/audit görüldükten sonra ayar YASAK
+  - legacy regime_state_machine bu sözleşmenin girdisi DEĞİL
+  - etiketleyici deterministik: aynı input + aynı frozen thresholds -> aynı etiket hash'i (byte-reproducible)
+  - warmup_undefined barlar hiçbir eşik/değerlendirmede sayılmaz

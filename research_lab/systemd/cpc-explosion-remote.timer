@@ -1,0 +1,11 @@
+[Unit]
+Description=Run CPC EXPLOSION research scan every five minutes
+
+[Timer]
+OnCalendar=*-*-* *:00/5:00
+AccuracySec=1s
+Persistent=true
+Unit=cpc-explosion-remote.service
+
+[Install]
+WantedBy=timers.target

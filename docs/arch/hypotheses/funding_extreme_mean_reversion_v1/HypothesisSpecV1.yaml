@@ -1,0 +1,103 @@
+schema_version: HypothesisSpecV1
+strategy_id: funding_extreme_mean_reversion_v1
+strategy_version: 1
+author: Claude (Fable 5)
+date: 2026-07-26
+status: DRAFT   # Codex karşı-imza + operatör mührü gerekli
+lineage_note: "Portföyün #2 rakip hipotezi (operatör kararı). trend_continuation_pullback_v1'den ekonomik olarak BAĞIMSIZ. carry DEĞİL, yönlü mean-reversion."
+
+# ---- 1. Ekonomik tez ----
+economic_thesis: >
+  Perp funding rate bir ekstreme ulaştığında (çok pozitif veya çok negatif), tek-taraflı
+  kalabalık kaldıraç sinyalidir: aşırı POZİTİF funding = tutmak için ödeyen kalabalık LONG'lar
+  (aşırı-uzamış, squeeze/likidasyona açık); aşırı NEGATİF funding = kalabalık SHORT'lar. Edge:
+  ekstrem funding sonrası kalabalık tarafı FADE et (mean-reversion) — sıkışan kaldıraç çözülürken
+  fiyat ortalamaya döner.
+counterparty: >
+  Ekstrem funding ödeyen kalabalık/sıkışmış yönlü kaldıraçlı işlemciler. Ödeme: onların
+  funding maliyeti + unwind/likidasyon akışı, fade eden mean-reversion'a likidite sağlar.
+payoff_mechanism: directional_mean_reversion_after_funding_extreme   # carry DEĞİL
+
+# ---- 2. Universe (point-in-time, survivorship-aware) ----
+universe:
+  market: binance_usdm_perp
+  kline_source: data_lake/parquet/binance_um/klines
+  funding_source: "data_lake funding parquet (Codex 501 sembol, ~194188 event)"
+  membership_rule: "event_time itibariyle listede + >=2160 kapanmış 1h bar + >=20 geçmiş funding event (PIT); gelecek listeleme bilgisi kullanılmaz"
+  exclude: [stablecoin_pairs, delisted_before_event_time]
+
+# ---- 3. Reusable sözleşmeler (platform kazanımı) ----
+reused_contracts:
+  regime: MarketRegimeV1 (docs/arch/contracts/MarketRegimeV1.yaml)   # yalnız STRATIFY; authority değil
+  cost: CostModelV1 (docs/arch/contracts/CostModelV1.yaml)           # taker-adverse, mark-proxy as-of, per-symbol PIT funding
+  funding_cadence: HypothesisSpecV2(trend).expected_funding_schedule_PER_SYMBOL_PIT ile AYNI per-symbol PIT cadence mantığı
+
+# ---- 4. Sinyal: funding extreme (PIT, lookahead'siz) ----
+signal:
+  funding_zscore_PIT: "decision_time = funding_timestamp. z = (funding_rate[T] - trailing_mean) / trailing_std, sembolün SON K=30 funding event'i (T'den ÖNCE, PIT). trailing_std=0 ise event atlanır."
+  determinism_FROZEN:   # (Codex round-1 fix: ddof + quantile tekil)
+    trailing_std_ddof: 0                 # MarketRegimeV1 ile tutarlı; Codex: ddof0/ddof1 seçili sayıları AYNI, ddof0 dondu
+    theta_quantile_method: "numpy.quantile(method='linear')"
+    theta_definition: "train döneminde eligible |z| dağılımının p95'i, round(x,10); DONDURULUR (canonical JSON)"
+    theta_frozen_value_p95_ddof0: 2.7143000032   # Codex ölçtü; mühürde thresholds artifact'ına yazılır
+  insufficient_history: "T'den önce <20 funding event -> 'funding_history_insufficient' exclude (outcome-independent)"
+  direction:
+    "z >= +theta": SHORT   # kalabalık long'ları fade
+    "z <= -theta": LONG    # kalabalık short'ları fade
+
+# ---- 5. Entry / stop / exit (deterministik) ----
+entry:
+  rule: "decision_time (funding_timestamp) SONRASI ilk 1h bar open (open_time > funding_timestamp); taker-adverse (CostModelV1)"
+stop:
+  rule: "adverse continuation: SHORT -> stop = entry + 1.0*ATR(1h,14); LONG -> entry - 1.0*ATR(1h,14); +0.1*ATR tampon; setup anında sabit"
+  risk_R: "|entry - stop|"
+exits:
+  measure_first_passage_R: [0.5, 1.0, 2.0]
+  horizon_bars_1h: 24                 # TEK kural (Codex round-1 fix: "veya bir sonraki funding" belirsizliği KALDIRILDI); sabit 24x1h
+  primary_reported_exit: first_of[stop_hit, 2R_target, horizon_timeout]
+  also_report: [MFE_R, MAE_R, mfe_giveback, time_to_1R]
+cost_model: CostModelV1               # tüm-exit taker-adverse, funding mark-proxy as-of, per-symbol PIT
+
+# ---- 4c: Independence unit + funding coverage (Codex round-1 fix) ----
+independence_unit_FROZEN:
+  promotion_opportunity_count: fixed_24h_nonoverlap_per_symbol   # aynı sembolde 24h içinde çakışan extreme'ler tek fırsat; raw event sayısı DEĞİL
+  ci_clustering: "aynı funding_timestamp'teki cross-symbol event'ler + aynı UTC gün korelasyonlu -> cluster bootstrap (gün/session-level belirsizlik)"
+  note: "Codex: raw symbol-event promotion opportunity sayısı olarak KULLANILAMAZ; fixed-24h-nonoverlap authority"
+funding_handling:
+  policy: outcome_independent
+  rule: rule_A_exclude_FIXED_HORIZON   # extreme kohortta %6.50 eksik/unknown coverage -> [entry,entry+24h] maskesi (per-symbol PIT cadence); entry'de exclude, ayrı raporla
+  reporting: "excluded (funding_uncovered/cadence_unknown) sayı/oran/sembol/cadence/zaman ayrı; oran yüksekse funding_coverage_constrained flag (trend seal ile aynı)"
+
+# ---- 6. Feature'lar (yalnız kapanmış bar / PIT funding) ----
+features:
+  atr_1h: ATR(period=14, timeframe=1h, wilder, closed_only)
+  funding_trailing: "son 30 PIT funding event (close_time/timestamp < decision_time)"
+
+# ---- 7. Split + kapasite (operatör: mevcut pencere audit_only, promotion = yeni forward-sealed OOS) ----
+splits:
+  method: chronological_purged_walk_forward
+  train: [2026-02-11, 2026-05-20]     # theta burada donar
+  validation: [2026-05-20, 2026-06-17]
+  purge_embargo_days: 3
+  audit_window: "[2026-06-20, 2026-07-24)"   # (Codex round-1 fix: explicit tarih sınırları, half-open) capacity_audit_only
+  current_window: {role: capacity_audit_only, NOT_promotion_oos: true, dates: "[2026-06-20,2026-07-24)"}   # trend v1 ile aynı disiplin; MarketRegimeV1 rejim sayısı train5/val8/audit8 (yeterli)
+  promotion_oos: {role: NEW_forward_sealed_holdout_required, status: not_yet_accumulated}
+
+# ---- 8. Baseline + promotion gate (sonuç görülmeden) ----
+baselines: [no_trade, all_extreme_events, regime_time_matched_random_selector]
+promotion_gate:
+  min_sealed_oos_opportunities: 200
+  min_independent_regimes: 3
+  min_independent_days: 20
+  fee_after_expectancy_95ci_lower: ">0"
+  profit_factor: ">=1.15"
+  cost_stress_1_5x_expectancy: ">=0"
+  fee_before_positive: true
+  not_carried_by_single: [symbol, week, regime]
+kill_criteria: ["iki ardışık sealed holdout fail", "fee-öncesi negatif", "tek rejim/sembol bağımlılığı", "leakage düzeltmesinde edge kaybı"]
+
+# ---- 9. Guard'lar ----
+guards:
+  guard_1_null_is_success: "NULL sonuç platformun başarısıdır (dürüst falsifikasyon)"
+  guard_2_capacity_binding: "funding EKSTREM'leri tail olay -> bağımsız gün/rejim kapasitesi asıl risk; bkz. FalsifiabilityCardV1.sample_capacity (Codex ölçecek)"
+  guard_3_not_carry: "Bu carry DEĞİL, yönlü mean-reversion; funding sadece sinyal, tutmanın kendisi değil"

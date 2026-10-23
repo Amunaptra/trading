@@ -1,0 +1,100 @@
+{
+  "at_utc": "2026-10-07T22:56:31.447477+00:00",
+  "rows": [
+    {
+      "round": 0,
+      "results": {
+        "account": {
+          "endpoint": "account",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 1821,
+          "attempts": 1
+        },
+        "orders": {
+          "endpoint": "orders",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 1151,
+          "attempts": 1
+        },
+        "algos": {
+          "endpoint": "algos",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 1082,
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "round": 1,
+      "results": {
+        "account": {
+          "endpoint": "account",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 298,
+          "attempts": 1
+        },
+        "orders": {
+          "endpoint": "orders",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 282,
+          "attempts": 1
+        },
+        "algos": {
+          "endpoint": "algos",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 298,
+          "attempts": 1
+        }
+      }
+    },
+    {
+      "round": 2,
+      "results": {
+        "account": {
+          "endpoint": "account",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 299,
+          "attempts": 1
+        },
+        "orders": {
+          "endpoint": "orders",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 1990,
+          "attempts": 1
+        },
+        "algos": {
+          "endpoint": "algos",
+          "ok": true,
+          "http_status": 200,
+          "error_code": null,
+          "duration_ms": 298,
+          "attempts": 1
+        }
+      }
+    }
+  ],
+  "read_metrics": {
+    "requests": 9,
+    "retries": 0,
+    "deadline_exhausted": 0
+  },
+  "exchange_writes": 0,
+  "raw_signed_requests_or_account_payloads_logged": false,
+  "full_stability_proven": false
+}

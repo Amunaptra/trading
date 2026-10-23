@@ -1,0 +1,45 @@
+{
+  "costs": "18bp BASE / 26bp STRESS round-trip plus PIT Binance funding",
+  "entry": "Binance 5m open at first Hyperliquid trigger-bin close (t+15m)",
+  "exit": "Binance 5m open exactly 1440 minutes after entry",
+  "holdout_read": false,
+  "hypothesis_id": "HYP-HL-LIQUIDATION-SHOCK-REVERSAL-0001-V0",
+  "origin": {
+    "development_surface_report_payload_sha256": "3a1f3acca0d39d2b6b74bd566eb0e07c70cb07f3c76b82a0b8f07726ff114f44f",
+    "development_surface_spec_sha256": "12f2b0f827a4ad1a53e0ea51482ab84b24a92665585eeefd8bf3251afb97415c6",
+    "selected_metrics": {
+      "events": 25,
+      "mean_base_net_bps": 40.8,
+      "mean_stress_net_bps": 32.69,
+      "median_stress_net_bps": 25.98,
+      "positive_days": "5/8",
+      "worst_leave_one_out_stress_mean_bps": 18.03
+    },
+    "tested_cells": 12
+  },
+  "prohibited": [
+    "asset filtering after outcome",
+    "Validation retuning",
+    "V4 or exchange mutation"
+  ],
+  "runtime_authority": "NONE",
+  "schema_version": "LiquidationShockQ95H24ValidationSpecV1",
+  "side": "LONG",
+  "source_event_path": "research_lab/artifacts/liquidation_shock_oi_free_v1/liquidation_shock_preoutcome_events.json",
+  "source_event_sha256": "2412b2992e211041b302738d42666ea04cc00ecf209841ff90377490380f8dc7",
+  "spec_payload_sha256": "41430509fd1711fdb3c8f70fc759beb0246038159593b5744f01f878de41c499",
+  "status": "FROZEN_BEFORE_VALIDATION",
+  "trigger_percentile": "0.95",
+  "universe": [
+    "BTC",
+    "ETH"
+  ],
+  "validation": {
+    "end_exclusive": "2025-10-06T00:00:00Z",
+    "low_sample": "LOW_EVIDENCE, not automatic mechanism falsification",
+    "no_retuning": true,
+    "outcome": "POSITIVE_OOS only when BASE and STRESS means are both >0; otherwise MIXED_OOS or NEGATIVE_OOS",
+    "read": "ONE_SHOT",
+    "start_inclusive": "2025-10-03T00:00:00Z"
+  }
+}

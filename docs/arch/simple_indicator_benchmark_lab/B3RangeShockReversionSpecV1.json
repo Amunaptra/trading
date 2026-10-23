@@ -1,0 +1,242 @@
+{
+  "cost_views_required": [
+    "gross",
+    "cost_model_v2_base",
+    "cost_model_v2_stress",
+    "legacy_26bp_round_trip",
+    "legacy_39bp_round_trip",
+    "break_even_round_trip_bps"
+  ],
+  "data_source": {
+    "funding_root": "data_lake/raw/binance_um/monthly/fundingRate/<SYMBOL>/<SYMBOL>-fundingRate-<YYYY-MM>.zip",
+    "kline_root": "data_lake/raw/binance_um/monthly/klines/<SYMBOL>/1h/<SYMBOL>-1h-<YYYY-MM>.zip",
+    "loader": "research_lab/alpha_program_v1/historical_dataset.py",
+    "provenance": "official Binance USD-M futures monthly archives"
+  },
+  "development_gate": {
+    "base_mean_bps": ">= 5.0",
+    "bootstrap_block_anchor": "Development start_inclusive",
+    "bootstrap_resamples": 10000,
+    "bootstrap_seed": 1701,
+    "concentration": "sum BASE net bps by symbol; clip negative symbol totals to zero; maximum positive symbol total / sum of positive symbol totals must be <=0.35",
+    "coverage": "at least 6 core-10 symbols each with at least 5 completed campaigns",
+    "decision_variant": "RSR_CONTEXT_PRIMARY",
+    "failure_result": "B3_RANGE_DEVELOPMENT_FAIL; Validation remains closed",
+    "gross_mean_bps": "> 0",
+    "legacy_26_mean_bps": ">= 0",
+    "low_n_result": "B3_RANGE_INCONCLUSIVE_LOW_N; thresholds remain frozen",
+    "minimum_completed_campaigns": 100,
+    "pass_result": "B3_RANGE_DEVELOPMENT_PASS",
+    "side_rule": "report SIDE_DEPENDENT when applicable; no post-outcome side removal",
+    "stress_mean_bps": ">= 0",
+    "uncertainty": "10,000-resample 7-calendar-day whole-portfolio block bootstrap, blocks anchored at Development start, deterministic seed 1701; 90% BASE expectancy CI lower bound > 0"
+  },
+  "entry": {
+    "never_signal_bar_close": true,
+    "reference": "open of the 1h bar immediately after the closed decision bar",
+    "target_reached_before_entry": {
+      "long": "entry_price >= C_(t-1)",
+      "result": "TARGET_REACHED_BEFORE_ENTRY; no campaign",
+      "short": "entry_price <= C_(t-1)"
+    }
+  },
+  "event_metric": {
+    "causality": "future-bar perturbation must produce zero mutation",
+    "ddof": 0,
+    "dispersion": "population standard deviation of the reference returns",
+    "extreme_event": "abs(rsr.signed_return_sigma_1h_168) >= 3.0",
+    "formula": "rsr.signed_return_sigma_1h_168 = r_t / sigma_previous_168",
+    "invalid_if": "sigma_previous_168 <= 1e-12 or any required value is unavailable/stale",
+    "lookback_returns": 168,
+    "not_a_zscore": true,
+    "reference_window": "r_(t-168) through r_(t-1); current r_t is excluded",
+    "return": "r_t = ln(C_t / C_(t-1)) on the closed decision bar",
+    "threshold": 3.0
+  },
+  "excluded_this_phase": [
+    "parameter_grid_search",
+    "post_outcome_threshold_change",
+    "post_outcome_side_or_symbol_or_month_exclusion",
+    "RSI_or_EMA_or_volume_or_structure_confirmation",
+    "canonical_shock_as_eligibility_veto",
+    "leverage_optimization",
+    "other_timeframes",
+    "Validation_or_Holdout_access"
+  ],
+  "exits": {
+    "allowed": [
+      "TARGET",
+      "PROTECTIVE_STOP",
+      "TIME_EXIT",
+      "FORCED_END_OF_DATA_CLOSE"
+    ],
+    "barrier_fill_rule": "exact target/stop barrier, consistent with B1/B2; no favorable B3-only gap rule; reported as an OHLC benchmark model limitation",
+    "forced_end_of_data_close": "last available bar close with explicit reason",
+    "opposite_signal_exit": false,
+    "position_model": "single full-size exit; no partial take-profits",
+    "same_bar_target_vs_stop_rule": "ADVERSE_FIRST; protective stop wins"
+  },
+  "explicit_non_duplication": "Retired RangeReversionV0 required RANGING+NORMAL, EMA48/ATR extension, RSI recovery and structural boundaries. B3 is a new discrete extreme-displacement hypothesis with no RSI/EMA recovery, volatility-state gate or structure gate.",
+  "feature_ownership": {
+    "canonical_inputs": {
+      "consume_unmodified": [
+        "ret.log.1h.1",
+        "indicator.adx.1h.14",
+        "vol.atr.1h.14",
+        "shock.return_z.1h",
+        "shock.range_ratio.1h",
+        "shock.state"
+      ],
+      "local_recomputation_prohibited": [
+        "ADX14",
+        "ATR14",
+        "canonical shock.*"
+      ],
+      "owner": "Shared Causal Feature Engine V1"
+    },
+    "hypothesis_metric": {
+      "event_id": "rsr.extreme_event",
+      "feature_id": "rsr.signed_return_sigma_1h_168",
+      "metric_version": "rsr_signed_return_sigma_1h_168_v1",
+      "owner": "benchmark:B3_RSR_V0",
+      "promotion_rule": "if two or more independent consumers require this measurement, promote a new versioned capability to the Shared Feature Engine; do not reuse rsr.* as canonical",
+      "provenance_required": [
+        "rsr_metric_version",
+        "source_ret_feature_version",
+        "lookback",
+        "ddof",
+        "computed_at",
+        "decision_bar_close"
+      ],
+      "reusable_shared_feature": false,
+      "scope": "research_only",
+      "source_ret_feature_version_required": true
+    }
+  },
+  "frozen_engineering_choices_not_published_optima": {
+    "adx_context_max_exclusive": 20.0,
+    "atr_stop_multiplier": 1.5,
+    "event_sigma_multiple": 3.0,
+    "max_hold_hours": 12
+  },
+  "hypothesis_id": "HYP-RSR-0001-V0",
+  "lab": "simple_indicator_benchmark_lab",
+  "notional_normalization": "1x notional; leverage excluded",
+  "outcomes_observed_before_seal": false,
+  "partitions": {
+    "development": {
+      "days": 328,
+      "end_exclusive": "2025-12-26T00:00:00+00:00",
+      "start_inclusive": "2025-02-01T00:00:00+00:00",
+      "state": "OPEN_FOR_DEVELOPMENT_ONLY"
+    },
+    "holdout": {
+      "days": 109,
+      "end_exclusive": "2026-08-01T00:00:00+00:00",
+      "start_inclusive": "2026-04-14T00:00:00+00:00",
+      "state": "UNTOUCHED_CLOSED"
+    },
+    "reused_from": {
+      "dataset_seal_payload_sha256": "c522f9b7ff340cbc0c6601c6af0b4459ef5277aaa07a7163bbabee5f1af0efe1",
+      "schema_version": "TrendV0DatasetSealV1",
+      "source": "docs/arch/alpha_program_v1/TrendV0DatasetSealResultV1.md"
+    },
+    "total_days": 546,
+    "validation": {
+      "days": 109,
+      "end_exclusive": "2026-04-14T00:00:00+00:00",
+      "start_inclusive": "2025-12-26T00:00:00+00:00",
+      "state": "CLOSED_UNTIL_EXPLICIT_LATER_ACTION"
+    }
+  },
+  "position": {
+    "cooldown_bars": 0,
+    "cross_symbol_concurrency_allowed": true,
+    "new_events_ignored_while_campaign_open": true,
+    "no_overlapping_campaign_same_symbol": true,
+    "one_campaign_per_symbol": true,
+    "pyramiding": false
+  },
+  "promotion_eligible": false,
+  "required_reporting": {
+    "canonical_shock_overlap": true,
+    "decomposition": "ALL/LONG/SHORT for both variants",
+    "views": [
+      "gross",
+      "cost_model_v2_base",
+      "cost_model_v2_stress",
+      "legacy_26bp_round_trip",
+      "legacy_39bp_round_trip",
+      "break_even_round_trip_bps"
+    ]
+  },
+  "risk": {
+    "atr_stop_multiplier": 1.5,
+    "max_hold_closed_bars": 12,
+    "stop": "entry +/- decision-bar canonical ATR14 * 1.5; fixed at entry",
+    "target": "C_(t-1), the pre-shock close known at decision time",
+    "time_exit": "after 12 held closed 1h bars, exit at the immediately following bar open"
+  },
+  "runtime_authority": "NONE",
+  "schema_version": "SimpleIndicatorBenchmarkSpecV1",
+  "signal": {
+    "canonical_shock_overlap_telemetry": [
+      "canonical_shock_state_at_event",
+      "canonical_shock_return_z",
+      "canonical_shock_range_ratio"
+    ],
+    "canonical_shock_veto": false,
+    "context_semantics": "preregistered B3 hypothesis condition only; not a proven global/live router truth",
+    "long": "rsr.signed_return_sigma_1h_168 <= -3.0",
+    "primary_context": "canonical ADX14_(t-1) < 20.0",
+    "short": "rsr.signed_return_sigma_1h_168 >= +3.0"
+  },
+  "spec_payload_sha256": "4da5f53e87c55c568896284b4e2a20dfa04ecb142c8884592392a888f0091c00",
+  "status": "PREREGISTERED_NOT_YET_MEASURED",
+  "strategy_id": "simple_indicator_benchmark_range_shock_reversion_b3_v1",
+  "timeframe": "1h_closed",
+  "universe": {
+    "label": "FIXED_CURRENT_ARCHIVE_CORE_10_NOT_SURVIVORSHIP_FREE",
+    "source": "research_lab/alpha_program_v1/acquire_official_funding.py::DEFAULT_SYMBOLS",
+    "symbols": [
+      "ADAUSDT",
+      "AVAXUSDT",
+      "BNBUSDT",
+      "BTCUSDT",
+      "DOGEUSDT",
+      "ETHUSDT",
+      "LINKUSDT",
+      "SOLUSDT",
+      "SUIUSDT",
+      "XRPUSDT"
+    ]
+  },
+  "variants": [
+    {
+      "eligibility": "extreme event AND canonical ADX14_(t-1) < 20.0",
+      "may_issue_development_decision": true,
+      "report_label": "B3-RANGE",
+      "role": "PRIMARY",
+      "variant_id": "RSR_CONTEXT_PRIMARY"
+    },
+    {
+      "eligibility": "extreme event only",
+      "may_issue_development_decision": false,
+      "prohibitions": [
+        "cannot PASS",
+        "cannot promote or open Validation",
+        "cannot become champion",
+        "cannot replace primary after outcomes"
+      ],
+      "report_label": "B3-RAW",
+      "role": "DIAGNOSTIC_ONLY",
+      "variant_id": "RSR_RAW_DIAGNOSTIC"
+    }
+  ],
+  "warmup": {
+    "canonical_adx14_valid_required": true,
+    "canonical_atr14_valid_required": true,
+    "minimum_consecutive_closed_1h_bars": 170,
+    "missing_or_stale": "eligible=false; no forward-fill or neutral substitution"
+  }
+}

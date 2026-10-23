@@ -1,0 +1,126 @@
+{
+  "captured_at": "2026-10-14T16:50:25.581490+00:00",
+  "connected": true,
+  "containers": {
+    "ix-trading-collector-1": {
+      "Restarting": false,
+      "StartedAt": "2026-10-10T09:32:33.460240473Z",
+      "Status": "running"
+    },
+    "ix-trading-entry-v2-feed-1": {
+      "Restarting": false,
+      "StartedAt": "2026-10-14T16:48:02.987902076Z",
+      "Status": "running"
+    },
+    "ix-trading-v4-manager-1": {
+      "Restarting": false,
+      "StartedAt": "2026-10-10T09:32:33.317704384Z",
+      "Status": "running"
+    }
+  },
+  "current_contexts": 248,
+  "deployment": {
+    "applied": true,
+    "applied_at_ms": 1791996478606,
+    "backup": "/mnt/SlotEng/Project/trading/backups/commission_receive_window_20261014T164758Z",
+    "checkpoint_bytes": 7855104,
+    "configured_receive_window_ms": 60000,
+    "extra_retry_added": false,
+    "feed_after": {
+      "Restarting": false,
+      "StartedAt": "2026-10-14T16:48:02.987902076Z",
+      "Status": "running"
+    },
+    "feed_before": {
+      "Restarting": false,
+      "StartedAt": "2026-10-12T18:25:44.231487953Z",
+      "Status": "running"
+    },
+    "feed_restart_completed": true,
+    "new_sha256": "bf48f5b8c950a4772be79e5dc41fec1d52733b7b91d60004870973149694d926",
+    "old_sha256": "585231ffc4387e03709c94fefb92d46523e5e4071793d9e776086b86b66097ef",
+    "orders_sent_by_deployer": 0,
+    "original_signal_ttl_ms": 15000,
+    "protected_containers_after": {
+      "ix-trading-collector-1": {
+        "Restarting": false,
+        "StartedAt": "2026-10-10T09:32:33.460240473Z",
+        "Status": "running"
+      },
+      "ix-trading-v4-manager-1": {
+        "Restarting": false,
+        "StartedAt": "2026-10-10T09:32:33.317704384Z",
+        "Status": "running"
+      }
+    },
+    "protected_containers_before": {
+      "ix-trading-collector-1": {
+        "Restarting": false,
+        "StartedAt": "2026-10-10T09:32:33.460240473Z",
+        "Status": "running"
+      },
+      "ix-trading-v4-manager-1": {
+        "Restarting": false,
+        "StartedAt": "2026-10-10T09:32:33.317704384Z",
+        "Status": "running"
+      }
+    },
+    "rollback": false,
+    "unchanged_pins": {
+      "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+      "execution_layer_v4/profit_lock_mirror_once.py": "3f14b9e0de1a553aa39cfc5df9af08374d19440beffc0ffdc92191ec922cad01",
+      "research_lab/cpc_successor_v1/entry_market_capture_capacity64.py": "41463ff47c5df1b9244be92ca40b166cd88ced8eeb8e1b924bd0e106319656ed",
+      "research_lab/cpc_successor_v1/entry_window_v2.py": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224"
+    }
+  },
+  "economic_cure": false,
+  "extra_exchange_calls": 0,
+  "feed_health": "DEGRADED",
+  "feed_status_age_ms": 6671,
+  "health_reasons": [
+    "context_warming_or_unavailable"
+  ],
+  "history_checkpoint": {
+    "error_code": null,
+    "last_save_at_ms": null,
+    "loaded_save_at_ms": 1791996481053,
+    "rejected_symbols": 0,
+    "restored_symbols": 522,
+    "state": "RESTORED"
+  },
+  "module_sha256": "bf48f5b8c950a4772be79e5dc41fec1d52733b7b91d60004870973149694d926",
+  "natural_reads": [
+    {
+      "completed_at_ms": 1791996602592,
+      "demo_commission_get_attempts": 1,
+      "exchange_codes": [],
+      "job_status": "CURRENT_MARKET_EVALUATED",
+      "receive_window_ms": 60000,
+      "source_close": 1791996599999,
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "completed_at_ms": 1791996603779,
+      "demo_commission_get_attempts": 1,
+      "exchange_codes": [],
+      "job_status": "CURRENT_MARKET_EVALUATED",
+      "receive_window_ms": 60000,
+      "source_close": 1791996599999,
+      "symbol": "AAVEUSDT"
+    },
+    {
+      "completed_at_ms": 1791996603781,
+      "demo_commission_get_attempts": 1,
+      "exchange_codes": [],
+      "job_status": "CURRENT_MARKET_EVALUATED",
+      "receive_window_ms": 60000,
+      "source_close": 1791996599999,
+      "symbol": "BOMEUSDT"
+    }
+  ],
+  "orders_sent": 0,
+  "pending_history_symbols": 0,
+  "quality": "NATURAL_READ_VERIFIED",
+  "subscription_acknowledged": true,
+  "tail_bytes_read": 8388608
+}

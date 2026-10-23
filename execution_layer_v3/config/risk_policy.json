@@ -1,0 +1,20 @@
+{
+  "version": "execution_layer_v3_risk_policy_v1",
+  "enabled": true,
+  "margin_usdt_per_trade": 10.0,
+  "leverage": 10,
+  "margin_type": "ISOLATED",
+  "max_notional_usdt": 100.0,
+  "min_notional_usdt": 5.0,
+  "max_open_positions": 5,
+  "allow_long": true,
+  "allow_short": true,
+  "symbol_blocklist": [],
+  "symbol_allowlist": [],
+  "minimum_confidence": 0.0,
+  "minimum_score": 0.0,
+  "cooldown_minutes_after_close_by_timeframe": {
+    "15m": 180,
+    "4h": 600
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/PilotConfigV1.schema.json",
+  "title": "PilotConfigV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "config_version",
+    "release_version",
+    "environment",
+    "execution_enabled",
+    "calibration_status",
+    "symbols",
+    "timeframes",
+    "context",
+    "setup",
+    "risk",
+    "integration"
+  ],
+  "properties": {
+    "schema_version": {"const": "PilotConfigV1"},
+    "config_version": {"type": "string", "minLength": 1},
+    "release_version": {"type": "string", "minLength": 1},
+    "environment": {"const": "binance_futures_demo"},
+    "execution_enabled": {"type": "boolean"},
+    "calibration_status": {"enum": ["UNCALIBRATED_DRAFT", "DEMO_PARITY_VERIFIED"]},
+    "symbols": {"const": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "LINKUSDT", "ADAUSDT", "AVAXUSDT", "SUIUSDT"]},
+    "timeframes": {"const": {"context": "1h", "setup": "15m", "trigger": "5m"}},
+    "context": {"type": "object"},
+    "setup": {"type": "object"},
+    "risk": {
+      "type": "object",
+      "required": ["leverage_policy"],
+      "properties": {
+        "leverage_policy": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["allowed_values", "default_value", "max_value", "leverage_does_not_scale_notional_or_loss_budget"],
+          "properties": {
+            "allowed_values": {"const": [10, 20]},
+            "default_value": {"const": 10},
+            "max_value": {"const": 20},
+            "leverage_does_not_scale_notional_or_loss_budget": {"const": true}
+          }
+        }
+      }
+    },
+    "integration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "collector_base_url",
+        "v4_settings_path",
+        "runtime_dir",
+        "bars_per_timeframe",
+        "collector_max_message_age_seconds",
+        "request_timeout_seconds",
+        "initial_execution_symbols"
+      ],
+      "properties": {
+        "collector_base_url": {"const": "http://127.0.0.1:8000"},
+        "v4_settings_path": {"type": "string", "minLength": 1},
+        "runtime_dir": {"type": "string", "minLength": 1},
+        "bars_per_timeframe": {"type": "integer", "minimum": 40, "maximum": 1000},
+        "collector_max_message_age_seconds": {"type": "number", "exclusiveMinimum": 0},
+        "request_timeout_seconds": {"type": "number", "exclusiveMinimum": 0},
+        "initial_execution_symbols": {"const": ["SOLUSDT"]}
+      }
+    }
+  }
+}

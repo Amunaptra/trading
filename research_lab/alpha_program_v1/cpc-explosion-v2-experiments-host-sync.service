@@ -1,0 +1,25 @@
+[Unit]
+Description=Push CPC EXPLOSION V2 experiment matrix read models to TrueNAS (bounded, no-glob)
+# Separate from the evaluator on purpose: cpc-explosion-v2-experiment-matrix.service
+# stays AF_UNIX-restricted and research-only. Only this unit is network-enabled,
+# and it only ever pushes the bounded index plus the three frozen candidate
+# files named in research_lab/config/cpc_explosion_v2_experiments_v1.json --
+# it never touches V1 ledgers or the single-cohort evaluator's own file.
+After=network-online.target tailscaled.service
+Wants=network-online.target
+ConditionPathExists=/srv/ai-server/trading/research_lab/alpha_program_v1/cpc_explosion_v2_experiments_host_sync.sh
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading
+Environment=CPC_EXPLOSION_ROOT=/srv/ai-server/trading
+ExecStart=/usr/bin/timeout --signal=TERM --kill-after=10s 60s /bin/bash /srv/ai-server/trading/research_lab/alpha_program_v1/cpc_explosion_v2_experiments_host_sync.sh
+TimeoutStartSec=75
+Nice=10
+# Hardening that does not interfere with outbound SSH/SCP: sudo on the remote
+# side runs over the SSH session on the TrueNAS host, not as a local child of
+# this unit, so NoNewPrivileges is safe here. Address families are limited to
+# what SSH/SCP and local resolution actually need.
+NoNewPrivileges=true
+PrivateTmp=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX

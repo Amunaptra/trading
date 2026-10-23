@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "tests": 263,
+  "skips": 0,
+  "baseline": {
+    "execution_layer_v4/src/successor_dispatch_v2.py": "ade977576082fcbe4b6e97cec305039daed2309c324a9070453b2f19d540ae02",
+    "execution_layer_v4/successor_demo_consumer_v2.py": "215a26afea667352625d12354a4b03037ba369bf13125878f7b63265deaf4ace"
+  },
+  "hashes": {
+    "execution_layer_v4/src/successor_batch_v2.py": "37956496735cfb896c28193aa1da227c1ed7013709e78b489071056573ea253b",
+    "execution_layer_v4/src/successor_dispatch_v2.py": "64c19e65693034e76f9503dcfd5c630394b3ca4f1bb43dd8df7fd413b3881d44",
+    "execution_layer_v4/successor_demo_consumer_v2.py": "c3a182b7438148dd13fa8eaa3ef9657a4b59655b62e45dcdbc2a495747545c3e",
+    "execution_layer_v4/tests/test_successor_batch_v2.py": "8b019816730320ce43eb822578c676d0ff8006796c823ca5494404cf34310e6f",
+    "execution_layer_v4/tests/test_successor_consumer_parallel_v2.py": "96d77721d30b80361a6c67d347a11d3c6acf734ab94d09b94ac459dd609024d4"
+  },
+  "modules": [
+    "research_lab.cpc_successor_v1.tests.test_full_universe_core",
+    "research_lab.cpc_successor_v1.tests.test_coverage_worker_v2",
+    "research_lab.cpc_successor_v1.tests.test_coverage_capacity64",
+    "execution_layer_v4.tests.test_successor_full_consumer_v2",
+    "execution_layer_v4.tests.test_successor_full_prefetch_v2",
+    "execution_layer_v4.tests.test_successor_demo_quotes_v2",
+    "tools.test_successor_full_universe_ops",
+    "execution_layer_v4.tests.test_successor_consumer_batch_v2",
+    "execution_layer_v4.tests.test_successor_dispatch_v2",
+    "execution_layer_v4.tests.test_ui_coverage_overview",
+    "tools.test_successor_full_qa_safety",
+    "execution_layer_v4.tests.test_successor_protection_v2",
+    "execution_layer_v4.tests.test_successor_v4_intent_v2",
+    "execution_layer_v4.tests.test_successor_exit_execution_v2",
+    "execution_layer_v4.tests.test_successor_partial_exit_v2",
+    "execution_layer_v4.tests.test_profit_lock_read_preparation",
+    "execution_layer_v4.tests.test_management_position_snapshot",
+    "execution_layer_v4.tests.test_manage_stage_lock_fairness",
+    "execution_layer_v4.tests.test_lifecycle_publication_guard",
+    "execution_layer_v4.tests.test_profit_lock_mirror_tp2_fail_open",
+    "execution_layer_v4.tests.test_management_flat_evidence",
+    "execution_layer_v4.tests.test_successor_stop_moves_v2",
+    "execution_layer_v4.tests.test_successor_management_steps_v2",
+    "execution_layer_v4.tests.test_successor_shared_rules_v2",
+    "execution_layer_v4.tests.test_successor_batch_v2",
+    "execution_layer_v4.tests.test_successor_consumer_parallel_v2"
+  ],
+  "exchange_writes": 0,
+  "canonical_code_changed": false
+}

@@ -1,0 +1,29 @@
+{
+  "actual_fills_or_fees": false,
+  "all22_platform_source_geometry_clock_path_and_payoff_replayed_exact": true,
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "geometry_diagnostics": {
+    "bound_role": "EXPLORATORY_IDEAL_BARRIER_MARK_COMPLETIONS_NOT_FILL_BOUNDS_OR_QUALIFICATION",
+    "hypothetical_unknown_all_stop_mean_bp": "-74.09899671499470496142888127",
+    "hypothetical_unknown_all_target_mean_bp": "12.85025611026247417672093024",
+    "median_original_target_r": "0.3518781006378454996456413891",
+    "target_fraction_at_or_below_10bp": 2,
+    "target_r_below_one": 19
+  },
+  "input_hashes": {
+    "archive": "a4d35e7f12be630e4c9c41488937fa766179944be8effdf192b3be50c157b433",
+    "cohort": "c0c572a90410060a71b50f3ab3a9c4394d92658d81d8a1c56e294a783ef03de1",
+    "local": "51633454b50a4c77cb0d5b5d25bdea8f67eb072fa4e3c8eacb969aa67521deca",
+    "nas": "3899c0ce6a8f5ff3c2a24baa82487b114bdb31d41ed5e1b9918a7861b60440fd"
+  },
+  "states": {
+    "OPEN_GAP_TOUCH_NOT_FILL": 2,
+    "PRE_VISIBLE_TOUCH_UNKNOWN_CLOCK": 8,
+    "RIGHT_CENSORED": 3,
+    "STOP_FIRST": 4,
+    "TARGET_FIRST": 5
+  },
+  "unresolved_not_imputed": true
+}

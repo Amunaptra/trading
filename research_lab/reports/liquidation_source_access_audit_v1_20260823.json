@@ -1,0 +1,50 @@
+{
+  "decision": {
+    "bounded_sample_authorized": false,
+    "canonical_source_verdict": "NOT_EVALUATED",
+    "classification": "MEASUREMENT_BUILD_REQUIRED_AWS_ACCESS_BLOCK"
+  },
+  "egress_usd_per_gib_assumption": 0.09,
+  "experiment_id": "LIQ-SOURCE-FEASIBILITY-20260823-V1",
+  "generated_at": "2026-08-23T17:47:47.658536+00:00",
+  "invariants": {
+    "collector_changed": false,
+    "credentials_logged": false,
+    "full_download_authorized": false,
+    "objects_downloaded": 0,
+    "outcomes_read": false,
+    "v4_changed": false
+  },
+  "manifest_payload_sha256": "a73ffae2984cec5e976a1cc4c74d3128ddf4e78a6ad84aeb1ae158e41afef507",
+  "profile_name": "liquidation-research",
+  "runtime_authority": "NONE",
+  "sample_date": "2025-10-10",
+  "schema_version": "LiquidationSourceAccessAuditV1",
+  "sources": [
+    {
+      "bucket": "hl-mainnet-node-data",
+      "classification": "AWS_AUTH_OR_PERMISSION_BLOCK",
+      "downloaded_bytes": 0,
+      "error_code": "ProfileNotFound",
+      "object_count": null,
+      "prefix": "node_fills_by_block/hourly/20251010/",
+      "region": "us-east-1",
+      "source_id": "hyperliquid_official_node_fills_by_block",
+      "status": "ACCESS_BLOCK",
+      "total_bytes": null
+    },
+    {
+      "bucket": "hydromancer-reservoir",
+      "classification": "AWS_AUTH_OR_PERMISSION_BLOCK",
+      "downloaded_bytes": 0,
+      "error_code": "ProfileNotFound",
+      "object_count": null,
+      "prefix": "by_dex/hyperliquid/fills/perp/liquidations/date=2025-10-10/",
+      "region": "ap-northeast-1",
+      "source_id": "hydromancer_reservoir_liquidations",
+      "status": "ACCESS_BLOCK",
+      "total_bytes": null
+    }
+  ],
+  "test_type": "REQUESTER_PAYS_INVENTORY_ONLY"
+}

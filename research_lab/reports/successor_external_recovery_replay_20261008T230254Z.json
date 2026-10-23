@@ -1,0 +1,59 @@
+{
+  "at_utc": "2026-10-08T23:02:54.878419+00:00",
+  "evidence_type": "ACTUAL_ENA_FRESH_SIGNED_READ_REAL_DISPATCHER_DISPOSABLE_LEDGER",
+  "result": {
+    "status": "CLOSED",
+    "released": true,
+    "classification": "EXTERNAL_INTERVENTION"
+  },
+  "repeat": {
+    "status": "CLOSED",
+    "released": false,
+    "classification": "EXTERNAL_INTERVENTION"
+  },
+  "external_closure": {
+    "candidate_id": "2ed943fd29a4d38851ff0721f99bf95571c23a4e68d56380df4ed3839d857e7c",
+    "classification": "EXTERNAL_INTERVENTION",
+    "entry_order_id": 520212383,
+    "exchange_writes": 0,
+    "exit_client_id": "10hY39EQ6no9hhLeUu0tC5",
+    "exit_order_id": 520256654,
+    "observed_at_ms": 1791500573045,
+    "operator_manual_action_confirmed": false,
+    "owned_exit": false,
+    "plan_hash": "073f8f11119540b9287fa813fee79ca8f8496d2d49d941a2fb3efdaedf2caee4",
+    "quantity": "484",
+    "schema_version": "SuccessorExternalClosureEvidenceV2",
+    "strategy_evaluation_eligible": false
+  },
+  "exchange_gets": 16,
+  "exchange_paths": [
+    "/fapi/v1/order",
+    "/fapi/v3/positionRisk",
+    "/fapi/v2/positionRisk",
+    "/fapi/v1/algoOrder",
+    "/fapi/v1/algoOrder",
+    "/fapi/v1/algoOrder",
+    "/fapi/v1/order",
+    "/fapi/v3/positionRisk",
+    "/fapi/v2/positionRisk",
+    "/fapi/v1/userTrades",
+    "/fapi/v1/order",
+    "/fapi/v1/order",
+    "/fapi/v1/openOrders",
+    "/fapi/v1/openAlgoOrders",
+    "/fapi/v3/positionRisk",
+    "/fapi/v2/positionRisk"
+  ],
+  "exchange_writes": 0,
+  "canonical_ledger_writes": 0,
+  "canonical_row_unchanged": true,
+  "canonical_code_changed": false,
+  "disposable_ledger_only": true,
+  "source_hashes": {
+    "successor_external_close_v2.py": "b4847f4426060e087c8d18ae0e7eb35dbbb22356dae29db16dfab717a8672e1c",
+    "successor_reservations_v2.py": "9ae685d81c87b0018d923799240e6d394ebc446f204421eceaf239f39affaa60",
+    "successor_demo_gateway_v2.py": "9f1eaeddeb26bdb08e13c1fd713ca2a71a2827d5d736e7a4e4d7b2f3157acde1",
+    "successor_dispatch_v2.py": "999cb1b91db394e32e47dec633646cefef0a8ee1779c748e18a58b07424024d9"
+  }
+}

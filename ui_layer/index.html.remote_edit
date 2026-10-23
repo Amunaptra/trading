@@ -1,0 +1,117 @@
+{% extends "base.html" %}
+{% block title %}Trading Control Hub{% endblock %}
+{% block content %}
+<section class="section hub-hero">
+  <div>
+    <h1>Trading Control Hub</h1>
+    <p class="muted">Execution, shadow, experimental ve collector ekranlari tek noktada.</p>
+  </div>
+  <button class="btn" onclick="loadHub()">Yenile</button>
+</section>
+
+<section class="hub-grid">
+  <a class="hub-card primary" href="{{ links.v4_ui }}" target="_blank">
+    <span class="label">Execution</span>
+    <strong>V4 UI</strong>
+    <span>Canli/demo emir akisi, pozisyonlar, PnL, SL/TP ve telemetry.</span>
+    <em id="v4State">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.shadow_ui }}" target="_blank">
+    <span class="label">Signal Layer</span>
+    <strong>Shadow UI</strong>
+    <span>Ana shadow tracker raporlama, kapananlar, engine performansi.</span>
+    <em id="shadowState">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.experimental_ui }}" target="_blank">
+    <span class="label">Research</span>
+    <strong>Experimental UI</strong>
+    <span>Experimental/pro scalp shadow hattinin ayri raporlama ekrani.</span>
+    <em id="experimentalState">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.research_ui }}" target="_blank">
+    <span class="label">Intelligence</span>
+    <strong>Research UI</strong>
+    <span>Research overlay, policy effectiveness, promotion queue ve LLM rapor alani.</span>
+    <em id="researchState">kontrol ediliyor</em>
+  </a>
+
+  <a class="hub-card" href="{{ links.collector_ui }}">
+    <span class="label">Market Data</span>
+    <strong>Collector UI</strong>
+    <span>Symbol/timeframe tazelik durumu ve collector health izleme.</span>
+    <em id="collectorState">kontrol ediliyor</em>
+  </a>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <h2>Canli Ozet</h2>
+    <span class="mini" id="hubUpdated">-</span>
+  </div>
+  <div class="grid" id="cards"></div>
+</section>
+
+<section class="section">
+  <div class="section-head">
+    <div>
+      <h2>Pipeline ve Timer Sagligi</h2>
+      <p class="mini">Manuel tetikleme async baslatir; uzun pipeline logunu terminalden izleyebilirsin.</p>
+    </div>
+    <button class="btn" onclick="loadPipelines()">Yenile</button>
+  </div>
+  <div class="table-wrap">
+    <table class="ops-table">
+      <thead>
+        <tr>
+          <th>Pipeline</th>
+          <th>Service</th>
+          <th>Timer</th>
+          <th>Sonuc</th>
+          <th>Log</th>
+          <th>Aksiyon</th>
+        </tr>
+      </thead>
+      <tbody id="pipelineRows"></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section terminal-section">
+  <div class="section-head">
+    <div>
+      <h2>Canli Log Terminali</h2>
+      <p class="mini" id="terminalSource">Bir pipeline sec.</p>
+    </div>
+    <div class="terminal-controls">
+      <select id="terminalPipeline" onchange="selectPipelineLog(this.value)"></select>
+      <button class="btn" onclick="refreshTerminal()">Log Yenile</button>
+      <button class="btn" onclick="toggleTerminalAuto()" id="terminalAutoBtn">Auto: Kapali</button>
+    </div>
+  </div>
+  <pre id="terminalBox" class="terminal-box">Hazir.</pre>
+</section>
+
+<section class="section">
+  <h2>Baglantilar</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Katman</th><th>Adres</th><th>Not</th></tr></thead>
+      <tbody>
+        <tr><td>Execution V4</td><td><a href="{{ links.v4_ui }}" target="_blank">{{ links.v4_ui }}</a></td><td>V4 bagimsiz execution UI</td></tr>
+        <tr><td>Shadow</td><td><a href="{{ links.shadow_ui }}" target="_blank">{{ links.shadow_ui }}</a></td><td>Ana shadow dashboard</td></tr>
+        <tr><td>Experimental</td><td><a href="{{ links.experimental_ui }}" target="_blank">{{ links.experimental_ui }}</a></td><td>Experimental shadow dashboard</td></tr>
+        <tr><td>Research UI</td><td><a href="{{ links.research_ui }}" target="_blank">{{ links.research_ui }}</a></td><td>Research intelligence dashboard</td></tr>
+        <tr><td>Collector UI</td><td><a href="{{ links.collector_ui }}">{{ links.collector_ui }}</a></td><td>Bu hub icindeki collector ekrani</td></tr>
+        <tr><td>Collector API</td><td><a href="{{ links.collector_api }}" target="_blank">{{ links.collector_api }}</a></td><td>Ham collector API</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+{% endblock %}
+{% block scripts %}
+<script src="/static/app.js"></script>
+<script>loadHub();</script>
+{% endblock %}

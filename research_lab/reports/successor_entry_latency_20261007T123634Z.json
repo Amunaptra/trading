@@ -1,0 +1,726 @@
+{
+  "at_utc": "2026-10-07T12:36:34.242075+00:00",
+  "exchange_calls": 0,
+  "exchange_writes": 0,
+  "scope": "RETAINED_ATTEMPTS_MULTIPLE_CODE_GENERATIONS",
+  "attempts": 181,
+  "statuses": {
+    "INITIAL_READ_UNAVAILABLE": 2,
+    "REJECTED": 73,
+    "PREPARATION_OR_DISPATCH_ERROR": 36,
+    "ACCOUNT_SYMBOL_OR_CAPACITY_BLOCKED": 16,
+    "PROTECTED_OPEN": 40,
+    "DEMO_COST_OUTSIDE_ORIGINAL_SOURCE_POLICY": 13,
+    "TERMINAL_ZERO_FILL": 1
+  },
+  "read_error_codes": {
+    "READ_DEADLINE_EXHAUSTED": 2
+  },
+  "error_stages": {
+    "initial_facts_and_account": 25,
+    "final_account": 4,
+    "demo_quote": 6,
+    "initial_account": 1
+  },
+  "reasons": {
+    "initial_read_failed_or_invalid": 2,
+    "demo_spread_above_existing_cap": 55,
+    "demo_price_lost_original_breakout": 10,
+    "demo_read_or_write_failed:ReadTimeout": 17,
+    "demo_read_or_write_failed:ConnectTimeout": 1,
+    "public_demo_basis_outside_declared_bound": 7,
+    "demo_read_or_write_failed:-4141": 9,
+    "demo_read_or_write_failed:READ_DEADLINE_EXHAUSTED": 6,
+    "unexpected_candidate_error": 1,
+    "no_leverage_within_range_supports_original_stop_and_margin": 1,
+    "demo_stream_fresh_post_plan_quote_unavailable": 2
+  },
+  "stages": {
+    "initial_facts_and_account": {
+      "count": 175,
+      "p50_ms": 0,
+      "p95_ms": 1,
+      "max_ms": 6753
+    },
+    "demo_quote": {
+      "count": 192,
+      "p50_ms": 0,
+      "p95_ms": 1785,
+      "max_ms": 3451
+    },
+    "configure": {
+      "count": 59,
+      "p50_ms": 582,
+      "p95_ms": 2122,
+      "max_ms": 3677
+    },
+    "final_account": {
+      "count": 59,
+      "p50_ms": 309,
+      "p95_ms": 2573,
+      "max_ms": 4032
+    },
+    "dispatch_and_protection": {
+      "count": 41,
+      "p50_ms": 2811,
+      "p95_ms": 3649,
+      "max_ms": 4035
+    },
+    "prerequisites": {
+      "count": 6,
+      "p50_ms": 1581,
+      "p95_ms": 4272,
+      "max_ms": 4272
+    },
+    "initial_account": {
+      "count": 6,
+      "p50_ms": 963,
+      "p95_ms": 3880,
+      "max_ms": 3880
+    }
+  },
+  "cohorts": [
+    {
+      "expires_at_ms": 1791375914999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "MANAUSDT",
+        "LINKUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791375614999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "POLUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791375314999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "OPUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791375014999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ORCAUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791373514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "MAGICUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791370214999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "UNIUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791369914999,
+      "attempts": 2,
+      "protected": 2,
+      "finished_after_expiry": 1,
+      "symbols": [
+        "UNIUSDT",
+        "API3USDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791368414999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "AKEUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791368114999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "2ZUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791367814999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 1,
+      "symbols": [
+        "LSKUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791367514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "NILUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791367214999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "LSKUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791366914999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "HEMIUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791366314999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "LYNUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791365714999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "2ZUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791363914999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "AAVEUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791363314999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "1000BONKUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791363014999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "AKEUSDT",
+        "2ZUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791362414999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ONDOUSDT",
+        "AAVEUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791361814999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "GTCUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791361514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ORCAUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791361214999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ARBUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791360314999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "SUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791360014999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "USELESSUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791359714999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "USELESSUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791359414999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "2ZUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791359114999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "SPXUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791358514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "NILUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791357314999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "1000PEPEUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791357014999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ORCAUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791356714999,
+      "attempts": 2,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "RAYSOLUSDT",
+        "AXSUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791356114999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ORCAUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791355814999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ORCAUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791355514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "SUIUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791355214999,
+      "attempts": 2,
+      "protected": 1,
+      "finished_after_expiry": 1,
+      "symbols": [
+        "ARBUSDT",
+        "WLDUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791354914999,
+      "attempts": 6,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "XLMUSDT",
+        "ONDOUSDT",
+        "PYTHUSDT",
+        "1000PEPEUSDT",
+        "XRPUSDT",
+        "UNIUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791354614999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 1,
+      "symbols": [
+        "NMRUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791353714999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "LINKUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791350414999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "API3USDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791349814999,
+      "attempts": 4,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "NILUSDT",
+        "MAGICUSDT",
+        "AAVEUSDT",
+        "2ZUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791347714999,
+      "attempts": 4,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "FLUIDUSDT",
+        "ARBUSDT",
+        "ONDOUSDT",
+        "NILUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791346814999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "UNIUSDT",
+        "XLMUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791339914999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "FETUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791337214999,
+      "attempts": 2,
+      "protected": 1,
+      "finished_after_expiry": 1,
+      "symbols": [
+        "ORCAUSDT",
+        "ZROUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791336914999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "NILUSDT",
+        "ZROUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791336614999,
+      "attempts": 3,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "AVAXUSDT",
+        "ZROUSDT",
+        "HBARUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791336314999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "HBARUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791335714999,
+      "attempts": 1,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "MINAUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791335414999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "AKEUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791335114999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "LSKUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791333614999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "RLCUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791333314999,
+      "attempts": 2,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "ALICEUSDT",
+        "EDUUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791333014999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "PUMPUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791332714999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "PUMPUSDT",
+        "HBARUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791332414999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "HBARUSDT",
+        "AXSUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791331814999,
+      "attempts": 3,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "RENDERUSDT",
+        "CARVUSDT",
+        "BRUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791331514999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "NILUSDT",
+        "AXSUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791329714999,
+      "attempts": 3,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "EDUUSDT",
+        "JUPUSDT",
+        "HBARUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791329414999,
+      "attempts": 2,
+      "protected": 1,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "BANDUSDT",
+        "AINUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791328514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "LYNUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791327914999,
+      "attempts": 2,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "WLDUSDT",
+        "FLUIDUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791327014999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "LYNUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791325814999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "CARVUSDT"
+      ]
+    },
+    {
+      "expires_at_ms": 1791325514999,
+      "attempts": 1,
+      "protected": 0,
+      "finished_after_expiry": 0,
+      "symbols": [
+        "CARVUSDT"
+      ]
+    }
+  ],
+  "current_process": {
+    "started_at_ms": 1791375897238,
+    "attempts": 2,
+    "statuses": {
+      "INITIAL_READ_UNAVAILABLE": 2
+    },
+    "read_error_codes": {
+      "READ_DEADLINE_EXHAUSTED": 2
+    },
+    "error_stages": {},
+    "reasons": {
+      "initial_read_failed_or_invalid": 2
+    },
+    "stages": {
+      "initial_facts_and_account": {
+        "count": 2,
+        "p50_ms": 0,
+        "p95_ms": 0,
+        "max_ms": 0
+      }
+    },
+    "cohorts": [
+      {
+        "expires_at_ms": 1791375914999,
+        "attempts": 2,
+        "protected": 0,
+        "finished_after_expiry": 0,
+        "symbols": [
+          "MANAUSDT",
+          "LINKUSDT"
+        ]
+      }
+    ]
+  }
+}

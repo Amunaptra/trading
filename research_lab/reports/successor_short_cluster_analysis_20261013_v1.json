@@ -1,0 +1,836 @@
+{
+  "actual_stops": 7,
+  "economic_cure": false,
+  "expected_universe_asof_reconstructed": false,
+  "financial_writes": 0,
+  "full_archive_forward_chain_verified": false,
+  "implementation_sha256": "2b386e06806c5d95b8d5501083564cac6da86bbfdde5f42937c05b251f1e7680",
+  "market_blocks": [
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "3.183198477830524110626357364",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791888599999,
+      "down": 413,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "-11.87806518862762553679378536",
+      "observed_symbols": 522,
+      "unchanged": 19,
+      "up": 90,
+      "utc": "2026-10-13T10:49:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "0.1200824726422106702883540416",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791888899999,
+      "down": 204,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "1.605120119577202558978899632",
+      "observed_symbols": 522,
+      "unchanged": 46,
+      "up": 272,
+      "utc": "2026-10-13T10:54:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "3.974686888336515484467500030",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791889199999,
+      "down": 82,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "11.24354178943928945945709282",
+      "observed_symbols": 522,
+      "unchanged": 30,
+      "up": 410,
+      "utc": "2026-10-13T10:59:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "-21.85809403661740893361069066",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791889499999,
+      "down": 502,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "-55.2639230269298241327580225",
+      "observed_symbols": 522,
+      "unchanged": 3,
+      "up": 17,
+      "utc": "2026-10-13T11:04:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "7.410249963610379642984742825",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791889799999,
+      "down": 223,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "0.8437394532568342895713803575",
+      "observed_symbols": 522,
+      "unchanged": 38,
+      "up": 261,
+      "utc": "2026-10-13T11:09:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "3.293676981645564294618203936",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791890099999,
+      "down": 429,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "-15.86188361833584455760043229",
+      "observed_symbols": 522,
+      "unchanged": 16,
+      "up": 77,
+      "utc": "2026-10-13T11:14:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "-10.73096755354368272866994884",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791890399999,
+      "down": 498,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "-40.42269850571562473772594562",
+      "observed_symbols": 522,
+      "unchanged": 4,
+      "up": 20,
+      "utc": "2026-10-13T11:19:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "59.00553124225589995164072669",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791890699999,
+      "down": 4,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "131.1202057366674252664420990",
+      "observed_symbols": 522,
+      "unchanged": 0,
+      "up": 518,
+      "utc": "2026-10-13T11:24:59.999000+00:00"
+    },
+    {
+      "actual_global_context_consumed_by_native_verified": false,
+      "btc_bar_return_bp": "-14.07588300154750999184388088",
+      "clock_role": "RETROSPECTIVE_PUBLIC_CLOSED_BAR",
+      "close_time": 1791890999999,
+      "down": 496,
+      "known_at_cutoff": null,
+      "median_bar_return_bp": "-46.88415885111371629542790152",
+      "observed_symbols": 522,
+      "unchanged": 3,
+      "up": 23,
+      "utc": "2026-10-13T11:29:59.999000+00:00"
+    }
+  ],
+  "market_bounce_proves_software_error": false,
+  "market_clock_count": 9,
+  "net": "-8.34153012",
+  "observed_receipt_symbols": 522,
+  "request_count": 0,
+  "route_counts": {
+    "CLOSED_5M_BREAKOUT": 5,
+    "CLOSED_5M_RETEST_RECLAIM": 2
+  },
+  "rows": [
+    {
+      "candidate": "52d975721fae1911403dd34ab7674cc233a81872e30a7deb8b17763e1203d440",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "1191.96",
+      "last5m_pressure": {
+        "aligned_short_fraction": "0.4565840228151679714962619981",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": null,
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 3,
+        "known_at_cutoff": 1791889500247,
+        "median_bar_return_bp": "-73.38357794525981753272510908",
+        "observed_symbols": 3,
+        "unchanged": 0,
+        "up": 0
+      },
+      "native_extension_r": 0.5107033639143719,
+      "native_level": 1198.0,
+      "native_regime_context": {
+        "adx14_1h": 31.76990456404738,
+        "confidence": 0.4782435001041269,
+        "confidence_components": {
+          "direction_strength": 0.6938440252090838,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.588495228202369
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3469220126045419,
+        "dmi14_4h": -0.19221170106570956,
+        "state": "TRENDING"
+      },
+      "native_stop": 1204.4,
+      "net": "-1.07226371",
+      "original_source_reference": 1191.32,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890700156,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "35418.039",
+            "quote_volume": "42617646.92965",
+            "taker_buy_base": "19887.428",
+            "taker_buy_quote": "23922287.82117",
+            "trade_count": 89529
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:ZECUSDT:1791890700156:a344ce05548f41d4dddaf4b188c0d8e6b9c907644c3ad4173206976608456856",
+          "values": {
+            "base_volume": "35418.039",
+            "quote_volume": "42617646.92965",
+            "signed_quote_delta": "5226928.71269",
+            "taker_buy_base": "19887.428",
+            "taker_buy_quote": "23922287.82117",
+            "taker_sell_base": "15530.611",
+            "taker_sell_quote": "18695359.10848",
+            "trade_count": 89529
+          }
+        },
+        "close": "1208.48",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700000,
+        "execution_authority": "NONE",
+        "high": "1214.93",
+        "low": "1182.72",
+        "market_environment": "binance_usdm_public",
+        "open": "1182.79",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890700156,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:ZECUSDT:1791890700156:a344ce05548f41d4dddaf4b188c0d8e6b9c907644c3ad4173206976608456856",
+        "symbol": "ZECUSDT",
+        "timeframe": "5m",
+        "volume": 35418.039,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "217.1983192282653725513404746",
+      "route": "CLOSED_5M_BREAKOUT",
+      "same_native_hour_cross_age_minutes": 0,
+      "source_asof": 1791889500247,
+      "source_close": 1791889499999,
+      "source_to_entry_ms": 7869,
+      "symbol": "ZECUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "0.2639050830673500817454244489",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      }
+    },
+    {
+      "candidate": "924b82369cb2ecbaceb8f13ad460492a9161b2bdf0ac1bf1c9b6711a088d2c2b",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "0.4154",
+      "last5m_pressure": {
+        "aligned_short_fraction": "0.3226056739886487390603135573",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": "-21.85809403661740893361069066",
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 173,
+        "known_at_cutoff": 1791889500698,
+        "median_bar_return_bp": "-57.75420690115241573689564885",
+        "observed_symbols": 188,
+        "unchanged": 3,
+        "up": 12
+      },
+      "native_extension_r": 0.4150943396226399,
+      "native_level": 0.4179,
+      "native_regime_context": {
+        "adx14_1h": 30.383783490299336,
+        "confidence": 0.3908151161565341,
+        "confidence_components": {
+          "direction_strength": 0.5232555610015638,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.5191891745149668
+        },
+        "direction": "UP",
+        "dmi14_1h": 0.2616277805007819,
+        "dmi14_4h": 0.5246434852852232,
+        "state": "TRENDING"
+      },
+      "native_stop": 0.421,
+      "net": "-0.83767175",
+      "original_source_reference": 0.4157,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890700391,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "2827103",
+            "quote_volume": "1191878.8446000",
+            "taker_buy_base": "1647659",
+            "taker_buy_quote": "694739.4536000",
+            "trade_count": 10158
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:STXUSDT:1791890700391:ba3b6f9baf7d890fc30adda29e759db37c717c68d768b52def7de998f760c8c7",
+          "values": {
+            "base_volume": "2827103",
+            "quote_volume": "1191878.8446000",
+            "signed_quote_delta": "197600.0626000",
+            "taker_buy_base": "1647659",
+            "taker_buy_quote": "694739.4536000",
+            "taker_sell_base": "1179444",
+            "taker_sell_quote": "497139.3910000",
+            "trade_count": 10158
+          }
+        },
+        "close": "0.4238000",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700194,
+        "execution_authority": "NONE",
+        "high": "0.4277000",
+        "low": "0.4102000",
+        "market_environment": "binance_usdm_public",
+        "open": "0.4110000",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890700391,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:STXUSDT:1791890700391:ba3b6f9baf7d890fc30adda29e759db37c717c68d768b52def7de998f760c8c7",
+        "symbol": "STXUSDT",
+        "timeframe": "5m",
+        "volume": 2827103.0,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "311.4355231143552311435523114",
+      "route": "CLOSED_5M_BREAKOUT",
+      "same_native_hour_cross_age_minutes": 0,
+      "source_asof": 1791889500698,
+      "source_close": 1791889499999,
+      "source_to_entry_ms": 10692,
+      "symbol": "STXUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "0.06851685269903630873580761548",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      }
+    },
+    {
+      "candidate": "d5f2d3f5ca387db84513989a33485a22586741cc06a6ff66ae67c9c96e53d441",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "0.16823433356521977",
+      "last5m_pressure": {
+        "aligned_short_fraction": "0.08156304726950116267638814390",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": null,
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 11,
+        "known_at_cutoff": 1791890100249,
+        "median_bar_return_bp": "-22.12302298799781027591054779",
+        "observed_symbols": 14,
+        "unchanged": 1,
+        "up": 2
+      },
+      "native_extension_r": 0.4406779661016981,
+      "native_level": 0.16902,
+      "native_regime_context": {
+        "adx14_1h": 34.32315217965781,
+        "confidence": 0.803691472950055,
+        "confidence_components": {
+          "direction_strength": 0.7635097981625683,
+          "side_aligned_4h": 1.0,
+          "trend_strength": 0.7161576089828905
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3817548990812841,
+        "dmi14_4h": -0.2939034724849105,
+        "state": "TRENDING"
+      },
+      "native_stop": 0.17001,
+      "net": "-1.15783080",
+      "original_source_reference": 0.16824,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890700195,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "2835067",
+            "quote_volume": "479199.7884000",
+            "taker_buy_base": "1444247",
+            "taker_buy_quote": "243955.9764600",
+            "trade_count": 9766
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:USELESSUSDT:1791890700195:139f40e08ec4f6bcb116d930096a75fdcbe266bc50a941579faa9f1f01c322b1",
+          "values": {
+            "base_volume": "2835067",
+            "quote_volume": "479199.7884000",
+            "signed_quote_delta": "8712.1645200",
+            "taker_buy_base": "1444247",
+            "taker_buy_quote": "243955.9764600",
+            "taker_sell_base": "1390820",
+            "taker_sell_quote": "235243.8119400",
+            "trade_count": 9766
+          }
+        },
+        "close": "0.1686700",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700015,
+        "execution_authority": "NONE",
+        "high": "0.1707700",
+        "low": "0.1664600",
+        "market_environment": "binance_usdm_public",
+        "open": "0.1665200",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890700195,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:USELESSUSDT:1791890700195:139f40e08ec4f6bcb116d930096a75fdcbe266bc50a941579faa9f1f01c322b1",
+        "symbol": "USELESSUSDT",
+        "timeframe": "5m",
+        "volume": 2835067.0,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "129.1136199855873168388181600",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "same_native_hour_cross_age_minutes": 10,
+      "source_asof": 1791890100249,
+      "source_close": 1791890099999,
+      "source_to_entry_ms": 5483,
+      "symbol": "USELESSUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "0.1489123661355594593205491573",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      }
+    },
+    {
+      "candidate": "4633735c3ff8b56554015d8adaba88336ad586434a6b1aefad2e31562509e250",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "0.0016441",
+      "last5m_pressure": {
+        "aligned_short_fraction": "-0.05997914662781775651378826872",
+        "alignment": "OPPOSED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": "3.293676981645564294618203936",
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 239,
+        "known_at_cutoff": 1791890101652,
+        "median_bar_return_bp": "-17.18409898041012716233245503",
+        "observed_symbols": 291,
+        "unchanged": 8,
+        "up": 44
+      },
+      "native_extension_r": 0.1311475409835982,
+      "native_level": 0.0016464,
+      "native_regime_context": {
+        "adx14_1h": 38.21133107878842,
+        "confidence": 0.9642266215757684,
+        "confidence_components": {
+          "direction_strength": 1.0,
+          "side_aligned_4h": 1.0,
+          "trend_strength": 0.910566553939421
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.5672959494426457,
+        "dmi14_4h": -0.6409665013406054,
+        "state": "TRENDING"
+      },
+      "native_stop": 0.0016623,
+      "net": "-1.16237761",
+      "original_source_reference": 0.001644,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890700774,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "87809120",
+            "quote_volume": "145454.4955205",
+            "taker_buy_base": "52350915",
+            "taker_buy_quote": "86713.1084296",
+            "trade_count": 2974
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:ONEUSDT:1791890700774:2f430a8664c69908eba78f637b31b8bc1964feaca3b150ae5aae6b60fc890fd3",
+          "values": {
+            "base_volume": "87809120",
+            "quote_volume": "145454.4955205",
+            "signed_quote_delta": "27971.7213387",
+            "taker_buy_base": "52350915",
+            "taker_buy_quote": "86713.1084296",
+            "taker_sell_base": "35458205",
+            "taker_sell_quote": "58741.3870909",
+            "trade_count": 2974
+          }
+        },
+        "close": "0.0016631",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700509,
+        "execution_authority": "NONE",
+        "high": "0.0016720",
+        "low": "0.0016411",
+        "market_environment": "binance_usdm_public",
+        "open": "0.0016461",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890700774,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:ONEUSDT:1791890700774:2f430a8664c69908eba78f637b31b8bc1964feaca3b150ae5aae6b60fc890fd3",
+        "symbol": "ONEUSDT",
+        "timeframe": "5m",
+        "volume": 87809120.0,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "103.2744061721645100540671891",
+      "route": "CLOSED_5M_BREAKOUT",
+      "same_native_hour_cross_age_minutes": 0,
+      "source_asof": 1791890101652,
+      "source_close": 1791890099999,
+      "source_to_entry_ms": 10198,
+      "symbol": "ONEUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "-0.01063717388811278791961318483",
+        "alignment": "OPPOSED",
+        "state": "MEASURED"
+      }
+    },
+    {
+      "candidate": "d412371ca5bcc2e9530a2943df9cc8ecb9a5129663cc945e0e1394cdab7daa35",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "0.0720105400790506",
+      "last5m_pressure": {
+        "aligned_short_fraction": "0.2366501904518165261924774899",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": "3.293676981645564294618203936",
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 229,
+        "known_at_cutoff": 1791890101307,
+        "median_bar_return_bp": "-17.18409898041012716233245503",
+        "observed_symbols": 277,
+        "unchanged": 8,
+        "up": 40
+      },
+      "native_extension_r": 0.1685393258426933,
+      "native_level": 0.07218,
+      "native_regime_context": {
+        "adx14_1h": 39.712752808761856,
+        "confidence": 0.9288844678360078,
+        "confidence_components": {
+          "direction_strength": 0.8132268904593445,
+          "side_aligned_4h": 1.0,
+          "trend_strength": 0.9856376404380928
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.40661344522967224,
+        "dmi14_4h": -0.2413677051334331,
+        "state": "TRENDING"
+      },
+      "native_stop": 0.07292,
+      "net": "-1.47058211",
+      "original_source_reference": 0.07203,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890701145,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "1756273.7",
+            "quote_volume": "127384.4505560",
+            "taker_buy_base": "1020970.7",
+            "taker_buy_quote": "74028.0760020",
+            "trade_count": 2645
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:NILUSDT:1791890701145:cbc02d92e59e1ab7e1c3aedc49ad09bed21ae2fa705fd37c592d708934364720",
+          "values": {
+            "base_volume": "1756273.7",
+            "quote_volume": "127384.4505560",
+            "signed_quote_delta": "20671.7014480",
+            "taker_buy_base": "1020970.7",
+            "taker_buy_quote": "74028.0760020",
+            "taker_sell_base": "735303.0",
+            "taker_sell_quote": "53356.3745540",
+            "trade_count": 2645
+          }
+        },
+        "close": "0.072680",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700956,
+        "execution_authority": "NONE",
+        "high": "0.073180",
+        "low": "0.071820",
+        "market_environment": "binance_usdm_public",
+        "open": "0.071860",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890701145,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:NILUSDT:1791890701145:cbc02d92e59e1ab7e1c3aedc49ad09bed21ae2fa705fd37c592d708934364720",
+        "symbol": "NILUSDT",
+        "timeframe": "5m",
+        "volume": 1756273.7,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "114.1107709435012524352908433",
+      "route": "CLOSED_5M_BREAKOUT",
+      "same_native_hour_cross_age_minutes": 0,
+      "source_asof": 1791890101307,
+      "source_close": 1791890099999,
+      "source_to_entry_ms": 10859,
+      "symbol": "NILUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "0.2305489581549923668349935746",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      }
+    },
+    {
+      "candidate": "90b7723c227e20bdbc643f5c693fd20189561c36f7c2c317eaca83aae89401f9",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "0.004807",
+      "last5m_pressure": {
+        "aligned_short_fraction": "0.03129392032651618155352254410",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": "-10.73096755354368272866994884",
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 209,
+        "known_at_cutoff": 1791890400858,
+        "median_bar_return_bp": "-46.07202497369338853600884806",
+        "observed_symbols": 222,
+        "unchanged": 2,
+        "up": 11
+      },
+      "native_extension_r": 0.785714285714296,
+      "native_level": 0.004837,
+      "native_regime_context": {
+        "adx14_1h": 16.010448779663893,
+        "confidence": 0.12824902515691647,
+        "confidence_components": {
+          "direction_strength": 0.3664257861626185,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.0
+        },
+        "direction": "NEUTRAL",
+        "dmi14_1h": -0.18321289308130925,
+        "dmi14_4h": -0.05508813239679624,
+        "state": "RANGING"
+      },
+      "native_stop": 0.004846,
+      "net": "-0.98764062",
+      "original_source_reference": 0.004804,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890700833,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "7271407",
+            "quote_volume": "35409.528597",
+            "taker_buy_base": "4753708",
+            "taker_buy_quote": "23158.776878",
+            "trade_count": 803
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:JASMYUSDT:1791890700833:b57c5947f10b6a9a727ebb6881bebb0f30d525cd2e1cb345c012eb7eff867c9d",
+          "values": {
+            "base_volume": "7271407",
+            "quote_volume": "35409.528597",
+            "signed_quote_delta": "10908.025159",
+            "taker_buy_base": "4753708",
+            "taker_buy_quote": "23158.776878",
+            "taker_sell_base": "2517699",
+            "taker_sell_quote": "12250.751719",
+            "trade_count": 803
+          }
+        },
+        "close": "0.004882",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700462,
+        "execution_authority": "NONE",
+        "high": "0.004923",
+        "low": "0.004806",
+        "market_environment": "binance_usdm_public",
+        "open": "0.004807",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890700833,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:JASMYUSDT:1791890700833:b57c5947f10b6a9a727ebb6881bebb0f30d525cd2e1cb345c012eb7eff867c9d",
+        "symbol": "JASMYUSDT",
+        "timeframe": "5m",
+        "volume": 7271407.0,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "156.0224672352818805908050759",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "same_native_hour_cross_age_minutes": 10,
+      "source_asof": 1791890400858,
+      "source_close": 1791890399999,
+      "source_to_entry_ms": 7576,
+      "symbol": "JASMYUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "0.2879131510872651468827014416",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      }
+    },
+    {
+      "candidate": "38d93d3fa462fb69556c79e0552f7224775f21bb55fd9ff6b01ec67afa140dc2",
+      "exact_demo_mark_stop_trigger_path_verified": false,
+      "joined_signal_reference": "0.08809",
+      "last5m_pressure": {
+        "aligned_short_fraction": "0.1132565561713762226820558376",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      },
+      "market_at_source": {
+        "actual_global_context_consumed_by_native_verified": false,
+        "btc_bar_return_bp": "-10.73096755354368272866994884",
+        "clock_role": "RECEIPT_VISIBLE_BY_ORIGINAL_SOURCE_ASOF",
+        "down": 80,
+        "known_at_cutoff": 1791890400528,
+        "median_bar_return_bp": "-40.64417940594042605580809874",
+        "observed_symbols": 88,
+        "unchanged": 0,
+        "up": 8
+      },
+      "native_extension_r": 0.15577889447236373,
+      "native_level": 0.08837,
+      "native_regime_context": {
+        "adx14_1h": 22.809611865377725,
+        "confidence": 0.1269290584643398,
+        "confidence_components": {
+          "direction_strength": 0.20210520330510087,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.14048059326888626
+        },
+        "direction": "NEUTRAL",
+        "dmi14_1h": -0.10105260165255044,
+        "dmi14_4h": 0.10986613942613989,
+        "state": "TRANSITION"
+      },
+      "native_stop": 0.09005,
+      "net": "-1.65316352",
+      "original_source_reference": 0.08806,
+      "public_bar_closes_after_private_exit": true,
+      "public_exit_overlap_bar": {
+        "aggressor_flow": {
+          "execution_authority": "NONE",
+          "observed_at_ms": 1791890700157,
+          "quality": "OK",
+          "raw_fields": {
+            "base_volume": "46641622.4",
+            "quote_volume": "4233501.81261200",
+            "taker_buy_base": "28955072.9",
+            "taker_buy_quote": "2629902.45404100",
+            "trade_count": 29539
+          },
+          "reason": null,
+          "runtime_authority": "NONE",
+          "schema_version": "CPCSuccessorAggressorFlowV1-research",
+          "source_ref": "public-ws-kline:STRKUSDT:1791890700157:e8888af4fe6c52a03cbc7a430bba80e771667cec3879c456b3713404bad8244e",
+          "values": {
+            "base_volume": "46641622.4",
+            "quote_volume": "4233501.81261200",
+            "signed_quote_delta": "1026303.09547000",
+            "taker_buy_base": "28955072.9",
+            "taker_buy_quote": "2629902.45404100",
+            "taker_sell_base": "17686549.5",
+            "taker_sell_quote": "1603599.35857100",
+            "trade_count": 29539
+          }
+        },
+        "close": "0.0926000",
+        "close_time": 1791890699999,
+        "closed": true,
+        "event_time_ms": 1791890700003,
+        "execution_authority": "NONE",
+        "high": "0.0928000",
+        "low": "0.0880600",
+        "market_environment": "binance_usdm_public",
+        "open": "0.0880600",
+        "open_time": 1791890400000,
+        "receipt_origin": "LIVE_WS_CLOSED_EVENT",
+        "received_at_ms": 1791890700157,
+        "runtime_authority": "NONE",
+        "schema_version": "CPCSuccessorClosed5mReceiptV2",
+        "source_ref": "public-ws-kline:STRKUSDT:1791890700157:e8888af4fe6c52a03cbc7a430bba80e771667cec3879c456b3713404bad8244e",
+        "symbol": "STRKUSDT",
+        "timeframe": "5m",
+        "volume": 46641622.4,
+        "volume_quality": "OK"
+      },
+      "public_exit_overlap_return_bp": "515.5575743811037928684987509",
+      "route": "CLOSED_5M_BREAKOUT",
+      "same_native_hour_cross_age_minutes": 0,
+      "source_asof": 1791890400528,
+      "source_close": 1791890399999,
+      "source_to_entry_ms": 13298,
+      "symbol": "STRKUSDT",
+      "three5m_pressure": {
+        "aligned_short_fraction": "0.06514460363201636131226025472",
+        "alignment": "ALIGNED",
+        "state": "MEASURED"
+      }
+    }
+  ],
+  "scope": "POSTHOC_SEVEN_SHORT_STOP_CLUSTER_NOT_PREDICTIVE_SAMPLE",
+  "selected_record_hashes_verified": true,
+  "source_directions_or_new_filters_changed": false,
+  "source_sha256": "826de9c9dc51e2ec71f9fd44b72ce816c621c7983c9c12d6dc227777caaf3996",
+  "stable_observed_receipt_symbol_set": true
+}

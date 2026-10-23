@@ -1,0 +1,7 @@
+[Unit]
+Description=Execution Layer V4 manage open positions once
+
+[Service]
+Type=oneshot
+WorkingDirectory=/srv/ai-server/trading/execution_layer_v4
+ExecStart=/srv/ai-server/trading/execution_layer_v4/run_manage_once.sh

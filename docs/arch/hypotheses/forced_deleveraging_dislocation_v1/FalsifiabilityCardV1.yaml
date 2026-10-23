@@ -1,0 +1,146 @@
+schema_version: FalsifiabilityCardV1
+hypothesis_id: forced_deleveraging_dislocation_v1
+status: MEASUREMENT_BUILD_REQUIRED
+authority: PREBUILD_ONLY
+promotion_eligibility: NOT_PROMOTION_ELIGIBLE
+runtime_authority: NONE
+human_readable_evaluation: docs/arch/alpha_program_v1/ForcedDeleveragingEvaluationCardTRV1.md
+source_feasibility_plan: docs/arch/alpha_program_v1/LiquidationSourceFeasibilityAuditPlanV1.md
+source_feasibility_result: docs/arch/alpha_program_v1/LiquidationSourceFeasibilityAuditResultV1.md
+source_access_audit_report: research_lab/reports/liquidation_source_access_audit_v1_20260823.json
+mirror_measurement_plan: docs/arch/alpha_program_v1/HyperliquidMirrorMeasurementBuildPlanV1.md
+mirror_measurement_result: docs/arch/alpha_program_v1/HyperliquidMirrorMeasurementBuildResultV1.md
+mirror_metadata_report: research_lab/reports/hyperliquid_mirror_metadata_profile_v1_20260826.json
+mirror_liquidation_tag_report: research_lab/reports/hyperliquid_mirror_liquidation_tag_sample_v2_20260826.json
+canonical_partition_gate_plan: docs/arch/alpha_program_v1/HyperliquidCanonicalPartitionGatePlanV1.md
+canonical_partition_gate_result: docs/arch/alpha_program_v1/HyperliquidCanonicalPartitionGateResultV1.md
+canonical_partition_gate_report: research_lab/reports/hyperliquid_canonical_partition_gate_v1_20260827.json
+missing_block_recovery_plan: docs/arch/alpha_program_v1/HyperliquidMissingBlockRecoveryProbePlanV1.md
+missing_block_recovery_result: docs/arch/alpha_program_v1/HyperliquidMissingBlockRecoveryProbeResultV1.md
+explorer_recovery_probe_report: research_lab/reports/hyperliquid_explorer_recovery_probe_v1_20260827.json
+free_source_recovery_audit: research_lab/reports/hyperliquid_free_source_recovery_audit_v1_20260828.json
+known_gap_quarantine_plan: docs/arch/alpha_program_v1/HyperliquidKnownGapQuarantinePlanV1.md
+known_gap_quarantine_result: docs/arch/alpha_program_v1/HyperliquidKnownGapQuarantineResultV1.md
+partition_eligibility_manifest: research_lab/reports/hyperliquid_partition_eligibility_manifest_v1_20260829.json
+event_study_contract: docs/arch/alpha_program_v1/ForcedDeleveragingEventStudyContractV1.md
+event_study_preflight: research_lab/reports/forced_deleveraging_event_study_preflight_v1_20260830.json
+
+claim:
+  mechanism: >-
+    Forced, price-insensitive liquidation flow accompanied by open-interest
+    destruction can deepen a downside price dislocation relative to voluntary
+    churn of similar liquidation magnitude.
+  source_scope: BTC_ETH_HYPERLIQUID_AUG_DEC_2025
+  trading_claim: NONE
+
+required_observables:
+  canonical_liquidation_event_feed:
+    status: MISSING
+    requirement: >-
+      Complete event-time liquidation intensity with venue ownership, side
+      semantics, coverage, integrity and latency evidence.
+    source_audit_20260823:
+      binance_market_stream: REJECT_AS_CANONICAL_LOSSY_1000MS_LATEST_ONLY
+      binance_public_history: REJECT_NO_LIQUIDATION_DATASET
+      binance_rest_force_orders: REJECT_USER_ACCOUNT_ONLY
+      hyperliquid_official_node_fills: MEASUREMENT_BUILD_REQUIRED_RAW_PROBE_BLOCKED_AWS_AUTH
+      hydromancer_reservoir: MEASUREMENT_BUILD_REQUIRED_THIRD_PARTY_PARITY_PROOF
+      public_huggingface_mirror: MEASURED_THIRD_PARTY_SCHEMA_MIRROR_ONLY_NOT_CANONICAL
+      bounded_inventory_auditor: DEPLOYED_7_TESTS_PASS_ZERO_OBJECTS_DOWNLOADED
+    mirror_measurement_20260826:
+      imported_parquet_files: 1076
+      imported_parquet_bytes: 113800584822
+      family_union: FORBIDDEN_OVERLAPPING_FAMILIES
+      preferred_hourly_family: INCOMPLETE_TWO_BLOCK_GAP
+      canonical_selection: NOT_READY_REVIEW_REQUIRED
+      bounded_block_rows: 106998
+      schema_valid_liquidated_user_legs: 177
+      schema_valid_counterparty_legs_not_emitted: 177
+      future_outcomes_read: false
+      strategy_authority: NONE
+    canonical_partition_gate_20260827:
+      selected_metadata_covering_files: 7
+      exact_neighbor_heights: 7
+      raw_identity_mismatches: 0
+      missing_official_height_676713999_num_txs: 988
+      missing_official_height_676714000_num_txs: 84
+      decision: BLOCKED_SOURCE_INCOMPLETE
+      corpus_wide_overlap_authorized: false
+      canonical: false
+    missing_block_recovery_20260828:
+      explorer_fill_result_fields_present: false
+      free_hub_datasets_found: 14
+      free_independent_canonical_repair_source_found: false
+      official_target: s3://hl-mainnet-node-data/node_fills_by_block/hourly/20250727/11.lz4
+      requester_pays: true
+      aws_identity_on_live_host: ABSENT
+      decision: SOURCE_RECOVERY_BLOCKED_AUTHORIZATION_REQUIRED
+      canonical: false
+    known_gap_quarantine_20260829:
+      selected_hourly_partitions: 256
+      eligible_partitions: 255
+      quarantined_partition: node_fills_by_block_hourly_20250727_11.parquet
+      unexpected_boundaries: 0
+      global_canonical: false
+      decision: ELIGIBLE_PARTITIONS_AVAILABLE_WITH_KNOWN_GAP_QUARANTINED
+  closed_1h_price:
+    status: PASS
+    source: Binance USD-M historical kline Parquet
+  point_in_time_open_interest:
+    status: PASS_PROXY_ONLY
+    source: Binance USD-M openInterestHist-derived Parquet
+    max_asof_age_minutes: 30
+  event_time_universe:
+    status: PARTIAL_STATIC_CURRENT_LIST_NOT_SURVIVORSHIP_FREE
+
+identifiability:
+  canonical_forced_vs_voluntary_classification: FAIL_MISSING_EVENT_FEED
+  source_classification_causality: FAIL_USES_OI_TROUGH_THROUGH_T_PLUS_2H
+  source_backed_post_event_entry: FAIL_NOT_CLAIMED
+  source_backed_entry_exit_pnl: FAIL_NOT_CLAIMED
+  cost_and_funding_contract: NOT_EVALUATED_NO_ENTRY_EXIT
+  MarketRegimeV1: NOT_EVALUATED_NO_STRATEGY_RULE
+  v4_applicability: NOT_EVALUATED_NO_TRADEINTENT_SHAPE
+  event_study_contract_20260830: FROZEN_BEFORE_OUTCOME_ACCESS
+  verified_fill_lookback_coverage: FAIL_NO_UNINTERRUPTED_31_DAY_RUN
+  hyperliquid_point_in_time_oi: MISSING
+  outcome_access: BLOCKED_PRE_OUTCOME_DATA_READINESS
+
+outcome_free_capacity:
+  report: research_lab/reports/forced_deleveraging_prebuild_capacity_v1_20260823.json
+  report_payload_sha256: 47fbffa7305b5773e8946b1ae18d2370583e2cefcbc7b613e4f7216caef05a2f
+  outcomes_read: false
+  source_matched_btc_eth:
+    independent_24h_events: 7
+    utc_days: 5
+    symbols: 2
+    frozen_numeric_gate: NONE
+    verdict: OBSERVED_NO_FROZEN_GATE
+  current_trading_wide_proxy:
+    independent_24h_events: 774
+    utc_days: 93
+    symbols: 208
+    verdict: DIAGNOSTIC_ONLY_NOT_SOURCE_BACKED_NOT_SURVIVORSHIP_FREE
+
+adversarial_boundaries:
+  - OI plus price is a joint-extreme proxy, not proof of liquidation.
+  - The source is BTC/ETH Hyperliquid only; altcoin generalization is forbidden.
+  - A t-plus-2h trough cannot authorize an entry before the trough window closes.
+  - No side, entry, stop, target or horizon may be inferred from event-study outcomes.
+  - A bounded schema-valid tag sample does not prove complete venue coverage or official-source parity.
+  - Overlapping mirror families cannot be unioned until exact deduplication and conflict rules pass review.
+  - No FalsifiabilityCard PASS, harness, signal or V4 binding exists.
+  - Submitted explorer actions and schema-incomplete trade rows must never be synthesized into canonical fill envelopes.
+
+verdict:
+  state: MEASUREMENT_BUILD_REQUIRED
+  reason: EVENT_STUDY_CONTRACT_FROZEN_BUT_FILL_LOOKBACK_AND_HYPERLIQUID_OI_NOT_READY
+  strategy_performance_verdict: NOT_TESTED
+  operator_review_required: true
+  implementation_authorized: false
+  outcome_access_authorized: false
+
+reopen_condition: >-
+  Explicit operator ADR approving either a canonical research-only liquidation
+  measurement build or a separately named OI-price proxy hypothesis with all
+  causal entry, cost, universe and split rules frozen before outcome access.

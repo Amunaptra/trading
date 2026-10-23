@@ -1,0 +1,2094 @@
+{
+  "arms": 143220,
+  "coverage": {
+    "long": {
+      "ARMED": 71610,
+      "LEGACY_ONLY": 995,
+      "MINUTE_AND_LEGACY": 2413,
+      "MINUTE_ONLY": 886,
+      "NEITHER": 67316
+    },
+    "short": {
+      "ARMED": 71610,
+      "LEGACY_ONLY": 905,
+      "MINUTE_AND_LEGACY": 2088,
+      "MINUTE_ONLY": 764,
+      "NEITHER": 67853
+    }
+  },
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "files": [
+    {
+      "arms": 14322,
+      "sha256": "629a70e8a58dc03ea2c395755fcaca556230f142e248d638e8157d6236e9828f",
+      "symbol": "ADAUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "d7e6a2981405dbf3d41f04e71d30f797ffde85346e7adae067f6593d6f3a6312",
+      "symbol": "XRPUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "ed6b9c9b3f26c4f27ad8ed20a53b8dfa31541f59b7f5bda250db8acdc8cc417d",
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "ec665bd2c22695ff7e716f00ac75a300ea6e5ba00f233fa687e826a77a15d7b7",
+      "symbol": "BNBUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "89970a8cda5a0eefb333e8d628e261cae960eecb0f4b800f83bafc7edbea7535",
+      "symbol": "LINKUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "635645fc27dcec6c644b99688172dd8c4a2e37726deabee5454e8d84263841d4",
+      "symbol": "DOGEUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "428acc2064a7d86c138df541c0766a1ae9b91b78c79df2a9ea4ea4d922cceeaf",
+      "symbol": "BTCUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "dfd29e8bbc59e88928e1c5439ebc634999c5a3e5fdba2f6a899c320fe91c020a",
+      "symbol": "SUIUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "bf9713ef2670e13eb7df5dcdcfec3cc6fa53b3143876fcd94f0a3e1af3ddf172",
+      "symbol": "SOLUSDT"
+    },
+    {
+      "arms": 14322,
+      "sha256": "649e8fcfbf5f65752af93daec90b5ff07e8ed09617d49bf9b668cd062025398b",
+      "symbol": "ETHUSDT"
+    }
+  ],
+  "financial_writes": 0,
+  "groups": [
+    {
+      "arms": 5370,
+      "branch": "LEGACY5M",
+      "entries": 189,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 3.8794298963333076,
+      "known": 189,
+      "month": "2025-04",
+      "path_states": {
+        "NO_ENTRY": 5181,
+        "STOP_FIRST": 126,
+        "TARGET_FIRST": 63
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 189,
+        "INVALIDATED": 1177,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 4004
+      },
+      "stressed_price_bp_mean": -6.120570103666692,
+      "unknown": 0
+    },
+    {
+      "arms": 5370,
+      "branch": "MINUTE",
+      "entries": 169,
+      "exits_by_parent_five_close": 7,
+      "gross_price_bp_mean": -8.852724817079109,
+      "known": 169,
+      "month": "2025-04",
+      "path_states": {
+        "NO_ENTRY": 5201,
+        "STOP_FIRST": 120,
+        "TARGET_FIRST": 49
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 169,
+        "INVALIDATED": 1792,
+        "NO_CROSS": 3023,
+        "WAIT_GEOMETRY": 386
+      },
+      "stressed_price_bp_mean": -18.852724817079107,
+      "unknown": 0
+    },
+    {
+      "arms": 5370,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 95,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 7.344716004097932,
+      "known": 95,
+      "month": "2025-04",
+      "path_states": {
+        "NO_ENTRY": 5275,
+        "STOP_FIRST": 61,
+        "TARGET_FIRST": 34
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 95,
+        "GEOMETRY_ROOM": 16,
+        "LEVEL_NOT_HELD": 58,
+        "NO_MINUTE_ENTRY": 5201
+      },
+      "stressed_price_bp_mean": -2.6552839959020686,
+      "unknown": 0
+    },
+    {
+      "arms": 5370,
+      "branch": "LEGACY5M",
+      "entries": 167,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -11.606532324820687,
+      "known": 167,
+      "month": "2025-04",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 5203,
+        "STOP_FIRST": 116,
+        "TARGET_FIRST": 50
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 167,
+        "INVALIDATED": 987,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 4216
+      },
+      "stressed_price_bp_mean": -21.606532324820687,
+      "unknown": 0
+    },
+    {
+      "arms": 5370,
+      "branch": "MINUTE",
+      "entries": 160,
+      "exits_by_parent_five_close": 0,
+      "gross_price_bp_mean": -2.7851493965950733,
+      "known": 160,
+      "month": "2025-04",
+      "path_states": {
+        "NO_ENTRY": 5210,
+        "STOP_FIRST": 111,
+        "TARGET_FIRST": 49
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 160,
+        "INVALIDATED": 1571,
+        "NO_CROSS": 3289,
+        "WAIT_GEOMETRY": 350
+      },
+      "stressed_price_bp_mean": -12.785149396595074,
+      "unknown": 0
+    },
+    {
+      "arms": 5370,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 85,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -22.55838327986554,
+      "known": 85,
+      "month": "2025-04",
+      "path_states": {
+        "NO_ENTRY": 5285,
+        "STOP_FIRST": 66,
+        "TARGET_FIRST": 19
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 85,
+        "GEOMETRY_ROOM": 22,
+        "LEVEL_NOT_HELD": 53,
+        "NO_MINUTE_ENTRY": 5210
+      },
+      "stressed_price_bp_mean": -32.558383279865545,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 295,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -1.3792193700213398,
+      "known": 295,
+      "month": "2025-05",
+      "path_states": {
+        "NO_ENTRY": 7145,
+        "STOP_FIRST": 192,
+        "TARGET_FIRST": 103
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 295,
+        "INVALIDATED": 1580,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5565
+      },
+      "stressed_price_bp_mean": -11.37921937002134,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 294,
+      "exits_by_parent_five_close": 5,
+      "gross_price_bp_mean": 0.33667130994442784,
+      "known": 293,
+      "month": "2025-05",
+      "path_states": {
+        "NO_ENTRY": 7146,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 188,
+        "TARGET_FIRST": 105
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 294,
+        "INVALIDATED": 2434,
+        "NO_CROSS": 4109,
+        "WAIT_GEOMETRY": 603
+      },
+      "stressed_price_bp_mean": -9.663328690055572,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 142,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 3.4650814402442163,
+      "known": 142,
+      "month": "2025-05",
+      "path_states": {
+        "NO_ENTRY": 7298,
+        "STOP_FIRST": 87,
+        "TARGET_FIRST": 55
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 142,
+        "GEOMETRY_ROOM": 55,
+        "LEVEL_NOT_HELD": 97,
+        "NO_MINUTE_ENTRY": 7146
+      },
+      "stressed_price_bp_mean": -6.534918559755783,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 289,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -9.058543750956963,
+      "known": 287,
+      "month": "2025-05",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7151,
+        "OPEN_GAP_UNKNOWN": 2,
+        "STOP_FIRST": 203,
+        "TARGET_FIRST": 83
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 289,
+        "INVALIDATED": 1495,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5656
+      },
+      "stressed_price_bp_mean": -19.05854375095696,
+      "unknown": 2
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 272,
+      "exits_by_parent_five_close": 8,
+      "gross_price_bp_mean": -5.4731881136766765,
+      "known": 272,
+      "month": "2025-05",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7168,
+        "STOP_FIRST": 175,
+        "TARGET_FIRST": 96
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 272,
+        "INVALIDATED": 2302,
+        "NO_CROSS": 4392,
+        "WAIT_GEOMETRY": 474
+      },
+      "stressed_price_bp_mean": -15.473188113676676,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 144,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -6.660942689919613,
+      "known": 143,
+      "month": "2025-05",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7296,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 93,
+        "TARGET_FIRST": 49
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 144,
+        "GEOMETRY_ROOM": 43,
+        "LEVEL_NOT_HELD": 85,
+        "NO_MINUTE_ENTRY": 7168
+      },
+      "stressed_price_bp_mean": -16.66094268991961,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "LEGACY5M",
+      "entries": 406,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 8.636858103006045,
+      "known": 406,
+      "month": "2025-06",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 6794,
+        "STOP_FIRST": 249,
+        "TARGET_FIRST": 156
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 406,
+        "INVALIDATED": 1433,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5361
+      },
+      "stressed_price_bp_mean": -1.363141896993956,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "MINUTE",
+      "entries": 403,
+      "exits_by_parent_five_close": 10,
+      "gross_price_bp_mean": 12.88689781538633,
+      "known": 402,
+      "month": "2025-06",
+      "path_states": {
+        "NO_ENTRY": 6797,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 244,
+        "TARGET_FIRST": 158
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 403,
+        "INVALIDATED": 2108,
+        "NO_CROSS": 4117,
+        "WAIT_GEOMETRY": 572
+      },
+      "stressed_price_bp_mean": 2.8868978153863303,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 229,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 19.794432479133526,
+      "known": 229,
+      "month": "2025-06",
+      "path_states": {
+        "HORIZON_MARK": 2,
+        "NO_ENTRY": 6971,
+        "STOP_FIRST": 128,
+        "TARGET_FIRST": 99
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 229,
+        "GEOMETRY_ROOM": 52,
+        "LEVEL_NOT_HELD": 122,
+        "NO_MINUTE_ENTRY": 6797
+      },
+      "stressed_price_bp_mean": 9.794432479133526,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "LEGACY5M",
+      "entries": 260,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -2.4719078210235073,
+      "known": 259,
+      "month": "2025-06",
+      "path_states": {
+        "NO_ENTRY": 6940,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 181,
+        "TARGET_FIRST": 78
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 260,
+        "INVALIDATED": 1489,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5451
+      },
+      "stressed_price_bp_mean": -12.471907821023507,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "MINUTE",
+      "entries": 232,
+      "exits_by_parent_five_close": 10,
+      "gross_price_bp_mean": -3.92724485039329,
+      "known": 230,
+      "month": "2025-06",
+      "path_states": {
+        "NO_ENTRY": 6968,
+        "OPEN_GAP_UNKNOWN": 2,
+        "STOP_FIRST": 156,
+        "TARGET_FIRST": 74
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 232,
+        "INVALIDATED": 2238,
+        "NO_CROSS": 4135,
+        "WAIT_GEOMETRY": 595
+      },
+      "stressed_price_bp_mean": -13.92724485039329,
+      "unknown": 2
+    },
+    {
+      "arms": 7200,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 139,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -6.845747054937893,
+      "known": 137,
+      "month": "2025-06",
+      "path_states": {
+        "NO_ENTRY": 7061,
+        "OPEN_GAP_UNKNOWN": 2,
+        "STOP_FIRST": 92,
+        "TARGET_FIRST": 45
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 139,
+        "GEOMETRY_ROOM": 32,
+        "LEVEL_NOT_HELD": 61,
+        "NO_MINUTE_ENTRY": 6968
+      },
+      "stressed_price_bp_mean": -16.845747054937895,
+      "unknown": 2
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 394,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -5.030585880188851,
+      "known": 391,
+      "month": "2025-07",
+      "path_states": {
+        "NO_ENTRY": 7046,
+        "OPEN_GAP_UNKNOWN": 1,
+        "SAME_MINUTE_BOTH_UNKNOWN": 2,
+        "STOP_FIRST": 272,
+        "TARGET_FIRST": 119
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 394,
+        "INVALIDATED": 1418,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5628
+      },
+      "stressed_price_bp_mean": -15.030585880188852,
+      "unknown": 3
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 375,
+      "exits_by_parent_five_close": 9,
+      "gross_price_bp_mean": -4.612223885344395,
+      "known": 374,
+      "month": "2025-07",
+      "path_states": {
+        "NO_ENTRY": 7065,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 256,
+        "TARGET_FIRST": 118
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 375,
+        "INVALIDATED": 2252,
+        "NO_CROSS": 4104,
+        "WAIT_GEOMETRY": 709
+      },
+      "stressed_price_bp_mean": -14.612223885344395,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 206,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -5.787908906186011,
+      "known": 204,
+      "month": "2025-07",
+      "path_states": {
+        "NO_ENTRY": 7234,
+        "OPEN_GAP_UNKNOWN": 2,
+        "STOP_FIRST": 142,
+        "TARGET_FIRST": 62
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 206,
+        "GEOMETRY_ROOM": 55,
+        "LEVEL_NOT_HELD": 114,
+        "NO_MINUTE_ENTRY": 7065
+      },
+      "stressed_price_bp_mean": -15.787908906186011,
+      "unknown": 2
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 422,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -11.91481060618063,
+      "known": 422,
+      "month": "2025-07",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7018,
+        "STOP_FIRST": 309,
+        "TARGET_FIRST": 112
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 422,
+        "INVALIDATED": 1524,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5494
+      },
+      "stressed_price_bp_mean": -21.914810606180634,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 421,
+      "exits_by_parent_five_close": 10,
+      "gross_price_bp_mean": -13.244115695027693,
+      "known": 421,
+      "month": "2025-07",
+      "path_states": {
+        "NO_ENTRY": 7019,
+        "STOP_FIRST": 310,
+        "TARGET_FIRST": 111
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 421,
+        "INVALIDATED": 2210,
+        "NO_CROSS": 4335,
+        "WAIT_GEOMETRY": 474
+      },
+      "stressed_price_bp_mean": -23.24411569502769,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 265,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -15.840132580142091,
+      "known": 264,
+      "month": "2025-07",
+      "path_states": {
+        "NO_ENTRY": 7175,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 194,
+        "TARGET_FIRST": 70
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 265,
+        "GEOMETRY_ROOM": 55,
+        "LEVEL_NOT_HELD": 101,
+        "NO_MINUTE_ENTRY": 7019
+      },
+      "stressed_price_bp_mean": -25.840132580142093,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 236,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -9.690833959987176,
+      "known": 235,
+      "month": "2025-08",
+      "path_states": {
+        "NO_ENTRY": 7204,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 169,
+        "TARGET_FIRST": 66
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 236,
+        "INVALIDATED": 1673,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5531
+      },
+      "stressed_price_bp_mean": -19.690833959987177,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 202,
+      "exits_by_parent_five_close": 7,
+      "gross_price_bp_mean": -6.654063646916114,
+      "known": 201,
+      "month": "2025-08",
+      "path_states": {
+        "NO_ENTRY": 7238,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 142,
+        "TARGET_FIRST": 59
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 202,
+        "INVALIDATED": 2585,
+        "NO_CROSS": 4087,
+        "WAIT_GEOMETRY": 566
+      },
+      "stressed_price_bp_mean": -16.654063646916114,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 107,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -9.38205948930334,
+      "known": 106,
+      "month": "2025-08",
+      "path_states": {
+        "NO_ENTRY": 7333,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 77,
+        "TARGET_FIRST": 29
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 107,
+        "GEOMETRY_ROOM": 37,
+        "LEVEL_NOT_HELD": 58,
+        "NO_MINUTE_ENTRY": 7238
+      },
+      "stressed_price_bp_mean": -19.38205948930334,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 250,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 6.519095549574341,
+      "known": 250,
+      "month": "2025-08",
+      "path_states": {
+        "NO_ENTRY": 7190,
+        "STOP_FIRST": 156,
+        "TARGET_FIRST": 94
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 250,
+        "INVALIDATED": 1623,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5567
+      },
+      "stressed_price_bp_mean": -3.4809044504256588,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 245,
+      "exits_by_parent_five_close": 4,
+      "gross_price_bp_mean": 11.160532992330449,
+      "known": 243,
+      "month": "2025-08",
+      "path_states": {
+        "NO_ENTRY": 7195,
+        "OPEN_GAP_UNKNOWN": 1,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 149,
+        "TARGET_FIRST": 94
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 245,
+        "INVALIDATED": 2516,
+        "NO_CROSS": 4174,
+        "WAIT_GEOMETRY": 505
+      },
+      "stressed_price_bp_mean": 1.1605329923304486,
+      "unknown": 2
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 143,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 12.795484266492881,
+      "known": 142,
+      "month": "2025-08",
+      "path_states": {
+        "NO_ENTRY": 7297,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 86,
+        "TARGET_FIRST": 56
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 143,
+        "GEOMETRY_ROOM": 36,
+        "LEVEL_NOT_HELD": 66,
+        "NO_MINUTE_ENTRY": 7195
+      },
+      "stressed_price_bp_mean": 2.7954842664928807,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "LEGACY5M",
+      "entries": 216,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -2.2094953897901584,
+      "known": 216,
+      "month": "2025-09",
+      "path_states": {
+        "NO_ENTRY": 6984,
+        "STOP_FIRST": 141,
+        "TARGET_FIRST": 75
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 216,
+        "INVALIDATED": 1435,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5549
+      },
+      "stressed_price_bp_mean": -12.20949538979016,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "MINUTE",
+      "entries": 206,
+      "exits_by_parent_five_close": 6,
+      "gross_price_bp_mean": -2.88354461521633,
+      "known": 206,
+      "month": "2025-09",
+      "path_states": {
+        "NO_ENTRY": 6994,
+        "STOP_FIRST": 140,
+        "TARGET_FIRST": 66
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 206,
+        "INVALIDATED": 2191,
+        "NO_CROSS": 4190,
+        "WAIT_GEOMETRY": 613
+      },
+      "stressed_price_bp_mean": -12.88354461521633,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 116,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -8.086681199112382,
+      "known": 116,
+      "month": "2025-09",
+      "path_states": {
+        "NO_ENTRY": 7084,
+        "STOP_FIRST": 78,
+        "TARGET_FIRST": 38
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 116,
+        "GEOMETRY_ROOM": 44,
+        "LEVEL_NOT_HELD": 46,
+        "NO_MINUTE_ENTRY": 6994
+      },
+      "stressed_price_bp_mean": -18.086681199112384,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "LEGACY5M",
+      "entries": 276,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -7.349827168525374,
+      "known": 275,
+      "month": "2025-09",
+      "path_states": {
+        "NO_ENTRY": 6924,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 213,
+        "TARGET_FIRST": 62
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 276,
+        "INVALIDATED": 1463,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5461
+      },
+      "stressed_price_bp_mean": -17.349827168525376,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "MINUTE",
+      "entries": 252,
+      "exits_by_parent_five_close": 9,
+      "gross_price_bp_mean": 2.7139992281470073,
+      "known": 251,
+      "month": "2025-09",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 6948,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 168,
+        "TARGET_FIRST": 82
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 252,
+        "INVALIDATED": 2247,
+        "NO_CROSS": 4152,
+        "WAIT_GEOMETRY": 549
+      },
+      "stressed_price_bp_mean": -7.286000771852993,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 134,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 2.3486548298157515,
+      "known": 133,
+      "month": "2025-09",
+      "path_states": {
+        "NO_ENTRY": 7066,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 94,
+        "TARGET_FIRST": 39
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 134,
+        "GEOMETRY_ROOM": 46,
+        "LEVEL_NOT_HELD": 72,
+        "NO_MINUTE_ENTRY": 6948
+      },
+      "stressed_price_bp_mean": -7.651345170184248,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 426,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -9.50054896099509,
+      "known": 423,
+      "month": "2025-10",
+      "path_states": {
+        "HORIZON_MARK": 6,
+        "NO_ENTRY": 7014,
+        "OPEN_GAP_UNKNOWN": 3,
+        "STOP_FIRST": 292,
+        "TARGET_FIRST": 125
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 426,
+        "INVALIDATED": 1378,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5636
+      },
+      "stressed_price_bp_mean": -19.50054896099509,
+      "unknown": 3
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 413,
+      "exits_by_parent_five_close": 10,
+      "gross_price_bp_mean": -9.806461647354324,
+      "known": 412,
+      "month": "2025-10",
+      "path_states": {
+        "HORIZON_MARK": 5,
+        "NO_ENTRY": 7027,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 276,
+        "TARGET_FIRST": 131
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 413,
+        "INVALIDATED": 2098,
+        "NO_CROSS": 4383,
+        "WAIT_GEOMETRY": 546
+      },
+      "stressed_price_bp_mean": -19.806461647354322,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 249,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -12.418808087490856,
+      "known": 248,
+      "month": "2025-10",
+      "path_states": {
+        "HORIZON_MARK": 8,
+        "NO_ENTRY": 7191,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 168,
+        "TARGET_FIRST": 72
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 249,
+        "GEOMETRY_ROOM": 58,
+        "LEVEL_NOT_HELD": 106,
+        "NO_MINUTE_ENTRY": 7027
+      },
+      "stressed_price_bp_mean": -22.418808087490856,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 409,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -3.2948821182536823,
+      "known": 408,
+      "month": "2025-10",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7031,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 275,
+        "TARGET_FIRST": 132
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 409,
+        "INVALIDATED": 1399,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5632
+      },
+      "stressed_price_bp_mean": -13.294882118253682,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 408,
+      "exits_by_parent_five_close": 9,
+      "gross_price_bp_mean": -1.8100722374546978,
+      "known": 408,
+      "month": "2025-10",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7032,
+        "STOP_FIRST": 262,
+        "TARGET_FIRST": 145
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 408,
+        "INVALIDATED": 2204,
+        "NO_CROSS": 4331,
+        "WAIT_GEOMETRY": 497
+      },
+      "stressed_price_bp_mean": -11.810072237454698,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 239,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -11.044662924802823,
+      "known": 239,
+      "month": "2025-10",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7201,
+        "STOP_FIRST": 159,
+        "TARGET_FIRST": 79
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 239,
+        "GEOMETRY_ROOM": 53,
+        "LEVEL_NOT_HELD": 116,
+        "NO_MINUTE_ENTRY": 7032
+      },
+      "stressed_price_bp_mean": -21.04466292480282,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "LEGACY5M",
+      "entries": 612,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -23.46250238163534,
+      "known": 612,
+      "month": "2025-11",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 6588,
+        "STOP_FIRST": 473,
+        "TARGET_FIRST": 138
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 612,
+        "INVALIDATED": 1126,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5462
+      },
+      "stressed_price_bp_mean": -33.46250238163534,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "MINUTE",
+      "entries": 637,
+      "exits_by_parent_five_close": 9,
+      "gross_price_bp_mean": -23.87792316903656,
+      "known": 635,
+      "month": "2025-11",
+      "path_states": {
+        "HORIZON_MARK": 5,
+        "NO_ENTRY": 6563,
+        "OPEN_GAP_UNKNOWN": 2,
+        "STOP_FIRST": 478,
+        "TARGET_FIRST": 152
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 637,
+        "INVALIDATED": 1794,
+        "NO_CROSS": 4315,
+        "WAIT_GEOMETRY": 454
+      },
+      "stressed_price_bp_mean": -33.877923169036556,
+      "unknown": 2
+    },
+    {
+      "arms": 7200,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 397,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -28.462384559406647,
+      "known": 396,
+      "month": "2025-11",
+      "path_states": {
+        "HORIZON_MARK": 3,
+        "NO_ENTRY": 6803,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 306,
+        "TARGET_FIRST": 87
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 397,
+        "GEOMETRY_ROOM": 61,
+        "LEVEL_NOT_HELD": 179,
+        "NO_MINUTE_ENTRY": 6563
+      },
+      "stressed_price_bp_mean": -38.46238455940665,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "LEGACY5M",
+      "entries": 447,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 10.337939666824004,
+      "known": 447,
+      "month": "2025-11",
+      "path_states": {
+        "NO_ENTRY": 6753,
+        "STOP_FIRST": 282,
+        "TARGET_FIRST": 165
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 447,
+        "INVALIDATED": 1436,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5317
+      },
+      "stressed_price_bp_mean": 0.3379396668240047,
+      "unknown": 0
+    },
+    {
+      "arms": 7200,
+      "branch": "MINUTE",
+      "entries": 423,
+      "exits_by_parent_five_close": 5,
+      "gross_price_bp_mean": 3.805960115199345,
+      "known": 422,
+      "month": "2025-11",
+      "path_states": {
+        "NO_ENTRY": 6777,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 272,
+        "TARGET_FIRST": 150
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 423,
+        "INVALIDATED": 2119,
+        "NO_CROSS": 4101,
+        "WAIT_GEOMETRY": 557
+      },
+      "stressed_price_bp_mean": -6.194039884800656,
+      "unknown": 1
+    },
+    {
+      "arms": 7200,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 244,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 8.365492269513057,
+      "known": 243,
+      "month": "2025-11",
+      "path_states": {
+        "NO_ENTRY": 6956,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 157,
+        "TARGET_FIRST": 86
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 244,
+        "GEOMETRY_ROOM": 68,
+        "LEVEL_NOT_HELD": 111,
+        "NO_MINUTE_ENTRY": 6777
+      },
+      "stressed_price_bp_mean": -1.6345077304869435,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 290,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -1.8777231805438312,
+      "known": 290,
+      "month": "2025-12",
+      "path_states": {
+        "NO_ENTRY": 7150,
+        "STOP_FIRST": 191,
+        "TARGET_FIRST": 99
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 290,
+        "INVALIDATED": 1443,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5707
+      },
+      "stressed_price_bp_mean": -11.877723180543832,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 272,
+      "exits_by_parent_five_close": 10,
+      "gross_price_bp_mean": -2.1608221359537736,
+      "known": 272,
+      "month": "2025-12",
+      "path_states": {
+        "NO_ENTRY": 7168,
+        "STOP_FIRST": 183,
+        "TARGET_FIRST": 89
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 272,
+        "INVALIDATED": 2294,
+        "NO_CROSS": 4386,
+        "WAIT_GEOMETRY": 488
+      },
+      "stressed_price_bp_mean": -12.160822135953774,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 137,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -6.750608626093701,
+      "known": 137,
+      "month": "2025-12",
+      "path_states": {
+        "NO_ENTRY": 7303,
+        "STOP_FIRST": 98,
+        "TARGET_FIRST": 39
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 137,
+        "GEOMETRY_ROOM": 46,
+        "LEVEL_NOT_HELD": 89,
+        "NO_MINUTE_ENTRY": 7168
+      },
+      "stressed_price_bp_mean": -16.7506086260937,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 173,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -5.935963977081222,
+      "known": 170,
+      "month": "2025-12",
+      "path_states": {
+        "NO_ENTRY": 7267,
+        "OPEN_GAP_UNKNOWN": 3,
+        "STOP_FIRST": 122,
+        "TARGET_FIRST": 48
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 173,
+        "INVALIDATED": 1417,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5850
+      },
+      "stressed_price_bp_mean": -15.935963977081222,
+      "unknown": 3
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 151,
+      "exits_by_parent_five_close": 7,
+      "gross_price_bp_mean": -1.8372919569523234,
+      "known": 150,
+      "month": "2025-12",
+      "path_states": {
+        "NO_ENTRY": 7289,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 101,
+        "TARGET_FIRST": 49
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 151,
+        "INVALIDATED": 2201,
+        "NO_CROSS": 4526,
+        "WAIT_GEOMETRY": 562
+      },
+      "stressed_price_bp_mean": -11.837291956952324,
+      "unknown": 1
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 83,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 2.0065897328388567,
+      "known": 81,
+      "month": "2025-12",
+      "path_states": {
+        "NO_ENTRY": 7357,
+        "OPEN_GAP_UNKNOWN": 1,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 54,
+        "TARGET_FIRST": 27
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 83,
+        "GEOMETRY_ROOM": 33,
+        "LEVEL_NOT_HELD": 35,
+        "NO_MINUTE_ENTRY": 7289
+      },
+      "stressed_price_bp_mean": -7.993410267161143,
+      "unknown": 2
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 344,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 4.7400331255985035,
+      "known": 337,
+      "month": "2026-01",
+      "path_states": {
+        "NO_ENTRY": 7096,
+        "RIGHT_CENSORED": 7,
+        "STOP_FIRST": 237,
+        "TARGET_FIRST": 100
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 344,
+        "INVALIDATED": 1411,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5675,
+        "RIGHT_CENSORED": 10
+      },
+      "stressed_price_bp_mean": -5.2599668744014965,
+      "unknown": 7
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 328,
+      "exits_by_parent_five_close": 7,
+      "gross_price_bp_mean": -0.7695305049177708,
+      "known": 320,
+      "month": "2026-01",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7112,
+        "RIGHT_CENSORED": 8,
+        "STOP_FIRST": 228,
+        "TARGET_FIRST": 91
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 328,
+        "INVALIDATED": 2130,
+        "NO_CROSS": 4482,
+        "RIGHT_CENSORED": 10,
+        "WAIT_GEOMETRY": 490
+      },
+      "stressed_price_bp_mean": -10.769530504917771,
+      "unknown": 8
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 205,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 7.16989847081268,
+      "known": 193,
+      "month": "2026-01",
+      "path_states": {
+        "HORIZON_MARK": 2,
+        "NO_ENTRY": 7235,
+        "RIGHT_CENSORED": 12,
+        "STOP_FIRST": 132,
+        "TARGET_FIRST": 59
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 205,
+        "GEOMETRY_ROOM": 30,
+        "LEVEL_NOT_HELD": 93,
+        "NO_MINUTE_ENTRY": 7112
+      },
+      "stressed_price_bp_mean": -2.8301015291873206,
+      "unknown": 12
+    },
+    {
+      "arms": 7440,
+      "branch": "LEGACY5M",
+      "entries": 300,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 5.396915238195867,
+      "known": 300,
+      "month": "2026-01",
+      "path_states": {
+        "NO_ENTRY": 7140,
+        "STOP_FIRST": 188,
+        "TARGET_FIRST": 112
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 300,
+        "INVALIDATED": 1427,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 5703,
+        "RIGHT_CENSORED": 10
+      },
+      "stressed_price_bp_mean": -4.603084761804133,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "MINUTE",
+      "entries": 288,
+      "exits_by_parent_five_close": 12,
+      "gross_price_bp_mean": 6.84871563575425,
+      "known": 288,
+      "month": "2026-01",
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "NO_ENTRY": 7152,
+        "STOP_FIRST": 177,
+        "TARGET_FIRST": 110
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 288,
+        "INVALIDATED": 2190,
+        "NO_CROSS": 4384,
+        "RIGHT_CENSORED": 10,
+        "WAIT_GEOMETRY": 568
+      },
+      "stressed_price_bp_mean": -3.1512843642457495,
+      "unknown": 0
+    },
+    {
+      "arms": 7440,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 168,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": 4.15586666760481,
+      "known": 168,
+      "month": "2026-01",
+      "path_states": {
+        "NO_ENTRY": 7272,
+        "STOP_FIRST": 104,
+        "TARGET_FIRST": 64
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 168,
+        "GEOMETRY_ROOM": 36,
+        "LEVEL_NOT_HELD": 84,
+        "NO_MINUTE_ENTRY": 7152
+      },
+      "stressed_price_bp_mean": -5.84413333239519,
+      "unknown": 0
+    },
+    {
+      "arms": 71610,
+      "branch": "LEGACY5M",
+      "entries": 3408,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -5.366405823502391,
+      "known": 3394,
+      "month": "ALL",
+      "path_states": {
+        "HORIZON_MARK": 8,
+        "NO_ENTRY": 68202,
+        "OPEN_GAP_UNKNOWN": 5,
+        "RIGHT_CENSORED": 7,
+        "SAME_MINUTE_BOTH_UNKNOWN": 2,
+        "STOP_FIRST": 2342,
+        "TARGET_FIRST": 1044
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 3408,
+        "INVALIDATED": 14074,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 54118,
+        "RIGHT_CENSORED": 10
+      },
+      "stressed_price_bp_mean": -15.36640582350239,
+      "unknown": 14
+    },
+    {
+      "arms": 71610,
+      "branch": "MINUTE",
+      "entries": 3299,
+      "exits_by_parent_five_close": 80,
+      "gross_price_bp_mean": -6.062764430259489,
+      "known": 3284,
+      "month": "ALL",
+      "path_states": {
+        "HORIZON_MARK": 11,
+        "NO_ENTRY": 68311,
+        "OPEN_GAP_UNKNOWN": 7,
+        "RIGHT_CENSORED": 8,
+        "STOP_FIRST": 2255,
+        "TARGET_FIRST": 1018
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 3299,
+        "INVALIDATED": 21678,
+        "NO_CROSS": 41196,
+        "RIGHT_CENSORED": 10,
+        "WAIT_GEOMETRY": 5427
+      },
+      "stressed_price_bp_mean": -16.06276443025949,
+      "unknown": 15
+    },
+    {
+      "arms": 71610,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 1883,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -6.046400743478205,
+      "known": 1866,
+      "month": "ALL",
+      "path_states": {
+        "HORIZON_MARK": 15,
+        "NO_ENTRY": 69727,
+        "OPEN_GAP_UNKNOWN": 5,
+        "RIGHT_CENSORED": 12,
+        "STOP_FIRST": 1277,
+        "TARGET_FIRST": 574
+      },
+      "side": "long",
+      "source_states": {
+        "ENTRY": 1883,
+        "GEOMETRY_ROOM": 454,
+        "LEVEL_NOT_HELD": 962,
+        "NO_MINUTE_ENTRY": 68311
+      },
+      "stressed_price_bp_mean": -16.046400743478205,
+      "unknown": 17
+    },
+    {
+      "arms": 71610,
+      "branch": "LEGACY5M",
+      "entries": 2993,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -2.248270659295186,
+      "known": 2985,
+      "month": "ALL",
+      "path_states": {
+        "HORIZON_MARK": 4,
+        "NO_ENTRY": 68617,
+        "OPEN_GAP_UNKNOWN": 7,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 2045,
+        "TARGET_FIRST": 936
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 2993,
+        "INVALIDATED": 14260,
+        "NO_ELIGIBLE_NATIVE_ENTRY": 54347,
+        "RIGHT_CENSORED": 10
+      },
+      "stressed_price_bp_mean": -12.248270659295185,
+      "unknown": 8
+    },
+    {
+      "arms": 71610,
+      "branch": "MINUTE",
+      "entries": 2852,
+      "exits_by_parent_five_close": 74,
+      "gross_price_bp_mean": -0.8631651194672064,
+      "known": 2845,
+      "month": "ALL",
+      "path_states": {
+        "HORIZON_MARK": 4,
+        "NO_ENTRY": 68758,
+        "OPEN_GAP_UNKNOWN": 4,
+        "SAME_MINUTE_BOTH_UNKNOWN": 3,
+        "STOP_FIRST": 1881,
+        "TARGET_FIRST": 960
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 2852,
+        "INVALIDATED": 21798,
+        "NO_CROSS": 41819,
+        "RIGHT_CENSORED": 10,
+        "WAIT_GEOMETRY": 5131
+      },
+      "stressed_price_bp_mean": -10.863165119467206,
+      "unknown": 7
+    },
+    {
+      "arms": 71610,
+      "branch": "WAIT_SAME_STOP",
+      "entries": 1644,
+      "exits_by_parent_five_close": null,
+      "gross_price_bp_mean": -3.429021603634399,
+      "known": 1635,
+      "month": "ALL",
+      "path_states": {
+        "HORIZON_MARK": 2,
+        "NO_ENTRY": 69966,
+        "OPEN_GAP_UNKNOWN": 5,
+        "SAME_MINUTE_BOTH_UNKNOWN": 4,
+        "STOP_FIRST": 1099,
+        "TARGET_FIRST": 534
+      },
+      "side": "short",
+      "source_states": {
+        "ENTRY": 1644,
+        "GEOMETRY_ROOM": 424,
+        "LEVEL_NOT_HELD": 784,
+        "NO_MINUTE_ENTRY": 68758
+      },
+      "stressed_price_bp_mean": -13.429021603634398,
+      "unknown": 9
+    }
+  ],
+  "implementation_sha256": "cd05346d5bdc0a073b9dc48db294f301391d399261acc9472d35097b933e56db",
+  "joint_branches": [
+    {
+      "arms": 995,
+      "branch": "LEGACY5M",
+      "category": "LEGACY_ONLY",
+      "entries": 995,
+      "known": 991,
+      "path_states": {
+        "HORIZON_MARK": 2,
+        "OPEN_GAP_UNKNOWN": 2,
+        "SAME_MINUTE_BOTH_UNKNOWN": 2,
+        "STOP_FIRST": 693,
+        "TARGET_FIRST": 296
+      },
+      "side": "long",
+      "stressed_price_bp_mean": -16.95615645397068,
+      "unknown": 4
+    },
+    {
+      "arms": 995,
+      "branch": "MINUTE",
+      "category": "LEGACY_ONLY",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 995
+      },
+      "side": "long",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 995,
+      "branch": "WAIT_SAME_STOP",
+      "category": "LEGACY_ONLY",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 995
+      },
+      "side": "long",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 2413,
+      "branch": "LEGACY5M",
+      "category": "MINUTE_AND_LEGACY",
+      "entries": 2413,
+      "known": 2403,
+      "path_states": {
+        "HORIZON_MARK": 6,
+        "OPEN_GAP_UNKNOWN": 3,
+        "RIGHT_CENSORED": 7,
+        "STOP_FIRST": 1649,
+        "TARGET_FIRST": 748
+      },
+      "side": "long",
+      "stressed_price_bp_mean": -14.710790811103688,
+      "unknown": 10
+    },
+    {
+      "arms": 2413,
+      "branch": "MINUTE",
+      "category": "MINUTE_AND_LEGACY",
+      "entries": 2413,
+      "known": 2399,
+      "path_states": {
+        "HORIZON_MARK": 11,
+        "OPEN_GAP_UNKNOWN": 6,
+        "RIGHT_CENSORED": 8,
+        "STOP_FIRST": 1598,
+        "TARGET_FIRST": 790
+      },
+      "side": "long",
+      "stressed_price_bp_mean": -13.36010652520755,
+      "unknown": 14
+    },
+    {
+      "arms": 2413,
+      "branch": "WAIT_SAME_STOP",
+      "category": "MINUTE_AND_LEGACY",
+      "entries": 1804,
+      "known": 1788,
+      "path_states": {
+        "HORIZON_MARK": 15,
+        "NO_ENTRY": 609,
+        "OPEN_GAP_UNKNOWN": 4,
+        "RIGHT_CENSORED": 12,
+        "STOP_FIRST": 1226,
+        "TARGET_FIRST": 547
+      },
+      "side": "long",
+      "stressed_price_bp_mean": -16.249345695353057,
+      "unknown": 16
+    },
+    {
+      "arms": 886,
+      "branch": "LEGACY5M",
+      "category": "MINUTE_ONLY",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 886
+      },
+      "side": "long",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 886,
+      "branch": "MINUTE",
+      "category": "MINUTE_ONLY",
+      "entries": 886,
+      "known": 885,
+      "path_states": {
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 657,
+        "TARGET_FIRST": 228
+      },
+      "side": "long",
+      "stressed_price_bp_mean": -23.38895235593135,
+      "unknown": 1
+    },
+    {
+      "arms": 886,
+      "branch": "WAIT_SAME_STOP",
+      "category": "MINUTE_ONLY",
+      "entries": 79,
+      "known": 78,
+      "path_states": {
+        "NO_ENTRY": 807,
+        "OPEN_GAP_UNKNOWN": 1,
+        "STOP_FIRST": 51,
+        "TARGET_FIRST": 27
+      },
+      "side": "long",
+      "stressed_price_bp_mean": -11.394278000500895,
+      "unknown": 1
+    },
+    {
+      "arms": 67316,
+      "branch": "LEGACY5M",
+      "category": "NEITHER",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 67316
+      },
+      "side": "long",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 67316,
+      "branch": "MINUTE",
+      "category": "NEITHER",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 67316
+      },
+      "side": "long",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 67316,
+      "branch": "WAIT_SAME_STOP",
+      "category": "NEITHER",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 67316
+      },
+      "side": "long",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 905,
+      "branch": "LEGACY5M",
+      "category": "LEGACY_ONLY",
+      "entries": 905,
+      "known": 902,
+      "path_states": {
+        "HORIZON_MARK": 1,
+        "OPEN_GAP_UNKNOWN": 2,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 639,
+        "TARGET_FIRST": 262
+      },
+      "side": "short",
+      "stressed_price_bp_mean": -11.536101270163623,
+      "unknown": 3
+    },
+    {
+      "arms": 905,
+      "branch": "MINUTE",
+      "category": "LEGACY_ONLY",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 905
+      },
+      "side": "short",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 905,
+      "branch": "WAIT_SAME_STOP",
+      "category": "LEGACY_ONLY",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 905
+      },
+      "side": "short",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 2088,
+      "branch": "LEGACY5M",
+      "category": "MINUTE_AND_LEGACY",
+      "entries": 2088,
+      "known": 2083,
+      "path_states": {
+        "HORIZON_MARK": 3,
+        "OPEN_GAP_UNKNOWN": 5,
+        "STOP_FIRST": 1406,
+        "TARGET_FIRST": 674
+      },
+      "side": "short",
+      "stressed_price_bp_mean": -12.556660860445772,
+      "unknown": 5
+    },
+    {
+      "arms": 2088,
+      "branch": "MINUTE",
+      "category": "MINUTE_AND_LEGACY",
+      "entries": 2088,
+      "known": 2084,
+      "path_states": {
+        "HORIZON_MARK": 4,
+        "OPEN_GAP_UNKNOWN": 3,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 1354,
+        "TARGET_FIRST": 726
+      },
+      "side": "short",
+      "stressed_price_bp_mean": -8.221730087022603,
+      "unknown": 4
+    },
+    {
+      "arms": 2088,
+      "branch": "WAIT_SAME_STOP",
+      "category": "MINUTE_AND_LEGACY",
+      "entries": 1565,
+      "known": 1560,
+      "path_states": {
+        "HORIZON_MARK": 2,
+        "NO_ENTRY": 523,
+        "OPEN_GAP_UNKNOWN": 4,
+        "SAME_MINUTE_BOTH_UNKNOWN": 1,
+        "STOP_FIRST": 1053,
+        "TARGET_FIRST": 505
+      },
+      "side": "short",
+      "stressed_price_bp_mean": -13.576146057514494,
+      "unknown": 5
+    },
+    {
+      "arms": 764,
+      "branch": "LEGACY5M",
+      "category": "MINUTE_ONLY",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 764
+      },
+      "side": "short",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 764,
+      "branch": "MINUTE",
+      "category": "MINUTE_ONLY",
+      "entries": 764,
+      "known": 761,
+      "path_states": {
+        "OPEN_GAP_UNKNOWN": 1,
+        "SAME_MINUTE_BOTH_UNKNOWN": 2,
+        "STOP_FIRST": 527,
+        "TARGET_FIRST": 234
+      },
+      "side": "short",
+      "stressed_price_bp_mean": -18.0967401623247,
+      "unknown": 3
+    },
+    {
+      "arms": 764,
+      "branch": "WAIT_SAME_STOP",
+      "category": "MINUTE_ONLY",
+      "entries": 79,
+      "known": 75,
+      "path_states": {
+        "NO_ENTRY": 685,
+        "OPEN_GAP_UNKNOWN": 1,
+        "SAME_MINUTE_BOTH_UNKNOWN": 3,
+        "STOP_FIRST": 46,
+        "TARGET_FIRST": 29
+      },
+      "side": "short",
+      "stressed_price_bp_mean": -10.368832962928387,
+      "unknown": 4
+    },
+    {
+      "arms": 67853,
+      "branch": "LEGACY5M",
+      "category": "NEITHER",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 67853
+      },
+      "side": "short",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 67853,
+      "branch": "MINUTE",
+      "category": "NEITHER",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 67853
+      },
+      "side": "short",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    },
+    {
+      "arms": 67853,
+      "branch": "WAIT_SAME_STOP",
+      "category": "NEITHER",
+      "entries": 0,
+      "known": 0,
+      "path_states": {
+        "NO_ENTRY": 67853
+      },
+      "side": "short",
+      "stressed_price_bp_mean": null,
+      "unknown": 0
+    }
+  ],
+  "manifest_sha256": "cd340fa15974bb35b4a9a2165bce68802374be12cfc4df4a76687f79c0bf6b62",
+  "observed_exchange_costs": false,
+  "paired_controlled_wait": [
+    {
+      "clock": "SAME_TIME",
+      "early_mean_bp": -16.101839490784485,
+      "early_minus_wait_mean_bp": 0.0,
+      "early_states": {
+        "HORIZON_MARK": 1,
+        "STOP_FIRST": 434,
+        "TARGET_FIRST": 195
+      },
+      "n": 630,
+      "side": "long",
+      "wait_mean_bp": -16.101839490784485,
+      "wait_states": {
+        "HORIZON_MARK": 1,
+        "STOP_FIRST": 434,
+        "TARGET_FIRST": 195
+      }
+    },
+    {
+      "clock": "WAIT_1_TO_4_MIN",
+      "early_mean_bp": -11.922118135835078,
+      "early_minus_wait_mean_bp": 4.180540820618781,
+      "early_states": {
+        "HORIZON_MARK": 8,
+        "STOP_FIRST": 811,
+        "TARGET_FIRST": 416
+      },
+      "n": 1235,
+      "side": "long",
+      "wait_mean_bp": -16.10265895645386,
+      "wait_states": {
+        "HORIZON_MARK": 14,
+        "STOP_FIRST": 843,
+        "TARGET_FIRST": 378
+      }
+    },
+    {
+      "clock": "SAME_TIME",
+      "early_mean_bp": -8.748557436476274,
+      "early_minus_wait_mean_bp": 0.0,
+      "early_states": {
+        "HORIZON_MARK": 1,
+        "STOP_FIRST": 358,
+        "TARGET_FIRST": 191
+      },
+      "n": 550,
+      "side": "short",
+      "wait_mean_bp": -8.748557436476274,
+      "wait_states": {
+        "HORIZON_MARK": 1,
+        "STOP_FIRST": 358,
+        "TARGET_FIRST": 191
+      }
+    },
+    {
+      "clock": "WAIT_1_TO_4_MIN",
+      "early_mean_bp": -7.862140895900828,
+      "early_minus_wait_mean_bp": 7.939466230256122,
+      "early_states": {
+        "HORIZON_MARK": 1,
+        "STOP_FIRST": 696,
+        "TARGET_FIRST": 388
+      },
+      "n": 1085,
+      "side": "short",
+      "wait_mean_bp": -15.80160712615695,
+      "wait_states": {
+        "HORIZON_MARK": 1,
+        "STOP_FIRST": 741,
+        "TARGET_FIRST": 343
+      }
+    }
+  ],
+  "portfolio_simulated": false,
+  "runtime_authority": "NONE",
+  "untouched_holdout": false
+}

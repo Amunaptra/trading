@@ -1,0 +1,75 @@
+{
+  "schema_version": "CPCSuccessorCoverageComponentProbeV2",
+  "source": "SYNTHETIC_CLONED_UNIT_FIXTURES_NOT_NATURAL_MARKET",
+  "loaded_symbols": 32,
+  "source_cache": {
+    "schema_version": "CPCSuccessorAdmissionStatusV2",
+    "runtime_authority": "NONE",
+    "execution_authority": "NONE",
+    "eligible_for_execution": false,
+    "transport_installed": false,
+    "universe_size": 32,
+    "cached_bars": 416,
+    "max_cached_bars": 768,
+    "pending_symbols": 0,
+    "conflicted_symbols": 0,
+    "counters": {
+      "history_seeded_or_repaired": 32,
+      "live_closes_scheduled": 32,
+      "closed_bar_work_ready": 32
+    },
+    "exchange_writes": 0
+  },
+  "pattern_states": {
+    "long_ENTRY_WINDOW_OBSERVED": 32,
+    "short_WAIT_BREAKOUT": 32
+  },
+  "mock_market_states": {
+    "ENTRY_MARKET_WINDOW_OBSERVED": 6
+  },
+  "resource_deferral": {
+    "status": "RESOURCE_DEFERRED",
+    "reason_codes": [
+      "market_read_resource_budget"
+    ],
+    "pending": 26,
+    "strategy_rejection": false
+  },
+  "cohort": {
+    "pending": 0,
+    "inflight": 0,
+    "current_close_time": 3899999,
+    "counters": {
+      "EXPIRED_SUPERSEDED_COHORT": 0,
+      "STRUCTURAL_JOB_OFFERED": 32,
+      "MARKET_PAIR_STARTED": 6,
+      "EXPIRED": 26
+    },
+    "max_pairs_per_minute": 6,
+    "runtime_authority": "NONE",
+    "execution_authority": "NONE",
+    "eligible_for_execution": false,
+    "orders_enabled": false
+  },
+  "audit": {
+    "queued_rows": 0,
+    "uncommitted_rows": 0,
+    "uncommitted_bytes": 0,
+    "high_water_rows": 70,
+    "high_water_bytes": 153450,
+    "max_rows": 256,
+    "max_bytes": 8388608,
+    "reserved_close_rows": 64
+  },
+  "durable_rows": 70,
+  "recovered_rows_on_clean_restart": 0,
+  "elapsed_ms": 124.50546701438725,
+  "simulated_clock": true,
+  "timing_caveat": "Not WS/network latency,512MiB proof,expanded live coverage or economic performance",
+  "exchange_requests": 0,
+  "exchange_writes": 0,
+  "orders_enabled": false,
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "eligible_for_execution": false
+}

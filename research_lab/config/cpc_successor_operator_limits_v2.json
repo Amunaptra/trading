@@ -1,0 +1,23 @@
+{
+  "schema_version": "CPCSuccessorOperatorLimitsV2",
+  "engine": "cpc_successor_entry_v2",
+  "environment": "binance_futures_demo",
+  "approved_by": "OPERATOR_20261004",
+  "max_open_positions": 10,
+  "position_limit_scope": "DEMO_ACCOUNT_OPEN_PLUS_PENDING_RESERVATIONS",
+  "max_notional_usdt": "100",
+  "size_unit": "TOTAL_POSITION_VALUE_NOT_MARGIN",
+  "min_leverage": 5,
+  "max_leverage": 20,
+  "margin_type": "ISOLATED",
+  "stop_price_owner": "STRATEGY_SIGNAL_PLAN",
+  "stop_risk_mode": "VARIABLE_FROM_SELECTED_SIZE_AND_ORIGINAL_STOP",
+  "fixed_target_risk_usdt": null,
+  "notional_is_ceiling_not_required_allocation": true,
+  "leverage_must_not_multiply_notional_ceiling": true,
+  "leverage_selection_state": "NOT_YET_WIRED_TO_DEMO_LIQUIDATION_CHECK",
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "orders_enabled": false,
+  "eligible_for_execution": false
+}

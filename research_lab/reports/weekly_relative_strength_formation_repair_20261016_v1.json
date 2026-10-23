@@ -1,0 +1,1730 @@
+{
+  "all_eligibility_counts_equal": true,
+  "all_selections_equal": true,
+  "captured_at": "2026-10-16T10:37:41.017661+00:00",
+  "existing_rows_only": true,
+  "financial_writes": 0,
+  "implementation_sha256": "4a0842fc58063d60373246f6ac237680529e4a4a3048f3391c487e7cccf71a57",
+  "input_sha256": {
+    "acquisition": "402f5a8f4dbfbd65a7e786e6994943ab492eca409db90abf2c9ac72fe3245b53",
+    "coverage": "ef2b736ec7dddda0ca89accd4bf3acd3c2839ea85d051eef20dfd4add9bdcea1",
+    "measurement": "666652a92dfe84976477261e68672ffce75253a088db878008a3f69053dfa054",
+    "plan": "02e40e1b8eae541c0b436e3b48942a297f79ceb2dd763f220ed6e92c37acbd3b"
+  },
+  "missing_formation_rows_added": 0,
+  "patches": [
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/ADAUSDT/1h/ADAUSDT-1h-2026-07.zip",
+      "archive_sha256": "00ed276f06a95b516d80deabf294d9bcb0dc646878454ac70e7840e684b8ffc4",
+      "official_values": [
+        1784304000000.0,
+        0.164,
+        0.1669,
+        0.1635,
+        0.1659,
+        156289680.0,
+        1784307599999.0,
+        25770105.1329,
+        36042.0,
+        75048260.0,
+        12380657.9122
+      ],
+      "open_time": 1784304000000,
+      "symbol": "ADAUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/AKEUSDT/1h/AKEUSDT-1h-2026-08.zip",
+      "archive_sha256": "2d460b1600c6a984591ff9186f0a91e0ba08fe1fd38debb8a0fc9da4e6070ba7",
+      "official_values": [
+        1787432400000.0,
+        0.00867,
+        0.008677,
+        0.008539,
+        0.008637,
+        121478313.0,
+        1787435999999.0,
+        1046506.7886651,
+        37045.0,
+        65658914.0,
+        565906.7845007
+      ],
+      "open_time": 1787432400000,
+      "symbol": "AKEUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/raw/binance_um/monthly/klines/AVAXUSDT/1h/AVAXUSDT-1h-2026-07.zip",
+      "archive_sha256": "4375f0ac4ae192e863fb4722df9afec601409a3fa48e1f7bdcac0419f4159389",
+      "official_values": [
+        1784304000000.0,
+        6.478,
+        6.579,
+        6.459,
+        6.556,
+        678339.0,
+        1784307599999.0,
+        4427821.194,
+        18353.0,
+        395359.0,
+        2581652.617
+      ],
+      "open_time": 1784304000000,
+      "symbol": "AVAXUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/BEATUSDT/1h/BEATUSDT-1h-2026-08.zip",
+      "archive_sha256": "dc169298e03e0bec813f80a16affa6a97fc78b024e497241a1771dfd5818c7c6",
+      "official_values": [
+        1787432400000.0,
+        0.1429,
+        0.143,
+        0.1354,
+        0.1404,
+        31758632.0,
+        1787435999999.0,
+        4402503.2483,
+        49127.0,
+        15092878.0,
+        2093000.5755
+      ],
+      "open_time": 1787432400000,
+      "symbol": "BEATUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/BMTUSDT/1h/BMTUSDT-1h-2026-08.zip",
+      "archive_sha256": "a54aeaf57725d070291c321c681bb818d776725459de65ca854b18903c413585",
+      "official_values": [
+        1787432400000.0,
+        0.01634,
+        0.01637,
+        0.01551,
+        0.01553,
+        34452382.0,
+        1787435999999.0,
+        548781.79439,
+        11671.0,
+        13934073.0,
+        222332.00196
+      ],
+      "open_time": 1787432400000,
+      "symbol": "BMTUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/BTWUSDT/1h/BTWUSDT-1h-2026-06.zip",
+      "archive_sha256": "d71618aaac39923adc71c561a8a192843aadc18417096326697ad355acf8cab5",
+      "official_values": [
+        1782172800000.0,
+        0.09419,
+        0.09518,
+        0.08209,
+        0.08666,
+        89523658.0,
+        1782176399999.0,
+        7848543.924398,
+        158995.0,
+        39525901.0,
+        3468524.674938
+      ],
+      "open_time": 1782172800000,
+      "symbol": "BTWUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/CYSUSDT/1h/CYSUSDT-1h-2026-08.zip",
+      "archive_sha256": "0b134147cde0294bf83d875e965b2a0f07243b46e00901c0d99c6415e9ff48d9",
+      "official_values": [
+        1787432400000.0,
+        0.5279,
+        0.5358,
+        0.5256,
+        0.5274,
+        540445.0,
+        1787435999999.0,
+        286750.7371,
+        8211.0,
+        280185.0,
+        148699.6684
+      ],
+      "open_time": 1787432400000,
+      "symbol": "CYSUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/DEXEUSDT/1h/DEXEUSDT-1h-2026-07.zip",
+      "archive_sha256": "c64caa692e7c60fe7fdf9d04ae6732ab52dea0038f24bd1356e5090c5921ff34",
+      "official_values": [
+        1784304000000.0,
+        35.83,
+        35.87,
+        34.14,
+        34.55,
+        124075.24,
+        1784307599999.0,
+        4309356.80219,
+        56237.0,
+        66211.35,
+        2298175.4661
+      ],
+      "open_time": 1784304000000,
+      "symbol": "DEXEUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/EULUSDT/1h/EULUSDT-1h-2026-08.zip",
+      "archive_sha256": "7a8cee2f1c265261890d8ffa0bf0b6efd61711655d8084fbe34a5763af0234bd",
+      "official_values": [
+        1786089600000.0,
+        1.2454,
+        1.2545,
+        1.2419,
+        1.245,
+        247852.9,
+        1786093199999.0,
+        309688.30241,
+        9437.0,
+        123546.2,
+        154390.79039
+      ],
+      "open_time": 1786089600000,
+      "symbol": "EULUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/GUAUSDT/1h/GUAUSDT-1h-2026-06.zip",
+      "archive_sha256": "36f5a358210f640d27a7ab666c46cdd6dc2dc8c0b44b0055fc560e093c50d5e4",
+      "official_values": [
+        1780646400000.0,
+        0.7994,
+        0.8513,
+        0.7964,
+        0.8198,
+        2067953.0,
+        1780649999999.0,
+        1695715.725,
+        35703.0,
+        1014750.0,
+        832484.5586
+      ],
+      "open_time": 1780646400000,
+      "symbol": "GUAUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/HEMIUSDT/1h/HEMIUSDT-1h-2026-08.zip",
+      "archive_sha256": "5bb5c2708158886353a7a5a55d6a4cd4788f873e3205a90489edcae857e2519b",
+      "official_values": [
+        1787432400000.0,
+        0.009664,
+        0.009676,
+        0.009501,
+        0.009563,
+        72556996.0,
+        1787435999999.0,
+        694507.464844,
+        18068.0,
+        35551030.0,
+        340324.870578
+      ],
+      "open_time": 1787432400000,
+      "symbol": "HEMIUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/KAITOUSDT/1h/KAITOUSDT-1h-2026-08.zip",
+      "archive_sha256": "1c9d0358537fa9579451b9d20e5e4404f713574189b470a34752f28684cdfd33",
+      "official_values": [
+        1787432400000.0,
+        0.3498,
+        0.3501,
+        0.3428,
+        0.344,
+        1959567.3,
+        1787435999999.0,
+        677964.25303,
+        11202.0,
+        949254.6,
+        328429.78488
+      ],
+      "open_time": 1787432400000,
+      "symbol": "KAITOUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/LABUSDT/1h/LABUSDT-1h-2026-07.zip",
+      "archive_sha256": "1c422c6e303ace36545bd2657c891e71795b8650d278af2b7854236eab439bdb",
+      "official_values": [
+        1784304000000.0,
+        0.1834,
+        0.1903,
+        0.1816,
+        0.187,
+        28696588.0,
+        1784307599999.0,
+        5353693.4462,
+        60826.0,
+        14479976.0,
+        2702648.9018
+      ],
+      "open_time": 1784304000000,
+      "symbol": "LABUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/LINKUSDT/1h/LINKUSDT-1h-2026-08.zip",
+      "archive_sha256": "dbc869b6098dcd781b959a2fc36c56ef31ed718f5b2019765b886a0d434464f3",
+      "official_values": [
+        1787432400000.0,
+        11.711,
+        11.711,
+        11.489,
+        11.506,
+        759790.09,
+        1787435999999.0,
+        8797893.20093,
+        33273.0,
+        306860.51,
+        3554154.47158
+      ],
+      "open_time": 1787432400000,
+      "symbol": "LINKUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/LUMIAUSDT/1h/LUMIAUSDT-1h-2026-07.zip",
+      "archive_sha256": "e7b3c0e65a48c0f7b9bae46f36493b2bec423813569923f6a0f4c2a7883104b0",
+      "official_values": [
+        1785052800000.0,
+        0.06884,
+        0.06921,
+        0.06845,
+        0.06918,
+        1763252.9,
+        1785056399999.0,
+        121400.004154,
+        6746.0,
+        886872.2,
+        61095.554458
+      ],
+      "open_time": 1785052800000,
+      "symbol": "LUMIAUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/MUUSDT/1h/MUUSDT-1h-2026-06.zip",
+      "archive_sha256": "3d1b6fa58871b34199b8d9af17b020b19f9903668a2909955a68afd8afc9040c",
+      "official_values": [
+        1782172800000.0,
+        1230.1,
+        1236.0,
+        1166.86,
+        1206.73,
+        73666.12,
+        1782176399999.0,
+        88463235.9237,
+        225091.0,
+        36529.92,
+        43910747.7202
+      ],
+      "open_time": 1782172800000,
+      "symbol": "MUUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/SKLUSDT/1h/SKLUSDT-1h-2026-07.zip",
+      "archive_sha256": "8a99f14ba49fab48ba9c022feb14ad6a15b33dc2fe1e7bd40d2684840ebcbf86",
+      "official_values": [
+        1784304000000.0,
+        0.004035,
+        0.004084,
+        0.004017,
+        0.004079,
+        76738308.0,
+        1784307599999.0,
+        310467.753018,
+        6733.0,
+        42241928.0,
+        170988.92034
+      ],
+      "open_time": 1784304000000,
+      "symbol": "SKLUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/TACUSDT/1h/TACUSDT-1h-2026-07.zip",
+      "archive_sha256": "6578cb55d6fb2c66db7ffb0a6da127e979ce5eddbcc0e7a40cd79c8a2da0dfc9",
+      "official_values": [
+        1784304000000.0,
+        0.003259,
+        0.003299,
+        0.003167,
+        0.003187,
+        168173943.0,
+        1784307599999.0,
+        544497.864839,
+        14710.0,
+        75230159.0,
+        243685.334272
+      ],
+      "open_time": 1784304000000,
+      "symbol": "TACUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/UNIUSDT/1h/UNIUSDT-1h-2026-07.zip",
+      "archive_sha256": "62406da36d2072951e1ba07b0ab6f331a6dedd55edac72210ff35b02f1985346",
+      "official_values": [
+        1784304000000.0,
+        3.509,
+        3.547,
+        3.495,
+        3.536,
+        827701.0,
+        1784307599999.0,
+        2915604.899,
+        16352.0,
+        426355.0,
+        1501917.882
+      ],
+      "open_time": 1784304000000,
+      "symbol": "UNIUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/ZECUSDT/1h/ZECUSDT-1h-2026-07.zip",
+      "archive_sha256": "c0f4f0344fee7bb6e03ae2e1aed5ddc4ebd2c4d634a169f00acd64ece5b9b775",
+      "official_values": [
+        1784304000000.0,
+        543.59,
+        551.82,
+        540.02,
+        548.52,
+        71895.205,
+        1784307599999.0,
+        39250814.52045,
+        167065.0,
+        40938.251,
+        22360746.53787
+      ],
+      "open_time": 1784304000000,
+      "symbol": "ZECUSDT"
+    },
+    {
+      "archive_path": "/mnt/SlotEng/Project/trading/data_lake/research/weekly_relative_strength_v1/official_archives_v1/klines/HMSTRUSDT/1h/HMSTRUSDT-1h-2026-06.zip",
+      "archive_sha256": "ef6a56c66804fb1b6453e322d54455359884c0cab1e790a38e7781c38402dd73",
+      "official_values": [
+        1782777600000.0,
+        0.0001917,
+        0.0001946,
+        0.0001895,
+        0.0001907,
+        1114602009.0,
+        1782781199999.0,
+        213986.4722096,
+        4188.0,
+        526549439.0,
+        101244.4708205
+      ],
+      "open_time": 1782777600000,
+      "symbol": "HMSTRUSDT"
+    }
+  ],
+  "returns_or_pnl_evaluated": false,
+  "runtime_authority": "NONE",
+  "runtime_writes": 0,
+  "weeks": [
+    {
+      "decision_utc": "2026-02-16T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 0,
+      "original_status": "INSUFFICIENT_FORMATION",
+      "replayed_legs": [],
+      "replayed_status": "INSUFFICIENT_FORMATION",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-02-23T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 127,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "RIVERUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "VVVUSDT",
+          "short"
+        ],
+        [
+          "1000PEPEUSDT",
+          "short"
+        ],
+        [
+          "DOGEUSDT",
+          "short"
+        ],
+        [
+          "WLFIUSDT",
+          "long"
+        ],
+        [
+          "XAGUSDT",
+          "long"
+        ],
+        [
+          "KITEUSDT",
+          "long"
+        ],
+        [
+          "ORCAUSDT",
+          "long"
+        ],
+        [
+          "SIRENUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-03-02T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 190,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "ARCUSDT",
+          "short"
+        ],
+        [
+          "BCHUSDT",
+          "short"
+        ],
+        [
+          "1000PEPEUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "SIRENUSDT",
+          "short"
+        ],
+        [
+          "XAGUSDT",
+          "long"
+        ],
+        [
+          "NEARUSDT",
+          "long"
+        ],
+        [
+          "DOTUSDT",
+          "long"
+        ],
+        [
+          "SAHARAUSDT",
+          "long"
+        ],
+        [
+          "RIVERUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-03-09T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 230,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "VVVUSDT",
+          "short"
+        ],
+        [
+          "XAGUSDT",
+          "short"
+        ],
+        [
+          "SAHARAUSDT",
+          "short"
+        ],
+        [
+          "ADAUSDT",
+          "short"
+        ],
+        [
+          "1000PEPEUSDT",
+          "short"
+        ],
+        [
+          "ROBOUSDT",
+          "long"
+        ],
+        [
+          "NEARUSDT",
+          "long"
+        ],
+        [
+          "KITEUSDT",
+          "long"
+        ],
+        [
+          "PHAUSDT",
+          "long"
+        ],
+        [
+          "SIRENUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-03-16T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 243,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "LYNUSDT",
+          "short"
+        ],
+        [
+          "FILUSDT",
+          "short"
+        ],
+        [
+          "XAGUSDT",
+          "short"
+        ],
+        [
+          "PAXGUSDT",
+          "short"
+        ],
+        [
+          "XAUUSDT",
+          "short"
+        ],
+        [
+          "TRUMPUSDT",
+          "long"
+        ],
+        [
+          "COSUSDT",
+          "long"
+        ],
+        [
+          "BANANAS31USDT",
+          "long"
+        ],
+        [
+          "TAOUSDT",
+          "long"
+        ],
+        [
+          "RIVERUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-03-23T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 263,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "PIPPINUSDT",
+          "short"
+        ],
+        [
+          "TRUMPUSDT",
+          "short"
+        ],
+        [
+          "XAGUSDT",
+          "short"
+        ],
+        [
+          "SUIUSDT",
+          "short"
+        ],
+        [
+          "XAUUSDT",
+          "short"
+        ],
+        [
+          "DOTUSDT",
+          "long"
+        ],
+        [
+          "LYNUSDT",
+          "long"
+        ],
+        [
+          "HYPEUSDT",
+          "long"
+        ],
+        [
+          "RIVERUSDT",
+          "long"
+        ],
+        [
+          "SIRENUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-03-30T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 350,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "RIVERUSDT",
+          "short"
+        ],
+        [
+          "PIPPINUSDT",
+          "short"
+        ],
+        [
+          "CRCLUSDT",
+          "short"
+        ],
+        [
+          "SIRENUSDT",
+          "short"
+        ],
+        [
+          "DOTUSDT",
+          "short"
+        ],
+        [
+          "DOGEUSDT",
+          "long"
+        ],
+        [
+          "BRUSDT",
+          "long"
+        ],
+        [
+          "TAOUSDT",
+          "long"
+        ],
+        [
+          "ONTUSDT",
+          "long"
+        ],
+        [
+          "CUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-04-06T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 394,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "SIRENUSDT",
+          "short"
+        ],
+        [
+          "RIVERUSDT",
+          "short"
+        ],
+        [
+          "PIPPINUSDT",
+          "short"
+        ],
+        [
+          "NIGHTUSDT",
+          "short"
+        ],
+        [
+          "HYPEUSDT",
+          "short"
+        ],
+        [
+          "ONTUSDT",
+          "long"
+        ],
+        [
+          "EDGEUSDT",
+          "long"
+        ],
+        [
+          "NOMUSDT",
+          "long"
+        ],
+        [
+          "AIOTUSDT",
+          "long"
+        ],
+        [
+          "DUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-04-13T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 436,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "RIVERUSDT",
+          "short"
+        ],
+        [
+          "TAOUSDT",
+          "short"
+        ],
+        [
+          "CLUSDT",
+          "short"
+        ],
+        [
+          "BZUSDT",
+          "short"
+        ],
+        [
+          "ADAUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "long"
+        ],
+        [
+          "SIRENUSDT",
+          "long"
+        ],
+        [
+          "ENJUSDT",
+          "long"
+        ],
+        [
+          "\u5e01\u5b89\u4eba\u751fUSDT",
+          "long"
+        ],
+        [
+          "RAVEUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-04-20T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 453,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "RAVEUSDT",
+          "short"
+        ],
+        [
+          "BLESSUSDT",
+          "short"
+        ],
+        [
+          "SIRENUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "CLUSDT",
+          "short"
+        ],
+        [
+          "ENJUSDT",
+          "long"
+        ],
+        [
+          "BIOUSDT",
+          "long"
+        ],
+        [
+          "ORDIUSDT",
+          "long"
+        ],
+        [
+          "HIGHUSDT",
+          "long"
+        ],
+        [
+          "\u5e01\u5b89\u4eba\u751fUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-04-27T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 465,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "PIEVERSEUSDT",
+          "short"
+        ],
+        [
+          "\u5e01\u5b89\u4eba\u751fUSDT",
+          "short"
+        ],
+        [
+          "TRUMPUSDT",
+          "short"
+        ],
+        [
+          "XAGUSDT",
+          "short"
+        ],
+        [
+          "XAUUSDT",
+          "short"
+        ],
+        [
+          "APEUSDT",
+          "long"
+        ],
+        [
+          "ORCAUSDT",
+          "long"
+        ],
+        [
+          "SPKUSDT",
+          "long"
+        ],
+        [
+          "CHIPUSDT",
+          "long"
+        ],
+        [
+          "BSBUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-05-04T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 472,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "CHIPUSDT",
+          "short"
+        ],
+        [
+          "ZBTUSDT",
+          "short"
+        ],
+        [
+          "SOLUSDT",
+          "short"
+        ],
+        [
+          "XRPUSDT",
+          "short"
+        ],
+        [
+          "BNBUSDT",
+          "short"
+        ],
+        [
+          "BIOUSDT",
+          "long"
+        ],
+        [
+          "UBUSDT",
+          "long"
+        ],
+        [
+          "SKYAIUSDT",
+          "long"
+        ],
+        [
+          "LABUSDT",
+          "long"
+        ],
+        [
+          "BUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-05-11T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 489,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "BSBUSDT",
+          "short"
+        ],
+        [
+          "BZUSDT",
+          "short"
+        ],
+        [
+          "CLUSDT",
+          "short"
+        ],
+        [
+          "XAUUSDT",
+          "short"
+        ],
+        [
+          "ETHUSDT",
+          "short"
+        ],
+        [
+          "SUIUSDT",
+          "long"
+        ],
+        [
+          "ONDOUSDT",
+          "long"
+        ],
+        [
+          "TONUSDT",
+          "long"
+        ],
+        [
+          "DOGSUSDT",
+          "long"
+        ],
+        [
+          "LABUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-05-18T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 493,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "TONUSDT",
+          "short"
+        ],
+        [
+          "SUIUSDT",
+          "short"
+        ],
+        [
+          "1000PEPEUSDT",
+          "short"
+        ],
+        [
+          "AIGENSYNUSDT",
+          "short"
+        ],
+        [
+          "SOLUSDT",
+          "short"
+        ],
+        [
+          "SAGAUSDT",
+          "long"
+        ],
+        [
+          "CLUSDT",
+          "long"
+        ],
+        [
+          "HYPEUSDT",
+          "long"
+        ],
+        [
+          "INJUSDT",
+          "long"
+        ],
+        [
+          "BILLUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-05-25T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 489,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "BILLUSDT",
+          "short"
+        ],
+        [
+          "CLUSDT",
+          "short"
+        ],
+        [
+          "BZUSDT",
+          "short"
+        ],
+        [
+          "TONUSDT",
+          "short"
+        ],
+        [
+          "DOGEUSDT",
+          "short"
+        ],
+        [
+          "FIDAUSDT",
+          "long"
+        ],
+        [
+          "NEARUSDT",
+          "long"
+        ],
+        [
+          "BSBUSDT",
+          "long"
+        ],
+        [
+          "EDENUSDT",
+          "long"
+        ],
+        [
+          "BEATUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-06-01T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 483,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "ESPORTSUSDT",
+          "short"
+        ],
+        [
+          "BSBUSDT",
+          "short"
+        ],
+        [
+          "GUAUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "SUIUSDT",
+          "short"
+        ],
+        [
+          "WLDUSDT",
+          "long"
+        ],
+        [
+          "MUUSDT",
+          "long"
+        ],
+        [
+          "XLMUSDT",
+          "long"
+        ],
+        [
+          "LABUSDT",
+          "long"
+        ],
+        [
+          "ALLOUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-06-08T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 462,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "ADAUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "XLMUSDT",
+          "short"
+        ],
+        [
+          "SOLUSDT",
+          "short"
+        ],
+        [
+          "1000PEPEUSDT",
+          "short"
+        ],
+        [
+          "ALLOUSDT",
+          "long"
+        ],
+        [
+          "WLDUSDT",
+          "long"
+        ],
+        [
+          "LABUSDT",
+          "long"
+        ],
+        [
+          "MRVLUSDT",
+          "long"
+        ],
+        [
+          "HUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-06-15T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 449,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "HUSDT",
+          "short"
+        ],
+        [
+          "ESPORTSUSDT",
+          "short"
+        ],
+        [
+          "CLUSDT",
+          "short"
+        ],
+        [
+          "BZUSDT",
+          "short"
+        ],
+        [
+          "SPCXUSDT",
+          "short"
+        ],
+        [
+          "MUUSDT",
+          "long"
+        ],
+        [
+          "SNDKUSDT",
+          "long"
+        ],
+        [
+          "SOXLUSDT",
+          "long"
+        ],
+        [
+          "VELVETUSDT",
+          "long"
+        ],
+        [
+          "BEATUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-06-22T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 391,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "BEATUSDT",
+          "short"
+        ],
+        [
+          "HUSDT",
+          "short"
+        ],
+        [
+          "ESPORTSUSDT",
+          "short"
+        ],
+        [
+          "TAOUSDT",
+          "short"
+        ],
+        [
+          "BTWUSDT",
+          "short"
+        ],
+        [
+          "MUUSDT",
+          "long"
+        ],
+        [
+          "XLMUSDT",
+          "long"
+        ],
+        [
+          "WLDUSDT",
+          "long"
+        ],
+        [
+          "BSBUSDT",
+          "long"
+        ],
+        [
+          "LABUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-06-29T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 320,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "WLDUSDT",
+          "short"
+        ],
+        [
+          "UBUSDT",
+          "short"
+        ],
+        [
+          "1000PEPEUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "NEARUSDT",
+          "short"
+        ],
+        [
+          "AAVEUSDT",
+          "long"
+        ],
+        [
+          "HEIUSDT",
+          "long"
+        ],
+        [
+          "BEATUSDT",
+          "long"
+        ],
+        [
+          "SYNUSDT",
+          "long"
+        ],
+        [
+          "VELVETUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-07-06T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 252,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "VELVETUSDT",
+          "short"
+        ],
+        [
+          "WLDUSDT",
+          "short"
+        ],
+        [
+          "AAVEUSDT",
+          "short"
+        ],
+        [
+          "SYNUSDT",
+          "short"
+        ],
+        [
+          "ENAUSDT",
+          "short"
+        ],
+        [
+          "ADAUSDT",
+          "long"
+        ],
+        [
+          "TACUSDT",
+          "long"
+        ],
+        [
+          "TAIKOUSDT",
+          "long"
+        ],
+        [
+          "HMSTRUSDT",
+          "long"
+        ],
+        [
+          "VANRYUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-07-13T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 224,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "LABUSDT",
+          "short"
+        ],
+        [
+          "TACUSDT",
+          "short"
+        ],
+        [
+          "BUSDT",
+          "short"
+        ],
+        [
+          "ADAUSDT",
+          "short"
+        ],
+        [
+          "AVAXUSDT",
+          "short"
+        ],
+        [
+          "UNIUSDT",
+          "long"
+        ],
+        [
+          "ZECUSDT",
+          "long"
+        ],
+        [
+          "SKLUSDT",
+          "long"
+        ],
+        [
+          "TUSDT",
+          "long"
+        ],
+        [
+          "DEXEUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-07-20T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 129,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "LUMIAUSDT",
+          "short"
+        ],
+        [
+          "TUSDT",
+          "short"
+        ],
+        [
+          "DODOXUSDT",
+          "short"
+        ],
+        [
+          "XPLUSDT",
+          "short"
+        ],
+        [
+          "ZROUSDT",
+          "short"
+        ],
+        [
+          "ACEUSDT",
+          "long"
+        ],
+        [
+          "TOWNSUSDT",
+          "long"
+        ],
+        [
+          "TAGUSDT",
+          "long"
+        ],
+        [
+          "TRADOORUSDT",
+          "long"
+        ],
+        [
+          "BUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-07-27T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 174,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "DEXEUSDT",
+          "short"
+        ],
+        [
+          "RIFUSDT",
+          "short"
+        ],
+        [
+          "ZECUSDT",
+          "short"
+        ],
+        [
+          "NEARUSDT",
+          "short"
+        ],
+        [
+          "SUIUSDT",
+          "short"
+        ],
+        [
+          "ESPORTSUSDT",
+          "long"
+        ],
+        [
+          "1000SHIBUSDT",
+          "long"
+        ],
+        [
+          "AKEUSDT",
+          "long"
+        ],
+        [
+          "BANKUSDT",
+          "long"
+        ],
+        [
+          "EULUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-08-03T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 138,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "BANKUSDT",
+          "short"
+        ],
+        [
+          "EULUSDT",
+          "short"
+        ],
+        [
+          "DEXEUSDT",
+          "short"
+        ],
+        [
+          "KAITOUSDT",
+          "short"
+        ],
+        [
+          "HYPEUSDT",
+          "short"
+        ],
+        [
+          "GIGGLEUSDT",
+          "long"
+        ],
+        [
+          "COTIUSDT",
+          "long"
+        ],
+        [
+          "ONUSDT",
+          "long"
+        ],
+        [
+          "KOMAUSDT",
+          "long"
+        ],
+        [
+          "BLESSUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-08-10T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 105,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "BLESSUSDT",
+          "short"
+        ],
+        [
+          "UBUSDT",
+          "short"
+        ],
+        [
+          "BANKUSDT",
+          "short"
+        ],
+        [
+          "XRPUSDT",
+          "short"
+        ],
+        [
+          "ENAUSDT",
+          "short"
+        ],
+        [
+          "HEIUSDT",
+          "long"
+        ],
+        [
+          "BICOUSDT",
+          "long"
+        ],
+        [
+          "SKYAIUSDT",
+          "long"
+        ],
+        [
+          "CYSUSDT",
+          "long"
+        ],
+        [
+          "TUTUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    },
+    {
+      "decision_utc": "2026-08-17T00:00:00+00:00",
+      "eligible_count_equal": true,
+      "observable_names": 241,
+      "original_status": "SELECTED",
+      "replayed_legs": [
+        [
+          "BEATUSDT",
+          "short"
+        ],
+        [
+          "TUTUSDT",
+          "short"
+        ],
+        [
+          "BMTUSDT",
+          "short"
+        ],
+        [
+          "KAITOUSDT",
+          "short"
+        ],
+        [
+          "CYSUSDT",
+          "short"
+        ],
+        [
+          "HEMIUSDT",
+          "long"
+        ],
+        [
+          "WLDUSDT",
+          "long"
+        ],
+        [
+          "LINKUSDT",
+          "long"
+        ],
+        [
+          "VELVETUSDT",
+          "long"
+        ],
+        [
+          "AKEUSDT",
+          "long"
+        ]
+      ],
+      "replayed_status": "SELECTED",
+      "selection_equal": true
+    }
+  ]
+}

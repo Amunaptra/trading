@@ -1,0 +1,15 @@
+{
+  "schema_version": "SealRecordV1",
+  "hypothesis_id": "oi_positioning_fade_v1",
+  "sealed_at": "2026-07-26",
+  "authority": "VALIDATION_ONLY",
+  "verdict": "PASS_CONSERVATIVE_BOUND",
+  "funding_rule_frozen": "rule_A_exclude_FIXED_HORIZON",
+  "spec_sha256": "87a57c73f3c9e9f6058c1e5453cc8cb7db525a53083560782f3a07cada3b1ca5",
+  "card_preseal_sha256": "5d580c442ea5650a63d37352f63411d10596b1e5e74869137cf9d36dc8a05480",
+  "card_postseal_sha256": "21694852f2a520cd173a8ad03a4c00b8fe75052b912ae004ef415cf6dc45e2fd",
+  "reused_sealed_contracts": {"MarketRegimeV1": "767e61360ff2a7eaca4cb2a5c338ce75f10bd824017dd0f58c845659b7c4c2af", "CostModelV1": "27c971b8dafff3580082eab0a89c1cf5f4bd84f888c266c58167b36e09d81359"},
+  "funding_extreme_correlation": "LOW (outcome Pearson 0.045, side-agreement 0.515)",
+  "note": "post-seal card hash ayrı kaydedildi. Mühür yalnız validation-only harness kurmaya izin verir; edge/promotion/canlı DEĞİL.",
+  "signature": "Operatör — operatör onayı ile"
+}

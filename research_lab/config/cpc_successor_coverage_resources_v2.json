@@ -1,0 +1,23 @@
+{
+  "schema_version": "CPCSuccessorCoverageResourcesV2",
+  "symbols": 32,
+  "retained_bars": 24,
+  "batch_size": 4,
+  "max_close_delay_ms": 15000,
+  "queue_rows": 256,
+  "queue_bytes": 8388608,
+  "reserved_close_rows": 64,
+  "reserved_close_bytes": 1048576,
+  "segment_bytes": 67108864,
+  "daily_bytes": 268435456,
+  "audit_batch_rows": 32,
+  "audit_flush_seconds": 0.025,
+  "context_workers": 1,
+  "audit_workers": 1,
+  "network_workers": 2,
+  "max_market_pairs_per_minute": 6,
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "orders_enabled": false,
+  "eligible_for_execution": false
+}

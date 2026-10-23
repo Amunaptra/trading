@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "tests": 244,
+  "skips": 0,
+  "baseline": {
+    "execution_layer_v4/successor_demo_gateway_v2.py": "b23628347ddaae15f943b60e19c9730cb72f9baf97f1c3bd19700701bff12a92",
+    "execution_layer_v4/successor_demo_consumer_v2.py": "a141c993f7311596ac2509796434257d3fe2ba8819e8b04114032deab721a1aa",
+    "execution_layer_v4/tests/test_successor_full_prefetch_v2.py": "445c0ef476c55474bcfcf7acac0ade1257aaefbf185dd84dbbdd0e0c7a118ca5"
+  },
+  "hashes": {
+    "execution_layer_v4/successor_demo_gateway_v2.py": "4c71e1bf6924d86932bfa7ba5af49d9db47592d3a0d5aeb8c7c387fb06736b53",
+    "execution_layer_v4/successor_demo_consumer_v2.py": "215a26afea667352625d12354a4b03037ba369bf13125878f7b63265deaf4ace",
+    "execution_layer_v4/tests/test_successor_full_prefetch_v2.py": "83d76c1c64968b2d00759e8bed97d7a237faef571d966afeb92923d024794a79",
+    "execution_layer_v4/tests/test_successor_shared_rules_v2.py": "bc5a0e66a172063c31e1133bce55e64c608edc8ebdf9b8d88b13ea952fcdf85d"
+  },
+  "modules": [
+    "research_lab.cpc_successor_v1.tests.test_full_universe_core",
+    "research_lab.cpc_successor_v1.tests.test_coverage_worker_v2",
+    "research_lab.cpc_successor_v1.tests.test_coverage_capacity64",
+    "execution_layer_v4.tests.test_successor_full_consumer_v2",
+    "execution_layer_v4.tests.test_successor_full_prefetch_v2",
+    "execution_layer_v4.tests.test_successor_demo_quotes_v2",
+    "tools.test_successor_full_universe_ops",
+    "execution_layer_v4.tests.test_successor_consumer_batch_v2",
+    "execution_layer_v4.tests.test_successor_dispatch_v2",
+    "execution_layer_v4.tests.test_ui_coverage_overview",
+    "tools.test_successor_full_qa_safety",
+    "execution_layer_v4.tests.test_successor_protection_v2",
+    "execution_layer_v4.tests.test_successor_v4_intent_v2",
+    "execution_layer_v4.tests.test_successor_exit_execution_v2",
+    "execution_layer_v4.tests.test_successor_partial_exit_v2",
+    "execution_layer_v4.tests.test_profit_lock_read_preparation",
+    "execution_layer_v4.tests.test_management_position_snapshot",
+    "execution_layer_v4.tests.test_manage_stage_lock_fairness",
+    "execution_layer_v4.tests.test_lifecycle_publication_guard",
+    "execution_layer_v4.tests.test_profit_lock_mirror_tp2_fail_open",
+    "execution_layer_v4.tests.test_management_flat_evidence",
+    "execution_layer_v4.tests.test_successor_stop_moves_v2",
+    "execution_layer_v4.tests.test_successor_management_steps_v2",
+    "execution_layer_v4.tests.test_successor_shared_rules_v2"
+  ],
+  "exchange_writes": 0,
+  "canonical_code_changed": false
+}

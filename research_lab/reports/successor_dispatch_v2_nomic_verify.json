@@ -1,0 +1,24 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "SUCCESSOR_DEMO_DISPATCH_V2 ACTIVE_DEMO real BTC 28618154844 10 slots",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 2,
+  "index_size": 2406,
+  "matches": [
+    {
+      "score": 0.5899496078491211,
+      "source_path": "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md",
+      "chunk_index": 1,
+      "updated_at": "2026-10-04T22:03:30.148798+00:00",
+      "text": "unchanged. Detail SUCCESSOR_DEMO_DISPATCH_V2.md and live proof\nsuccessor_demo_activation_v2_live.json. Earlier NEXT sections below are history.\n\n### Allocation / durable capacity core (2026-10-05 local), dispatcher NEXT\n\nOperator10 positions/100USDT notional/5–20x -> explicit selected notional and\noriginal SL/TP -> authenticated Demo brackets and collateral -> pure allocator\n-> existing IOC draft -> SQLite transactional slots/collateral/sticky attempt\n-> [NEXT existing V4 locked submit/recovery/"
+    },
+    {
+      "score": 0.5659966468811035,
+      "source_path": "docs/arch/cpc_successor_v1/SUCCESSOR_DEMO_DISPATCH_V2.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-04T22:03:31.349228+00:00",
+      "text": "# Successor V2 — actual V4 Demo dispatch\n\nDate:2026-10-05 local. Authority:192.168.100.197,/mnt/SlotEng/Project/trading.\nNo mainnet, Collector change, old CPC activation or strategy-threshold change.\n\n## Source and ownership map\n\n| Stage | Owner / durable truth | Completed proof |\n|---|---|---|\n| Signal | Coverage32, original closed5m plan, source NONE | Original close+15s, sealed membership/policy |\n| Demo permission | V4 config/successor_demo_activation_v2.json | Separate ACTIVE_DEMO wrapper |"
+    }
+  ]
+}

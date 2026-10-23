@@ -1,0 +1,228 @@
+{
+  "captured_at_ms": 1791908108162,
+  "consumer_sha256": "47bafd47cfc86f61a43750522bc9987782a5afc035f758cf5650906e45abd338",
+  "consumer_started_at_ms": 1791907285476,
+  "consumer_state": "ACTIVE_DEMO",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "natural_sample_count": 3,
+  "natural_timed_attempts": [
+    {
+      "candidate_id": "34a35ee40df90ff55c7afde6b610705e10edd53bdb500284e4352b0da72541e7",
+      "entry_order_id": 216640035,
+      "entry_price": "0.0079670",
+      "finished_at_ms": 1791907809139,
+      "original_expires_at_ms": 1791907814999,
+      "plan_hash": "7d689dd71f3508d10886a075d900e66b8543dcc4f872bc3fd71432a5a2906682",
+      "preparation_trace": {
+        "current_stage": "dispatch_and_protection",
+        "initial_read_timing": {
+          "account_wait_finished_at_ms": 1791907804176,
+          "account_wait_started_at_ms": 1791907804176,
+          "clock_basis": "OUTER_PREPARATION_JOB_NOT_HTTP_ENDPOINT_REQUEST_START",
+          "completion": "RESULT",
+          "dispatch_started_at_ms": 1791907804183,
+          "facts_finished_at_ms": 1791907804176,
+          "facts_started_at_ms": 1791907803295,
+          "outer_read_duration_ms": 881,
+          "queue_wait_ms": 0,
+          "queued_at_ms": 1791907803295,
+          "read_ready_at_ms": 1791907804176,
+          "ready_to_dispatch_ms": 7,
+          "shared_account": {
+            "completion": "RESULT",
+            "queued_at_ms": 1791907803295,
+            "read_ready_at_ms": 1791907803632,
+            "worker_started_at_ms": 1791907803295
+          },
+          "worker_started_at_ms": 1791907803295
+        },
+        "quote": {
+          "age_ms": 1904,
+          "best_ask": "0.0079670",
+          "best_bid": "0.0079610",
+          "observed_at_ms": 1791907804247,
+          "recovery_reason": null,
+          "spread_bp": "7.533902561526870919136112506",
+          "spread_limit_bp": "20",
+          "transport": "DEMO_WEBSOCKET"
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          },
+          {
+            "duration_ms": 825,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 843,
+            "stage": "configure"
+          },
+          {
+            "duration_ms": 299,
+            "stage": "final_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 2759,
+            "stage": "dispatch_and_protection"
+          }
+        ],
+        "started_at_ms": 1791907804183
+      },
+      "quantity": "12544",
+      "status": "PROTECTED_OPEN",
+      "stop": "0.007894",
+      "symbol": "GPSUSDT",
+      "target": "0.008164"
+    },
+    {
+      "candidate_id": "cc3ff0b945f16d78dc5f010a80ca043bcf21774415c075fda036127f69effa6a",
+      "entry_order_id": 325225677,
+      "entry_price": "0.06024",
+      "finished_at_ms": 1791907812908,
+      "original_expires_at_ms": 1791907814999,
+      "plan_hash": "732bcfbbf810c7fb9e15b618e0e1f33bd4c431f5fe89719f7bd7d7bf6197554f",
+      "preparation_trace": {
+        "current_stage": "dispatch_and_protection",
+        "initial_read_timing": {
+          "account_wait_finished_at_ms": 1791907804999,
+          "account_wait_started_at_ms": 1791907804999,
+          "clock_basis": "OUTER_PREPARATION_JOB_NOT_HTTP_ENDPOINT_REQUEST_START",
+          "completion": "RESULT",
+          "dispatch_started_at_ms": 1791907809476,
+          "facts_finished_at_ms": 1791907804999,
+          "facts_started_at_ms": 1791907802000,
+          "outer_read_duration_ms": 2999,
+          "queue_wait_ms": 3,
+          "queued_at_ms": 1791907801997,
+          "read_ready_at_ms": 1791907804999,
+          "ready_to_dispatch_ms": 4477,
+          "shared_account": {
+            "completion": "RESULT",
+            "queued_at_ms": 1791907801997,
+            "read_ready_at_ms": 1791907803039,
+            "worker_started_at_ms": 1791907801997
+          },
+          "worker_started_at_ms": 1791907802000
+        },
+        "quote": {
+          "age_ms": 1089,
+          "best_ask": "0.06024",
+          "best_bid": "0.06023",
+          "observed_at_ms": 1791907809031,
+          "recovery_reason": null,
+          "spread_bp": "1.660164356271270855814725658",
+          "spread_limit_bp": "20",
+          "transport": "DEMO_WEBSOCKET"
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 283,
+            "stage": "configure"
+          },
+          {
+            "duration_ms": 357,
+            "stage": "final_account"
+          },
+          {
+            "duration_ms": 0,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 2684,
+            "stage": "dispatch_and_protection"
+          }
+        ],
+        "started_at_ms": 1791907809476
+      },
+      "quantity": "1654",
+      "status": "PROTECTED_OPEN",
+      "stop": "0.05954",
+      "symbol": "SANDUSDT",
+      "target": "0.06166999999999999"
+    },
+    {
+      "candidate_id": "9418cb01139755182a45be6a657e88a587c987edbf3adb46808015b9c7b37830",
+      "configuration_verified": true,
+      "entry_write_attempted": false,
+      "error_type": "ValueError",
+      "finished_at_ms": 1791907814002,
+      "original_expires_at_ms": 1791907814999,
+      "plan_hash": "44b749083172585fb129eb8b82768affedddc96515061f8535e834833dfa0a46",
+      "preparation_trace": {
+        "current_stage": "final_account",
+        "initial_read_timing": {
+          "account_wait_finished_at_ms": 1791907810336,
+          "account_wait_started_at_ms": 1791907810336,
+          "clock_basis": "OUTER_PREPARATION_JOB_NOT_HTTP_ENDPOINT_REQUEST_START",
+          "completion": "RESULT",
+          "dispatch_started_at_ms": 1791907813241,
+          "facts_finished_at_ms": 1791907810336,
+          "facts_started_at_ms": 1791907809466,
+          "outer_read_duration_ms": 870,
+          "queue_wait_ms": 2,
+          "queued_at_ms": 1791907809464,
+          "read_ready_at_ms": 1791907810336,
+          "ready_to_dispatch_ms": 2905,
+          "shared_account": {
+            "completion": "RESULT",
+            "queued_at_ms": 1791907809464,
+            "read_ready_at_ms": 1791907809779,
+            "worker_started_at_ms": 1791907809465
+          },
+          "worker_started_at_ms": 1791907809466
+        },
+        "quote": {
+          "age_ms": 857,
+          "best_ask": "0.0015800",
+          "best_bid": "0.0015790",
+          "observed_at_ms": 1791907812596,
+          "recovery_reason": null,
+          "spread_bp": "6.331117442228553339664450776",
+          "spread_limit_bp": "20",
+          "transport": "DEMO_WEBSOCKET"
+        },
+        "stages": [
+          {
+            "duration_ms": 0,
+            "stage": "initial_facts_and_account"
+          },
+          {
+            "duration_ms": 212,
+            "stage": "demo_quote"
+          },
+          {
+            "duration_ms": 282,
+            "stage": "configure"
+          },
+          {
+            "duration_ms": 265,
+            "stage": "final_account"
+          }
+        ],
+        "started_at_ms": 1791907813241
+      },
+      "read_error_code": "ReadTimeout",
+      "reason": "final_account_read_failed_or_invalid",
+      "status": "FINAL_ACCOUNT_READ_UNAVAILABLE",
+      "symbol": "RVNUSDT"
+    }
+  ],
+  "new_signed_test_orders_forced": false,
+  "source_loss_cure": false,
+  "status_snapshot_sha256": "f0fd554a070933dbbb012bcff65aebc1d235f1b4d166195f6d117a7e5133d67b"
+}

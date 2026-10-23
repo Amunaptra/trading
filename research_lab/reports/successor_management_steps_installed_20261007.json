@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "tests": 95,
+  "skips": 0,
+  "staging_tests": 230,
+  "original_hashes": {
+    "execution_layer_v4/profit_lock_mirror_once.py": "3ed5e19ff59c74da1db8f02fe7e1047e8ad4a7190cb56bc8fd1c4dc478986d12"
+  },
+  "installed_hashes": {
+    "execution_layer_v4/src/successor_management_steps_v2.py": "e0075889bb9ef7f937ed505318ef7a470f9c820802905c2801f7ddd69c250049",
+    "execution_layer_v4/profit_lock_mirror_once.py": "8f0f2ffc639be9b80211270697101e02a8779ffd603bfff17504d5a8310ee30b",
+    "execution_layer_v4/tests/test_successor_management_steps_v2.py": "04734f270039b798b184d785b3e58aa0c95f45a35f5315832f8bac357f9c5609"
+  },
+  "policies": {
+    "execution_layer_v4/config/settings.json": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+    "execution_layer_v4/config/successor_demo_activation_v2.json": "450011f3625b405666493d70158386d1894ec70c13d4f92cb14b585f5052ed1a"
+  },
+  "exchange_writes": 0,
+  "restarts": 0,
+  "write_budget_seconds": 60,
+  "action_corridor_unchanged": true,
+  "account_reads_for_ten_positions": 1,
+  "write_time_position_checks_unchanged": true,
+  "normal_stop_step_budget_seconds": 15,
+  "legacy_safety_budget_seconds": 60,
+  "same_entry_corridor": true,
+  "lock_released_between_normal_stops": true,
+  "fresh_post_action_read_publication": true
+}

@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "trading://contracts/ExecutionPlanV1.schema.json",
+  "title": "ExecutionPlanV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "execution_id",
+    "intent_id",
+    "intent_revision",
+    "environment",
+    "symbol",
+    "position_side",
+    "entry",
+    "protection",
+    "versions"
+  ],
+  "properties": {
+    "schema_version": {"const": "ExecutionPlanV1"},
+    "execution_id": {"type": "string", "pattern": "^p0exec_[a-f0-9]{40}$"},
+    "intent_id": {"type": "string", "minLength": 16, "maxLength": 128},
+    "intent_revision": {"type": "integer", "minimum": 1},
+    "environment": {"const": "binance_futures_demo"},
+    "symbol": {"enum": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "XRPUSDT", "DOGEUSDT", "BNBUSDT", "LINKUSDT", "ADAUSDT", "AVAXUSDT", "SUIUSDT"]},
+    "position_side": {"enum": ["LONG", "SHORT"]},
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["client_order_id", "side", "order_type", "quantity", "time_in_force", "limit_price"],
+      "properties": {
+        "client_order_id": {"type": "string", "pattern": "^p0_[A-Za-z0-9_-]{8,32}$"},
+        "side": {"enum": ["BUY", "SELL"]},
+        "order_type": {"enum": ["LIMIT", "STOP", "TAKE_PROFIT"]},
+        "quantity": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+        "time_in_force": {"enum": ["GTC", "IOC", "FOK", "GTX"]},
+        "limit_price": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+        "reduce_only": {"const": false}
+      }
+    },
+    "protection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["client_order_id", "side", "order_type", "stop_price", "working_type", "reduce_only"],
+      "properties": {
+        "client_order_id": {"type": "string", "pattern": "^p0s_[A-Za-z0-9_-]{8,30}$"},
+        "side": {"enum": ["BUY", "SELL"]},
+        "order_type": {"const": "STOP_MARKET"},
+        "stop_price": {"type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$"},
+        "working_type": {"enum": ["MARK_PRICE", "CONTRACT_PRICE"]},
+        "reduce_only": {"const": true}
+      }
+    },
+    "versions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["adapter", "risk", "exit", "release"],
+      "properties": {
+        "adapter": {"type": "string", "minLength": 1},
+        "risk": {"type": "string", "minLength": 1},
+        "exit": {"type": "string", "minLength": 1},
+        "release": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

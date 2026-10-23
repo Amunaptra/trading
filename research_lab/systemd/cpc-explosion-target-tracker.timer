@@ -1,0 +1,11 @@
+[Unit]
+Description=Refresh CPC EXPLOSION target paths after each closed minute
+
+[Timer]
+OnCalendar=*-*-* *:*:10
+AccuracySec=1s
+Persistent=true
+Unit=cpc-explosion-target-tracker.service
+
+[Install]
+WantedBy=timers.target

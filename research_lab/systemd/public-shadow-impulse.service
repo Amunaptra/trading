@@ -1,0 +1,13 @@
+[Unit]
+Description=Public-only impulse observer and paper lifecycle
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=ollama
+Group=ollama
+WorkingDirectory=/srv/ai-server/trading
+ExecStart=/usr/bin/flock -n /tmp/public-shadow-impulse.lock /usr/bin/bash /srv/ai-server/trading/research_lab/scripts/run_public_shadow_impulse_pipeline_once.sh
+Nice=5
+TimeoutStartSec=600

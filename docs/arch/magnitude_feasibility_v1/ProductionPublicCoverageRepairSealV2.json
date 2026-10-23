@@ -1,0 +1,46 @@
+{
+  "schema_version": "ProductionPublicCoverageRepairSealV2",
+  "status": "OPERATOR_SEALED",
+  "authority": "VALIDATION_ONLY",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "sealed_at": "2026-07-28",
+  "scope": "one offline production-public coverage repair and one MagnitudeFeasibility run2",
+  "operator_instruction": "Offline coverage repair ve run2'ye gecin.",
+  "preseal": {
+    "contract_sha256": "eb6f17b15d3647d7385c1bcdd4bbb69d2876c6ff1e17dafc7073d933a345ef1f",
+    "card_sha256": "a43bc0364a2e01fce38910b1b3d3ed9650ea2df865866ec60c0713d61717cb47",
+    "codex_countersign": "PASS_PRE_SEAL_ROUND_4",
+    "claude_countersign": "PASS_PRE_SEAL_ROUND_4"
+  },
+  "sealed_artifacts": {
+    "contract_path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairContractV2.yaml",
+    "contract_sha256": "e87ce358e08b5c9a4b7f4522624f42179f2efec227a594dfbe0a47b71b81c77b",
+    "card_path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairCardV2.yaml",
+    "card_sha256": "b309e25152f4ec1694ae0b479c93cfa0f28ece3737e246a45bc24e7fe9d68d56",
+    "plan_path": "docs/arch/magnitude_feasibility_v1/ProductionPublicCoverageRepairPlanV2.md",
+    "plan_sha256": "8679e97a0bfc94d58525f2b6bd652b26a8aa872a19b56a35b20a78b63016bcfd",
+    "lineage_audit_path": "docs/arch/magnitude_feasibility_v1/SourceLineageAuditV1.json",
+    "lineage_audit_sha256": "89d73e159b004b986ed0fd1c70953f90448602ccefbee1e611d806b6880a6aaf"
+  },
+  "frozen_inputs": {
+    "run1_attempt_ledger_sha256": "30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f",
+    "run1_signed_report_sha256": "2fa9bfc72d0120307844311365eb3a5eaa1809c82d6c95eef4ab002f41903299",
+    "input_snapshot_manifest_sha256": "956b0bf9e211957556d08d8485205a494863bf3f773f6e4ff507c14777f922e3",
+    "attempt_rows": 727201
+  },
+  "forbidden": [
+    "V4 connection",
+    "Shadow connection",
+    "collector or Chronos mutation",
+    "runtime config or service mutation",
+    "account, order, position or capital endpoint",
+    "promotion eligibility",
+    "run1 overwrite"
+  ],
+  "restore_point": "/mnt/usbbackup/trading_restore_points/20260727T213221Z_production_public_coverage_v2_operator_seal",
+  "signature": {
+    "signer": "OpenAI Codex",
+    "method": "sha256-canonical-json-without-signature",
+    "value": "e125c702ee2a14cd6249d52e5732617444282df1819ac086db31d0e8ffc1f182"
+  }
+}

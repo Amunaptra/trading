@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Execution V4</title>
+  <link rel="stylesheet" href="/static/styles.css?v=20260622-panelorder2">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Execution V4</h1>
+      <div class="sub" id="subtitle">Baglaniyor...</div>
+    </div>
+    <div class="top-actions">
+      <a class="pill link-pill" href="/decision-lab">Decision Lab</a>
+      <a class="pill link-pill" href="/admin">Admin Console</a>
+      <span class="pill" id="modePill">-</span>
+      <span class="pill" id="submitPill">-</span>
+      <span class="pill" id="refreshPill">-</span>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section class="metrics" id="cards"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Pozisyonlar</h2>
+        <span class="mini" id="positionInfo">-</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Symbol</th><th>Source</th><th>State</th><th>Side</th><th>Engine</th><th>TF</th>
+              <th>Qty</th><th>Notional</th><th>Lev/Margin</th>
+              <th>Entry plan / actual</th><th>Stop plan / actual</th>
+              <th>TP1</th><th>TP2</th><th>Slippage</th><th>Mark</th><th>PnL USDT</th><th>R</th><th>Profit Lock</th><th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="positionsRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Open Orders</h2>
+        <span class="mini" id="orderInfo">-</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Symbol</th><th>Owner</th><th>Side</th><th>Type</th><th>Status</th><th>Price</th><th>Stop</th><th>Qty</th><th>Filled</th><th>Reduce</th><th>Client Id</th></tr>
+          </thead>
+          <tbody id="orderRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>V4 Kararlari</h2>
+        <span class="mini" id="candidateInfo">-</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Symbol</th><th>Source</th><th>Durum</th><th>Engine</th><th>TF</th><th>Side</th><th>Entry Type</th><th>Entry</th><th>Mark</th><th>Drift</th><th>Latency</th><th>Reason</th></tr>
+          </thead>
+          <tbody id="candidateRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Son Kapananlar</h2>
+          <div class="mini" id="closedSourceInfo">Kaynak: -</div>
+        </div>
+        <div class="filters">
+          <select id="closedSource">
+            <option value="db">Kaynak: DB Read Model son 200</option>
+            <option value="snapshot">Kaynak: Live Snapshot son 160</option>
+          </select>
+          <input id="closedSearch" placeholder="Coin ara: BTC, ORCA, NAORIS...">
+          <select id="closedEngine"><option value="">Engine: Hepsi</option></select>
+          <select id="closedOutcome"><option value="">Outcome: Hepsi</option></select>
+          <select id="closedSide"><option value="">Side: Hepsi</option></select>
+        </div>
+      </div>
+      <div class="table-wrap closed-scroll">
+        <table>
+          <thead>
+            <tr><th>Coin</th><th>Source</th><th>Engine</th><th>Side</th><th>Status</th><th>Outcome</th><th>Entry</th><th>Last</th><th>Brut / R</th><th>Net</th><th>Komisyon</th><th>Funding</th><th>Trigger / R</th><th>Locked / R</th><th>Latency</th><th>Closed</th><th>Synced</th><th>Sync Delay</th></tr>
+          </thead>
+          <tbody id="closedRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel engine-performance-panel">
+      <div class="panel-head">
+        <h2>Engine Performansi</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Engine</th><th>Total</th><th>TP1</th><th>TP2</th><th>Stop</th><th>BE Stop</th><th>Profit Lock</th><th>Expired</th><th>Other</th><th>TP1 %</th><th>TP2 %</th><th>Stop %</th><th>BE %</th><th>PL %</th><th>Expectancy</th></tr>
+          </thead>
+          <tbody id="perfRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel period-panel">
+      <div class="panel-head">
+        <div>
+          <h2>Tarih Bazli Performans</h2>
+          <div class="mini" id="periodSourceInfo">Secilen tarih/saatten sonraki kapanan kayitlarla hesaplanir.</div>
+        </div>
+        <div class="filters date-filters">
+          <input id="periodStart" type="datetime-local">
+          <button id="periodNowBtn" type="button">Simdiyi Yaz</button>
+          <button id="periodClearBtn" type="button">Temizle</button>
+        </div>
+      </div>
+      <div class="metrics compact-metrics" id="periodCards"></div>
+      <div class="split period-split">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Outcome</th><th>Adet</th><th>%</th><th>Net PnL</th></tr>
+            </thead>
+            <tbody id="periodOutcomeRows"></tbody>
+          </table>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Engine</th><th>Total</th><th>Win %</th><th>Stop</th><th>TP2</th><th>PL</th><th>Net PnL</th></tr>
+            </thead>
+            <tbody id="periodEngineRows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Milestone Performans</h2>
+        <span class="mini" id="milestoneInfo">-</span>
+      </div>
+      <div class="kv full-kv" id="milestoneKv"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>DB Read Model Karsilastirma</h2>
+          <div class="mini">DuckDB canonical read-model paralel izlenir; canli UI kaynagi henuz degistirilmedi.</div>
+        </div>
+        <span class="mini" id="dbReadModelInfo">-</span>
+      </div>
+      <div class="metrics compact-metrics" id="dbReadModelCards"></div>
+      <div class="split">
+        <div class="kv" id="dbReadModelKv"></div>
+        <div class="kv" id="dbReadModelParityKv"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Signal Sync</h2>
+        <span class="mini" id="signalInfo">-</span>
+      </div>
+      <div class="split">
+        <div class="kv" id="signalKv"></div>
+        <div class="kv" id="policyKv"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Shadow -> V4 Transfer</h2>
+          <div class="mini">Shadow ve V4 ayni signal-layer plan kimligini tasiyor mu?</div>
+        </div>
+        <span class="mini" id="shadowV4TransferInfo">-</span>
+      </div>
+      <div class="metrics compact-metrics" id="shadowV4TransferCards"></div>
+      <div class="split">
+        <div class="kv" id="shadowV4TransferKv"></div>
+        <div class="kv" id="shadowV4TransferIssueKv"></div>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Symbol</th><th>Engine</th><th>TF</th><th>Side</th><th>Plan Hash</th><th>Signal Time</th></tr>
+          </thead>
+          <tbody id="shadowV4TransferRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Market Sentiment</h2>
+          <div class="mini">Binance futures breadth + research regime + V4 gercek performans ozeti. Report-only.</div>
+        </div>
+        <span class="mini" id="sentimentInfo">-</span>
+      </div>
+      <div class="metrics compact-metrics" id="sentimentCards"></div>
+      <div class="split">
+        <div class="kv" id="sentimentKv"></div>
+        <div class="kv" id="sentimentContextKv"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Research Advice</h2>
+          <div class="mini">Research karari gorunur; V4 emir zincirine otomatik uygulanmaz.</div>
+        </div>
+        <span class="mini" id="adviceInfo">-</span>
+      </div>
+      <div class="metrics compact-metrics" id="adviceCards"></div>
+      <div class="table-wrap advice-table-wrap">
+        <table>
+          <thead>
+            <tr><th>Action</th><th>Scope</th><th>Key</th><th>Closed</th><th>WR</th><th>Net</th><th>Risk</th><th>Reasons</th></tr>
+          </thead>
+          <tbody id="adviceRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Execution</h2>
+        <span class="mini" id="executionInfo">-</span>
+      </div>
+      <div class="split">
+        <div class="kv" id="submitKv"></div>
+        <div class="kv" id="protectKv"></div>
+      </div>
+      <div class="kv full-kv" id="cancelKv"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div>
+          <h2>Chain Latency</h2>
+          <div class="mini">Signal-ready zinciri ve Python execution eventleri. Emir davranisini degistirmez.</div>
+        </div>
+        <span class="mini" id="chainLatencyInfo">-</span>
+      </div>
+      <div class="metrics compact-metrics" id="chainLatencyCards"></div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Chain</th><th>Symbol</th><th>Events</th><th>Submit Ack</th><th>Fill -> Pos</th><th>Protect</th><th>Protected</th><th>Emergency</th><th>Last</th></tr>
+          </thead>
+          <tbody id="chainLatencyRows"></tbody>
+        </table>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="/static/app.js?v=20260801-closed-net-costs"></script>
+</body>
+</html>
+

@@ -1,0 +1,333 @@
+{
+  "before": [
+    {
+      "side": "long",
+      "initial_cashrisk": "0.5",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.25",
+        "open_profit_net_usdt": "0.25",
+        "fee_buffer_usdt": "0",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "long",
+      "initial_cashrisk": "1",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.5",
+        "open_profit_net_usdt": "0.5",
+        "fee_buffer_usdt": "0",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "long",
+      "initial_cashrisk": "2",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "1.0",
+        "open_profit_net_usdt": "1.0",
+        "fee_buffer_usdt": "0",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "long",
+      "initial_cashrisk": "4",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": true,
+      "reason": "candidate_improves_stop",
+      "locked_r": "0.3125",
+      "native_output": {
+        "active": true,
+        "reason": "candidate_improves_stop",
+        "candidate_stop": "101.25",
+        "open_profit_usdt": "2.0",
+        "open_profit_net_usdt": "2.0",
+        "fee_buffer_usdt": "0",
+        "open_profit_r": "0.5",
+        "min_unrealized_r": "0",
+        "require_min_unrealized_r": false,
+        "lock_profit_usdt": "1.25",
+        "lock_profit_net_usdt": "1.25",
+        "lock_per_unit": "1.25",
+        "tier": "protect_1_25_usdt",
+        "profile": "5m",
+        "min_improve": "0.0100"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "0.5",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.25",
+        "open_profit_net_usdt": "0.25",
+        "fee_buffer_usdt": "0",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "1",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.5",
+        "open_profit_net_usdt": "0.5",
+        "fee_buffer_usdt": "0",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "2",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "1.0",
+        "open_profit_net_usdt": "1.0",
+        "fee_buffer_usdt": "0",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "4",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": true,
+      "reason": "candidate_improves_stop",
+      "locked_r": "0.3125",
+      "native_output": {
+        "active": true,
+        "reason": "candidate_improves_stop",
+        "candidate_stop": "98.75",
+        "open_profit_usdt": "2.0",
+        "open_profit_net_usdt": "2.0",
+        "fee_buffer_usdt": "0",
+        "open_profit_r": "0.5",
+        "min_unrealized_r": "0",
+        "require_min_unrealized_r": false,
+        "lock_profit_usdt": "1.25",
+        "lock_profit_net_usdt": "1.25",
+        "lock_per_unit": "1.25",
+        "tier": "protect_1_25_usdt",
+        "profile": "5m",
+        "min_improve": "0.0100"
+      }
+    }
+  ],
+  "after": [
+    {
+      "side": "long",
+      "initial_cashrisk": "0.5",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.25",
+        "open_profit_net_usdt": "0.17",
+        "fee_buffer_usdt": "0.08",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "long",
+      "initial_cashrisk": "1",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.5",
+        "open_profit_net_usdt": "0.42",
+        "fee_buffer_usdt": "0.08",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "long",
+      "initial_cashrisk": "2",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "1.0",
+        "open_profit_net_usdt": "0.92",
+        "fee_buffer_usdt": "0.08",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "long",
+      "initial_cashrisk": "4",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": true,
+      "reason": "candidate_improves_stop",
+      "locked_r": "0.2075",
+      "native_output": {
+        "active": true,
+        "reason": "candidate_improves_stop",
+        "candidate_stop": "100.83",
+        "open_profit_usdt": "2.0",
+        "open_profit_net_usdt": "1.92",
+        "fee_buffer_usdt": "0.08",
+        "open_profit_r": "0.5",
+        "min_unrealized_r": "0",
+        "require_min_unrealized_r": false,
+        "lock_profit_usdt": "0.83",
+        "lock_profit_net_usdt": "0.75",
+        "lock_per_unit": "0.83",
+        "tier": "protect_after_costs",
+        "profile": "5m",
+        "min_improve": "0.0100"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "0.5",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.25",
+        "open_profit_net_usdt": "0.17",
+        "fee_buffer_usdt": "0.08",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "1",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "0.5",
+        "open_profit_net_usdt": "0.42",
+        "fee_buffer_usdt": "0.08",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "2",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": false,
+      "reason": "below_usdt_threshold",
+      "locked_r": null,
+      "native_output": {
+        "active": false,
+        "reason": "below_usdt_threshold",
+        "open_profit_usdt": "1.0",
+        "open_profit_net_usdt": "0.92",
+        "fee_buffer_usdt": "0.08",
+        "first_trigger_profit_usdt": "1.20",
+        "profile": "5m"
+      }
+    },
+    {
+      "side": "short",
+      "initial_cashrisk": "4",
+      "notional": "100",
+      "synthetic_unrealized_r": ".5",
+      "active": true,
+      "reason": "candidate_improves_stop",
+      "locked_r": "0.2075",
+      "native_output": {
+        "active": true,
+        "reason": "candidate_improves_stop",
+        "candidate_stop": "99.17",
+        "open_profit_usdt": "2.0",
+        "open_profit_net_usdt": "1.92",
+        "fee_buffer_usdt": "0.08",
+        "open_profit_r": "0.5",
+        "min_unrealized_r": "0",
+        "require_min_unrealized_r": false,
+        "lock_profit_usdt": "0.83",
+        "lock_profit_net_usdt": "0.75",
+        "lock_per_unit": "0.83",
+        "tier": "protect_after_costs",
+        "profile": "5m",
+        "min_improve": "0.0100"
+      }
+    }
+  ],
+  "live_source_sha256": "bafbb3b9ac6cd21c204cc0d38428e8ed908ac9d551fbf16062335f497f082ae4",
+  "staged_source_sha256": "e374dcdcaf1f16749c13ed931dc74f74c253df68057407803996991daca64e72",
+  "settings_sha256": "a5e4ec6ba92718bd3bf5ebc228271b4e56cf84315c8a61c202c0fed526fa8690",
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "economic_counterfactual": false,
+  "role": "CURRENT_POLICY_PURE_SYNTHETIC_CANDIDATES_NOT_RETURN_OR_HISTORICAL_POLICY_PROOF"
+}

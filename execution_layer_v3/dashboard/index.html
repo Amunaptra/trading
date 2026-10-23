@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Execution V3</title>
+  <style>
+    :root{--bg:#0b0f14;--panel:#121821;--panel2:#161e29;--line:#2a3544;--text:#eef3f8;--muted:#91a0b2;--ok:#39d98a;--warn:#f7c948;--bad:#ff6b6b;--blue:#62a8ff;--cyan:#45d3e8}
+    *{box-sizing:border-box} body{margin:0;background:#0b0f14;color:var(--text);font-family:Segoe UI,Arial,sans-serif}
+    .wrap{max-width:1680px;margin:0 auto;padding:22px}.top{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin-bottom:16px}
+    h1{font-size:26px;margin:0 0 6px}p{margin:0;color:var(--muted)}.pills{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+    .pill{border:1px solid var(--line);background:#111923;border-radius:8px;padding:8px 10px;font-size:12px;font-weight:700}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.blue{color:var(--blue)}.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(6,minmax(140px,1fr));gap:10px;margin-bottom:14px}.card{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:12px}.label{color:var(--muted);font-size:11px;text-transform:uppercase}.value{font-size:22px;font-weight:800;margin-top:6px}.section{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:14px;margin-bottom:14px}.section-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:10px}h2{font-size:17px;margin:0}.mini{font-size:12px;color:var(--muted)}
+    .table-wrap{overflow:auto;border:1px solid var(--line);border-radius:8px}table{width:100%;border-collapse:collapse;min-width:1280px}th,td{padding:9px 10px;border-bottom:1px solid rgba(42,53,68,.8);font-size:12px;text-align:left;white-space:nowrap}th{position:sticky;top:0;background:#18212d;color:#b9c6d4}.tag{display:inline-flex;border:1px solid #38506b;background:#172231;border-radius:999px;padding:4px 8px;font-weight:800}.state{font-weight:800}.state.PROTECTED_OPEN{color:var(--ok)}.state.CLOSED{color:var(--muted)}.state.UNPROTECTED_OPEN,.state.NEEDS_STOP_UPDATE{color:var(--bad)}.state.TP1_HIT_PROTECTED{color:var(--cyan)}
+    .split{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.events{max-height:390px;overflow:auto}.event{display:grid;grid-template-columns:150px 130px 1fr 170px;gap:8px;padding:8px 0;border-bottom:1px solid rgba(42,53,68,.75);font-size:12px}.mono{font-family:Consolas,Menlo,monospace}.reason{max-width:360px;overflow:hidden;text-overflow:ellipsis}.small{font-size:11px}.btn{background:#172231;color:#dce8f4;border:1px solid #38506b;border-radius:8px;padding:7px 10px;cursor:pointer}.btn:hover{border-color:#62a8ff}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.filters input,.filters select{background:#101722;color:var(--text);border:1px solid #35465c;border-radius:7px;padding:8px 9px;font-size:12px}.filters input{min-width:215px}.closed-table{min-width:1120px}.perf-table{min-width:980px}
+    @media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.top{flex-direction:column}.pills{justify-content:flex-start}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1>Execution Layer V3</h1>
+        <p>Binance demo execution truth, protection, profit-lock, orphan cleanup ve auto-execute durumu.</p>
+      </div>
+      <div class="pills">
+        <div class="pill" id="updated">Yükleniyor</div>
+        <div class="pill" id="mode">MODE</div>
+        <button class="btn" onclick="load()">Yenile</button>
+      </div>
+    </div>
+    <div class="grid" id="cards"></div>
+    <section class="section">
+      <div class="section-head"><h2>Pozisyonlar</h2><span class="mini" id="positionInfo"></span></div>
+      <div class="table-wrap"><table><thead><tr>
+        <th>Symbol</th><th>State</th><th>Side</th><th>Engine</th><th>Qty</th><th>Notional</th><th>Lev/Margin</th><th>Entry<br><span class="mini">plan / actual</span></th><th>Stop<br><span class="mini">plan / actual</span></th><th>TP1<br><span class="mini">plan / actual</span></th><th>TP2<br><span class="mini">plan / actual</span></th><th>Slippage</th><th>Mark</th><th>PnL USDT</th><th>R</th><th>PL Start</th><th>PL Action</th><th>Cleanup</th><th>Updated</th>
+      </tr></thead><tbody id="positions"></tbody></table></div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2>Son Kapananlar</h2><span class="mini" id="closedInfo"></span></div>
+      <div class="filters">
+        <input id="closedSearch" placeholder="Coin ara: BTC, ORCA, NAORIS..." />
+        <select id="closedEngine"><option value="">Engine: Hepsi</option></select>
+        <select id="closedOutcome"><option value="">Outcome: Hepsi</option></select>
+        <select id="closedStatus"><option value="">Status: Hepsi</option></select>
+        <select id="closedSide"><option value="">Side: Hepsi</option><option value="long">Long</option><option value="short">Short</option></select>
+        <select id="closedLimit"><option value="50">Son 50</option><option value="100">Son 100</option><option value="750" selected>Son 750</option></select>
+        <button class="btn" id="closedClear" type="button">Temizle</button>
+      </div>
+      <div class="table-wrap"><table class="closed-table"><thead><tr>
+        <th>Coin</th><th>Engine</th><th>Side</th><th>Status</th><th>Outcome</th><th>Entry</th><th>Last</th><th>Realized USDT / R</th><th>Locked / R</th><th>Latency</th><th>Updated</th>
+      </tr></thead><tbody id="closed"></tbody></table></div>
+    </section>
+    <section class="section">
+      <div class="section-head"><h2>Engine Performansı</h2><span class="mini" id="engineInfo"></span></div>
+      <div class="table-wrap"><table class="perf-table"><thead><tr>
+        <th>Engine</th><th>Total</th><th>TP1</th><th>TP2</th><th>Stop</th><th>BE Stop</th><th>Expired</th><th>TP1 %</th><th>TP2 %</th><th>Stop %</th><th>BE %</th><th>Expectancy %</th>
+      </tr></thead><tbody id="enginePerf"></tbody></table></div>
+    </section>
+    <div class="split">
+      <section class="section">
+        <div class="section-head"><h2>Çalışan Döngüler</h2><span class="mini">manager + auto-execute</span></div>
+        <div id="loops"></div>
+      </section>
+      <section class="section">
+        <div class="section-head"><h2>Son Ledger Olayları</h2><span class="mini" id="ledgerInfo"></span></div>
+        <div class="events" id="events"></div>
+      </section>
+    </div>
+  </div>
+<script>
+const $=id=>document.getElementById(id);
+const esc=v=>String(v??"-").replace(/[&<>"']/g,ch=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[ch]));
+const num=v=>{const n=Number(v);return Number.isFinite(n)?n:null}
+const fmt=(v,d=4)=>{const n=num(v);return n===null?esc(v):n.toFixed(d).replace(/\.?0+$/,"")}
+const dt=v=>{if(!v)return "-";const t=Date.parse(v);return Number.isFinite(t)?new Date(t).toLocaleString("tr-TR"):"-"}
+const cls=v=>{const n=num(v);return n===null?"":n>0?"ok":n<0?"bad":""}
+let LAST=null;
+function card(label,value,klass=""){return `<div class="card"><div class="label">${esc(label)}</div><div class="value ${klass}">${esc(value)}</div></div>`}
+function stateCls(s){return `state ${esc(s)}`}
+function protectionCell(row,key){const v=row.protection?.[key]??0;return `<span class="${v>0?'ok':'bad'}">${v}</span>`}
+function plAction(row){const rec=row.profit_lock?.recommended_stop_update;if(rec)return `<span class="bad">STOP UPDATE ${esc(rec.new_stop)}</span>`; const hard=row.profit_lock?.hard||{}; return `<span class="muted">${esc(hard.reason||"-")}</span>`}
+function cleanupCell(row){const c=row.cleanup||{}; if(c.cancelled_count>0)return `<span class="ok">cancelled ${c.cancelled_count}</span>`; if(!row.position_open && (row.protection?.tp1_count||row.protection?.tp2_count||row.protection?.stop_count))return `<span class="bad">orphan</span>`; return `<span class="muted">-</span>`}
+function pairCell(planned, actual){return `<span class="blue">${fmt(planned,8)}</span><br><span>${fmt(actual,8)}</span>`}
+function slipCell(row){const p=row.prices||{}; const d=p.slippage_direction; const c=d==="adverse"?"bad":d==="favorable"?"ok":"muted"; return `<span class="${c}">${p.slippage_pct==null?"-":fmt(p.slippage_pct,4)+"%"}</span><br><span class="${c} small">${p.slippage_r==null?"-":fmt(p.slippage_r,3)+"R"} ${esc(d||"")}</span>`}
+function fillSelect(id, values, label){
+  const el=$(id); if(!el)return; const current=el.value;
+  const opts=[...new Set((values||[]).filter(Boolean).map(String))].sort();
+  el.innerHTML=`<option value="">${label}: Hepsi</option>`+opts.map(v=>`<option value="${esc(v)}">${esc(v)}</option>`).join("");
+  if(opts.includes(current))el.value=current;
+}
+function closedFilters(){
+  return {
+    search:($("closedSearch")?.value||"").trim().toUpperCase(),
+    engine:($("closedEngine")?.value||"").trim(),
+    outcome:($("closedOutcome")?.value||"").trim(),
+    status:($("closedStatus")?.value||"").trim(),
+    side:($("closedSide")?.value||"").trim(),
+    limit:Number($("closedLimit")?.value||750)||750
+  }
+}
+function passClosed(row,f){
+  if(f.search && !String(row.symbol||"").toUpperCase().includes(f.search))return false;
+  if(f.engine && row.engine!==f.engine)return false;
+  if(f.outcome && row.outcome_display!==f.outcome)return false;
+  if(f.status && row.status_display!==f.status)return false;
+  if(f.side && row.side!==f.side)return false;
+  return true;
+}
+function realizedCell(row){
+  if(row.realized_pnl_usdt!==null && row.realized_pnl_usdt!==undefined){
+    const r=row.realized_r;
+    const pnl=row.realized_pnl_usdt;
+    const pnlClass=cls(pnl);
+    const rLine=(r!==null && r!==undefined)?`<br><span class="${cls(r)} small">${fmt(r,2)}R</span>`:"";
+    return `<span class="${pnlClass}">${fmt(pnl,4)} USDT</span>${rLine}`;
+  }
+  return `<span class="muted">${esc(row.realized_source||"not_yet_calculated")}</span>`;
+}
+function renderClosed(data){
+  const rows=data.closed_positions||[];
+  fillSelect("closedEngine",rows.map(r=>r.engine),"Engine");
+  fillSelect("closedOutcome",rows.map(r=>r.outcome_display),"Outcome");
+  fillSelect("closedStatus",rows.map(r=>r.status_display),"Status");
+  const f=closedFilters();
+  const filtered=rows.filter(r=>passClosed(r,f)).slice(0,f.limit);
+  $("closedInfo").textContent=`Gösterilen: ${filtered.length} / History: ${rows.length}`;
+  $("closed").innerHTML=filtered.map(row=>`<tr>
+    <td><span class="tag">${esc(row.symbol)}</span></td>
+    <td>${esc(row.engine)}<br><span class="mini">${esc(row.timeframe)}</span></td>
+    <td class="${row.side==='long'?'ok':'bad'}">${esc(row.side)}</td>
+    <td>${esc(row.status_display)}</td>
+    <td>${esc(row.outcome_display)}</td>
+    <td>${fmt(row.entry_price,8)}</td>
+    <td>${fmt(row.last_price,8)}</td>
+    <td>${realizedCell(row)}</td>
+    <td>${row.locked_r==null?'<span class="muted">-</span>':fmt(row.locked_r,2)+'R'}</td>
+    <td>${row.latency_ms==null?'<span class="muted">-</span>':fmt(row.latency_ms,0)+' ms'}</td>
+    <td>${dt(row.closed_at)}</td>
+  </tr>`).join("")||`<tr><td colspan="11" class="muted">Filtreye uygun kapanan kayıt yok.</td></tr>`;
+}
+function renderEngine(data){
+  const rows=data.engine_performance||[];
+  $("engineInfo").textContent=`${rows.length} engine`;
+  $("enginePerf").innerHTML=rows.map(e=>`<tr>
+    <td>${esc(e.engine)}</td><td>${esc(e.total)}</td><td>${esc(e.tp1)}</td><td>${esc(e.tp2)}</td><td>${esc(e.stop)}</td><td>${esc(e.be_stop)}</td><td>${esc(e.expired)}</td>
+    <td>${fmt(e.tp1_pct,1)}%</td><td>${fmt(e.tp2_pct,1)}%</td><td>${fmt(e.stop_pct,1)}%</td><td>${fmt(e.be_pct,1)}%</td><td>${e.expectancy_pct==null?'<span class="muted">-</span>':fmt(e.expectancy_pct,3)+'%'}</td>
+  </tr>`).join("")||`<tr><td colspan="12" class="muted">Filtreye uygun kapanan işlem yok.</td></tr>`;
+}
+async function load(){
+  const r=await fetch("/api/status?_ts="+Date.now(),{cache:"no-store"});
+  const data=await r.json();
+  LAST=data;
+  $("updated").textContent="Güncel "+new Date(data.updated_at).toLocaleTimeString("tr-TR");
+  $("mode").innerHTML=`${esc(data.settings.mode)} / submit ${data.settings.allow_order_submit?"ON":"OFF"}`;
+  $("cards").innerHTML=[
+    card("Open",data.counts.open,data.counts.open>0?"ok":""),
+    card("Tracked",data.counts.tracked),
+    card("Limit",`${data.risk.open_count}/${data.risk.max_open_positions}`),
+    card("Free Slot",data.risk.free_slots),
+    card("Manager",data.manager.status||"-",data.manager.status==="ok_no_action"?"ok":"warn"),
+    card("Auto",data.auto_execute.status||"-",String(data.auto_execute.status||"").includes("blocked")?"warn":"ok"),
+    card("Needs Stop",data.counts.needs_stop_update,data.counts.needs_stop_update>0?"bad":"ok"),
+    card("Unprotected",data.counts.unprotected,data.counts.unprotected>0?"bad":"ok"),
+    card("Margin",`${data.risk.margin_usdt_per_trade} USDT`),
+    card("Leverage",`${data.risk.leverage}x`),
+    card("Mode",data.settings.environment||"-"),
+    card("Notional",`${data.risk.max_notional_usdt} USDT`),
+    card("15m Window",`${data.settings.entry_window_seconds_by_timeframe?.["15m"]??"-"} sn`),
+    card("4h Window",`${data.settings.entry_window_seconds_by_timeframe?.["4h"]??"-"} sn`)
+  ].join("");
+  const openPositions=(data.positions||[]).filter(row=>row.position_open);
+  $("positionInfo").textContent=`${openPositions.length} open / ${data.positions.length} tracked`;
+  $("positions").innerHTML=openPositions.map(row=>{
+    const p=row.position||{}, plan=row.plan||{}, lc=row.lifecycle||{}, pl=row.profit_lock||{}, prices=row.prices||{};
+    return `<tr>
+      <td><span class="tag">${esc(row.symbol)}</span></td>
+      <td class="${stateCls(row.state)}">${esc(row.state)}</td>
+      <td class="${(plan.side||p.side)==='long'?'ok':'bad'}">${esc(plan.side||p.side)}</td>
+      <td>${esc(plan.engine)}<br><span class="mini">${esc(plan.timeframe)}</span></td>
+      <td>${fmt(p.positionAmt,6)}</td>
+      <td>${fmt(p.notional,3)}</td>
+      <td>${esc(p.leverage||"-")}x / ${esc(p.marginType||"-")}</td>
+      <td>${pairCell(prices.planned_entry,prices.actual_entry)}</td>
+      <td>${pairCell(prices.planned_stop,prices.actual_stop)}</td>
+      <td>${pairCell(prices.planned_tp1,prices.actual_tp1)}</td>
+      <td>${pairCell(prices.planned_tp2,prices.actual_tp2)}</td>
+      <td>${slipCell(row)}</td>
+      <td>${fmt(p.markPrice,8)}</td>
+      <td class="${cls(lc.exchange_unrealized_pnl_usdt)}">${fmt(lc.exchange_unrealized_pnl_usdt,4)}</td>
+      <td class="${cls(lc.current_r)}">${fmt(lc.current_r,3)}R</td>
+      <td>${fmt(pl.start_r,2)}R<br><span class="mini">${fmt(pl.start_price,8)}</span></td>
+      <td class="reason">${plAction(row)}</td>
+      <td>${cleanupCell(row)}</td>
+      <td>${dt(row.updated_at)}</td>
+    </tr>`
+  }).join("")||`<tr><td colspan="19" class="muted">Açık pozisyon yok.</td></tr>`;
+  renderClosed(data);
+  renderEngine(data);
+  $("loops").innerHTML=`<table><tbody>
+    <tr><th>Manager</th><td>${esc(data.manager.status)}</td><td>${dt(data.manager.updated_at)}</td></tr>
+    <tr><th>Auto Execute</th><td>${esc(data.auto_execute.status)}</td><td>${dt(data.auto_execute.updated_at)}</td></tr>
+    <tr><th>Auto Submitted</th><td>${esc(data.auto_execute.submitted)}</td><td>max ${esc(data.auto_execute.max_open_positions||data.risk.max_open_positions)}</td></tr>
+    <tr><th>Health</th><td>${esc(data.health.ok)}</td><td>${dt(data.health.updated_at)}</td></tr>
+  </tbody></table>`;
+  $("ledgerInfo").textContent=`${data.ledger.length} event`;
+  $("events").innerHTML=(data.ledger||[]).map(e=>`<div class="event"><div>${dt(e.created_at)}</div><div><span class="tag">${esc(e.symbol)}</span></div><div>${esc(e.event)}</div><div class="mono small">${esc((e.plan_hash||"").slice(0,12))}</div></div>`).join("")||`<div class="muted">Ledger boş.</div>`;
+}
+load().catch(e=>{document.body.insertAdjacentHTML("beforeend",`<pre>${esc(e.stack||e)}</pre>`)});setInterval(()=>load().catch(()=>{}),3000);
+["closedSearch","closedEngine","closedOutcome","closedStatus","closedSide","closedLimit"].forEach(id=>{
+  setTimeout(()=>$(id)?.addEventListener("input",()=>LAST&&renderClosed(LAST)),0);
+  setTimeout(()=>$(id)?.addEventListener("change",()=>LAST&&renderClosed(LAST)),0);
+});
+setTimeout(()=>$("closedClear")?.addEventListener("click",()=>{["closedSearch","closedEngine","closedOutcome","closedStatus","closedSide"].forEach(id=>{const el=$(id); if(el)el.value=""}); const lim=$("closedLimit"); if(lim)lim.value="750"; if(LAST)renderClosed(LAST)}),0);
+</script>
+</body>
+</html>

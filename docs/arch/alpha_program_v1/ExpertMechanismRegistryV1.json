@@ -1,0 +1,164 @@
+{
+  "schema_version": "expert_mechanism_registry_v1",
+  "authority": "ADR-057 / research-only governance",
+  "runtime_authority": "NONE",
+  "purpose": "Prevent an exhausted economic thesis from being rebuilt under a new strategy name.",
+  "mechanisms": [
+    {
+      "mechanism_id": "directional.time_series_trend",
+      "economic_source": "continuation_after_directional_persistence",
+      "payoff_profile": "directional",
+      "data_domain": "um_futures_ohlcv_funding",
+      "verdict": "RETIRED_DEVELOPMENT_ECONOMICS_FAIL",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/alpha_program_v1/TrendV0DevelopmentResultV1.md",
+        "docs/arch/SynthesisGoNoGoV1.md"
+      ],
+      "reopen_condition": "A new economic mechanism or a pre-registered material assumption change with operator ADR; parameter retuning is insufficient."
+    },
+    {
+      "mechanism_id": "directional.range_reversion",
+      "economic_source": "reversion_after_atr_normalized_range_extreme",
+      "payoff_profile": "directional",
+      "data_domain": "um_futures_ohlcv_funding",
+      "verdict": "RETIRED_DEVELOPMENT_CAPACITY_GATE_FAIL",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/alpha_program_v1/RangeReversionV0DevelopmentResultV1.md"
+      ],
+      "reopen_condition": "New causally accumulated data sufficient to meet the frozen capacity gate, without changing the observed parameter set."
+    },
+    {
+      "mechanism_id": "directional.impulse_failure_retest",
+      "economic_source": "continuation_failure_then_retest",
+      "payoff_profile": "directional",
+      "data_domain": "um_futures_ohlcv_context",
+      "verdict": "RETIRED_NO_ROBUST_DEVELOPMENT_LEAD",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/pilot_runtime_v0/FAILURE_HIERARCHICAL_ATTRITION_DECISION_2026-08-15.md",
+        "docs/arch/pilot_runtime_v0/ADR-056-failure-causal-outcome-measurement.md"
+      ],
+      "reopen_condition": "A new thesis and geometry ADR with a new hypothesis identity and untouched evaluation budget."
+    },
+    {
+      "mechanism_id": "directional.breakout_volatility_expansion",
+      "economic_source": "continuation_after_range_or_atr_breakout",
+      "payoff_profile": "directional",
+      "data_domain": "um_futures_ohlcv_volume",
+      "verdict": "EXHAUSTED_EXTERNAL_AND_INTERNAL_OOS",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/strategy_acquisition_v1/SourceAcquisitionReviewV1.md",
+        "CHANGELOG_AFTER_FULL_BACKUP.md"
+      ],
+      "reopen_condition": "Independent source and non-overlapping mechanism/data contract; renaming compression or reclaim thresholds is insufficient."
+    },
+    {
+      "mechanism_id": "cross_sectional.ranked_directional",
+      "economic_source": "relative_performance_residual_flow_or_positioning_rank",
+      "payoff_profile": "cross_sectional_directional",
+      "data_domain": "pit_um_futures_cross_section",
+      "verdict": "HARD_STOP_PLATFORM_FLOOR",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/alpha_discovery_v1/ImplementationBriefV1.md",
+        "docs/arch/alpha_discovery_v1/RankSymmetryRepairV1.md",
+        "CHANGELOG_AFTER_FULL_BACKUP.md"
+      ],
+      "reopen_condition": "A genuinely different economic payoff, not another rank feature or threshold, plus a new operator decision."
+    },
+    {
+      "mechanism_id": "directional.coordinated_participation_continuation",
+      "economic_source": "continuation_after_synchronized_price_taker_flow_volume_and_open_interest_participation_before_funding_crowding",
+      "payoff_profile": "single_asset_directional_selected_cross_sectionally",
+      "data_domain": "pit_um_futures_ohlcv_taker_flow_open_interest_funding",
+      "verdict": "FALSIFIED_VALIDATION_ECONOMIC_CONFIDENCE_GATES",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/hypotheses/coordinated_participation_continuation_v1/ValidationResultV1.md",
+        "docs/arch/hypotheses/coordinated_participation_continuation_v1/FalsifiabilityCardV1.yaml"
+      ],
+      "reopen_condition": "Genuinely new causal data or a materially different economic mechanism with a new FalsifiabilityCard and explicit operator ADR; threshold, subset, timeframe, stop, target, horizon or name changes are insufficient."
+    },
+    {
+      "mechanism_id": "directional.crowding_fade",
+      "economic_source": "funding_or_open_interest_extreme_reversion",
+      "payoff_profile": "directional",
+      "data_domain": "um_futures_funding_open_interest",
+      "verdict": "FALSIFIED_NET_AND_GROSS",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/SynthesisGoNoGoV1.md"
+      ],
+      "reopen_condition": "New observable with independent causal mechanism; changing the extreme percentile is insufficient."
+    },
+    {
+      "mechanism_id": "structural.delta_neutral_funding_carry",
+      "economic_source": "funding_premium_harvest_with_spot_perpetual_hedge",
+      "payoff_profile": "delta_neutral_two_leg",
+      "data_domain": "spot_perpetual_funding_execution_costs",
+      "verdict": "REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/strategy_acquisition_v1/SourceAcquisitionReviewV1.md",
+        "CHANGELOG_AFTER_FULL_BACKUP.md"
+      ],
+      "reopen_condition": "Observed funding windows must cross the frozen entry hurdle before spot ingestion or a two-leg execution build is reconsidered."
+    },
+    {
+      "mechanism_id": "structural.perpetual_spot_basis_convergence",
+      "economic_source": "compression_of_executable_positive_perpetual_spot_mispricing",
+      "payoff_profile": "delta_neutral_two_leg",
+      "data_domain": "forward_spot_perpetual_bbo_depth",
+      "verdict": "REJECT_PREBUILD_ECONOMICS_NO_ENTRY_ELIGIBLE",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/alpha_program_v1/BasisForwardPrebuildGateResultV1.md",
+        "research_lab/reports/basis_forward_prebuild_gate_v1_20260902.json"
+      ],
+      "reopen_condition": "A newly observed dislocation must exceed the unchanged frozen 2x full-friction entry hurdle; multiplier or fee-floor relaxation is forbidden."
+    },
+    {
+      "mechanism_id": "cross_market.lead_lag_spillover",
+      "economic_source": "lagged_leader_return_predicts_follower_return",
+      "payoff_profile": "market_neutral_multi_asset_or_directional_follower",
+      "data_domain": "pit_cross_market_ohlcv_costs",
+      "verdict": "REJECT_SOURCE_ECONOMICS_EXECUTION_MISMATCH",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/alpha_program_v1/LeadLagMechanismPrebuildDecisionV1.md"
+      ],
+      "reopen_condition": "An exact external or operator-approved 1h/4h rule must freeze PIT universe, OOS selection, portfolio ownership and net costs before outcomes are inspected."
+    },
+    {
+      "mechanism_id": "temporal.intraday_hour_pair_timing",
+      "economic_source": "same_day_fixed_hour_information_diffusion_or_overreaction",
+      "payoff_profile": "single_asset_intraday_directional",
+      "data_domain": "um_futures_hourly_ohlcv_calendar_time",
+      "verdict": "REJECT_PREBUILD_ECONOMICS",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/alpha_program_v1/IntradayTimingPrebuildResultV1.md"
+      ],
+      "reopen_condition": "A materially different pre-registered economic premise or new causal data with operator ADR; mining new hour pairs, symbols, signs, filters or thresholds on the observed Development outcomes is forbidden."
+    },
+    {
+      "mechanism_id": "event_driven.forced_deleveraging_dislocation",
+      "economic_source": "price_insensitive_forced_liquidation_flow_with_open_interest_destruction",
+      "payoff_profile": "event_driven_directional_not_yet_identified",
+      "data_domain": "canonical_liquidation_events_pit_open_interest_price_costs",
+      "verdict": "BLIND_REVERSAL_NEGATIVE_HOLDOUT_OI_CONDITIONED_SUCCESSOR_UNMEASURED",
+      "reusable_as_new_expert": false,
+      "evidence": [
+        "docs/arch/ADR-001-claude-codex-thread.md",
+        "docs/arch/alpha_program_v1/ForcedDeleveragingDislocationPrebuildDecisionV1.md",
+        "docs/arch/hypotheses/forced_deleveraging_dislocation_v1/FalsifiabilityCardV1.yaml",
+        "docs/arch/alpha_program_v1/LiquidationShockQ95H24ResearchResultV1.md",
+        "docs/arch/alpha_program_v1/LiquidationStabilizationForwardMeasurementContractV1.md"
+      ],
+      "reopen_condition": "The consumed blind q95 reversal cannot be retuned. A new identity requires forward liquidation plus point-in-time OI data, causal stabilization confirmation, untouched chronological Validation/Holdout and an explicit operator decision before runtime enablement."
+    }
+  ]
+}

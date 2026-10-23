@@ -1,0 +1,41 @@
+{
+  "authority": "VALIDATION_ONLY",
+  "counts": {
+    "funding_mark_keys_outside_path": 621,
+    "funding_mark_uses": 76180,
+    "funding_mark_uses_by_cohort": {
+      "15m_to_1h": 40595,
+      "1h_to_4h": 35585
+    },
+    "total_unique_audit_keys": 1878461,
+    "unique_funding_mark_keys": 36037,
+    "unique_path_keys": 1877840
+  },
+  "derivation": {
+    "attempt_ledger_sha256": "30741dcde5330e4047a1b886c01031699bbbb841834221fe9d1607862babda0f",
+    "funding_mark_algorithm": "last row where one_hour.close_time <= event_time",
+    "funding_source": "frozen input_snapshot funding used by run1",
+    "included_attempts": 469460,
+    "included_filter": "included == true",
+    "path_bars_per_attempt": 4
+  },
+  "parquet": {
+    "columns": [
+      "symbol",
+      "timeframe",
+      "open_time",
+      "is_path",
+      "is_funding_mark"
+    ],
+    "compression": "zstd",
+    "ordered_content_sha256": "0e47d3f24e7b13cbded79c94b1d94432f1c90f8c262670bc5392561aeef1d6af",
+    "path": "path_key_plan.parquet",
+    "pyarrow": "24.0.0",
+    "rows": 1878461,
+    "sha256": "abdb896603e1793b9ec019b2dad117445cd216669b172e53e54378e260766b2c"
+  },
+  "plan_payload_sha256": "8a7399e9a905716514b5862825c95e5b319111737d8fbea72a67275e9a2e48f4",
+  "schema_version": "ProductionPublicFinalityPathKeyPlanV2_2",
+  "stamp": "NOT_PROMOTION_ELIGIBLE",
+  "status": "DRAFT_PRE_SEAL_PLAN"
+}

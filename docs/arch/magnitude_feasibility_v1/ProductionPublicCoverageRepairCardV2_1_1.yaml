@@ -1,0 +1,54 @@
+schema_version: ProductionPublicCoverageRepairCardV2_1_1
+status: DRAFT_AWAITING_COUNTERSIGN_AND_OPERATOR_SEAL
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+
+question: >-
+  Can the exact official Binance Vision header alias be normalized without
+  changing any data value or economic rule, and can the bounded partial run
+  resume immutable HTTP artifacts while scheduling only the remaining keys
+  inside the frozen 98-unit AERGO plan?
+
+falsifiers:
+  - any accepted header outside the two exact full-header variants
+  - any positional column reorder or data-value transformation
+  - maximum_rows applied before accepted-header removal
+  - any unknown, mixed, partial, repeated or non-first header accepted
+  - any checksum, zip, bounds, OHLC, volume, dedupe or ordering check weakened
+  - any scheduled key outside the current 94 missing keys in the frozen 98-unit plan
+  - any mutation or refetch of a pre-existing day marker
+  - any HTTP artifact resumed without full marker/raw/hash/source validation
+  - any change to population, denominator, regime, costs, target, barrier, horizon or acceptance gates
+  - any funding fetch before a new implementation seal
+  - any V4, Shadow, collector, Chronos, service, runtime, account or capital mutation
+
+required_tests:
+  - exact canonical semantic header accepted
+  - exact official Binance Vision header accepted
+  - headerless numeric CSV accepted
+  - unknown and mixed header rejected
+  - 96 data rows plus one accepted header passes maximum_rows 96
+  - 97 data rows plus one accepted header fails
+  - bounded partial resume schedules only remaining sealed keys
+  - existing HTTP marker resume is accepted but existing day-marker scheduling is rejected
+  - official-header 96-row archive passes completion, carry-manifest revalidation and merge rederivation
+  - repeated header and non-first header rows are rejected
+  - final exact 18706 identity and pre-existing marker SHA invariance
+
+required_evidence:
+  - hash-pinned 92-of-92 official-header observation
+  - pre-run BOUNDED_PARTIAL state decomposed as 18608 inherited plus 4 new path gaps, with 92 parse-pending plus 2 unfetched remaining
+  - pre-existing AERGO funding availability proof is confirmatory only and forbidden as merge input
+  - new operator seal and implementation seal
+  - post-run exact marker identity and no-refetch report
+  - existing V2.1 funding, merge and run2 reports remain required
+
+verdicts:
+  - PASS_PRE_SEAL
+  - AMENDMENT_REQUIRED
+  - REJECT
+
+countersign:
+  codex: PENDING
+  claude: PENDING
+  operator: PENDING

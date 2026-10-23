@@ -1,0 +1,2701 @@
+{
+  "rows": [
+    {
+      "candidate": "2f9d0fbaaed40481f8917a484de48d405a87bb90ffd597db33867ab5053f9cd4",
+      "symbol": "JUPUSDT",
+      "side": "short",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "outcome": "profit_lock",
+      "net": "1.14263160",
+      "net_r": "0.9618111111111111111111111111",
+      "initial_risk": "1.1880000",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.3838,
+      "native_reference": 0.3739,
+      "hourly_risk_distance": 0.012582105478221495,
+      "native_risk_distance": 0.004799999999999971,
+      "hourly_to_native_risk_ratio": 2.621271974629494,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.27083333333332826,
+      "hourly_remaining_room_r": 1.756462782660111,
+      "native_remaining_room_r": 2.54166666666668,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "deb442cfe9681952b1350331fa28c3ff192393351bf61cef9179296382bfd29c",
+      "symbol": "PHAUSDT",
+      "side": "long",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "outcome": "profit_lock",
+      "net": "1.30941387",
+      "net_r": "0.6681842105263157894736842105",
+      "initial_risk": "1.9596600",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.056,
+      "native_reference": 0.05781,
+      "hourly_risk_distance": 0.0016681871089291595,
+      "native_risk_distance": 0.0010900000000000007,
+      "hourly_to_native_risk_ratio": 1.5304468889258336,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.17431192660550693,
+      "hourly_remaining_room_r": 2.7155227226925946,
+      "native_remaining_room_r": 2.495412844036696,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "3766edd4c41895a7fe126a62ab41aaf7ec9b912819389cb4ddb003f70f5b4900",
+      "symbol": "ZKUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.52111400",
+      "net_r": "-1.038398051425864208739912047",
+      "initial_risk": "1.4648660",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.013898,
+      "native_reference": 0.014006,
+      "hourly_risk_distance": 0.000543739992968239,
+      "native_risk_distance": 0.00020199999999999906,
+      "hourly_to_native_risk_ratio": 2.6917821434071363,
+      "hourly_impulse_age": 22,
+      "hourly_extension_r": 4.693419709793295,
+      "native_extension_r": 0.3267326732673287,
+      "hourly_remaining_room_r": 1.1145032696452708,
+      "native_remaining_room_r": 2.4653465346534778,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "3c7f6c8ad7079f35275abfec721a1cf294c4ac3a0a389ea9f7e13926b2aeb92a",
+      "symbol": "QUSDT",
+      "side": "short",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "outcome": "profit_lock",
+      "net": "0.58903857",
+      "net_r": "0.4705833333333333333333333333",
+      "initial_risk": "1.2517200",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "hourly_reference": 0.029232,
+      "native_reference": 0.028895,
+      "hourly_risk_distance": 0.0017572345721064263,
+      "native_risk_distance": 0.000337999999999998,
+      "hourly_to_native_risk_ratio": 5.198918852385908,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.8136094674556288,
+      "hourly_remaining_room_r": 0.6339506504613269,
+      "native_remaining_room_r": 2.2988165680473505,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "2063293f952f1c8ac4c7e0a944ade76d7daa2029e074b3ee43d82cdcbb437297",
+      "symbol": "NMRUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.40735824",
+      "net_r": "-1.071048888888888888888888889",
+      "initial_risk": "1.3140000",
+      "context_archetype": "OPPOSED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 13.49,
+      "native_reference": 13.588,
+      "hourly_risk_distance": 0.33290790805574655,
+      "native_risk_distance": 0.19099999999999895,
+      "hourly_to_native_risk_ratio": 1.7429733406060124,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.2931937172774841,
+      "hourly_remaining_room_r": 1.7902848973482417,
+      "native_remaining_room_r": 2.607329842931957,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "8f31f9e58dd6c883940f5ef2c794706f3bd5a464eb7f7987eabcd101a66ba668",
+      "symbol": "ZKUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-2.01998407",
+      "net_r": "-1.003197877375474598283127519",
+      "initial_risk": "2.0135450",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.014077,
+      "native_reference": 0.013767,
+      "hourly_risk_distance": 0.0005401692791847933,
+      "native_risk_distance": 0.0002859999999999998,
+      "hourly_to_native_risk_ratio": 1.8887037733734044,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.12937062937063146,
+      "hourly_remaining_room_r": 1.9641990777432359,
+      "native_remaining_room_r": 2.6258741258741276,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "6b6379a198156540151119fc2b14bc5aaec4f8fe84c988542ee60c802cdcf9af",
+      "symbol": "RAYSOLUSDT",
+      "side": "short",
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "outcome": "stop",
+      "net": "-1.09528649",
+      "net_r": "-1.085635193133047210300429185",
+      "initial_risk": "1.00889000",
+      "context_archetype": "ALIGNED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 2.3083,
+      "native_reference": 2.2837,
+      "hourly_risk_distance": 0.06564567615435035,
+      "native_risk_distance": 0.023400000000000087,
+      "hourly_to_native_risk_ratio": 2.8053707758269275,
+      "hourly_impulse_age": 9,
+      "hourly_extension_r": 1.829518820365457,
+      "native_extension_r": 0.08119658119658144,
+      "hourly_remaining_room_r": 1.6802325219509597,
+      "native_remaining_room_r": 3.6623931623931534,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "21a3b79ef720ffdb09450d8e53edfe7a199b12123daed3ad33fb03997e0f7c86",
+      "symbol": "MAGICUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-3.27156112",
+      "net_r": "-0.8987192960479615674536460153",
+      "initial_risk": "3.6402480",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.12413,
+      "native_reference": 0.12074,
+      "hourly_risk_distance": 0.008499982945877711,
+      "native_risk_distance": 0.00452000000000001,
+      "hourly_to_native_risk_ratio": 1.8805272004154185,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.05752212389380437,
+      "hourly_remaining_room_r": 5.810599893491901,
+      "native_remaining_room_r": 10.176991150442454,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "16329c9c069717521732328298acf8450ef5f6948c51c9a69bae8bb7716e6186",
+      "symbol": "OGNUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "1.75280108",
+      "net_r": "1.145711480639004366355531153",
+      "initial_risk": "1.5298800",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.03984,
+      "native_reference": 0.03928,
+      "hourly_risk_distance": 0.0030950563840947106,
+      "native_risk_distance": 0.0005900000000000002,
+      "hourly_to_native_risk_ratio": 5.245858278126626,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.25423728813558866,
+      "hourly_remaining_room_r": 0.7301967135765243,
+      "native_remaining_room_r": 2.881355932203389,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "3b4fc97fc208e6efdd6615cab028ee6063bc96807951e9a05f38805639330353",
+      "symbol": "ORCAUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.37878470",
+      "net_r": "0.5157743736383442265795206972",
+      "initial_risk": "0.73440000",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "hourly_reference": 2.261,
+      "native_reference": 2.306,
+      "hourly_risk_distance": 0.07281621328001653,
+      "native_risk_distance": 0.018000000000000238,
+      "hourly_to_native_risk_ratio": 4.045345182223087,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.4999999999999877,
+      "hourly_remaining_room_r": 1.7441170623857927,
+      "native_remaining_room_r": 4.555555555555487,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "64f1e83ea0116cde14bd08660b068499a0fef09c4189d95e9164a54f0b515c23",
+      "symbol": "EDUUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-0.79966079",
+      "net_r": "-1.088862731481481481481481481",
+      "initial_risk": "0.7344000",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.06938,
+      "native_reference": 0.06893,
+      "hourly_risk_distance": 0.0019890340841127265,
+      "native_risk_distance": 0.0004799999999999943,
+      "hourly_to_native_risk_ratio": 4.14382100856823,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.08333333333333093,
+      "hourly_remaining_room_r": 1.5736281368935074,
+      "native_remaining_room_r": 5.583333333333403,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "619d2a835f86fd498a30a0de1b8fb8306df367bcc75b72bbfd0e869aaf4e78da",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "1.64676498",
+      "net_r": "2.287968016672455713789510247",
+      "initial_risk": "0.7197500",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "hourly_reference": 0.03425,
+      "native_reference": 0.03475,
+      "hourly_risk_distance": 0.0016015081735758394,
+      "native_risk_distance": 0.00029000000000000553,
+      "hourly_to_native_risk_ratio": 5.522441977847617,
+      "hourly_impulse_age": 1,
+      "hourly_extension_r": 0.13737051338850803,
+      "native_extension_r": 0.6551724137931001,
+      "hourly_remaining_room_r": 0.13112639914356974,
+      "native_remaining_room_r": 2.7241379310344276,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "c0684bfa82a2d892de7d0dd0a7121f279e01f67c81c2b226d00b529cab0388db",
+      "symbol": "KAIAUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "2.10132115",
+      "net_r": "1.119504504504504504504504505",
+      "initial_risk": "1.8770100",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.05873,
+      "native_reference": 0.05799,
+      "hourly_risk_distance": 0.0038985354126002195,
+      "native_risk_distance": 0.001120000000000003,
+      "hourly_to_native_risk_ratio": 3.480835189821615,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.02678571428571622,
+      "hourly_remaining_room_r": 2.116179315272006,
+      "native_remaining_room_r": 6.705357142857128,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "0f2a52809d91af76135cffd5606bc3eb36b1c8c676dc0d9eee0eb59df232ffb0",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.03150746",
+      "net_r": "-0.6576142831641760595705615341",
+      "initial_risk": "1.5685600",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_RETEST_RECLAIM",
+      "hourly_reference": 0.03506,
+      "native_reference": 0.03557,
+      "hourly_risk_distance": 0.0015817575897489936,
+      "native_risk_distance": 0.0006299999999999986,
+      "hourly_to_native_risk_ratio": 2.510726332934916,
+      "hourly_impulse_age": 2,
+      "hourly_extension_r": 0.651174368737154,
+      "native_extension_r": 0.7460317460317448,
+      "hourly_remaining_room_r": 0.3034598999940134,
+      "native_remaining_room_r": 2.333333333333337,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "3b1242c372a1f5a5e7a145138498556d24ced3e84869841185174df8c85c7c82",
+      "symbol": "WUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.91372086",
+      "net_r": "-1.044488811069004661642965120",
+      "initial_risk": "1.83220810",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.017193,
+      "native_reference": 0.016778,
+      "hourly_risk_distance": 0.0006773394380622428,
+      "native_risk_distance": 0.0003049999999999997,
+      "hourly_to_native_risk_ratio": 2.220785042827028,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.6163934426229422,
+      "hourly_remaining_room_r": 0.3720438909048755,
+      "native_remaining_room_r": 3.0655737704918122,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "c312e8b8b0aed4a6bee4978751aab7291943045ac16c7953b13bdb5892526e9c",
+      "symbol": "GRIFFAINUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "3.57399744",
+      "net_r": "1.949973614775725593667546174",
+      "initial_risk": "1.8328440",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.020439,
+      "native_reference": 0.020586,
+      "hourly_risk_distance": 0.0010547439385813098,
+      "native_risk_distance": 0.0003849999999999999,
+      "hourly_to_native_risk_ratio": 2.7395946456657403,
+      "hourly_impulse_age": 15,
+      "hourly_extension_r": 2.6575170498445275,
+      "native_extension_r": 0.12467532467532322,
+      "hourly_remaining_room_r": 0.07964018272812783,
+      "native_remaining_room_r": 2.3740259740259697,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "18e00272349932076c6bcddc08f7c6598815962d6225d64b84327e1f40a48ac9",
+      "symbol": "INJUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.66753348",
+      "net_r": "0.8305754385964912280701754386",
+      "initial_risk": "0.80370000",
+      "context_archetype": "ALIGNED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 7.001,
+      "native_reference": 7.051,
+      "hourly_risk_distance": 0.11469870228212609,
+      "native_risk_distance": 0.06299999999999972,
+      "hourly_to_native_risk_ratio": 1.8206143219385174,
+      "hourly_impulse_age": 4,
+      "hourly_extension_r": 0.5841391285770547,
+      "native_extension_r": 0.380952380952383,
+      "hourly_remaining_room_r": 1.7262619023620336,
+      "native_remaining_room_r": 2.3492063492063546,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "1928e9ad163156d51d646a3be99b4d356e4e334e8b9d0f6dde3542373b603ec2",
+      "symbol": "MOVRUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-0.92811712",
+      "net_r": "-1.282328237366584919346481987",
+      "initial_risk": "0.72377500",
+      "context_archetype": "OPPOSED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 1.7938,
+      "native_reference": 1.8066,
+      "hourly_risk_distance": 0.04486595015901789,
+      "native_risk_distance": 0.013700000000000045,
+      "hourly_to_native_risk_ratio": 3.274886872921003,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.5328467153284715,
+      "hourly_remaining_room_r": 1.1166597346636182,
+      "native_remaining_room_r": 2.7226277372262766,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "e0eb5dddfb4de17b204a48a89273b3370984ebb7d4444d6eed4b1d0bac2ecfac",
+      "symbol": "WUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-0.86262589",
+      "net_r": "-1.323828770512131100847372311",
+      "initial_risk": "0.65161440",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.016951,
+      "native_reference": 0.017017,
+      "hourly_risk_distance": 0.0006357456251540625,
+      "native_risk_distance": 0.00011800000000000005,
+      "hourly_to_native_risk_ratio": 5.387674789441205,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.211864406779667,
+      "hourly_remaining_room_r": 1.349596388952068,
+      "native_remaining_room_r": 6.711864406779638,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "75b73e3844c72df02d4ff3f82a48866c0eee421a8376dca47692aefeb18160fb",
+      "symbol": "BOMEUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "1.22652063",
+      "net_r": "1.959911777489437587487456136",
+      "initial_risk": "0.6258040",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.0010838,
+      "native_reference": 0.0010793,
+      "hourly_risk_distance": 3.212809282277993e-05,
+      "native_risk_distance": 7.300000000000015e-06,
+      "hourly_to_native_risk_ratio": 4.401108605860255,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.10958904109589285,
+      "hourly_remaining_room_r": 0.8559487222503763,
+      "native_remaining_room_r": 3.150684931506845,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "e32f356ba8c190d21327e9797a14de01ed7f22956b8010e1275ea3a0e2f3020c",
+      "symbol": "PIXELUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.55628344",
+      "net_r": "0.1058044573475328169054803129",
+      "initial_risk": "5.2576560",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.007659,
+      "native_reference": 0.007294,
+      "hourly_risk_distance": 0.0005363603381467147,
+      "native_risk_distance": 0.0003899999999999997,
+      "hourly_to_native_risk_ratio": 1.3752829183249105,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.46153846153846084,
+      "hourly_remaining_room_r": 2.44425231837592,
+      "native_remaining_room_r": 2.425641025641027,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "01aca786ea2f8a109b3a28e43cd617fd32a26b875e4b0db8801ebc67c504e607",
+      "symbol": "PIXELUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "5.02338479",
+      "net_r": "1.921402118314574036398658679",
+      "initial_risk": "2.6144370",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.007151,
+      "native_reference": 0.007033,
+      "hourly_risk_distance": 0.0005559060282790922,
+      "native_risk_distance": 0.000196,
+      "hourly_to_native_risk_ratio": 2.836255246321899,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.18877551020408015,
+      "hourly_remaining_room_r": 1.4444887429730378,
+      "native_remaining_room_r": 3.494897959183673,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "55f328f721454c31eec200382080cc3b6ffcc06f3635b2f7caab12e2388a80f6",
+      "symbol": "STRKUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.34054469",
+      "net_r": "-0.9341826923076923076923076923",
+      "initial_risk": "1.43499200",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.07125,
+      "native_reference": 0.07229,
+      "hourly_risk_distance": 0.0035916882145562564,
+      "native_risk_distance": 0.0013299999999999979,
+      "hourly_to_native_risk_ratio": 2.7005174545535806,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.3834586466165394,
+      "hourly_remaining_room_r": 0.11693665343718973,
+      "native_remaining_room_r": 3.3308270676691807,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "5f9cf0977366d999b71925a13c3c953741269de5e44d60e76fb2deb46ce8bf1c",
+      "symbol": "SUIUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "2.00340757",
+      "net_r": "2.128069905037071657708567908",
+      "initial_risk": "0.9414200",
+      "context_archetype": "ALIGNED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 1.0811,
+      "native_reference": 1.0913,
+      "hourly_risk_distance": 0.017147240541113502,
+      "native_risk_distance": 0.011900000000000022,
+      "hourly_to_native_risk_ratio": 1.4409445832868464,
+      "hourly_impulse_age": 7,
+      "hourly_extension_r": 1.1080500069060144,
+      "native_extension_r": 0.26890756302519864,
+      "hourly_remaining_room_r": 0.011663684283219978,
+      "native_remaining_room_r": 3.537815126050416,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "cc7c95f956d58e91911ca1eb05e6af741d9e748c057ff152cc074623a2e7b0f9",
+      "symbol": "DOTUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "1.01188364",
+      "net_r": "0.9766556699836883608250407791",
+      "initial_risk": "1.0360700",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 1.2791,
+      "native_reference": 1.2693,
+      "hourly_risk_distance": 0.030355292497751856,
+      "native_risk_distance": 0.014100000000000001,
+      "hourly_to_native_risk_ratio": 2.152857623954032,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.1914893617021223,
+      "hourly_remaining_room_r": 1.4396171607714312,
+      "native_remaining_room_r": 2.404255319148939,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "aa6ceff5e15c1528276d56995c877fb165cf0718aae8e57ba9282b7d5b04f2a5",
+      "symbol": "USELESSUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "1.25256240",
+      "net_r": "1.838677685950413223140495868",
+      "initial_risk": "0.6812300",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.17717,
+      "native_reference": 0.17627,
+      "hourly_risk_distance": 0.005440063599071218,
+      "native_risk_distance": 0.00133999999999998,
+      "hourly_to_native_risk_ratio": 4.0597489545308205,
+      "hourly_impulse_age": 21,
+      "hourly_extension_r": 3.0698170519276986,
+      "native_extension_r": 0.11194029850745202,
+      "hourly_remaining_room_r": 0.7665351560801515,
+      "native_remaining_room_r": 2.4402985074627397,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "823d80521230574d31a2053d831fc1d78116db295d784bf331b299999494db65",
+      "symbol": "METUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-0.98700000",
+      "net_r": "-0.9545454545454545454545454545",
+      "initial_risk": "1.0340000",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.4225,
+      "native_reference": 0.4194,
+      "hourly_risk_distance": 0.014814177689321929,
+      "native_risk_distance": 0.004400000000000015,
+      "hourly_to_native_risk_ratio": 3.3668585657549723,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.022727272727270147,
+      "hourly_remaining_room_r": 0.027001161211150572,
+      "native_remaining_room_r": 3.1363636363636207,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "10cfbda0939ef6667b71dd51ca0fefcff04bacf3dab3da1baed4597bd2759d14",
+      "symbol": "WIFUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.66966060",
+      "net_r": "0.7797631578947368421052631579",
+      "initial_risk": "0.8588000",
+      "context_archetype": "OPPOSED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.2215,
+      "native_reference": 0.2193,
+      "hourly_risk_distance": 0.003713470971714138,
+      "native_risk_distance": 0.0019000000000000128,
+      "hourly_to_native_risk_ratio": 1.9544584061653225,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.2631578947368406,
+      "hourly_remaining_room_r": 0.2692898389719742,
+      "native_remaining_room_r": 4.842105263157855,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "2c84cda13f04504571e997859a16273fd2884c26c03e596f7dc30a1fcd62aca2",
+      "symbol": "BRUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.96292040",
+      "net_r": "0.7793644781144781144781144781",
+      "initial_risk": "1.2355200",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.47199,
+      "native_reference": 0.4782,
+      "hourly_risk_distance": 0.0157572349208959,
+      "native_risk_distance": 0.006120000000000014,
+      "hourly_to_native_risk_ratio": 2.574711588381677,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.38562091503268353,
+      "hourly_remaining_room_r": 0.09836751230664957,
+      "native_remaining_room_r": 2.4640522875816906,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "de983d32b80804bf2610f91674abf153a357faa77a78497aa2af3a77ac83cfa5",
+      "symbol": "GTCUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "2.31697672",
+      "net_r": "1.616609676591089230494434955",
+      "initial_risk": "1.4332320",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.1851,
+      "native_reference": 0.18664,
+      "hourly_risk_distance": 0.009172203456872426,
+      "native_risk_distance": 0.0024299999999999877,
+      "hourly_to_native_risk_ratio": 3.774569323815832,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.19753086419753524,
+      "hourly_remaining_room_r": 0.965962000478904,
+      "native_remaining_room_r": 3.012345679012358,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "b7fafe75b9effe8b93f2f527cf94ca558ad126a756ee65019cb26fc19f548ed2",
+      "symbol": "RLCUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.98947441",
+      "net_r": "0.4001659791479621136751514563",
+      "initial_risk": "2.47266",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.9658,
+      "native_reference": 0.9502,
+      "hourly_risk_distance": 0.11511291777477939,
+      "native_risk_distance": 0.02410000000000001,
+      "hourly_to_native_risk_ratio": 4.776469617210761,
+      "hourly_impulse_age": 2,
+      "hourly_extension_r": 0.7366679747090834,
+      "native_extension_r": 0.10373443983402264,
+      "hourly_remaining_room_r": 0.9964129327727819,
+      "native_remaining_room_r": 4.112033195020748,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "540351a58f288d1331cff2f124c29472261164b8a907d632fa69e3795be4b1ab",
+      "symbol": "SENTUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.11468960",
+      "net_r": "-1.098",
+      "initial_risk": "1.0152000",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.01959,
+      "native_reference": 0.01951,
+      "hourly_risk_distance": 0.0006830141291765215,
+      "native_risk_distance": 0.0001899999999999992,
+      "hourly_to_native_risk_ratio": 3.5948112061922335,
+      "hourly_impulse_age": 31,
+      "hourly_extension_r": 7.584030518146508,
+      "native_extension_r": 0.052631578947366496,
+      "hourly_remaining_room_r": 0.9516640611573821,
+      "native_remaining_room_r": 3.000000000000018,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "1c5ec4b49076671981f64b5a6839cfe38cd6ff2e05c4a4476a2775c531088667",
+      "symbol": "OGNUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.69311686",
+      "net_r": "-0.8540742836965294592413236481",
+      "initial_risk": "1.9824000",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.03465,
+      "native_reference": 0.03511,
+      "hourly_risk_distance": 0.0033636136508963022,
+      "native_risk_distance": 0.0007100000000000023,
+      "hourly_to_native_risk_ratio": 4.737484015346889,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.028169014084505804,
+      "hourly_remaining_room_r": 0.9008168935194426,
+      "native_remaining_room_r": 3.6197183098591372,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "d65717a3f2b35890e955f31f491586792285ab641a75f80acc3590a36a18f429",
+      "symbol": "LUMIAUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-5.55171396",
+      "net_r": "-0.9619207317073170731707317073",
+      "initial_risk": "5.77148800",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.11563,
+      "native_reference": 0.10712,
+      "hourly_risk_distance": 0.008881060220324477,
+      "native_risk_distance": 0.00653999999999999,
+      "hourly_to_native_risk_ratio": 1.357960278337078,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.14984709480122266,
+      "hourly_remaining_room_r": 2.679860220464809,
+      "native_remaining_room_r": 2.3379204892966414,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "908c16934eec6fb9d8b1e9805a124b427255a2c880b59faf33896104bf978d02",
+      "symbol": "ERAUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-3.38368595",
+      "net_r": "-0.8911378205128205128205128205",
+      "initial_risk": "3.7970400",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.08089,
+      "native_reference": 0.07879,
+      "hourly_risk_distance": 0.004531838955213269,
+      "native_risk_distance": 0.0033299999999999996,
+      "hourly_to_native_risk_ratio": 1.360912599163144,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.4324324324324315,
+      "hourly_remaining_room_r": 2.275014646789188,
+      "native_remaining_room_r": 2.4654654654654644,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "af60e49d831d9ed1c90b66bf005b5fa9210004cf488c4a429dd80f73e60c8674",
+      "symbol": "ERAUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "1.46914200",
+      "net_r": "0.4830669981060606060606060606",
+      "initial_risk": "3.0412800",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.0825,
+      "native_reference": 0.08368,
+      "hourly_risk_distance": 0.0045983147441266085,
+      "native_risk_distance": 0.0023400000000000087,
+      "hourly_to_native_risk_ratio": 1.9650917709942697,
+      "hourly_impulse_age": 24,
+      "hourly_extension_r": 4.36246779880009,
+      "native_extension_r": 0.32478632478632813,
+      "hourly_remaining_room_r": 1.8832986608977456,
+      "native_remaining_room_r": 3.196581196581185,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "0e638c3eea13ac64f808e8797d8a2ce8d525e4af7adc8416dc66b50690fc0070",
+      "symbol": "UNIUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "tp1",
+      "net": "1.36470360",
+      "net_r": "1.566823880597014925373134328",
+      "initial_risk": "0.8710",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 7.422,
+      "native_reference": 7.471,
+      "hourly_risk_distance": 0.11646622873696585,
+      "native_risk_distance": 0.06500000000000039,
+      "hourly_to_native_risk_ratio": 1.7917881344148485,
+      "hourly_impulse_age": 4,
+      "hourly_extension_r": 0.8672041766554002,
+      "native_extension_r": 0.5692307692307647,
+      "hourly_remaining_room_r": 0.08586179966885732,
+      "native_remaining_room_r": 5.01538461538458,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "b8f9b65abd4e49d2e677fd0e8d2040e00de2e82269d14223e65a1dbe00ff50e0",
+      "symbol": "OGNUSDT",
+      "side": "short",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.25642998",
+      "net_r": "-0.8931183616602335814158474257",
+      "initial_risk": "1.4067900",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.03497,
+      "native_reference": 0.03431,
+      "hourly_risk_distance": 0.0032483555329751376,
+      "native_risk_distance": 0.0005099999999999966,
+      "hourly_to_native_risk_ratio": 6.369324574461097,
+      "hourly_impulse_age": 10,
+      "hourly_extension_r": 1.4992201286352462,
+      "native_extension_r": 0.1764705882352949,
+      "hourly_remaining_room_r": 0.5818328630637822,
+      "native_remaining_room_r": 2.411764705882373,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "e5123c466f2cffeda304558e932da2605f6efe37a7752b8836ffd0e324a001bd",
+      "symbol": "STXUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.24693652",
+      "net_r": "0.4165595816464237516869095816",
+      "initial_risk": "0.5928000",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.4013,
+      "native_reference": 0.4029,
+      "hourly_risk_distance": 0.009753871051698915,
+      "native_risk_distance": 0.0022999999999999687,
+      "hourly_to_native_risk_ratio": 4.240813500738716,
+      "hourly_impulse_age": 3,
+      "hourly_extension_r": 1.1892714121927548,
+      "native_extension_r": 0.17391304347824407,
+      "hourly_remaining_room_r": 0.08201871808226131,
+      "native_remaining_room_r": 2.739130434782658,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "afd5e06722a99fc1f0151ea8d771205ddd42b7d12d7fcaf75889610ab3995981",
+      "symbol": "APRUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.72158430",
+      "net_r": "-1.029255552566287029563865722",
+      "initial_risk": "1.6726500",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.0783,
+      "native_reference": 0.0802,
+      "hourly_risk_distance": 0.005481854387624755,
+      "native_risk_distance": 0.0013999999999999985,
+      "hourly_to_native_risk_ratio": 3.9156102768748293,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.1428571428571372,
+      "hourly_remaining_room_r": 5.7279887023057885,
+      "native_remaining_room_r": 21.071428571428605,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "05dc14b14ccb2598eea3bedd97d848a1fd71c3200b29cab26f2363dbc7dfbe75",
+      "symbol": "MAGICUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-3.00442579",
+      "net_r": "-1.173457142075990501187351581",
+      "initial_risk": "2.5603200",
+      "context_archetype": "OPPOSED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.10552,
+      "native_reference": 0.10865,
+      "hourly_risk_distance": 0.014206008324770657,
+      "native_risk_distance": 0.0027500000000000024,
+      "hourly_to_native_risk_ratio": 5.1658212090075075,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.2509090909090893,
+      "hourly_remaining_room_r": 0.8052930660368791,
+      "native_remaining_room_r": 3.0218181818181784,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "ea5aa6a468ded4b2df82c8f4de6581ba944ab8f1cd96fc27e5c64ce54bce32b3",
+      "symbol": "CTSIUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "profit_lock",
+      "net": "0.39165951",
+      "net_r": "0.6326476545842217484008528785",
+      "initial_risk": "0.6190800",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.0335,
+      "native_reference": 0.03385,
+      "hourly_risk_distance": 0.0013855156507436488,
+      "native_risk_distance": 0.0002099999999999949,
+      "hourly_to_native_risk_ratio": 6.597693574969916,
+      "hourly_impulse_age": 0,
+      "hourly_extension_r": 0.0,
+      "native_extension_r": 0.19047619047618733,
+      "hourly_remaining_room_r": 0.6928828263215462,
+      "native_remaining_room_r": 2.9047619047619726,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    },
+    {
+      "candidate": "0a0c19a67060ebd3ccf7758be7d5c672fd05549d1cdbcedc1e1750571c27d92d",
+      "symbol": "KAIAUSDT",
+      "side": "long",
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "outcome": "stop",
+      "net": "-1.50844820",
+      "net_r": "-1.031445783132530120481927711",
+      "initial_risk": "1.4624600",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "route": "CLOSED_5M_BREAKOUT",
+      "hourly_reference": 0.05586,
+      "native_reference": 0.05653,
+      "hourly_risk_distance": 0.003197144165291437,
+      "native_risk_distance": 0.0008599999999999997,
+      "hourly_to_native_risk_ratio": 3.7176094945249285,
+      "hourly_impulse_age": 33,
+      "hourly_extension_r": 5.805180824027106,
+      "native_extension_r": 0.18604651162789948,
+      "hourly_remaining_room_r": 1.147899440957946,
+      "native_remaining_room_r": 3.4883720930232602,
+      "semantics": "HOURLY_EMA_AGE_AND_ATR_R_NOT_5M_IMPULSE_AGE_OR_NATIVE_STOP_R"
+    }
+  ],
+  "semantic_unknown": [],
+  "native_replay": {
+    "rows": [
+      {
+        "candidate": "2f9d0fbaaed40481f8917a484de48d405a87bb90ffd597db33867ab5053f9cd4",
+        "symbol": "JUPUSDT",
+        "side": "short",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791570599999,
+          "first_breakout_close_time": 1791570599999,
+          "signal_reference": 0.3739,
+          "stop_price": 0.3787,
+          "target_price": 0.36430000000000007,
+          "frozen_breakout_level": 0.3752,
+          "entry_extension_r": 0.27083333333332826,
+          "remaining_target_space_r": 2.54166666666668
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "deb442cfe9681952b1350331fa28c3ff192393351bf61cef9179296382bfd29c",
+        "symbol": "PHAUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791568799999,
+          "first_breakout_close_time": 1791568799999,
+          "signal_reference": 0.05781,
+          "stop_price": 0.05672,
+          "target_price": 0.05999,
+          "frozen_breakout_level": 0.05762,
+          "entry_extension_r": 0.17431192660550693,
+          "remaining_target_space_r": 2.495412844036696
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "3766edd4c41895a7fe126a62ab41aaf7ec9b912819389cb4ddb003f70f5b4900",
+        "symbol": "ZKUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791588299999,
+          "first_breakout_close_time": 1791588299999,
+          "signal_reference": 0.014006,
+          "stop_price": 0.013804,
+          "target_price": 0.014409999999999997,
+          "frozen_breakout_level": 0.01394,
+          "entry_extension_r": 0.3267326732673287,
+          "remaining_target_space_r": 2.4653465346534778
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "3c7f6c8ad7079f35275abfec721a1cf294c4ac3a0a389ea9f7e13926b2aeb92a",
+        "symbol": "QUSDT",
+        "side": "short",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_RETEST_RECLAIM",
+          "signal_close_time": 1791581099999,
+          "first_breakout_close_time": 1791580499999,
+          "signal_reference": 0.028895,
+          "stop_price": 0.029233,
+          "target_price": 0.028219000000000004,
+          "frozen_breakout_level": 0.02917,
+          "entry_extension_r": 0.8136094674556288,
+          "remaining_target_space_r": 2.2988165680473505
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "2063293f952f1c8ac4c7e0a944ade76d7daa2029e074b3ee43d82cdcbb437297",
+        "symbol": "NMRUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791592199999,
+          "first_breakout_close_time": 1791592199999,
+          "signal_reference": 13.588,
+          "stop_price": 13.397,
+          "target_price": 13.969999999999997,
+          "frozen_breakout_level": 13.532,
+          "entry_extension_r": 0.2931937172774841,
+          "remaining_target_space_r": 2.607329842931957
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "8f31f9e58dd6c883940f5ef2c794706f3bd5a464eb7f7987eabcd101a66ba668",
+        "symbol": "ZKUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791592799999,
+          "first_breakout_close_time": 1791592799999,
+          "signal_reference": 0.013767,
+          "stop_price": 0.014053,
+          "target_price": 0.013195,
+          "frozen_breakout_level": 0.013804,
+          "entry_extension_r": 0.12937062937063146,
+          "remaining_target_space_r": 2.6258741258741276
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "6b6379a198156540151119fc2b14bc5aaec4f8fe84c988542ee60c802cdcf9af",
+        "symbol": "RAYSOLUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791586499999,
+          "first_breakout_close_time": 1791586499999,
+          "signal_reference": 2.2837,
+          "stop_price": 2.3071,
+          "target_price": 2.2369,
+          "frozen_breakout_level": 2.2856,
+          "entry_extension_r": 0.08119658119658144,
+          "remaining_target_space_r": 3.6623931623931534
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "21a3b79ef720ffdb09450d8e53edfe7a199b12123daed3ad33fb03997e0f7c86",
+        "symbol": "MAGICUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791594899999,
+          "first_breakout_close_time": 1791594899999,
+          "signal_reference": 0.12074,
+          "stop_price": 0.12526,
+          "target_price": 0.11169999999999998,
+          "frozen_breakout_level": 0.121,
+          "entry_extension_r": 0.05752212389380437,
+          "remaining_target_space_r": 10.176991150442454
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "16329c9c069717521732328298acf8450ef5f6948c51c9a69bae8bb7716e6186",
+        "symbol": "OGNUSDT",
+        "side": "short",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791598799999,
+          "first_breakout_close_time": 1791598799999,
+          "signal_reference": 0.03928,
+          "stop_price": 0.03987,
+          "target_price": 0.0381,
+          "frozen_breakout_level": 0.03943,
+          "entry_extension_r": 0.25423728813558866,
+          "remaining_target_space_r": 2.881355932203389
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "3b4fc97fc208e6efdd6615cab028ee6063bc96807951e9a05f38805639330353",
+        "symbol": "ORCAUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_RETEST_RECLAIM",
+          "signal_close_time": 1791596699999,
+          "first_breakout_close_time": 1791594899999,
+          "signal_reference": 2.306,
+          "stop_price": 2.288,
+          "target_price": 2.3420000000000005,
+          "frozen_breakout_level": 2.297,
+          "entry_extension_r": 0.4999999999999877,
+          "remaining_target_space_r": 4.555555555555487
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "64f1e83ea0116cde14bd08660b068499a0fef09c4189d95e9164a54f0b515c23",
+        "symbol": "EDUUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791599699999,
+          "first_breakout_close_time": 1791599699999,
+          "signal_reference": 0.06893,
+          "stop_price": 0.06941,
+          "target_price": 0.06797000000000002,
+          "frozen_breakout_level": 0.06897,
+          "entry_extension_r": 0.08333333333333093,
+          "remaining_target_space_r": 5.583333333333403
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "619d2a835f86fd498a30a0de1b8fb8306df367bcc75b72bbfd0e869aaf4e78da",
+        "symbol": "CTSIUSDT",
+        "side": "long",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_RETEST_RECLAIM",
+          "signal_close_time": 1791599699999,
+          "first_breakout_close_time": 1791598799999,
+          "signal_reference": 0.03475,
+          "stop_price": 0.03446,
+          "target_price": 0.035330000000000014,
+          "frozen_breakout_level": 0.03456,
+          "entry_extension_r": 0.6551724137931001,
+          "remaining_target_space_r": 2.7241379310344276
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "c0684bfa82a2d892de7d0dd0a7121f279e01f67c81c2b226d00b529cab0388db",
+        "symbol": "KAIAUSDT",
+        "side": "short",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791601799999,
+          "first_breakout_close_time": 1791601799999,
+          "signal_reference": 0.05799,
+          "stop_price": 0.05911,
+          "target_price": 0.055749999999999994,
+          "frozen_breakout_level": 0.05802,
+          "entry_extension_r": 0.02678571428571622,
+          "remaining_target_space_r": 6.705357142857128
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "0f2a52809d91af76135cffd5606bc3eb36b1c8c676dc0d9eee0eb59df232ffb0",
+        "symbol": "CTSIUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_RETEST_RECLAIM",
+          "signal_close_time": 1791601799999,
+          "first_breakout_close_time": 1791601499999,
+          "signal_reference": 0.03557,
+          "stop_price": 0.03494,
+          "target_price": 0.036829999999999995,
+          "frozen_breakout_level": 0.0351,
+          "entry_extension_r": 0.7460317460317448,
+          "remaining_target_space_r": 2.333333333333337
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "3b1242c372a1f5a5e7a145138498556d24ced3e84869841185174df8c85c7c82",
+        "symbol": "WUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791602999999,
+          "first_breakout_close_time": 1791602999999,
+          "signal_reference": 0.016778,
+          "stop_price": 0.017083,
+          "target_price": 0.016168000000000002,
+          "frozen_breakout_level": 0.016966,
+          "entry_extension_r": 0.6163934426229422,
+          "remaining_target_space_r": 3.0655737704918122
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "c312e8b8b0aed4a6bee4978751aab7291943045ac16c7953b13bdb5892526e9c",
+        "symbol": "GRIFFAINUSDT",
+        "side": "long",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791608999999,
+          "first_breakout_close_time": 1791608999999,
+          "signal_reference": 0.020586,
+          "stop_price": 0.020201,
+          "target_price": 0.021356,
+          "frozen_breakout_level": 0.020538,
+          "entry_extension_r": 0.12467532467532322,
+          "remaining_target_space_r": 2.3740259740259697
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "18e00272349932076c6bcddc08f7c6598815962d6225d64b84327e1f40a48ac9",
+        "symbol": "INJUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791605099999,
+          "first_breakout_close_time": 1791605099999,
+          "signal_reference": 7.051,
+          "stop_price": 6.988,
+          "target_price": 7.177,
+          "frozen_breakout_level": 7.027,
+          "entry_extension_r": 0.380952380952383,
+          "remaining_target_space_r": 2.3492063492063546
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "1928e9ad163156d51d646a3be99b4d356e4e334e8b9d0f6dde3542373b603ec2",
+        "symbol": "MOVRUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791609899999,
+          "first_breakout_close_time": 1791609899999,
+          "signal_reference": 1.8066,
+          "stop_price": 1.7929,
+          "target_price": 1.834,
+          "frozen_breakout_level": 1.7993,
+          "entry_extension_r": 0.5328467153284715,
+          "remaining_target_space_r": 2.7226277372262766
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "e0eb5dddfb4de17b204a48a89273b3370984ebb7d4444d6eed4b1d0bac2ecfac",
+        "symbol": "WUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791612899999,
+          "first_breakout_close_time": 1791612899999,
+          "signal_reference": 0.017017,
+          "stop_price": 0.016899,
+          "target_price": 0.017253,
+          "frozen_breakout_level": 0.016992,
+          "entry_extension_r": 0.211864406779667,
+          "remaining_target_space_r": 6.711864406779638
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "75b73e3844c72df02d4ff3f82a48866c0eee421a8376dca47692aefeb18160fb",
+        "symbol": "BOMEUSDT",
+        "side": "short",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791612299999,
+          "first_breakout_close_time": 1791612299999,
+          "signal_reference": 0.0010793,
+          "stop_price": 0.0010866,
+          "target_price": 0.0010647,
+          "frozen_breakout_level": 0.0010801,
+          "entry_extension_r": 0.10958904109589285,
+          "remaining_target_space_r": 3.150684931506845
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "e32f356ba8c190d21327e9797a14de01ed7f22956b8010e1275ea3a0e2f3020c",
+        "symbol": "PIXELUSDT",
+        "side": "short",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791613499999,
+          "first_breakout_close_time": 1791613499999,
+          "signal_reference": 0.007294,
+          "stop_price": 0.007684,
+          "target_price": 0.006514000000000001,
+          "frozen_breakout_level": 0.007474,
+          "entry_extension_r": 0.46153846153846084,
+          "remaining_target_space_r": 2.425641025641027
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "01aca786ea2f8a109b3a28e43cd617fd32a26b875e4b0db8801ebc67c504e607",
+        "symbol": "PIXELUSDT",
+        "side": "short",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791616799999,
+          "first_breakout_close_time": 1791616799999,
+          "signal_reference": 0.007033,
+          "stop_price": 0.007229,
+          "target_price": 0.006641,
+          "frozen_breakout_level": 0.00707,
+          "entry_extension_r": 0.18877551020408015,
+          "remaining_target_space_r": 3.494897959183673
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "55f328f721454c31eec200382080cc3b6ffcc06f3635b2f7caab12e2388a80f6",
+        "symbol": "STRKUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791616199999,
+          "first_breakout_close_time": 1791616199999,
+          "signal_reference": 0.07229,
+          "stop_price": 0.07096,
+          "target_price": 0.07494999999999999,
+          "frozen_breakout_level": 0.07178,
+          "entry_extension_r": 0.3834586466165394,
+          "remaining_target_space_r": 3.3308270676691807
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "5f9cf0977366d999b71925a13c3c953741269de5e44d60e76fb2deb46ce8bf1c",
+        "symbol": "SUIUSDT",
+        "side": "long",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791605099999,
+          "first_breakout_close_time": 1791605099999,
+          "signal_reference": 1.0913,
+          "stop_price": 1.0794,
+          "target_price": 1.1151,
+          "frozen_breakout_level": 1.0881,
+          "entry_extension_r": 0.26890756302519864,
+          "remaining_target_space_r": 3.537815126050416
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "cc7c95f956d58e91911ca1eb05e6af741d9e748c057ff152cc074623a2e7b0f9",
+        "symbol": "DOTUSDT",
+        "side": "short",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791602099999,
+          "first_breakout_close_time": 1791602099999,
+          "signal_reference": 1.2693,
+          "stop_price": 1.2834,
+          "target_price": 1.2411,
+          "frozen_breakout_level": 1.272,
+          "entry_extension_r": 0.1914893617021223,
+          "remaining_target_space_r": 2.404255319148939
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "aa6ceff5e15c1528276d56995c877fb165cf0718aae8e57ba9282b7d5b04f2a5",
+        "symbol": "USELESSUSDT",
+        "side": "short",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791623699999,
+          "first_breakout_close_time": 1791623699999,
+          "signal_reference": 0.17627,
+          "stop_price": 0.17761,
+          "target_price": 0.17359000000000005,
+          "frozen_breakout_level": 0.17642,
+          "entry_extension_r": 0.11194029850745202,
+          "remaining_target_space_r": 2.4402985074627397
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "823d80521230574d31a2053d831fc1d78116db295d784bf331b299999494db65",
+        "symbol": "METUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791628499999,
+          "first_breakout_close_time": 1791628499999,
+          "signal_reference": 0.4194,
+          "stop_price": 0.4238,
+          "target_price": 0.41059999999999997,
+          "frozen_breakout_level": 0.4195,
+          "entry_extension_r": 0.022727272727270147,
+          "remaining_target_space_r": 3.1363636363636207
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "10cfbda0939ef6667b71dd51ca0fefcff04bacf3dab3da1baed4597bd2759d14",
+        "symbol": "WIFUSDT",
+        "side": "short",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791603299999,
+          "first_breakout_close_time": 1791603299999,
+          "signal_reference": 0.2193,
+          "stop_price": 0.2212,
+          "target_price": 0.21549999999999997,
+          "frozen_breakout_level": 0.2198,
+          "entry_extension_r": 0.2631578947368406,
+          "remaining_target_space_r": 4.842105263157855
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "2c84cda13f04504571e997859a16273fd2884c26c03e596f7dc30a1fcd62aca2",
+        "symbol": "BRUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791628199999,
+          "first_breakout_close_time": 1791628199999,
+          "signal_reference": 0.4782,
+          "stop_price": 0.47208,
+          "target_price": 0.49044000000000004,
+          "frozen_breakout_level": 0.47584,
+          "entry_extension_r": 0.38562091503268353,
+          "remaining_target_space_r": 2.4640522875816906
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "de983d32b80804bf2610f91674abf153a357faa77a78497aa2af3a77ac83cfa5",
+        "symbol": "GTCUSDT",
+        "side": "long",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791626699999,
+          "first_breakout_close_time": 1791626699999,
+          "signal_reference": 0.18664,
+          "stop_price": 0.18421,
+          "target_price": 0.19149999999999998,
+          "frozen_breakout_level": 0.18616,
+          "entry_extension_r": 0.19753086419753524,
+          "remaining_target_space_r": 3.012345679012358
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "540351a58f288d1331cff2f124c29472261164b8a907d632fa69e3795be4b1ab",
+        "symbol": "SENTUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791633899999,
+          "first_breakout_close_time": 1791633899999,
+          "signal_reference": 0.01951,
+          "stop_price": 0.0197,
+          "target_price": 0.01913,
+          "frozen_breakout_level": 0.01952,
+          "entry_extension_r": 0.052631578947366496,
+          "remaining_target_space_r": 3.000000000000018
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "1c5ec4b49076671981f64b5a6839cfe38cd6ff2e05c4a4476a2775c531088667",
+        "symbol": "OGNUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791632699999,
+          "first_breakout_close_time": 1791632699999,
+          "signal_reference": 0.03511,
+          "stop_price": 0.0344,
+          "target_price": 0.03653000000000001,
+          "frozen_breakout_level": 0.03509,
+          "entry_extension_r": 0.028169014084505804,
+          "remaining_target_space_r": 3.6197183098591372
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "d65717a3f2b35890e955f31f491586792285ab641a75f80acc3590a36a18f429",
+        "symbol": "LUMIAUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791629699999,
+          "first_breakout_close_time": 1791629699999,
+          "signal_reference": 0.10712,
+          "stop_price": 0.11366,
+          "target_price": 0.09404000000000003,
+          "frozen_breakout_level": 0.1081,
+          "entry_extension_r": 0.14984709480122266,
+          "remaining_target_space_r": 2.3379204892966414
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "908c16934eec6fb9d8b1e9805a124b427255a2c880b59faf33896104bf978d02",
+        "symbol": "ERAUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791633899999,
+          "first_breakout_close_time": 1791633899999,
+          "signal_reference": 0.07879,
+          "stop_price": 0.08212,
+          "target_price": 0.07213,
+          "frozen_breakout_level": 0.08023,
+          "entry_extension_r": 0.4324324324324315,
+          "remaining_target_space_r": 2.4654654654654644
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "af60e49d831d9ed1c90b66bf005b5fa9210004cf488c4a429dd80f73e60c8674",
+        "symbol": "ERAUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791637499999,
+          "first_breakout_close_time": 1791637499999,
+          "signal_reference": 0.08368,
+          "stop_price": 0.08134,
+          "target_price": 0.08836000000000002,
+          "frozen_breakout_level": 0.08292,
+          "entry_extension_r": 0.32478632478632813,
+          "remaining_target_space_r": 3.196581196581185
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "0e638c3eea13ac64f808e8797d8a2ce8d525e4af7adc8416dc66b50690fc0070",
+        "symbol": "UNIUSDT",
+        "side": "long",
+        "outcome": "tp1",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791609299999,
+          "first_breakout_close_time": 1791609299999,
+          "signal_reference": 7.471,
+          "stop_price": 7.406,
+          "target_price": 7.601000000000001,
+          "frozen_breakout_level": 7.434,
+          "entry_extension_r": 0.5692307692307647,
+          "remaining_target_space_r": 5.01538461538458
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "b8f9b65abd4e49d2e677fd0e8d2040e00de2e82269d14223e65a1dbe00ff50e0",
+        "symbol": "OGNUSDT",
+        "side": "short",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791636299999,
+          "first_breakout_close_time": 1791636299999,
+          "signal_reference": 0.03431,
+          "stop_price": 0.03482,
+          "target_price": 0.03329000000000001,
+          "frozen_breakout_level": 0.0344,
+          "entry_extension_r": 0.1764705882352949,
+          "remaining_target_space_r": 2.411764705882373
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "e5123c466f2cffeda304558e932da2605f6efe37a7752b8836ffd0e324a001bd",
+        "symbol": "STXUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791640199999,
+          "first_breakout_close_time": 1791640199999,
+          "signal_reference": 0.4029,
+          "stop_price": 0.4006,
+          "target_price": 0.4074999999999999,
+          "frozen_breakout_level": 0.4025,
+          "entry_extension_r": 0.17391304347824407,
+          "remaining_target_space_r": 2.739130434782658
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "afd5e06722a99fc1f0151ea8d771205ddd42b7d12d7fcaf75889610ab3995981",
+        "symbol": "APRUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791642299999,
+          "first_breakout_close_time": 1791642299999,
+          "signal_reference": 0.0802,
+          "stop_price": 0.0788,
+          "target_price": 0.08299999999999999,
+          "frozen_breakout_level": 0.08,
+          "entry_extension_r": 0.1428571428571372,
+          "remaining_target_space_r": 21.071428571428605
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "05dc14b14ccb2598eea3bedd97d848a1fd71c3200b29cab26f2363dbc7dfbe75",
+        "symbol": "MAGICUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791643499999,
+          "first_breakout_close_time": 1791643499999,
+          "signal_reference": 0.10865,
+          "stop_price": 0.1059,
+          "target_price": 0.11415,
+          "frozen_breakout_level": 0.10796,
+          "entry_extension_r": 0.2509090909090893,
+          "remaining_target_space_r": 3.0218181818181784
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "ea5aa6a468ded4b2df82c8f4de6581ba944ab8f1cd96fc27e5c64ce54bce32b3",
+        "symbol": "CTSIUSDT",
+        "side": "long",
+        "outcome": "profit_lock",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791646799999,
+          "first_breakout_close_time": 1791646799999,
+          "signal_reference": 0.03385,
+          "stop_price": 0.03364,
+          "target_price": 0.03426999999999999,
+          "frozen_breakout_level": 0.03381,
+          "entry_extension_r": 0.19047619047618733,
+          "remaining_target_space_r": 2.9047619047619726
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      },
+      {
+        "candidate": "0a0c19a67060ebd3ccf7758be7d5c672fd05549d1cdbcedc1e1750571c27d92d",
+        "symbol": "KAIAUSDT",
+        "side": "long",
+        "outcome": "stop",
+        "original_native_reproduced": true,
+        "without_momentum_movement_same_decision": true,
+        "zero_5m_volume_same_decision": true,
+        "baseline": {
+          "status": "ENTRY_WINDOW_OBSERVED",
+          "reason_codes": [
+            "closed_5m_structure_window"
+          ],
+          "route": "CLOSED_5M_BREAKOUT",
+          "signal_close_time": 1791647399999,
+          "first_breakout_close_time": 1791647399999,
+          "signal_reference": 0.05653,
+          "stop_price": 0.05567,
+          "target_price": 0.058249999999999996,
+          "frozen_breakout_level": 0.05637,
+          "entry_extension_r": 0.18604651162789948,
+          "remaining_target_space_r": 3.4883720930232602
+        },
+        "omitted_fields": [
+          "momentum",
+          "movement"
+        ],
+        "interpretation": "FIELD_CONSUMPTION_FACT_NOT_PROVEN_CAUSE_OF_LOSS_OR_NEW_GATE"
+      }
+    ],
+    "unavailable": [
+      {
+        "candidate": "b7fafe75b9effe8b93f2f527cf94ca558ad126a756ee65019cb26fc19f548ed2",
+        "reason": "used_price_conflict"
+      }
+    ],
+    "comparables": 42,
+    "outcomes": {
+      "profit_lock": 13,
+      "stop": 20,
+      "tp1": 9
+    },
+    "unchanged_without_momentum_movement": 42,
+    "unchanged_zero_5m_volume": 42,
+    "exchange_requests": 0,
+    "financial_writes": 0,
+    "economic_validation": false,
+    "live_rule_changed": false
+  },
+  "groups": [
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "n": 12,
+      "outcomes": {
+        "stop": 6,
+        "tp1": 3,
+        "profit_lock": 3
+      },
+      "actual_net": "1.68812007",
+      "sum_observed_net_r": "1.547281678137053387526454955",
+      "mean_actual_initial_risk": "1.40032320",
+      "median_actual_initial_risk": "1.44872600",
+      "equal_weight_algebra_term": "2.166694430830248638191885487",
+      "risk_return_covariance_term": "-0.4785743608302486381918854859",
+      "residual": "-1.1E-27",
+      "risk_by_outcome": {
+        "stop": {
+          "n": 6,
+          "median": "1.4636630"
+        },
+        "profit_lock": {
+          "n": 3,
+          "median": "0.6190800"
+        },
+        "tp1": {
+          "n": 3,
+          "median": "1.4332320"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "1c5ec4b49076671981f64b5a6839cfe38cd6ff2e05c4a4476a2775c531088667",
+          "symbol": "OGNUSDT",
+          "net": "-1.69311686",
+          "initial_risk": "1.9824000",
+          "net_r": "-0.8540742836965294592413236481",
+          "actual_entry_notional": "99.4032000"
+        },
+        {
+          "candidate": "3766edd4c41895a7fe126a62ab41aaf7ec9b912819389cb4ddb003f70f5b4900",
+          "symbol": "ZKUSDT",
+          "net": "-1.52111400",
+          "initial_risk": "1.4648660",
+          "net_r": "-1.038398051425864208739912047",
+          "actual_entry_notional": "99.6251100"
+        },
+        {
+          "candidate": "0a0c19a67060ebd3ccf7758be7d5c672fd05549d1cdbcedc1e1750571c27d92d",
+          "symbol": "KAIAUSDT",
+          "net": "-1.50844820",
+          "initial_risk": "1.4624600",
+          "net_r": "-1.031445783132530120481927711",
+          "actual_entry_notional": "99.5530000"
+        }
+      ]
+    },
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "context_archetype": "ALIGNED/OPPOSED",
+      "n": 2,
+      "outcomes": {
+        "profit_lock": 1,
+        "tp1": 1
+      },
+      "actual_net": "2.67094105",
+      "sum_observed_net_r": "2.958645343633562885778743347",
+      "mean_actual_initial_risk": "0.87256000",
+      "median_actual_initial_risk": "0.87256000",
+      "equal_weight_algebra_term": "2.581595581040901631615100295",
+      "risk_return_covariance_term": "0.08934546895909836838489970540",
+      "residual": "-4.0E-28",
+      "risk_by_outcome": {
+        "profit_lock": {
+          "n": 1,
+          "median": "0.80370000"
+        },
+        "tp1": {
+          "n": 1,
+          "median": "0.9414200"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "18e00272349932076c6bcddc08f7c6598815962d6225d64b84327e1f40a48ac9",
+          "symbol": "INJUSDT",
+          "net": "0.66753348",
+          "initial_risk": "0.80370000",
+          "net_r": "0.8305754385964912280701754386",
+          "actual_entry_notional": "99.33450000"
+        },
+        {
+          "candidate": "5f9cf0977366d999b71925a13c3c953741269de5e44d60e76fb2deb46ce8bf1c",
+          "symbol": "SUIUSDT",
+          "net": "2.00340757",
+          "initial_risk": "0.9414200",
+          "net_r": "2.128069905037071657708567908",
+          "actual_entry_notional": "99.5985800"
+        }
+      ]
+    },
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "context_archetype": "OPPOSED/ALIGNED",
+      "n": 3,
+      "outcomes": {
+        "stop": 3
+      },
+      "actual_net": "-5.33990115",
+      "sum_observed_net_r": "-3.526834268331464309422722457",
+      "mean_actual_initial_risk": "1.532698333333333333333333333",
+      "median_actual_initial_risk": "1.3140000",
+      "equal_weight_algebra_term": "-5.405573005014521461278357671",
+      "risk_return_covariance_term": "0.065671855014521461278357670",
+      "residual": "1E-27",
+      "risk_by_outcome": {
+        "stop": {
+          "n": 3,
+          "median": "1.3140000"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "05dc14b14ccb2598eea3bedd97d848a1fd71c3200b29cab26f2363dbc7dfbe75",
+          "symbol": "MAGICUSDT",
+          "net": "-3.00442579",
+          "initial_risk": "2.5603200",
+          "net_r": "-1.173457142075990501187351581",
+          "actual_entry_notional": "99.3952800"
+        },
+        {
+          "candidate": "2063293f952f1c8ac4c7e0a944ade76d7daa2029e074b3ee43d82cdcbb437297",
+          "symbol": "NMRUSDT",
+          "net": "-1.40735824",
+          "initial_risk": "1.3140000",
+          "net_r": "-1.071048888888888888888888889",
+          "actual_entry_notional": "99.1121000"
+        },
+        {
+          "candidate": "1928e9ad163156d51d646a3be99b4d356e4e334e8b9d0f6dde3542373b603ec2",
+          "symbol": "MOVRUSDT",
+          "net": "-0.92811712",
+          "initial_risk": "0.72377500",
+          "net_r": "-1.282328237366584919346481987",
+          "actual_entry_notional": "99.78150000"
+        }
+      ]
+    },
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "long",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "n": 4,
+      "outcomes": {
+        "profit_lock": 2,
+        "tp1": 1,
+        "stop": 1
+      },
+      "actual_net": "0.98482440",
+      "sum_observed_net_r": "1.832707179783550236866903781",
+      "mean_actual_initial_risk": "1.12839250",
+      "median_actual_initial_risk": "1.0532600",
+      "equal_weight_algebra_term": "2.068013036363909710653837725",
+      "risk_return_covariance_term": "-1.083188636363909710653837725",
+      "residual": "0E-27",
+      "risk_by_outcome": {
+        "stop": {
+          "n": 1,
+          "median": "1.6726500"
+        },
+        "profit_lock": {
+          "n": 2,
+          "median": "0.98496000"
+        },
+        "tp1": {
+          "n": 1,
+          "median": "0.8710"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "afd5e06722a99fc1f0151ea8d771205ddd42b7d12d7fcaf75889610ab3995981",
+          "symbol": "APRUSDT",
+          "net": "-1.72158430",
+          "initial_risk": "1.6726500",
+          "net_r": "-1.029255552566287029563865722",
+          "actual_entry_notional": "99.3058500"
+        },
+        {
+          "candidate": "3b4fc97fc208e6efdd6615cab028ee6063bc96807951e9a05f38805639330353",
+          "symbol": "ORCAUSDT",
+          "net": "0.37878470",
+          "initial_risk": "0.73440000",
+          "net_r": "0.5157743736383442265795206972",
+          "actual_entry_notional": "99.57600000"
+        },
+        {
+          "candidate": "2c84cda13f04504571e997859a16273fd2884c26c03e596f7dc30a1fcd62aca2",
+          "symbol": "BRUSDT",
+          "net": "0.96292040",
+          "initial_risk": "1.2355200",
+          "net_r": "0.7793644781144781144781144781",
+          "actual_entry_notional": "99.4281600"
+        }
+      ]
+    },
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "context_archetype": "ALIGNED/ALIGNED",
+      "n": 2,
+      "outcomes": {
+        "tp1": 1,
+        "stop": 1
+      },
+      "actual_net": "0.13787280",
+      "sum_observed_net_r": "0.740677685950413223140495868",
+      "mean_actual_initial_risk": "0.8482150",
+      "median_actual_initial_risk": "0.8482150",
+      "equal_weight_algebra_term": "0.6282539233884297520661157027",
+      "risk_return_covariance_term": "-0.4903811233884297520661157025",
+      "residual": "-2E-28",
+      "risk_by_outcome": {
+        "stop": {
+          "n": 1,
+          "median": "1.0152000"
+        },
+        "tp1": {
+          "n": 1,
+          "median": "0.6812300"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "540351a58f288d1331cff2f124c29472261164b8a907d632fa69e3795be4b1ab",
+          "symbol": "SENTUSDT",
+          "net": "-1.11468960",
+          "initial_risk": "1.0152000",
+          "net_r": "-1.098",
+          "actual_entry_notional": "98.9820000"
+        },
+        {
+          "candidate": "aa6ceff5e15c1528276d56995c877fb165cf0718aae8e57ba9282b7d5b04f2a5",
+          "symbol": "USELESSUSDT",
+          "net": "1.25256240",
+          "initial_risk": "0.6812300",
+          "net_r": "1.838677685950413223140495868",
+          "actual_entry_notional": "99.3132000"
+        }
+      ]
+    },
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "context_archetype": "OPPOSED/ALIGNED",
+      "n": 1,
+      "outcomes": {
+        "profit_lock": 1
+      },
+      "actual_net": "0.66966060",
+      "sum_observed_net_r": "0.7797631578947368421052631579",
+      "mean_actual_initial_risk": "0.8588000",
+      "median_actual_initial_risk": "0.8588000",
+      "equal_weight_algebra_term": "0.6696606000000000000000000000",
+      "risk_return_covariance_term": "0E-35",
+      "residual": "0E-35",
+      "risk_by_outcome": {
+        "profit_lock": {
+          "n": 1,
+          "median": "0.8588000"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "10cfbda0939ef6667b71dd51ca0fefcff04bacf3dab3da1baed4597bd2759d14",
+          "symbol": "WIFUSDT",
+          "net": "0.66966060",
+          "initial_risk": "0.8588000",
+          "net_r": "0.7797631578947368421052631579",
+          "actual_entry_notional": "99.1236000"
+        }
+      ]
+    },
+    {
+      "cohort": "AFTER_CUTOFF_OPEN_AND_CLOSE",
+      "side": "short",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "n": 15,
+      "outcomes": {
+        "stop": 8,
+        "tp1": 3,
+        "profit_lock": 4
+      },
+      "actual_net": "-6.52208759",
+      "sum_observed_net_r": "-0.1068350969730442355710345212",
+      "mean_actual_initial_risk": "2.37621574",
+      "median_actual_initial_risk": "1.8770100",
+      "equal_weight_algebra_term": "-0.2538632390117740682801601174",
+      "risk_return_covariance_term": "-6.268224350988225931719839879",
+      "residual": "-4E-27",
+      "risk_by_outcome": {
+        "stop": {
+          "n": 8,
+          "median": "1.92287655"
+        },
+        "profit_lock": {
+          "n": 4,
+          "median": "2.1748350"
+        },
+        "tp1": {
+          "n": 3,
+          "median": "1.5298800"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "d65717a3f2b35890e955f31f491586792285ab641a75f80acc3590a36a18f429",
+          "symbol": "LUMIAUSDT",
+          "net": "-5.55171396",
+          "initial_risk": "5.77148800",
+          "net_r": "-0.9619207317073170731707317073",
+          "actual_entry_notional": "94.22658000"
+        },
+        {
+          "candidate": "908c16934eec6fb9d8b1e9805a124b427255a2c880b59faf33896104bf978d02",
+          "symbol": "ERAUSDT",
+          "net": "-3.38368595",
+          "initial_risk": "3.7970400",
+          "net_r": "-0.8911378205128205128205128205",
+          "actual_entry_notional": "96.1430000"
+        },
+        {
+          "candidate": "21a3b79ef720ffdb09450d8e53edfe7a199b12123daed3ad33fb03997e0f7c86",
+          "symbol": "MAGICUSDT",
+          "net": "-3.27156112",
+          "initial_risk": "3.6402480",
+          "net_r": "-0.8987192960479615674536460153",
+          "actual_entry_notional": "96.3548100"
+        }
+      ]
+    },
+    {
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "long",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "n": 1,
+      "outcomes": {
+        "profit_lock": 1
+      },
+      "actual_net": "1.30941387",
+      "sum_observed_net_r": "0.6681842105263157894736842105",
+      "mean_actual_initial_risk": "1.9596600",
+      "median_actual_initial_risk": "1.9596600",
+      "equal_weight_algebra_term": "1.309413870000000000000000000",
+      "risk_return_covariance_term": "0E-35",
+      "residual": "0E-35",
+      "risk_by_outcome": {
+        "profit_lock": {
+          "n": 1,
+          "median": "1.9596600"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "deb442cfe9681952b1350331fa28c3ff192393351bf61cef9179296382bfd29c",
+          "symbol": "PHAUSDT",
+          "net": "1.30941387",
+          "initial_risk": "1.9596600",
+          "net_r": "0.6681842105263157894736842105",
+          "actual_entry_notional": "99.4613400"
+        }
+      ]
+    },
+    {
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "context_archetype": "ALIGNED/OPPOSED",
+      "n": 1,
+      "outcomes": {
+        "stop": 1
+      },
+      "actual_net": "-1.09528649",
+      "sum_observed_net_r": "-1.085635193133047210300429185",
+      "mean_actual_initial_risk": "1.00889000",
+      "median_actual_initial_risk": "1.00889000",
+      "equal_weight_algebra_term": "-1.095286490000000000000000000",
+      "risk_return_covariance_term": "0E-35",
+      "residual": "0E-35",
+      "risk_by_outcome": {
+        "stop": {
+          "n": 1,
+          "median": "1.00889000"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "6b6379a198156540151119fc2b14bc5aaec4f8fe84c988542ee60c802cdcf9af",
+          "symbol": "RAYSOLUSDT",
+          "net": "-1.09528649",
+          "initial_risk": "1.00889000",
+          "net_r": "-1.085635193133047210300429185",
+          "actual_entry_notional": "98.88854000"
+        }
+      ]
+    },
+    {
+      "cohort": "PREEXISTING_OR_DELAYED_CLOSURE",
+      "side": "short",
+      "context_archetype": "OPPOSED/OPPOSED",
+      "n": 2,
+      "outcomes": {
+        "profit_lock": 2
+      },
+      "actual_net": "1.73167017",
+      "sum_observed_net_r": "1.432394444444444444444444444",
+      "mean_actual_initial_risk": "1.2198600",
+      "median_actual_initial_risk": "1.2198600",
+      "equal_weight_algebra_term": "1.747320686999999999999999999",
+      "risk_return_covariance_term": "-0.01565051700000000000000000000",
+      "residual": "1.00E-27",
+      "risk_by_outcome": {
+        "profit_lock": {
+          "n": 2,
+          "median": "1.2198600"
+        }
+      },
+      "worst": [
+        {
+          "candidate": "3c7f6c8ad7079f35275abfec721a1cf294c4ac3a0a389ea9f7e13926b2aeb92a",
+          "symbol": "QUSDT",
+          "net": "0.58903857",
+          "initial_risk": "1.2517200",
+          "net_r": "0.4705833333333333333333333333",
+          "actual_entry_notional": "98.7251400"
+        },
+        {
+          "candidate": "2f9d0fbaaed40481f8917a484de48d405a87bb90ffd597db33867ab5053f9cd4",
+          "symbol": "JUPUSDT",
+          "net": "1.14263160",
+          "initial_risk": "1.1880000",
+          "net_r": "0.9618111111111111111111111111",
+          "actual_entry_notional": "98.7888000"
+        }
+      ]
+    }
+  ],
+  "source_denominator": 43,
+  "exchange_requests": 0,
+  "financial_writes": 0,
+  "runtime_authority": "NONE",
+  "execution_authority": "NONE",
+  "economic_validation": false,
+  "threshold_search": false,
+  "regime_gate_promoted": false,
+  "interpretation": "DESCRIPTIVE_CLOCK_OWNERSHIP_NOT_LOSS_CAUSALITY_OR_PROFIT_PROOF",
+  "source_sha256": {
+    "source": "e382e1b7a632e70ccc220f52baad01f3f7dfbde56911a9a9d70e5a7e6b9850bb",
+    "risk": "18f6c36d4f9a3e272b9f4bb2a82ee83d96466c315c42bf90a10faecb45fd6bdc",
+    "policy": "5567657975b32079730088fe1fa197fbf97dc74dbddfcf65c546d59c75a8362c"
+  },
+  "frozen_entry_policy_semantic_sha256": "291652e97cfc4901fa0605cfa61184879d776016d97f618f6c30295b889ff65f",
+  "implementation_sha256": "a611f6fede4cb2b8e739f7abfe3cbaa81010c344dac3f66076ec63b49bcc8aff",
+  "native_sha256": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224"
+}

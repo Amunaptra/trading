@@ -1,0 +1,31 @@
+{
+  "schema_version": "project_memory_query_v2",
+  "query": "Successor V2 fixed plan Demo binding preparation stable close deadline risk unbound not wired",
+  "model": "nomic-embed-text-v2-moe:latest",
+  "db": "/srv/ai-server/trading/data_lake/project_memory/project_memory.sqlite",
+  "top_k": 3,
+  "index_size": 2370,
+  "matches": [
+    {
+      "score": 0.5866987705230713,
+      "source_path": "docs/arch/cpc_successor_v1/SUCCESSOR_DEMO_BINDING_DRAFT_V2_20261003.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-03T17:54:05.979204+00:00",
+      "text": "# V2 sabit plan → V4 Demo hazırlık çekirdeği\n\n## Bu fazın sonucu\n\nİki saf modül sunucuya kuruldu; devam eden motorun/emir servislerinin davranışı\ndeğişmedi. Bu,"
+    },
+    {
+      "score": 0.5710812211036682,
+      "source_path": "docs/ops/CURRENT_PROJECT_HANDOFF.md",
+      "chunk_index": 0,
+      "updated_at": "2026-10-03T17:54:06.475818+00:00",
+      "text": "# Current trading project handoff\n\n## 2026-10-03 — Successor V2 immutable-plan / Demo preparation core installed\n\nNew pure signal_plan_v2.py + V4 src/successor_"
+    },
+    {
+      "score": 0.4933013319969177,
+      "source_path": "docs/ops/STRATEGY_IMPLEMENTATION_DECISION_20260908.md",
+      "chunk_index": 5,
+      "updated_at": "2026-09-08T09:34:08.174046+00:00",
+      "text": "l | Tek writer, deterministik setup/intent kimliği, tekrar başlatmada uzlaşma, bounded snapshot |\n| UI | V4 ve araştırma görünümü mevcut | Her sembolde veri → a"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+schema_version: ProductionPublicCoverageRepairAddendumV2_1_1
+status: DRAFT_AWAITING_COUNTERSIGN_AND_OPERATOR_SEAL
+authority: VALIDATION_ONLY
+stamp: NOT_PROMOTION_ELIGIBLE
+capital_connection: FORBIDDEN
+
+base_v2_1:
+  amendment_sha256: 5fcb81cb6ed8c6ff384df535f69cecc09b13c55e68c811acdb5388da14002174
+  operator_seal_sha256: 94231dbba5f2d835e76d1f72e2eaaf229192bdb9cc0b221e29ee8353a9e11ae5
+  implementation_seal_sha256: 66e56c3453d6d755bd061b3e381e0232379647c7025f9157411742dfcd701d19
+  inheritance: all V2 and V2.1 rules remain binding unless explicitly amended below
+
+root_cause:
+  failure: ResponseContractViolation kline day exceeds maximum_rows
+  actual_data_rows_by_timeframe:
+    15m: 96
+    1h: 24
+  extra_row: exact Binance Vision CSV header
+  mismatch: >-
+    The frozen canonical semantic header names trade_count, taker_buy_base and
+    taker_buy_quote. All 92 fetched HTTP-200 AERGO archives use the exact
+    Binance Vision names count, taker_buy_volume and
+    taker_buy_quote_volume at the same three column positions.
+  not_a_data_overflow: true
+  not_an_economic_rule_change: true
+  failure_modes:
+    15m: 96 data rows plus an unrecognized header triggered maximum_rows
+    1h: the unrecognized open_time header would trigger invalid kline scalar
+
+preseal_evidence:
+  file: docs/arch/magnitude_feasibility_v1/ProductionPublicVisionHeaderEvidenceV2_1_1.json
+  file_sha256: b4afee89bca6584f3980079ca63bbfd678f26056a0e3dcf078d09180c60c0170
+  archive_record_count: 96
+  http_200_archives: 92
+  exact_official_header_matches: 92
+  other_header_variants: 0
+  data_row_distribution:
+    24: 44
+    96: 48
+  current_marker_state: BOUNDED_PARTIAL
+  current_selection_units_present: 18612
+  sealed_completion_units_remaining: 94
+  partial_state_decomposition:
+    inherited_present_units: 18608
+    inherited_aergo_rest_day_markers: 12
+    newly_committed_aergo_vision_404_path_gaps: 4
+    remaining_http_200_parse_pending: 92
+    remaining_unfetched: 2
+  aergo_funding_availability:
+    pre_existing_v2_http_status: 200
+    rows: 994
+    first_funding_time: 1770768000000
+    last_funding_time: 1785096000000
+    response_sha256: 036bab317bd4f66ba5da3a71083eeed21748eb4db9683103cedf33c80db37ff0
+    merge_input_reuse: FORBIDDEN
+
+vision_header_amendment:
+  accepted_exact_headers:
+    canonical_semantic:
+      - open_time
+      - open
+      - high
+      - low
+      - close
+      - volume
+      - close_time
+      - quote_volume
+      - trade_count
+      - taker_buy_base
+      - taker_buy_quote
+      - ignore
+    binance_vision_official:
+      - open_time
+      - open
+      - high
+      - low
+      - close
+      - volume
+      - close_time
+      - quote_volume
+      - count
+      - taker_buy_volume
+      - taker_buy_quote_volume
+      - ignore
+  behavior:
+    - drop exactly one first row only when it equals one accepted full header
+    - treat both accepted headers as the same positional semantic schema
+    - apply maximum_rows after dropping the accepted exact header
+    - reject unknown, mixed, partial, repeated or non-first header rows
+    - preserve checksum, zip-member, UTF-8, row-width, UTC-day, close-time, OHLC, volume, trade-count, dedupe and ordering validation unchanged
+  required_call_sites:
+    completion: V2.1.1 fetch_day wrapper must use the amended parser
+    carry_manifest_revalidation: _validate_day_semantics must use the amended parser
+    merge_kline_rederivation: _kline_frames must use the amended parser
+  scope: all three V2.1.1 call sites above; frozen V2 files remain byte-identical
+
+bounded_partial_resume_amendment:
+  scheduled_units: only the 94 current missing keys inside the frozen 98-unit AERGO completion plan
+  completed_18612_day_markers: immutable and not scheduled
+  existing_http_artifacts:
+    - existing raw bytes and HTTP markers may be resumed only after request-id, source-host, source-path, response hash and raw hash validation
+    - resumed HTTP artifacts are not a day-marker refetch and do not permit a unit outside the frozen completion plan
+    - no network request is issued when a valid immutable HTTP marker already exists
+  anti_refetch_invariant: >-
+    Before and after the run, every scheduled key must have been absent from
+    the day-marker set at run start; every pre-existing day marker must retain
+    the same path and SHA-256.
+  completion_gate:
+    - final marker state equals COMPLETE
+    - exact 18706 frozen selection keys are present
+    - no extra day marker exists
+    - every completion unit is revalidated under the amended exact-header rule
+  failure: unresolved failure; no carry-forward manifest
+
+new_seal_requirements:
+  operator_seal_must_pin:
+    - this addendum
+    - ProductionPublicCoverageRepairCardV2_1_1.yaml
+    - ProductionPublicVisionHeaderEvidenceV2_1_1.json
+  implementation_seal_must_pin:
+    - all modified V2.1.1 parser, fetch, carry and merge modules
+    - all new V2.1.1 tests
+    - the new operator seal and all three preseal artifacts
+  frozen_v2_file_hashes:
+    production_public_fetch_v2.py: ea674d7247be85a115dd3a9f23f11b571dc5e979c0d8dd8f6b7d1e8481253fb1
+    production_public_merge_v2.py: 2e0c9b7a8566e9d61913c1c9a34e0ff0e723b56da30008dcf3ea3103fbf364cd
+  enforcement: new implementation verifier must fail on any pin or runtime dependency drift
+
+unchanged:
+  - exact 727201 run1 population and both cohort denominators
+  - exact 98-unit AERGO completion-plan identity
+  - completed-unit refetch prohibition
+  - source authority, request policy, checksums and immutable raw provenance
+  - zero old V2 funding artifacts in the carry-forward manifest
+  - fresh all-464 funding acquisition and exact-five empty funding rule
+  - merge, costs, regime, targets, barriers, horizons and acceptance gates
+  - no V4, Shadow, collector, Chronos, service, runtime config, account or capital connection
+
+implementation_before_operator_seal: FORBIDDEN

@@ -1,0 +1,472 @@
+{
+  "context_asof_ms": 1790863319999,
+  "context_clock_note": "Historical context receipt cutoff reconstructed at +120s; not original sweep trace",
+  "decision_time": 1790863199999,
+  "economic_validation": false,
+  "eligible_for_execution": false,
+  "execution_authority": "NONE",
+  "fetched_at_ms": 1790875446951,
+  "historical_kline_requests": 1,
+  "missing_evidence": [
+    "historical_contemporaneous_book",
+    "historical_account_fee_receipt",
+    "historical_demo_fills",
+    "historical_5m_receipt_times"
+  ],
+  "order_writes": 0,
+  "runtime_authority": "NONE",
+  "schema_version": "CPCSuccessorEntryWindowProbeV2",
+  "side": "long",
+  "symbol": "USUSDT",
+  "timeline": [
+    {
+      "as_of_ms": 1790863199999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790863499999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790863799999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790864099999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790864399999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "no_closed_5m_breakout"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_BREAKOUT",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790864699999,
+      "barrier_price": 0.021607,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "economic_validation": false,
+      "eligible_for_execution": false,
+      "entry_extension_r": 0.5558583106267031,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "market_quality_status": "NOT_JOINED_BOOK_DEPTH_FEES_RECEIPTS_REQUIRED",
+      "pattern_observed": true,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "insufficient_remaining_target_space"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "remaining_target_space_r": 0.39891008174386927,
+      "risk_distance": 0.0018349999999999998,
+      "route": "CLOSED_5M_BREAKOUT",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "signal_close_time": 1790864699999,
+      "signal_reference": 0.020875,
+      "status": "WAIT_GEOMETRY",
+      "stop_price": 0.01904,
+      "symbol": "USUSDT",
+      "target_price": 0.024545,
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790864999999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790865299999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790865599999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790865899999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790866199999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790866499999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    },
+    {
+      "as_of_ms": 1790866799999,
+      "base_close_time": 1790863199999,
+      "clock_basis": "CLOSED_BAR_REPLAY_NOT_CONTEMPORANEOUS_RECEIPT_PROOF",
+      "decision_time": 1790863199999,
+      "eligible_for_execution": false,
+      "execution_authority": "NONE",
+      "first_breakout_close_time": 1790864699999,
+      "frozen_breakout_level": 0.019855,
+      "policy_id": "cpc_successor_closed_5m_entry_window_v2_20261001",
+      "reason_codes": [
+        "old_breakout_not_a_current_entry"
+      ],
+      "regime_context": {
+        "adx14_1h": 32.09107130657714,
+        "confidence": 0.47157841367579956,
+        "confidence_components": {
+          "direction_strength": 0.6564485358407336,
+          "side_aligned_4h": 0.0,
+          "trend_strength": 0.6045535653288571
+        },
+        "direction": "DOWN",
+        "dmi14_1h": -0.3282242679203668,
+        "dmi14_4h": -0.059254505219026365,
+        "state": "TRENDING"
+      },
+      "regime_role": "CONTEXT_ONLY_NOT_HARD_REJECTION",
+      "runtime_authority": "NONE",
+      "schema_version": "CPCSuccessorEntryWindowV2",
+      "side": "long",
+      "status": "WAIT_RETEST",
+      "symbol": "USUSDT",
+      "version": "CPCSuccessorClosed5mEntryWindowV2.0.0"
+    }
+  ]
+}

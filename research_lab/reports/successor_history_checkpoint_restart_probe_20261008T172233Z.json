@@ -1,0 +1,48 @@
+{
+  "at_utc": "2026-10-08T17:22:53.093163+00:00",
+  "passed": true,
+  "checks": {
+    "new_source_process": true,
+    "history_loaded": true,
+    "core_restored_count": true,
+    "no_cached_close_scheduled": true,
+    "original_receipts_preserved": true,
+    "original_activation_restored": true,
+    "original_membership_retained": true
+  },
+  "installed_parent": "/mnt/SlotEng/Project/trading/backups/successor_history_checkpoint_20261008T171923Z",
+  "probe_backup": "/mnt/SlotEng/Project/trading/backups/successor_history_checkpoint_restart_probe_20261008T172233Z",
+  "history_checkpoint": {
+    "error_code": null,
+    "last_save_at_ms": null,
+    "loaded_save_at_ms": 1791480155448,
+    "rejected_symbols": 0,
+    "restored_symbols": 25,
+    "state": "RESTORED"
+  },
+  "cached_symbols_before": 21,
+  "admission": {
+    "cached_bars": 672,
+    "conflicted_symbols": 0,
+    "core_is_pure_no_io": true,
+    "counters": {
+      "history_checkpoint_symbol_rejected": 0,
+      "history_restored_from_checkpoint": 25,
+      "history_seeded_or_repaired": 3
+    },
+    "eligible_for_execution": false,
+    "exchange_writes": 0,
+    "execution_authority": "NONE",
+    "max_cached_bars": 12528,
+    "pending_symbols": 0,
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorAdmissionStatusV2",
+    "transport_installed": true,
+    "universe_size": 522
+  },
+  "source_only_container": "ix-trading-entry-v2-feed-1",
+  "financial_services_restarted": false,
+  "exchange_writes_by_probe": 0,
+  "hard_financial_crash_test": false,
+  "consumer_full_stability_accepted": false
+}

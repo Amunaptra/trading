@@ -1,0 +1,33 @@
+{
+  "verified_at": "2026-10-04T21:11:04.233936+00:00",
+  "backup": "/mnt/SlotEng/Project/trading/backups/successor_allocation_v2_20261004T210110Z",
+  "state": "ALLOCATION_AND_RESERVATION_CORE_INSTALLED_DISPATCH_NOT_ACTIVE",
+  "tests_passed": 39,
+  "source_health": "DEGRADED",
+  "source_health_reasons": [
+    "context_warming_or_unavailable"
+  ],
+  "missing_context_symbols": [
+    "GRIFFAINUSDT"
+  ],
+  "orders_enabled": false,
+  "execution_authority": "NONE",
+  "owner_count": 9,
+  "owners_unchanged": true,
+  "sealed_count": 35,
+  "sealed_unchanged": true,
+  "installed_hashes": {
+    "execution_layer_v4/src/successor_allocation_v2.py": "bd7aecbffe8fc22c7d61a6988cda04d7a0fb2b86c747884e0ca0d7af810dacfa",
+    "execution_layer_v4/src/successor_reservations_v2.py": "80e525bb3da33583c4d944fd4e20fbf7e22eaabf31a749b0df5670c338a1be1b",
+    "execution_layer_v4/tests/test_successor_allocation_v2.py": "2e532a1d751a79d8fd57d62acc0c5bf349d0b9b33f6b700d9be949bdd4fd9915",
+    "execution_layer_v4/tests/test_successor_reservations_v2.py": "56b2f5530b223d9b7f61b8f597f8670312ecb9df978f44a4029802c48763b0e4",
+    "tools/probe_successor_demo_capacity_v2.py": "93c678b7e7829ceb268962d15efe8eb5f3f4c19777d1af0ca80171ad1680e8b0",
+    "tools/deploy_successor_allocation_v2.py": "2d489a1c57be1defab7b7a5d39ae39c95a70b76bf4bf728a9bb3207cd7be68b5",
+    "docs/ops/CURRENT_PROJECT_HANDOFF.md": "549b9d6591a59a5591a7a31e3d0859033c8345e1062f720a7c2eca36da43ecec",
+    "CHANGELOG_AFTER_FULL_BACKUP.md": "2bda1b971f36b8afcd06ac430059f384f4b1cb62df55879e34db6802529a7f4f",
+    "docs/arch/cpc_successor_v1/SUCCESSOR_ALLOCATION_RESERVATION_V2.md": "6bebd476a56a79f76351a89f6c7e0ff4b01791ad3a0ae5c95680df64abea086d",
+    "docs/arch/cpc_successor_v1/CPC_SUCCESSOR_ARCHITECTURE_MAP_V1.md": "59ad466180c722b46882bb903ac622c57384435dc070c4035c2420e92d9bf588"
+  },
+  "exchange_writes": 0,
+  "live_account_reservations_created": 0
+}

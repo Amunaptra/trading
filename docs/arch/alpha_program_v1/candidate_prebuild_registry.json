@@ -1,0 +1,35 @@
+{
+  "schema_version": "candidate_prebuild_registry_v1",
+  "sealed_at": "2026-08-17",
+  "authority": "OPERATOR_APPROVED_RESEARCH_ONLY",
+  "runtime_authority": "NONE",
+  "outcomes_observed_before_seal": false,
+  "candidate_count": 3,
+  "family_trial_count": 3,
+  "candidates": [
+    {
+      "candidate_id": "HYP-ORDER-FLOW-PERSISTENCE-0004-V0",
+      "path": "docs/arch/alpha_program_v1/candidates/aggressor_order_flow_persistence_v1.json",
+      "sha256": "442b95587f4aa3e08163cbcd4bc9d66d79a547d29b10fa4bbbf892af5cbb4473",
+      "development_authority": "BLOCKED_DATA_NOT_READY"
+    },
+    {
+      "candidate_id": "HYP-PERP-BASIS-CONVERGENCE-0005-V0",
+      "path": "docs/arch/alpha_program_v1/candidates/perpetual_basis_convergence_v1.json",
+      "sha256": "b53c4be25e5593408391c2692406209d9e01f0e98fa95417b5dab00c360bbe48",
+      "development_authority": "BLOCKED_DATA_NOT_READY"
+    },
+    {
+      "candidate_id": "HYP-FACTOR-NEUTRAL-RESIDUAL-0006-V0",
+      "path": "docs/arch/alpha_program_v1/candidates/btc_factor_neutral_residual_convergence_v1.json",
+      "sha256": "2d8f6cc51866c602a749fab55a89a10bf7dd906a2d86d7dde5f02666785ebde2",
+      "development_authority": "AUTHORIZED_ONCE_DEVELOPMENT_ONLY"
+    }
+  ],
+  "invariants": [
+    "Any source specification hash change invalidates this seal and all later outcomes.",
+    "Development failure does not permit sibling, sign, threshold, window, exit or symbol mining.",
+    "Validation and Holdout remain unread until their preceding frozen gate passes.",
+    "Research evidence grants no V4, service, timer, exchange or capital authority."
+  ]
+}

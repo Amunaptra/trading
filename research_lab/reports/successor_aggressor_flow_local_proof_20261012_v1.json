@@ -1,0 +1,44 @@
+{
+  "current_cache_drops_flow": true,
+  "economic_validation": false,
+  "exchange_requests": 0,
+  "failures": 0,
+  "financial_writes": 0,
+  "fixture_evidence": {
+    "as_of_ms": 300150,
+    "bars": [
+      {
+        "close_time": 299999,
+        "observed_at_ms": 300150,
+        "quality": "OK",
+        "reason": null,
+        "source_ref": "public-ws-kline:AAAUSDT:300150:d1a4de9bc678cc36954679218f1d65770d19fc3cf17e4a408d47baddca4eb819",
+        "values": {
+          "base_volume": "10",
+          "quote_volume": "1010",
+          "signed_quote_delta": "202",
+          "taker_buy_base": "6",
+          "taker_buy_quote": "606",
+          "taker_sell_base": "4",
+          "taker_sell_quote": "404",
+          "trade_count": 10
+        }
+      }
+    ],
+    "economic_validation": false,
+    "eligible_for_execution": false,
+    "evidence_id": "c9a6a3c6053a6b9aa1790d43a33e387e66e75864f2665e89e7da0dbadc762a2a",
+    "execution_authority": "NONE",
+    "price_evidence_id": "770ac6c78e9e6cc0e9884afa6c7bfbb40a5c72c353bfffddc6d18a8344fb0095",
+    "request_count": 0,
+    "runtime_authority": "NONE",
+    "schema_version": "CPCSuccessorAggressorFlowEvidenceV1-research",
+    "symbol": "AAAUSDT"
+  },
+  "live_adapter_sha256": "05e80004e7b9f074f939a65d7486bd4bd0a771828b18357259b44e213284f63a",
+  "live_ingestion_changed": false,
+  "native_sha256": "c9b35268a6e98282695ce99751c952a54bd7ac860bdbce2f2e6b5e30f1690224",
+  "price_projection_exact": true,
+  "runtime_authority": "NONE",
+  "tests": 17
+}
